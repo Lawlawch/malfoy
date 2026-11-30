@@ -30,13 +30,13 @@
 | 摩金夫人 | malkin | normal |
 | 克拉 | crabbe | normal（便服、史萊哲林校服兩套） |
 | 高爾 | goyle | normal（便服、史萊哲林校服兩套） |
-| 潘西 | pansy | normal、happy、sad、angry、smug、disdain、surprised、panic、cry（sad 第十二章新增，待補圖） |
+| 潘西 | pansy | normal、happy、sad、angry、smug、disdain、surprised、panic、cry |
 | 石內卜 | snape | normal、angry |
 | 胡奇夫人 | hooch | normal |
 | 孚立維教授 | flitwick | normal |
 | 奎若教授 | quirrell | normal、evil、angry、panic |
 | 木透 | wood | normal（葛來分多球隊服） |
-| 奈威 | neville | normal、happy、sad、cry、panic（便服、葛來分多校服兩套；便服只有 normal） |
+| 奈威 | neville | normal、happy、sad、cry、panic（便服、葛來分多校服兩套） |
 | 飛七 | filch | normal |
 | 皮皮鬼 | peeves | normal |
 | 李‧喬丹 | lee | normal（劇本只出聲音、不上台；這張立繪用來做頭像） |
@@ -61,9 +61,9 @@
 - shy：害羞、臉紅、口是心非（傲嬌場面的主力）
 - surprised：驚訝、愣住
 - smug：（馬份、潘西）得意、心滿意足的笑，抬著下巴看人；和 happy 的分別是 happy 較真心開朗，smug 帶著「哼，當然」的炫耀，但不是挑釁嘲弄
-- panic：（馬份、榮恩、妙麗）害怕得僵住、不敢出聲，臉色微青、冒冷汗；和 surprised 的分別是 surprised 是「愣住」，panic 是「嚇到」。**只用在真的遇到害怕的事物時**（例：盒子砸下來、梯子晃動、藥水流過來）；一般的驚訝、慌張或害羞，用 surprised 或 shy
+- panic：（馬份、榮恩、妙麗、潘西、奈威）害怕得僵住、不敢出聲，臉色微青、冒冷汗；和 surprised 的分別是 surprised 是「愣住」，panic 是「嚇到」。**只用在真的遇到害怕的事物時**（例：盒子砸下來、梯子晃動、藥水流過來）；一般的驚訝、慌張或害羞，用 surprised 或 shy
 - cute：（馬份限定）撒嬌、嘟嘴、眼神飄向一旁、微微臉紅，帶點任性地討東西或討人在意；一年級少用，羈絆高時再多用
-- cry：（馬份、妙麗）強忍眼淚，終於忍不住流下一兩行淚（不是大哭）；留給真正的重頭戲（例如被孤立、家族壓力爆發）。貴族服版可延後生圖
+- cry：（馬份、妙麗、潘西、奈威）強忍眼淚，終於忍不住流下一兩行淚（不是大哭）；留給真正的重頭戲（例如被孤立、家族壓力爆發）
 
 ---
 
