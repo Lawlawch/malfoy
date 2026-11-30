@@ -187,7 +187,7 @@
 ;==============================================================
 @scene y1c8_library
 @bgm daily
-@bg library
+@bg library_day
 @wait 300
 
 #
@@ -427,7 +427,7 @@
 ;==============================================================
 @scene y1c8_xmas
 @bgm christmas
-@bg gryffindor_dorm
+@bg gryffindor_dorm_day
 @wait 300
 
 #
@@ -687,14 +687,14 @@
 ; 背景（新增）：mirror_room 放魔鏡的空教室
 @scene y1c8_mirror
 @bgm night
-@bg gryffindor_dorm
+@bg gryffindor_dorm_night
 @wait 300
 
 #
 那天晚上，大家都睡著了，我還醒著。
 隱形斗篷就放在我的床邊。我的父親曾經穿過它。
 ……禁書區。只要穿上它，就沒有人看得見我了。
-@bg library
+@bg library_night
 午夜的圖書館，漆黑一片。我提著一盞燈，走進了禁書區。
 書架上的書，書名都是看不懂的外國文字。有些書上還有乾掉的污漬，看起來很像血。
 我隨手抽出一本黑色封面的大書，翻開——
@@ -726,7 +726,7 @@
 我回頭看，身後什麼人都沒有。只有鏡子裡有。
 我在鏡子前面跪了很久，很久。直到天快亮了，才捨得離開。
 @hidecg
-@bg gryffindor_dorm
+@bg gryffindor_dorm_day
 第二天，我滿腦子都是那面鏡子。
 今晚，我還要再去。只是，這麼不可思議的事，該自己去，還是找人一起看呢？
 
@@ -888,7 +888,7 @@
 *c8_mirror_end
 
 ;--- 選擇七（一般，只記旗標）：第三晚 ------------------------------
-@bg gryffindor_dorm
+@bg gryffindor_dorm_night
 #
 隱形斗篷就疊在我的枕頭旁邊。只要我想，今晚也可以再去。
 @choice 第三晚，我該怎麼做？
@@ -954,7 +954,7 @@
 @jump *c8_night3_end
 
 *c8_night3_b
-@bg gryffindor_dorm
+@bg gryffindor_dorm_night
 #
 第三天晚上，我躺在床上，盯著床頂的帷幔。
 我很想再去，卻又想起那股讓人走不開的吸力，只好把被子拉過頭頂，強迫自己閉上眼。

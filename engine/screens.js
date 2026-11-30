@@ -58,10 +58,15 @@ export function showHome(panelName) {
   if (!still) {                                                        // 視差：滑鼠／裝置傾斜
     const setP = (x, y) => { h.style.setProperty("--px", Math.max(-1, Math.min(1, x)).toFixed(3)); h.style.setProperty("--py", Math.max(-1, Math.min(1, y)).toFixed(3)); };
     const mm = (e) => { const r = h.getBoundingClientRect(); setP((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); };
-    const ori = (e) => { if (e.gamma != null) setP(e.gamma / 30, (e.beta - 45) / 30); };
-    h.addEventListener("pointermove", mm);
-    window.addEventListener("deviceorientation", ori);
-    homeOff = () => window.removeEventListener("deviceorientation", ori);
+    const touch = matchMedia("(hover: none)").matches || navigator.maxTouchPoints > 0;
+    if (touch) {
+      // 手機：iOS 要使用者允許才拿得到傾斜資料，所以不用感應，改成自動緩慢漂移（兩個不同週期，走出不重複的軌跡）
+      let raf = 0;
+      const t0 = performance.now();
+      const tick = (t) => { const s = (t - t0) / 1000; setP(Math.sin(s * 2 * Math.PI / 9) * 0.85, Math.sin(s * 2 * Math.PI / 13 + 1) * 0.7); raf = requestAnimationFrame(tick); };
+      raf = requestAnimationFrame(tick);
+      homeOff = () => cancelAnimationFrame(raf);
+    } else h.addEventListener("pointermove", mm);   // 電腦：跟著滑鼠
   }
   preloadChapter(story.chapters[0].id);
   if (sf.cont) preloadChapter(sf.cont);
@@ -382,7 +387,8 @@ function starSky(W, H, pal = SKY_BLUE) {
   }
   for (let i = 0, N = pal.sparks || 26; i < N; i++) {
     const x = R() * W, y = R() * H, k = R() * 7 + 4, q = k * 0.18;
-    s += `<path class="tw" style="animation-delay:${(-R() * 3).toFixed(1)}s" transform="translate(${x.toFixed(0)} ${y.toFixed(0)})" d="M0 ${-k}L${q} ${-q} ${k} 0 ${q} ${q} 0 ${k} ${-q} ${q} ${-k} 0 ${-q} ${-q}z" fill="${R() < 0.5 ? pal.spark[0] : pal.spark[1]}"/>`;
+    // 位置放在外層 <g>：閃爍動畫會改寫 path 的 transform（scale），位移若寫在 path 上會被蓋掉，星芒全擠到左上角
+    s += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><path class="tw" style="animation-delay:${(-R() * 3).toFixed(1)}s" d="M0 ${-k}L${q} ${-q} ${k} 0 ${q} ${q} 0 ${k} ${-q} ${q} ${-k} 0 ${-q} ${-q}z" fill="${R() < 0.5 ? pal.spark[0] : pal.spark[1]}"/></g>`;
   }
   return s + "</svg>";
 }

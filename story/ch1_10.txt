@@ -780,7 +780,7 @@
 ;==============================================================
 @scene y1c10_cloak
 @bgm daily
-@bg gryffindor_dorm
+@bg gryffindor_dorm_night
 @wait 300
 #
 回到寢室的時候，天已經快亮了。
@@ -917,7 +917,7 @@
 @face ron surprised
 #哈利
 「我們得去找海格。現在！」
-@bg hagrid_hut
+@bg hagrid_hut_day
 @bgm mystery
 @show hagrid normal
 #

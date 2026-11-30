@@ -6,7 +6,10 @@
    之前排定的背景音樂會在解鎖後自動開始。
    效果音（介面音效、劇本 @se）用 Web Audio：解碼一次後快取，播放時 BufferSource → Gain → 喇叭。
    用 new Audio() 播很短的音，手機或藍牙耳機剛開始輸出時會漸強，把聲音吃掉；Web Audio 沒有這個問題。
-   背景音樂、語音維持 new Audio()。
+   背景音樂（v1.2.5 起）也用 Web Audio：iOS 不會把它當成「正在播放」的媒體放進控制中心，
+   而且淡入淡出用 GainNode，iPhone 上也能真的漸弱（<audio> 的音量在 iOS 不能調）。
+   每首整首解碼放進記憶體，只快取最近 3 首；不支援 Web Audio 的瀏覽器退回 new Audio()。
+   語音維持 new Audio()。
    ============================================================= */
 import { cfg, DEBUG } from "./core.js";
 
@@ -54,7 +57,7 @@ function unlock() {
   if (unlocked) return;
   unlocked = true;
   UI_SFX.forEach((n) => load(url("sound", n, "wav")));               // 預載介面音效
-  if (bgmName && bgm) bgm.play().catch(() => {});
+  if (bgmName && bgm && bgm.play) bgm.play().catch(() => {});   // 只有退回 <audio> 時才需要；Web Audio 在 resume 後自動出聲
 }
 for (const ev of ["pointerdown", "touchend", "keydown", "click"]) window.addEventListener(ev, unlock, { capture: true });
 
@@ -105,8 +108,46 @@ const masterBgm = () => (cfg().bgm / 100) * (bgmVol / 100);
 
 // name = "" 代表停止
 const BGM_FADE = 1000;   // 背景音樂預設淡出、淡入 1 秒；只有劇本明寫 fade= 時才用別的長度
+const bgmBufs = new Map(), BGM_KEEP = 3;   // 背景音樂解碼後很大（約 30MB／首），只留最近幾首
+let bgmTok = 0;
+function loadBgm(name) {
+  const path = url("bgm", name);
+  if (bgmBufs.has(path)) { const b = bgmBufs.get(path); bgmBufs.delete(path); bgmBufs.set(path, b); return b; }   // 移到最新
+  const p = fetch(path).then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+    .then((ab) => new Promise((res, rej) => { const q = ctx.decodeAudioData(ab, res, rej); if (q && q.then) q.then(res, rej); }))
+    .catch(() => null);
+  bgmBufs.set(path, p);
+  p.then((b) => { if (!b) bgmBufs.delete(path); });
+  while (bgmBufs.size > BGM_KEEP) bgmBufs.delete(bgmBufs.keys().next().value);
+  return p;
+}
+function rampGain(g, target, ms) {
+  const t = ctx.currentTime;
+  g.gain.cancelScheduledValues(t);
+  g.gain.setValueAtTime(g.gain.value, t);
+  if (ms > 0) g.gain.linearRampToValueAtTime(target, t + ms / 1000); else g.gain.setValueAtTime(target, t);
+}
 export function playBgm(name, fade = BGM_FADE, vol = 100) {
   if (name === bgmName && bgm) return;
+  const c = getCtx();
+  if (!c) return playBgmTag(name, fade, vol);
+  const old = bgm;
+  if (old) { rampGain(old.gain, 0, fade); const s0 = old.src; setTimeout(() => { try { s0 && s0.stop(); } catch (e) {} old.gain.disconnect(); }, fade + 50); }
+  bgmName = name; bgmVol = vol; bgm = null;
+  const tok = ++bgmTok;
+  if (!name) return;
+  const g = c.createGain(); g.gain.value = 0; g.connect(c.destination);
+  const cur = { gain: g, src: null };
+  bgm = cur;
+  Promise.resolve(loadBgm(name)).then((buf) => {
+    if (tok !== bgmTok || !buf) { if (tok !== bgmTok) g.disconnect(); return; }
+    const src = c.createBufferSource(); src.buffer = buf; src.loop = true; src.connect(g);
+    src.start(0); cur.src = src;
+    rampGain(g, masterBgm(), fade);
+  });
+}
+// 不支援 Web Audio 時的舊做法
+function playBgmTag(name, fade, vol) {
   const old = bgm;
   if (old) fadeTo(old, 0, fade, () => old.pause());
   bgmName = name; bgmVol = vol; bgm = null;
@@ -138,4 +179,4 @@ export function playVoice(name, vol = 100) {
   voice.play().catch(() => {});
 }
 // 設定畫面調音量時立即套用
-export function applyVolumes() { if (bgm) { clearInterval(bgm._ft); bgm.volume = masterBgm(); } }
+export function applyVolumes() { if (!bgm) return; if (bgm.gain) rampGain(bgm.gain, masterBgm(), 0); else { clearInterval(bgm._ft); bgm.volume = masterBgm(); } }

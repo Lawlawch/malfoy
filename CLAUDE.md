@@ -116,7 +116,7 @@
 - **注意**：不要在 `onResize` 的處理函式裡同步刪除陣列元素，要延後到 `setTimeout` 再刪。v0.7.4 修過這個問題：同步刪除會讓下一個處理函式被跳過。
 
 ### 介面音效（v0.7.3）
-- 檔案：`assets/sound/ui_*.wav`，共 6 個。介面音效和劇本 `@se` 都用 Web Audio 播放並快取；背景音樂和語音維持 `new Audio()`。
+- 檔案：`assets/sound/ui_*.wav`，共 6 個。介面音效、劇本 `@se`、背景音樂（v1.2.5 起）都用 Web Audio；語音維持 `new Audio()`。背景音樂改用 Web Audio 是為了不出現在 iOS 控制中心，且淡入淡出在 iPhone 上也有效；只快取最近 3 首。
 - 一次點擊只播一個聲音，先收集再播。優先順序：
   `ui_choice` ＞ `ui_save` ＞ `ui_open`／`ui_close`／`ui_page` ＞ `ui_click`
 - 一般按鈕的點擊聲，在 `document` 的捕獲階段統一處理（`CLICKABLE` 選擇器）。
@@ -172,7 +172,7 @@
   - 服裝資料夾名稱要跟 `story.js` 的 `outfits` 一致。曾經發生過壓縮檔裡叫 `slytherin_winter`，但 `story.js` 是 `winter` 的情況。
   - 缺圖時可以用 `tools/make_placeholders.py` 補佔位圖（已存在的檔案會跳過）。
 - CG：`assets/cg/<id>.webp`，1408×1408（Grok 方形最高解析度，不放大）。（一年級 24 張已是 1408×1408。）`story.js` 設 `pos`（例如 `"50% 4%"`）作為裁切焦點，橫向、直向共用同一個焦點；由 Claude Code 決定，原則是盡可能保持人物完整。
-- 背景：`assets/bg/<名稱>.webp`，1408×1408。（一年級 35 張已是 1408×1408；`hospital_wing` 還是暫代圖。收到不是 1408 的圖不要自行縮放。）暫代背景產生器（`tools/make_placeholders.py`、`tools/make_scenes.js`）也輸出 1408。
+- 背景：`assets/bg/<名稱>.webp`，1408×1408。同一地點有多個時段版本時才加 `_day`／`_night`／`_sunset`（例：`gryffindor_common_day`／`_night`、`library_day`／`_night`、`hagrid_hut_day`／`_night`、`gryffindor_dorm_day`／`_night`、`quidditch_pitch_day`／`_sunset`），其他維持單一名稱；轉檔時依場景時段選用。舊名稱在 `stage.js` 的 `BG_RENAMED` 對照，讓舊存檔讀得到。（一年級 35 張已是 1408×1408；`hospital_wing` 還是暫代圖。收到不是 1408 的圖不要自行縮放。）暫代背景產生器（`tools/make_placeholders.py`、`tools/make_scenes.js`）也輸出 1408。
 - 字型：思源宋體分片。新增字之後用 `tools/make_font.py` 重做；`fonts.css` 是產生出來的，請勿手改。
 
 ---

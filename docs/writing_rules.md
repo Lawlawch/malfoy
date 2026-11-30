@@ -66,7 +66,7 @@
 11. **你／妳**：對女性說話一律用「妳」（哈利對馬份、榮恩對馬份等），對男性用「你」。Lawch 的草稿若寫錯，潤色時自動轉換。
 12. 唸咒一律用「唸」，不用「念」。
 13. **不單獨一行「……」表示說不出話**：寫成旁白（例：「她張了張嘴，什麼也沒說。」），或把「……」放在下一句開頭。「……！」表示嚇一跳可以保留。
-14. **同一場景中途換地點或時間**（回到寢室、隔天早上）一定要寫［背景切換：代號］。
+14. **背景寫在正文，不寫在標題**：每個場景（含幕間）的第一行寫［背景切換：代號］；沒有寫，代表延續上一場景結尾的背景。同一場景中途換地點或時間（回到寢室、隔天早上），也一定要在換背景後的第一句前一行寫［背景切換：代號］。
 15. **演出寫在正文對應的位置**：換裝、換背景、站位、停頓、登場退場都寫在正文，不要只寫在附註。Claude Code 只照正文轉檔。
 
 ## 五、立繪表情
@@ -105,9 +105,49 @@
 - 同一個畫面最多三個立繪（左、中、右）。直向畫面三人時會變成三角排：排在中間的那位站後排（依登場順序由左到右排，`@show … left` 會排到最左），所以想讓誰站後排，就讓他排在中間。
 
 ## 六、背景
-已有：diagon_alley 斜角巷、malkin_shop 摩金夫人長袍店、ollivanders 奧利凡德魔杖店、eeylops 咿啦貓頭鷹商店門口、leaky_cauldron 破釜酒吧、kings_cross 國王十字車站、train_compartment 列車車廂、hogsmeade_station 活米村車站、entrance_hall_day 入口大廳／走廊（白天）、entrance_hall_night 入口大廳／走廊（夜晚）、great_hall_day 大廳（白天：早餐、白天場景）、great_hall_night 大廳（晚上：宴會、晚餐）、gryffindor_dorm 葛來分多寢室。
-第三章新增（待生圖）：library 圖書館、gryffindor_common 葛來分多交誼廳、potions_classroom 魔藥學教室、hagrid_hut 海格的小屋。
+**代號規則**：同一個地點有多個時段版本時，代號後面加 `_day`（白天）、`_night`（晚上、深夜）、`_sunset`（黃昏）；只有一個版本的背景不加。寫劇本時依場景的時段選用。
 
+目前引擎有的背景（括號是時段版本）：
+
+| 地點 | 代號 |
+|---|---|
+| 斜角巷 | diagon_alley |
+| 摩金夫人長袍店 | malkin_shop |
+| 奧利凡德魔杖店 | ollivanders |
+| 咿啦貓頭鷹商店門口 | eeylops |
+| 破釜酒吧 | leaky_cauldron |
+| 國王十字車站 | kings_cross |
+| 列車車廂 | train_compartment |
+| 活米村車站 | hogsmeade_station |
+| 入口大廳／走廊 | entrance_hall_day（白天）、entrance_hall_night（夜晚） |
+| 大廳 | great_hall_day（白天：早餐、白天場景）、great_hall_night（晚上：宴會、晚餐） |
+| 葛來分多交誼廳 | gryffindor_common_day（白天）、gryffindor_common_night（晚上） |
+| 葛來分多寢室 | gryffindor_dorm_day（白天）、gryffindor_dorm_night（晚上） |
+| 史萊哲林交誼廳 | slytherin_common |
+| 圖書館 | library_day（白天）、library_night（深夜，例：午夜禁書區） |
+| 海格的小屋 | hagrid_hut_day（白天）、hagrid_hut_night（晚上） |
+| 魁地奇球場 | quidditch_pitch_day（白天，比賽）、quidditch_pitch_sunset（黃昏，練習） |
+| 魔藥學教室 | potions_classroom |
+| 符咒學教室 | charms_classroom |
+| 教職員休息室（也當麥教授辦公室） | staff_room |
+| 醫院廂房 | hospital_wing |
+| 女生廁所 | girls_bathroom |
+| 獎盃室 | trophy_room |
+| 天文塔 | astronomy_tower |
+| 意若思鏡的空教室 | mirror_room |
+| 球場通道 | pitch_passage |
+| 飛行課草坪 | training_grounds |
+| 城堡前的雪地 | grounds_snow |
+| 禁忌森林 | forbidden_forest |
+| 三頭犬的房間（四樓禁區） | fluffy_room |
+| 魔鬼網 | snare_room |
+| 飛天鑰匙房 | key_room |
+| 巫師棋房 | chess_room |
+| 魔藥謎題房 | potion_room |
+| 鏡前的密室（魔法石） | stone_chamber |
+
+- **新增時段版本**：某個地點需要第二個時段時，原本的代號要改名加上時段（例：library → library_day），Claude Code 會同步改劇本與舊存檔對照；先跟 Lawch 確認。
+- **背景切換的寫法**見第四節第 14 條、第八節：場景第一行寫［背景切換：代號］，不寫在標題；沒寫就延續上一場景結尾的背景，所以換了地點或時間的場景一定要寫。
 - **走廊一律用 entrance_hall_day（白天）或 entrance_hall_night（夜晚）**，不另開走廊背景（胖女士畫像前、盔甲長廊、四樓走廊都用這兩張）。
 - 霍格華茲樓層用中文譯法：禁止進入的是「四樓」右側走廊。
 - 新背景在草稿中寫「背景（新增）：代號 名稱——一句話描述」。代號用英文小寫加底線。
@@ -127,8 +167,8 @@
 
 | 寫法 | 意思 |
 |---|---|
-| `場景 N　標題（背景：bg代號 中文名）` | 場景開頭（分頁裡用標題格式） |
-| `［背景切換：bg代號］` | 同一場景中途換背景（換地點、換時間），寫在換背景後的第一句前一行 |
+| `場景 N　標題`、`幕間　標題` | 場景開頭（分頁裡用標題格式）。標題不寫背景 |
+| `［背景切換：bg代號］` | 換背景。寫在場景（幕間）的第一行；同一場景中途換地點、換時間，寫在換背景後的第一句前一行。場景開頭沒寫，代表延續上一場景結尾的背景 |
 | `旁白：……` | 旁白（沒有名牌）。一行只能是說話或描寫，最多 80 字 |
 | `角色名：「……」` | 對話。角色名用 `characters.md` 的名牌 |
 | `［角色 登場，表情 normal］`、`［角色 表情 sad］`、`［角色 退場］`、`［全員退場］` | 立繪演出。表情只能用第五節列出的 |

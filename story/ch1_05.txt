@@ -26,7 +26,7 @@
 @scene y1c5_midnight
 @bgm night
 @if c4_go == 1
-@bg gryffindor_common
+@bg gryffindor_common_night
 @wait 400
 #
 十一點半，交誼廳裡只剩下壁爐的餘火。
@@ -43,7 +43,7 @@
 我和榮恩躡手躡腳地走下樓梯，準備從畫像洞口爬出去。
 @hide ron
 @else
-@bg gryffindor_dorm
+@bg gryffindor_dorm_night
 @wait 400
 #
 午夜的鐘聲響了。我躺在床上，盯著深紅色的帷幔，怎麼也睡不著。
@@ -72,7 +72,7 @@
 @hide ron
 #
 我們摸黑換好衣服，躡手躡腳地走下樓梯，已經比約好的時間晚了十幾分鐘。
-@bg gryffindor_common
+@bg gryffindor_common_night
 @endif
 @show hermione angry
 #妙麗
@@ -745,7 +745,7 @@
 誰告的密，我也不知道。我只知道，不是她。
 @hide ron
 @endif
-@bg gryffindor_dorm
+@bg gryffindor_dorm_night
 #
 那天晚上，我躺在床上，怎麼也睡不著。
 一扇活板門。一隻三頭犬。一個被嚴密看守的東西。

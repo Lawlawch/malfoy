@@ -99,7 +99,7 @@
 ;==============================================================
 @scene y1c9_leg
 @bgm curious
-@bg gryffindor_common
+@bg gryffindor_common_night
 @wait 300
 #
 一月過去了，城堡裡還是冷得要命。
@@ -340,7 +340,7 @@
 ;==============================================================
 @scene y1c9_match
 @bgm quidditch
-@bg quidditch_pitch
+@bg quidditch_pitch_day
 @wait 300
 #
 轉眼到了葛來分多對赫夫帕夫比賽的日子。
@@ -390,7 +390,7 @@
 他看起來還是那副畏畏縮縮的樣子。
 可是不知道為什麼，我想起了雪地裡，他按著頭巾回頭的那個眼神。
 @hideall
-@bg gryffindor_common
+@bg gryffindor_common_night
 @show ron happy
 @show hermione happy
 #榮恩
@@ -423,7 +423,7 @@
 @outfit hermione gryffindor
 @scene y1c9_egg
 @bgm warm
-@bg hagrid_hut
+@bg hagrid_hut_day
 @wait 300
 #
 日子一天天過去，天氣慢慢暖和了起來。
@@ -545,7 +545,7 @@
 #
 星期六午夜。
 我和妙麗披著隱形斗篷，溜出了城堡。
-@bg hagrid_hut
+@bg hagrid_hut_night
 @show hagrid sad
 海格已經把蘿蔔裝進一個大木箱裡了。他哭得一塌糊塗，還在箱子裡塞了一隻泰迪熊，怕牠路上寂寞。
 我真懷疑那隻泰迪熊撐不撐得到羅馬尼亞，恐怕半路就會被噴成焦炭。

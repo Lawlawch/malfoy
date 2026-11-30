@@ -172,7 +172,7 @@
 我沒等他說第二遍，轉身就跑。
 @hide snape
 
-@bg gryffindor_common
+@bg gryffindor_common_night
 @show ron normal
 @show hermione normal
 #
@@ -464,7 +464,7 @@
 ;==============================================================
 @scene y1c7_match
 @bgm quidditch
-@bg quidditch_pitch
+@bg quidditch_pitch_day
 @wait 300
 
 #
@@ -773,7 +773,7 @@
 ;==============================================================
 @scene y1c7_hagrid
 @bgm warm
-@bg hagrid_hut
+@bg hagrid_hut_day
 @wait 300
 
 @show hagrid happy

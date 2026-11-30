@@ -309,7 +309,7 @@
 「圖書館……哪有什麼好位子……」
 @hide ron
 
-@bg library
+@bg library_day
 @show hermione normal
 #
 圖書館大得不像話，高聳的書架一排接一排，深得彷彿看不見盡頭。
@@ -442,7 +442,7 @@
 「隨便你們。星期五上課的時候，別說我沒提醒過。」
 @hide hermione
 
-@bg gryffindor_common
+@bg gryffindor_common_night
 @show ron normal
 #
 交誼廳的壁爐燒得正旺。榮恩把棋盤擺在火爐旁的小桌上。
@@ -748,7 +748,7 @@
 ;==============================================================
 @scene y1c3_hut
 @bgm warm
-@bg hagrid_hut
+@bg hagrid_hut_day
 @wait 300
 
 #

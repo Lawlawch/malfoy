@@ -75,7 +75,7 @@ export const cgs = {
     { id: "cg_library",  name: "書本後的臉", pos: "50% 8%" },
     { id: "cg_mouth",    name: "地窖裡的嘴型", pos: "58% 14%" },
     { id: "cg_flight",   name: "空中握住的手", pos: "50% 6%" },
-    { id: "cg_remembrall", name: "草地上的記憶球", pos: "50% 8%" },
+    { id: "cg_remembrall", name: "草地上的記憶球", pos: "42% 8%" },
     { id: "cg_duel",     name: "午夜的月光", pos: "50% 11%" },
     { id: "cg_closet",   name: "櫃子裡", pos: "50% 25%" },
     { id: "cg_fluffy",   name: "緊抓袍角的手", pos: "45% 78%" },

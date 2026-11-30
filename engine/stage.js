@@ -18,7 +18,9 @@ export function initStage(root) {
 }
 
 let currentState = { bg: "", charas: [] };
-export const bgUrl = (name) => `./assets/bg/${name}.webp`;
+// v1.2.5 背景改名（分出日夜版本）：舊存檔的舞台還記著舊名稱，讀檔時換成新名稱
+const BG_RENAMED = { gryffindor_dorm: "gryffindor_dorm_night", gryffindor_common: "gryffindor_common_night", library: "library_day", hagrid_hut: "hagrid_hut_day", quidditch_pitch: "quidditch_pitch_day" };
+export const bgUrl = (name) => `./assets/bg/${BG_RENAMED[name] || name}.webp`;
 // 立繪路徑：有服裝的角色是 assets/chara/<角色>/<服裝>/<表情>.webp，沒有的是 assets/chara/<角色>/<表情>.webp
 export function charaUrl(id, face, outfit) {
   const ch = story.characters[id];
@@ -145,9 +147,18 @@ export async function hide(state, id, fade, sink) {
   if (fade > 0) await sleep(fade);
 }
 
+// 全員退場：所有人原地一起淡出，不重新排位（以前逐一 hide，每退一人其他人就往中間滑，多人時很亂）
 export async function hideAll(state, fade, sink) {
   const ids = state.charas.map((c) => c.id);
-  await Promise.all(ids.map((id) => hide(state, id, fade, sink)));
+  state.charas.length = 0;
+  for (const id of ids) {
+    const img = charaEls[id]; delete charaEls[id]; dropGhost(id);
+    if (!img) continue;
+    img.style.transition = `opacity ${fade}ms ease, translate ${fade}ms ease-in`; img.style.opacity = "0";
+    if (sink && fade > 0) img.style.translate = "0 2.5%";
+    setTimeout(() => img.remove(), fade + 30);
+  }
+  if (fade > 0 && ids.length) await sleep(fade);
 }
 
 /* ---------- 劇情 CG：蓋住背景與立繪，對話框在上面。沒有圖檔時顯示佔位畫面與 CG 名稱 ---------- */

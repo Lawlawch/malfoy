@@ -624,7 +624,7 @@
 ;==============================================================
 @scene y1c2_dorm
 @bgm warm
-@bg gryffindor_dorm
+@bg gryffindor_dorm_night
 @wait 300
 
 #

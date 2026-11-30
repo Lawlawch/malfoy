@@ -768,7 +768,7 @@
 他的袍子下襬撕裂了一塊，隱約滲出血跡，走路一拐一拐的——像是被什麼利齒咬過。
 @hideall
 ; 第十九版：交誼廳和好（兩條路線共用）
-@bg gryffindor_common
+@bg gryffindor_common_night
 @bgm warm
 @show ron normal
 @show hermione normal

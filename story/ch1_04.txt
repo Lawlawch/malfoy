@@ -20,7 +20,7 @@
 ;==============================================================
 @scene y1c4_breakfast
 @bgm daily
-@bg gryffindor_common
+@bg gryffindor_common_day
 @wait 400
 
 #

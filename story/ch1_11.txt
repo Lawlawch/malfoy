@@ -29,7 +29,7 @@
 ;==============================================================
 @scene y1c11_common
 @bgm night
-@bg gryffindor_common
+@bg gryffindor_common_night
 @wait 300
 #
 那天晚上，交誼廳裡的人一個接一個回寢室去了。
