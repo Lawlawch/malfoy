@@ -115,7 +115,7 @@
   border: 2px solid var(--vn-gold-dark); border-radius: 12px;
   background: rgba(255, 248, 225, 0.75);
 }
-.vn_slot:hover { background: rgba(255, 236, 170, 0.95); box-shadow: 0 0 12px rgba(201, 162, 74, 0.9); }
+@media (hover: hover) { .vn_slot:hover { background: rgba(255, 236, 170, 0.95); box-shadow: 0 0 12px rgba(201, 162, 74, 0.9); } }
 .vn_slot .thumb { flex: 0 0 200px; height: 112px; border: 1px solid var(--vn-gold-dark); border-radius: 6px; background: #2a1c14 center / cover no-repeat; }
 .vn_slot .thumb.p { background-size: contain; }
 .vn_slot .info { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
@@ -130,7 +130,7 @@
 .vn_slot .del:hover { background: var(--vn-wine); color: #fff4d8; }
 .vn_slot_empty { margin-top: 30px; text-align: center; font-size: 24px; letter-spacing: 0.3em; color: rgba(59, 42, 26, 0.45); }
 .vn_slot.empty { cursor: default; display: block; }
-.vn_scr.vn_sys .vn_slot.empty:hover { background: rgba(255, 248, 225, 0.75); box-shadow: none; }
+@media (hover: hover) { .vn_scr.vn_sys .vn_slot.empty:hover { background: rgba(255, 248, 225, 0.75); box-shadow: none; } }
 
 /* ---------- 儲思盆 ---------- */
 .vn_year { width: 100%; text-align: center; padding: 4px 0 10px; display: flex; justify-content: center; align-items: center; gap: 30px; }
@@ -143,12 +143,12 @@
   border: 2px solid var(--vn-gold-dark); border-radius: 12px; cursor: pointer;
   background: linear-gradient(180deg, rgba(255, 248, 225, 0.85), rgba(234, 215, 166, 0.85));
 }
-.vn_ch_row:hover { box-shadow: 0 0 12px rgba(201, 162, 74, 0.95); filter: brightness(1.04); }
+@media (hover: hover) { .vn_ch_row:hover { box-shadow: 0 0 12px rgba(201, 162, 74, 0.95); filter: brightness(1.04); } }
 .vn_ch_row .no { font-size: 20px; font-weight: 700; color: var(--vn-gold-dark); letter-spacing: 0.1em; white-space: nowrap; }
 .vn_ch_row .nm { font-size: 26px; font-weight: 700; color: var(--vn-ink); letter-spacing: 0.05em; flex: 1 1 auto; }
 .vn_ch_row .done { font-size: 16px; color: var(--vn-parch-1); background: var(--vn-gold-dark); border-radius: 999px; padding: 2px 10px; }
 .vn_ch_row.locked { cursor: default; background: rgba(120, 96, 52, 0.18); border-style: dashed; border-color: rgba(138, 106, 31, 0.5); justify-content: center; }
-.vn_ch_row.locked:hover { box-shadow: none; filter: none; }
+@media (hover: hover) { .vn_ch_row.locked:hover { box-shadow: none; filter: none; } }
 .vn_ch_row .lock { position: relative; display: block; width: 22px; height: 16px; margin-top: 12px; border-radius: 3px; background: rgba(138, 106, 31, 0.55); }
 .vn_ch_row .lock::before { content: ""; position: absolute; left: 4px; top: -11px; width: 10px; height: 12px; border: 3px solid rgba(138, 106, 31, 0.55); border-bottom: none; border-radius: 8px 8px 0 0; }
 
@@ -165,12 +165,12 @@
   background: linear-gradient(135deg, #6c5a3a, #3b2a1a) center / cover no-repeat;
   color: var(--vn-parch-1); font-size: 22px; letter-spacing: 0.1em; text-align: center; padding: 6px;
 }
-.vn_cg_item:hover .thumb { box-shadow: 0 0 14px rgba(201, 162, 74, 0.95); }
+@media (hover: hover) { .vn_cg_item:hover .thumb { box-shadow: 0 0 14px rgba(201, 162, 74, 0.95); } }
 .vn_cg_item .nm { margin-top: 8px; text-align: center; font-size: 22px; font-weight: 700; color: var(--vn-ink); }
 .land .vn_cg_item .nm { font-size: 19px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .vn_cg_item.locked { cursor: default; }
 .vn_cg_item.locked .thumb { background: repeating-linear-gradient(45deg, rgba(138, 106, 31, 0.22), rgba(138, 106, 31, 0.22) 10px, rgba(138, 106, 31, 0.12) 10px, rgba(138, 106, 31, 0.12) 20px); }
-.vn_cg_item.locked:hover .thumb { box-shadow: none; }
+@media (hover: hover) { .vn_cg_item.locked:hover .thumb { box-shadow: none; } }
 .vn_cg_item .q { font-size: 56px; color: rgba(138, 106, 31, 0.6); }
 .vn_cg_item.locked .nm { color: rgba(59, 42, 26, 0.45); }
 /* 圖鑑：頁碼與翻頁鈕放在底欄，位置固定 */
@@ -286,7 +286,7 @@
 }
 .vn_tab, .vn_cfg_navitem, .vn_seg span, #vn_confirm .vn_cf_no, .vn_end_btn { color: var(--p-ink); border-color: rgba(78, 46, 18, 0.6); background: rgba(250, 236, 200, 0.42); }
 .vn_slot { border: 1px solid rgba(78, 46, 18, 0.55); background: rgba(250, 236, 200, 0.40); box-shadow: inset 0 0 12px rgba(90, 50, 16, 0.18); }
-.vn_slot:hover { background: rgba(255, 244, 214, 0.62); box-shadow: inset 0 0 0 1px var(--g-gold-dark), 0 0 10px rgba(120, 80, 20, 0.35); }
+@media (hover: hover) { .vn_slot:hover { background: rgba(255, 244, 214, 0.62); box-shadow: inset 0 0 0 1px var(--g-gold-dark), 0 0 10px rgba(120, 80, 20, 0.35); } }
 .vn_slot .hd, .vn_slot .no { color: #6b4520; }
 .vn_slot .ch { color: var(--p-ink-title); }
 .vn_slot .ln, .vn_ch_row .nm, .vn_cfg_row .lb, .vn_cfg_row .val, .vn_pg_no, .vn_log_text, .vn_cg_item .nm { color: var(--p-ink); }
@@ -574,7 +574,7 @@
 :is(.dz_hex.on, .vn_cf_yes, .vn_end_btn.main, .vn_pg_btn) > .dz_svg .dz_stud { fill: #f0d99a; stroke: #8a6a1f; stroke-width: 0.6; }
 :is(.dz_hex.on, .vn_cf_yes, .vn_end_btn.main, .vn_pg_btn) > .dz_svg .dz_tick { display: inline; fill: none; stroke: #f0d99a; stroke-width: 2; opacity: 0.5; }
 :is(.dz_hex.on, .vn_cf_yes, .vn_end_btn.main, .vn_pg_btn, .dz_tag) > .dz_svg .dz_hi { stroke: rgba(255, 220, 160, 0.22); }
-#game .dz:not(.locked):not(.off):hover { filter: brightness(1.07) drop-shadow(0 0 5px rgba(201, 162, 74, 0.65)); }
+@media (hover: hover) { #game .dz:not(.locked):not(.off):hover { filter: brightness(1.07) drop-shadow(0 0 5px rgba(201, 162, 74, 0.65)); } }
 /* 按鈕的尖端要留空間給文字 */
 #game .vn_seg > span { padding: 8px 34px; }
 #game .vn_tab { padding: 8px 36px; }
@@ -598,7 +598,7 @@
 .dz_lock .dz_tex { opacity: 0.55; }
 #game .vn_ch_row { padding: 8px 26px; }
 #game .vn_slot { padding: 12px 20px; }
-#game .vn_scr.vn_sys .vn_slot.empty:hover { filter: none; }
+@media (hover: hover) { #game .vn_scr.vn_sys .vn_slot.empty:hover { filter: none; } }
 /* 章號小籤 */
 #game .vn_ch_row .no { padding: 6px 18px; color: #f0d9a8 !important; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.7); font-size: 19px; }
 /* 已讀蠟封 */
