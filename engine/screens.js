@@ -80,7 +80,7 @@ let uiPreloaded = false;
 function preloadUi() {
   if (uiPreloaded) return; uiPreloaded = true;
   const port = document.documentElement.classList.contains("port") || innerHeight > innerWidth;
-  const scr = ["card", "chend", "yrend", "term"], mine = scr.map((n) => n + (port ? "_p" : "")), other = scr.map((n) => n + (port ? "" : "_p"));
+  const scr = ["card", "chend", "yrend", "term", "egg"], mine = scr.map((n) => n + (port ? "_p" : "")), other = scr.map((n) => n + (port ? "" : "_p"));
   const list = ["parchment", ...mine.map((n) => "scr/" + n), "quill.png?v=2", "wax0", "wax1", "wax2", "wax3", ...other.map((n) => "scr/" + n)]
     .map((n) => "./assets/ui/" + (/\.png/.test(n) ? n : n + ".webp"));
   const go = () => list.forEach((u, i) => setTimeout(() => { const im = new Image(); im.decoding = "async"; im.src = u; }, i * 120));
@@ -214,7 +214,7 @@ function openGallery() {
   S.root.classList.add("vn_gallery");
   // 終結結局的圖（cg 欄位）只放在「結局 CG」，不在一般 CG 重複出現
   const termCg = new Set(story.cgs.ending.filter((x) => x.cg).map((x) => x.cg));
-  const cats = [{ name: "一般 CG", list: story.cgs.normal.filter((x) => !termCg.has(x.id)), flag: "cgsSeen", base: 0 }, { name: "結局 CG", list: story.cgs.ending, flag: "endings", base: 900 }];   // 結局 CG 編號從 #901 起算
+  const cats = [{ name: "一般 CG", list: story.cgs.normal.filter((x) => !termCg.has(x.id)), flag: "cgsSeen", base: 0 }, { name: "結局 CG", list: story.cgs.ending.filter((x) => !x.hidden), flag: "endings", base: 900 }, { name: "彩蛋 CG", list: story.cgs.ending.filter((x) => x.hidden), flag: "endings", base: 1000 }];   // 結局 CG #901 起、彩蛋 #1001 起
   let cat = 0, page = 0;
   function render() {
     tabs(S, cats.map((c) => c.name), cat, (i) => { cat = i; page = 0; render(); });
@@ -406,7 +406,14 @@ const SE_IC = {
   rewind: '<path d="M9 6L4 11l5 5M4 11h10a6 6 0 0 1 0 12h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -2.5)"/>',
   lock: '<rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/>'
 };
+// 隱藏結局頁的按鈕：圓角糖果膠囊（主按鈕粉紅、其他莓果紫）
+function eggBtn(act, label, fn) {
+  const b = el("div.se_btn.egg" + (act === "rewind" ? ".main" : ""), { "data-a": act, html: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${SE_IC[act]}</svg><span>${label}</span>` });
+  tap(b, fn);
+  return b;
+}
 function seBtn(act, label, fn, mode, pal = "") {   // mode：""（深色）、"main"（淺色主按鈕）、"off"（鎖住）；pal："term"＝終結頁的暗紅配色
+  if (pal === "egg") return eggBtn(act, label, fn);
   const T = pal === "term", Y = pal === "gold";   // Y：年級結算的金色配色
   const fill = mode === "main" ? (T ? "url(#seRose)" : Y ? "url(#seGold)" : "url(#seIce)") : mode === "off" ? (Y ? "rgba(90,58,14,.28)" : "rgba(20,30,60,.5)") : (T ? "url(#seWine)" : Y ? "url(#seAmber)" : "url(#seNavy)");
   const stroke = mode === "main" ? (T ? "#fff1ec" : Y ? "#fff6dc" : "#eef5ff") : mode === "off" ? (Y ? "rgba(255,238,200,.45)" : "rgba(170,180,210,.35)") : (T ? "#b07a5a" : "#e6c36a");
@@ -425,7 +432,7 @@ function starScreen(kind, inner, nextOk, onNext, opts = {}) {
   const pal = opts.pal || "";
   const third = opts.third ? seBtn(opts.third.act, opts.third.label, go(opts.third.fn), "main", pal) : seBtn("next", "下一章", go(onNext), nextOk ? "main" : "off", pal);
   const e = el("div#vn_end." + kind, {},
-    el("div.deco", { html: SE_DEFS + starSky(G.L.w, G.L.h, opts.sky || SKY_BLUE_THIN) + (opts.noFrame ? "" : cardFrameHtml(G.L.w, G.L.h)) + (opts.motes ? cardMotes() : "") + (opts.embers ? embers(26) : "") }),
+    el("div.deco", { html: SE_DEFS + starSky(G.L.w, G.L.h, opts.sky || SKY_BLUE_THIN) + (opts.noFrame ? "" : cardFrameHtml(G.L.w, G.L.h)) + (opts.motes ? cardMotes() : "") + (opts.embers ? embers(26) : "") + (opts.confetti ? confetti(40) : "") }),
     el("div.in", {}, ...inner,
       el("div.btns", {},
         seBtn("home", "返回標題", go(() => showHome()), "", pal),
@@ -501,6 +508,7 @@ function showEndingTransition(year, endId, done, replay = false) {
 
 // 終結結局：暗紅色調；結局的 CG（cg 欄位）、小標「終結」、結局名、語句；按鈕：返回標題、儲思盆、回到上一個選擇
 function showTerminal(c, it, rewind) {
+  if (it.hidden) return showHidden(c, it, rewind);
   audio.playBgm("terminal");   // 接續終結劇情的 terminal，不中斷（從首頁「繼續」重開時從頭播）
   const img = el("div.cg", {}, el("span.ph", { text: "（CG 準備中）" }));
   tryImg(imgId(it), (u) => { img.style.backgroundImage = `url(${u})`; img.style.backgroundPosition = cgPos(imgId(it)); img.textContent = ""; });
@@ -514,6 +522,44 @@ function showTerminal(c, it, rewind) {
         el("div.rl", { html: cardRuleHtml(false) }),
         el("div.eline", { text: it.line || "" })))
   ], false, null, { pal: "term", sky: SKY_EMBER, noFrame: true, embers: true, third: { act: "rewind", label: "回到上一個選擇", fn: rewind } });
+}
+
+// 隱藏結局（彩蛋）：版面同終結頁，改成搞笑的糖果派對風（莓果紫底、往下飄的彩紙、標題彈跳）；背景音樂 curious
+const SKY_CANDY = { dot: ["#ff9cc8", "#7fd8b8", "#f6c443"], spark: ["#ff8fc4", "#f0b400"], n: 90, sparks: 22 };
+// 彩紙裡偶爾混入的糖果與跳跳蛙巧克力（小 SVG）
+const SWEETS = [
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M2 3l8 7-8 7zM38 3l-8 7 8 7z" fill="#ff8fc4"/><ellipse cx="20" cy="10" rx="11" ry="8" fill="#ff5fa8"/><path d="M13 6l14 8M13 12l9 5" stroke="#fff" stroke-width="2"/></svg>`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M2 3l8 7-8 7zM38 3l-8 7 8 7z" fill="#7fe0c0"/><ellipse cx="20" cy="10" rx="11" ry="8" fill="#2fb48a"/><path d="M13 6l14 8M13 12l9 5" stroke="#fff" stroke-width="2"/></svg>`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 28"><ellipse cx="16" cy="18" rx="13" ry="9" fill="#7a4a22"/><circle cx="9" cy="9" r="5" fill="#7a4a22"/><circle cx="23" cy="9" r="5" fill="#7a4a22"/><circle cx="9" cy="9" r="2" fill="#fff"/><circle cx="23" cy="9" r="2" fill="#fff"/><circle cx="9" cy="9" r="1" fill="#000"/><circle cx="23" cy="9" r="1" fill="#000"/><path d="M10 20q6 4 12 0" stroke="#4a2a10" stroke-width="1.6" fill="none"/></svg>`
+].map((v) => `url("data:image/svg+xml,${encodeURIComponent(v)}")`);
+const CONFETTI = ["#ff8fc4", "#7fe0c0", "#ffe36e", "#8fc8ff", "#ffb36b", "#c9a2ff"];
+function confetti(n) {
+  let s = "";
+  for (let i = 0; i < n; i++) {
+    const w = (Math.random() * 6 + 6).toFixed(0), h = (Math.random() * 6 + 10).toFixed(0);
+    s += `<i style="left:${(Math.random() * 100).toFixed(1)}%;width:${w}px;height:${h}px;background:${CONFETTI[i % CONFETTI.length]};--dx:${((Math.random() * 2 - 1) * 80).toFixed(0)}px;--r:${(Math.random() * 720 - 360).toFixed(0)}deg;animation-duration:${(6 + Math.random() * 6).toFixed(1)}s;animation-delay:${(-Math.random() * 12).toFixed(1)}s"></i>`;
+  }
+  for (let i = 0; i < 6; i++) {   // 糖果 ×4、跳跳蛙 ×2
+    const k = i < 4 ? i % 2 : 2, w = k === 2 ? 34 : 38, h = k === 2 ? 30 : 19;
+    s += `<i class="cd" style="left:${(Math.random() * 100).toFixed(1)}%;width:${w}px;height:${h}px;background-image:${SWEETS[k]};--dx:${((Math.random() * 2 - 1) * 60).toFixed(0)}px;--r:${(Math.random() * 540 - 270).toFixed(0)}deg;animation-duration:${(8 + Math.random() * 5).toFixed(1)}s;animation-delay:${(-Math.random() * 13).toFixed(1)}s"></i>`;
+  }
+  return `<div class="vn_confetti" aria-hidden="true">${s}</div>`;
+}
+function showHidden(c, it, rewind) {
+  audio.playBgm("curious");
+  const img = el("div.cg", {}, el("span.ph", { text: "（CG 準備中）" }));
+  tryImg(imgId(it), (u) => { img.style.backgroundImage = `url(${u})`; img.style.backgroundPosition = cgPos(imgId(it)); img.textContent = ""; });
+  const mm = it.name.match(/^(.+?)：(.+)$/);
+  starScreen("yrend.egg", [
+    el("div.head", { html: CARD_STAR }, el("span", { text: (c ? yearName(c.year) + "．" : "") + "彩蛋" }), el("span.s2", { html: CARD_STAR })),
+    el("div.mid", {}, img,
+      el("div.txt", {},
+        el("div.stamp", { text: "彩蛋" }),
+        el("div.etag", { text: mm ? mm[1] : "隱藏結局" }),
+        el("div.ettl", { text: mm ? mm[2] : it.name }),
+        el("div.rl", { html: cardRuleHtml(false) }),
+        el("div.eline", { text: it.line || "" })))
+  ], false, null, { pal: "egg", sky: SKY_CANDY, noFrame: true, confetti: true, third: { act: "rewind", label: "回到上一個選擇", fn: rewind } });
 }
 
 /* =============================================================

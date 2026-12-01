@@ -288,7 +288,7 @@ async function exec(c, token) {
       sf[key] = sf[key] || {}; sf[key][c.id] = 1; saveSf();
       if (c.kind === "ending") {
         const it = story.cgs.ending.find((x) => x.id === c.id);
-        if (it && it.terminal) { await terminal(it); return "stop"; }   // 終結結局：故事在這裡結束，後面的 @jump 不再執行
+        if (it && (it.terminal || it.hidden)) { await terminal(it); return "stop"; }   // 終結結局、隱藏結局：故事在這裡結束，後面的 @jump 不再執行
         const ch = chapterById(s.ch); if (ch) s.f["end_y" + ch.year] = c.id;   // 年級結算頁顯示這一輪的結局
       }
       return;
@@ -550,4 +550,4 @@ ui.handlers.openLog = () => { stopAutoSkip(); ui.openLog(); };
 // 切到背景或關閉頁面時：補寫自動存檔、保存系統變數
 document.addEventListener("visibilitychange", () => { if (document.hidden) { flushAutosave(); saveSf(); } });
 window.addEventListener("pagehide", () => { flushAutosave(); saveSf(); });
-if (DEBUG) window.VN = { P };   // 測試模式：可在主控台檢查狀態
+if (DEBUG) window.VN = { P, ending: (id) => { const it = story.cgs.ending.find((x) => x.id === id); if (it && P.inGame) { sf.endings = sf.endings || {}; sf.endings[id] = 1; saveSf(); return terminal(it); } } };   // ending(id)：遊戲中直接觸發終結／隱藏結局（預覽用）   // 測試模式：可在主控台檢查狀態

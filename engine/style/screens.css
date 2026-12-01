@@ -730,3 +730,40 @@
 /* 設定：文字壓在羊皮紙的污漬與燒痕上會撞色，字色加深（不加光暈） */
 .vn_cfg_row .lb, .vn_cfg_row .val { color: #1e0f03; }
 .vn_cfg_note { color: #2e1a08; }
+
+/* 隱藏結局（彩蛋）：搞笑的糖果亮色風。整頁版面同終結頁，只換成亮色，像同一個畫面被惡作劇了 */
+#vn_end.egg { background: radial-gradient(ellipse 60% 50% at 50% 48%, rgba(255, 255, 255, 0.75), transparent 75%), linear-gradient(160deg, #fff3c4 0%, #ffe9d6 50%, #ffe0ee 100%); }
+#vn_end.egg { background: url("../../assets/ui/scr/egg.webp") center / cover no-repeat, #fff3c4; }
+.port #vn_end.egg { background-image: url("../../assets/ui/scr/egg_p.webp"); }
+#vn_end.egg .head { color: #b0306e; }
+#vn_end.egg .head svg path, #vn_end.egg .head svg polygon { fill: #f0a800; }
+#vn_end.egg .cg { position: relative; outline: none; box-shadow: 0 0 0 8px #fff, 0 0 0 10px #ffb3d6, 0 10px 26px rgba(176, 48, 110, 0.25); background-color: #ffe6f2; background-image: linear-gradient(135deg, #ffe6f2, #fff3c4); color: rgba(176, 48, 110, 0.55); transform: rotate(-2deg); }
+#vn_end.egg .cg::before, #vn_end.egg .cg::after { content: ""; position: absolute; width: 96px; height: 28px; background: rgba(255, 236, 150, 0.82); box-shadow: 0 1px 2px rgba(120, 80, 0, 0.2); z-index: 1; }   /* 歪歪的膠帶 */
+#vn_end.egg .cg::before { top: -14px; left: -30px; transform: rotate(-32deg); }
+#vn_end.egg .cg::after { bottom: -12px; right: -30px; transform: rotate(-28deg); background: rgba(160, 230, 205, 0.82); }
+#vn_end.egg .txt { position: relative; }
+#vn_end.egg .etag { color: #2f9c7a; letter-spacing: 0.4em; padding-left: 0.4em; }
+#vn_end.egg .ettl { color: #9a2a62; text-shadow: 0 2px 0 #fff, 0 0 14px rgba(255, 255, 255, 0.9); animation: vn_eggbounce 2.4s ease-in-out infinite; transform-origin: 50% 80%; }
+#vn_end.egg .eline { color: #6a2450; }
+#vn_end.egg .rl svg * { stroke: #ff7fb6; }
+#vn_end.egg .rl svg [fill]:not([fill="none"]) { fill: #f0a800; }
+#vn_end.egg .stamp { position: absolute; top: -34px; right: 6px; width: 92px; height: 92px; border: 4px double #e0324e; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #e0324e; font-size: 26px; font-weight: 700; letter-spacing: 0.1em; transform: rotate(16deg); opacity: 0.85; animation: vn_stamp 0.5s cubic-bezier(.3, 1.6, .5, 1) 0.4s both; }   /* 隨手蓋上去的「彩蛋」印章 */
+.port #vn_end.egg .stamp { top: 10px; right: 20px; }
+.se_btn.egg { border-radius: 999px; background: linear-gradient(#fff, #ffeef6); box-shadow: 0 0 0 2px #ff9cc8, 0 4px 0 #e07aa8; color: #9a2a62; letter-spacing: 0.12em; }
+.se_btn.egg.main { background: linear-gradient(#ffb3d6, #ff7fba); box-shadow: 0 0 0 2px #fff, 0 4px 0 #b0306e; color: #fff; text-shadow: 0 1px 0 #b0306e; width: 250px; letter-spacing: 0.08em; }
+.se_btn.egg:active { animation: vn_pop 0.35s cubic-bezier(.3, 1.8, .5, 1); }   /* 按下去「啵」一下彈回來 */
+.port #vn_end.egg .btns { flex-wrap: wrap; justify-content: center; gap: 22px 20px; max-width: 460px; }
+.port #vn_end.egg .se_btn { width: 220px; flex: none; }
+.port #vn_end.egg .se_btn.main { width: 320px; order: 1; }
+@keyframes vn_eggbounce { 0%, 100% { transform: translateY(0) rotate(0); } 20% { transform: translateY(-6px) rotate(-1.5deg); } 40% { transform: translateY(0) rotate(1deg); } 60% { transform: translateY(-3px) rotate(0); } }
+@keyframes vn_stamp { from { transform: rotate(16deg) scale(2.2); opacity: 0; } to { transform: rotate(16deg) scale(1); opacity: 0.85; } }
+@keyframes vn_pop { 0% { transform: scale(1); } 40% { transform: scale(0.9); } 100% { transform: scale(1); } }
+.vn_confetti { position: absolute; inset: 0; overflow: hidden; }
+.vn_confetti i { position: absolute; top: -40px; border-radius: 2px; opacity: 0.9; animation: vn_confall linear infinite; }
+.vn_confetti i.cd { border-radius: 0; background: center / contain no-repeat; opacity: 1; }
+@keyframes vn_confall { from { transform: translate(0, 0) rotate(0); } to { transform: translate(var(--dx), 1360px) rotate(var(--r)); } }
+@media (prefers-reduced-motion: reduce) { .vn_confetti { display: none; } #vn_end.egg .ettl, #vn_end.egg .stamp { animation: none; } }
+.port #vn_end.egg .head svg path, .port #vn_end.egg .head svg polygon { fill: #b0306e; stroke: #fff; stroke-width: 1.5px; paint-order: stroke; }   /* 直向：標題星芒壓在糖果上，改深莓色加白邊 */
+/* 年級結算：文字疊在亮金背景上較淡，加深陰影與外光 */
+#vn_end.gold .etag, #vn_end.gold .eline { text-shadow: 0 1px 3px rgba(40, 20, 0, 0.95), 0 0 12px rgba(40, 20, 0, 0.8); }
+#vn_end.gold .ettl { filter: drop-shadow(0 2px 3px rgba(40, 20, 0, 0.95)) drop-shadow(0 0 10px rgba(40, 20, 0, 0.7)); }

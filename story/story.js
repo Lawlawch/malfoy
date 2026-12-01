@@ -47,7 +47,8 @@ export const characters = {
   quirrell:    { name: "奎若",   faces: ["normal", "evil", "angry", "panic"] },   // evil＝暴露陰謀後的邪惡表情
   filch:       { name: "飛七",     faces: ["normal"] },
   firenze:     { name: "翡冷翠",   faces: ["normal"] },   // 人馬
-  peeves:      { name: "皮皮鬼",   faces: ["normal"] },
+  peeves:      { name: "皮皮鬼",   faces: ["normal"], alpha: 0.7 },   // alpha：立繪半透明（幽靈）
+  nick:        { name: "差點沒頭的尼克", faces: ["normal"], alpha: 0.7 },   // 葛來分多的幽靈（第二章新增）
   flint:       { name: "弗林",     faces: ["normal"] },
   pince:       { name: "平斯夫人", faces: ["normal"] },
   pomfrey:     { name: "龐芮夫人", faces: ["normal"] },
@@ -89,7 +90,7 @@ export const cgs = {
     { id: "cg_stands",     name: "看台上的她", pos: "45% 54%" },
     { id: "cg_handkerchief", name: "手帕", pos: "50% 20%" },
     { id: "cg_gift_hall", name: "走廊上的禮物", pos: "50% 25%" },
-    { id: "cg_cracker",  name: "拉炮裡的花帽子", pos: "50% 10%" },
+    { id: "cg_cracker",  name: "拉炮裡的花帽子", pos: "50% 0%" },
     { id: "cg_xmas",     name: "聖誕節早晨的禮物", pos: "50% 95%" },
     { id: "cg_mirror",   name: "意若思鏡", pos: "50% 20%" },
     { id: "cg_cloak",    name: "斗篷下的兩人", pos: "40% 15%" },
@@ -107,7 +108,8 @@ export const cgs = {
     { id: "cg_album",    name: "爸媽的相簿", pos: "50% 65%" },
     { id: "cg_end_ward",    name: "缺席的一年", pos: "50% 40%" },   // 終結結局（重傷）；畫面：病房的天花板
     { id: "cg_end_glasses", name: "沒有活下來的男孩", pos: "46% 50%" },   // 終結結局（死亡）；畫面：碎裂的眼鏡
-    { id: "cg_end_mirror",  name: "沉淪鏡中", pos: "50% 30%" }    // 終結結局（意若思鏡）
+    { id: "cg_end_mirror",  name: "沉淪鏡中", pos: "50% 30%" },    // 終結結局（意若思鏡）
+    { id: "sp_drunk",       name: "一杯倒的救世主", pos: "50% 30%" }    // 隱藏結局 sp_drunk（第十一章魔藥謎題）
   ],
   ending: [   // line：年級結算頁的結局語句（可用 \n 換行）
     { id: "y1_A", name: "一年級結局：綠色的學院盃", pos: "45% 8%", line: "那一年的學院盃是綠色的。\n可是那天晚上，我一點也不覺得自己輸了。" },
@@ -117,7 +119,9 @@ export const cgs = {
     // 終結結局（三種：重傷、死亡、沉淪鏡中；id 不分年級，名稱與 CG 同名）：terminal＝不解鎖下一章；cg＝結算頁與圖鑑要用的圖（共用一般 CG）。需引擎支援，見 terminal_ending_spec.md
     { id: "end_ward",   cg: "cg_end_ward",    name: "終結：缺席的一年", terminal: true, line: "等我能再握住魔杖的時候，\n這一年已經過完了。" },
     { id: "end_death",  cg: "cg_end_glasses", name: "終結：沒有活下來的男孩", terminal: true, line: "那道閃電形的疤，\n再也不會痛了。" },
-    { id: "end_mirror", cg: "cg_end_mirror",  name: "終結：沉淪鏡中", terminal: true, line: "鏡子裡，他們一直對我笑。\n鏡子外面，已經沒有人在等我了。" }
+    { id: "end_mirror", cg: "cg_end_mirror",  name: "終結：沉淪鏡中", terminal: true, line: "鏡子裡，他們一直對我笑。\n鏡子外面，已經沒有人在等我了。" },
+    // 隱藏結局（彩蛋）：hidden＝跟終結一樣不解鎖下一章，改顯示搞笑風的隱藏結局頁；圖鑑列在「彩蛋 CG」分頁（#1001 起）
+    { id: "sp_drunk",   cg: "sp_drunk",       name: "隱藏結局：一杯倒的救世主", hidden: true, line: "一杯蕁麻酒下肚，救世主倒了。\n奎若看了看，決定今晚先回去睡覺。" }
   ]
 };
 

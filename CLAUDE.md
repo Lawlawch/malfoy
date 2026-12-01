@@ -93,7 +93,7 @@
 **資產規格**
 - 立繪：`assets/chara/<角色>/[<服裝>/]<表情>.webp`，規格見 `docs/sprite_spec.md`。服裝資料夾名要和 `story.js` 的 `outfits` 一致（曾有 `slytherin_winter` 對 `winter` 的錯）。缺圖用 `tools/make_placeholders.py` 補佔位圖。
 - CG：`assets/cg/<id>.webp`，1408×1408（Grok 方形最高解析度，不放大）。`story.js` 設 `pos`（例如 `"50% 4%"`）作為裁切焦點，橫向、直向共用同一個焦點；由 Claude Code 決定，原則是盡可能保持人物完整。
-- 背景：`assets/bg/<名稱>.webp`，1408×1408。同一地點有多個時段版本才加 `_day`／`_night`／`_sunset`，代號清單見 `docs/writing_rules.md` 第六節；轉檔時依場景時段選用。舊名稱在 `stage.js` 的 `BG_RENAMED` 對照。收到不是 1408 的圖不要自行縮放。暫代圖：`hospital_wing`、`gryffindor_common_night`、`gryffindor_dorm_night`、`hagrid_hut_night`、`library_night`。
+- 背景：`assets/bg/<名稱>.webp`，1408×1408。同一地點有多個時段版本才加 `_day`／`_night`／`_sunset`，代號清單見 `docs/writing_rules.md` 第六節；轉檔時依場景時段選用。舊名稱在 `stage.js` 的 `BG_RENAMED` 對照。收到不是 1408 的圖不要自行縮放。
 - 字型：思源宋體分片。新增字之後用 `tools/make_font.py` 重做；`fonts.css` 是產生出來的，請勿手改。
 
 ---

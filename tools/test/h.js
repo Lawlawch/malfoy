@@ -6,7 +6,7 @@ const MODES = {
   'iphone-port': devices['iPhone 13'],
   'iphone-land': devices['iPhone 13 landscape'],
 };
-const TERMINAL_FX = { c5_fluffy: 4, c6_troll: 4, c10_shadow: 4, c8_mirror: 3, c11_fight: 3 };
+const TERMINAL_FX = { c5_fluffy: 4, c6_troll: 4, c10_shadow: 4, c8_mirror: 3, c11_fight: 3, c11_potion: [2, 3] };   // c11_potion=2 是隱藏結局 sp_drunk
 
 async function newPage(b, mode = 'desktop') {
   const ctx = await b.newContext(MODES[mode]);
@@ -45,7 +45,7 @@ function makePolicy({ targets = {}, avoidTerminal = true, mode = 'max', forceTer
         if (e.k === 'bond' && e.op === 'add') s += mode === 'max' ? e.v * 10 : 0;
         if (e.k in targets && e.op === 'set' && e.v === targets[e.k]) s += 1000;
         if (e.k in targets && e.op === 'set' && e.v !== targets[e.k]) s -= 1000;
-        if (TERMINAL_FX[e.k] === e.v) s += forceTerminal === e.k ? 5000 : (avoidTerminal ? -10000 : 0);
+        if ([].concat(TERMINAL_FX[e.k]).includes(e.v)) s += forceTerminal === e.k ? 5000 : (avoidTerminal ? -10000 : 0);
       }
       if (mode === 'random') s += Math.random() * 5;
       return s;

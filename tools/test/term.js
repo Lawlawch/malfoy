@@ -10,6 +10,8 @@ const CASES = [
   ['第十章 妙麗組', 'ch1_10', { bond: 60, c9_route: 1 }, 'c10_shadow', 'ch1_11', 'end_death', '沒有活下來的男孩', { c10_team: 2 }],
   ['第十章 奈威組', 'ch1_10', { bond: 60, c9_route: 1 }, 'c10_shadow', 'ch1_11', 'end_death', '沒有活下來的男孩', { c10_team: 3 }],
   ['第十章 潘西組', 'ch1_10', { bond: 40, c9_route: 2 }, 'c10_shadow', 'ch1_11', 'end_death', '沒有活下來的男孩', { c10_team: 1 }],
+  ['第十一章 魔藥喝錯（終結）', 'ch1_11', { bond: 70, c10_end: 3 }, 'c11_potion', 'ch1_12', 'end_death', '沒有活下來的男孩', { c11_potion: 3 }],
+  ['第十一章 蕁麻酒（隱藏結局）', 'ch1_11', { bond: 70, c10_end: 3 }, 'c11_potion', 'ch1_12', 'sp_drunk', '一杯倒的救世主', { c11_potion: 2 }],
   ['第十一章 丟出魔法石', 'ch1_11', { bond: 92, c10_end: 1, c10_tell: 1, c10_trust: 2, c8_mirror: 1 }, 'c11_fight', 'ch1_12', 'end_death', '沒有活下來的男孩'],
 ];
 const only = process.argv[4];
@@ -24,7 +26,7 @@ const only = process.argv[4];
     let fChoice = null, optsAt = null, termIdx = -1, saved = false;
     const r = await H.play(p, H.makePolicy({ forceTerminal: term, targets: targets || {} }), {
       onChoice: async (rec, idx, info) => {
-        if (rec.fx.some((e) => e.k === term && H.TERMINAL_FX[term] === e.v)) {
+        if (rec.fx.some((e) => e.k === term && [].concat(H.TERMINAL_FX[term]).includes(e.v))) {
           fChoice = info.f; optsAt = info.opts.map((o) => o.text); termIdx = idx;
           if (name.includes('山怪')) {   // 在終結分支裡手動存檔，之後讀回來測試回溯
             await p.waitForTimeout(300);
@@ -33,8 +35,8 @@ const only = process.argv[4];
         }
       }
     });
-    ok(r.end.includes('term'), `觸發終結頁面（${r.end}）`);
-    if (!r.end.includes('term')) { console.log(r.log.map((x) => x.picked)); await p.context().close(); continue; }
+    ok(r.end.includes('term') || r.end.includes('egg'), `觸發終結頁面（${r.end}）`);
+    if (!r.end.includes('term') && !r.end.includes('egg')) { console.log(r.log.map((x) => x.picked)); await p.context().close(); continue; }
     await p.waitForTimeout(1200);
     if (OUT) await p.screenshot({ path: `${OUT}/term_${MODE}_${ch}_${name.slice(-4)}.png` });
     const info = await p.evaluate(async ([next, endId]) => {
@@ -45,8 +47,9 @@ const only = process.argv[4];
         unlockedNext: !!c.sf.unlocked[next], chStartNext: !!(c.sf.chStart && c.sf.chStart[next]), head2: c.sf.head, done: !!(c.sf.done && c.sf.done[P.state.ch]), cont: c.sf.cont || null, ending: !!(c.sf.endings && c.sf.endings[endId]),
         endY: Object.keys(P.state.f).filter((k) => /^end_y/.test(k)), autoOp: a && P.script.cmds[a.pc].op, autoF: a && a.f };
     }, [next, endId]);
-    ok(info.ttl === title && info.tag === '終結', `終結頁標題：${info.tag}／${info.ttl}`);
-    ok(info.line.length > 0 && info.head.includes('第'), `語句與章節：${info.head}｜${info.line.replace(/\n/g, '／')}`);
+    const hid = endId.startsWith('sp_');
+    ok(info.ttl === title && info.tag === (hid ? '隱藏結局' : '終結') && (!hid || await p.$('#vn_end.egg')), `終結頁標題：${info.tag}／${info.ttl}`);
+    ok((hid || info.line.length > 0) && (hid ? info.head.includes('彩蛋') : info.head.includes('年級')), `語句與章節：${info.head}｜${info.line.replace(/\n/g, '／')}`);
     ok(info.btns.join() === 'home,pensieve,rewind' && info.inView, `按鈕：返回標題、儲思盆、回到上一個選擇（全在畫面內 ${info.inView}）`);
     ok(!info.unlockedNext && !info.chStartNext && info.head2 === +ch.slice(-2) && !info.done && !info.cont, `沒有解鎖下一章（unlocked ${info.unlockedNext}、chStart ${info.chStartNext}、時間線停在第 ${info.head2} 章、已讀 ${info.done}、繼續 ${info.cont}）`);
     ok(info.ending && info.endY.length === 0, `圖鑑解鎖 ${endId}、沒寫年級結局旗標`);

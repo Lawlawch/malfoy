@@ -12,6 +12,7 @@ const lines = {}; const src = (ch) => (lines[ch] = lines[ch] || fs.readFileSync(
 function evalCond(text, f) {   // 獨立的條件判斷（不經過引擎）
   const t = text.replace(/^@(if|elif)\s+/, '').trim();
   return t.split(/\s+or\s+/).some((part) => part.split(/\s+and\s+/).every((cmp) => {
+    const n = cmp.trim().match(/^not\s+(\w+)$/); if (n) return !Number(f[n[1]] || 0);
     const m = cmp.trim().match(/^(\w+)\s*(==|!=|>=|<=|>|<)\s*(-?\d+)$/); if (!m) throw new Error('看不懂的條件 ' + cmp);
     const a = Number(f[m[1]] || 0), b = Number(m[3]);
     return { '==': a === b, '!=': a !== b, '>=': a >= b, '<=': a <= b, '>': a > b, '<': a < b }[m[2]];

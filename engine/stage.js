@@ -88,7 +88,7 @@ export async function show(state, id, face, slot, fade, outfit) {
   if (slot === "left") state.charas.unshift(entry); else state.charas.push(entry);
   await preload(urlOf(entry));
   const img = el("img.chara", { alt: "", src: urlOf(entry), draggable: "false" });
-  img.style.opacity = "0";
+  img.style.opacity = "0"; img.style.filter = cfil(id, false);
   charaEls[id] = img;
   layer.append(img);
   place(img, charaPos(state.charas, id), 0);
@@ -203,7 +203,13 @@ export async function hideCg(state, fade) {
 // 說話者高亮：兩人以上在場、而且說話者在場時，其他人稍微變暗
 export function focus(state, speakerId) {
   const dim = state.charas.length >= 2 && state.charas.some((c) => c.id === speakerId);
-  state.charas.forEach((c) => { const img = charaEls[c.id]; if (img) img.style.filter = dim && c.id !== speakerId ? "brightness(0.55)" : "none"; });
+  state.charas.forEach((c) => { const img = charaEls[c.id]; if (img) img.style.filter = cfil(c.id, dim && c.id !== speakerId); });
+}
+// 立繪濾鏡：變暗＋半透明（story.js 角色的 alpha，例如幽靈）。不用 opacity，避免跟登場／退場的淡入淡出互相蓋掉
+function cfil(id, dimmed) {
+  const a = story.characters[id] && story.characters[id].alpha;
+  const f = (dimmed ? "brightness(0.55) " : "") + (a ? `opacity(${a})` : "");
+  return f.trim() || "none";
 }
 
 // 從狀態直接重建整個舞台（讀檔用，不播轉場）
@@ -220,6 +226,7 @@ export async function rebuild(state) {
   await Promise.all(state.charas.map((c) => preload(urlOf(c))));   // 先載入立繪，才知道高寬比（3:4 或 9:16）
   state.charas.forEach((c) => {
     const img = el("img.chara", { alt: "", src: urlOf(c), draggable: "false" });
+    img.style.filter = cfil(c.id, false);
     charaEls[c.id] = img; layer.append(img);
   });
   relayout(state, 0);
