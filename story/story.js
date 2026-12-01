@@ -106,8 +106,8 @@ export const cgs = {
     { id: "cg_quirrell", name: "灼燒", pos: "50% 30%" },
     { id: "cg_blur",     name: "朦朧中的金髮", pos: "50% 20%" },
     { id: "cg_album",    name: "爸媽的相簿", pos: "50% 65%" },
-    { id: "cg_end_ward",    name: "缺席的一年", pos: "50% 40%" },   // 終結結局（重傷）；畫面：病房的天花板
-    { id: "cg_end_glasses", name: "沒有活下來的男孩", pos: "46% 50%" },   // 終結結局（死亡）；畫面：碎裂的眼鏡
+    { id: "cg_end_ward",    name: "缺席的一年", pos: "50% 15%" },   // 終結結局（重傷）；畫面：病房的天花板
+    { id: "cg_end_glasses", name: "沒有活下來的男孩", pos: "56% 55%" },   // 終結結局（死亡）；畫面：碎裂的眼鏡
     { id: "cg_end_mirror",  name: "沉淪鏡中", pos: "50% 30%" },    // 終結結局（意若思鏡）
     { id: "sp_drunk",       name: "一杯倒的救世主", pos: "50% 30%" }    // 隱藏結局 sp_drunk（第十一章魔藥謎題）
   ],

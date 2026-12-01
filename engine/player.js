@@ -218,6 +218,8 @@ async function exec(c, token) {
   const s = P.state, st = s.stage;
   switch (c.op) {
     case "text": {
+      if (!P.voiceNew) audio.stopVoice();   // 換到下一句就停掉上一句的語音
+      P.voiceNew = false;
       const idx = P.pc;
       capture(idx, { speaker: c.speaker, text: c.text });
       if (P.skip) P.autoPending = true; else commitAutosave();          // 每句寫入自動存檔（略過期間先記著，停下時補寫）
@@ -274,7 +276,7 @@ async function exec(c, token) {
     case "wait": if (!fast()) await sleep(c.ms); return;
     case "bgm": st.bgm = c.name; audio.playBgm(c.name, c.fade, c.vol); return;
     case "se": if (!fast()) audio.playSe(c.name, c.vol); return;
-    case "voice": if (!fast()) audio.playVoice(c.name, c.vol); return;
+    case "voice": if (!fast()) { audio.playVoice(c.name, c.vol); P.voiceNew = true; } return;   // 語音只播到換下一句為止
     case "fx": applyFx(c.fx); return;
     case "jump": return P.script.labels[c.target];
     case "jf": {
@@ -310,7 +312,7 @@ function waitAdvance(text, token) {
       const now = Date.now();
       if (!ui.overlayOpen() && !ui.isHidden()) waited += now - last;
       last = now;
-      if ((P.skip && waited >= 40) || (P.auto && waited >= autoMs())) { P.waiting = null; resolve(); return; }
+      if ((P.skip && waited >= 40) || (P.auto && waited >= autoMs() && !audio.voicePlaying())) { P.waiting = null; resolve(); return; }
       setTimeout(loop, 40);
     };
     setTimeout(loop, 40);

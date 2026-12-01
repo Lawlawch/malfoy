@@ -436,7 +436,7 @@ function starScreen(kind, inner, nextOk, onNext, opts = {}) {
     el("div.in", {}, ...inner,
       el("div.btns", {},
         seBtn("home", "返回標題", go(() => showHome()), "", pal),
-        seBtn("pensieve", "儲思盆", go(() => showHome("chapters")), "", pal),
+        seBtn("pensieve", "儲思盆", () => openPanel("chapters"), "", pal),   // 儲思盆疊在完結頁上開，關閉後留在原頁
         third)));
   G.root.append(e);
 }

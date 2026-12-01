@@ -58,11 +58,10 @@ async function reloadContinue(p) {
     const p = await H.newPage(b, MODE); await H.boot(p);
     await H.startCh(p, 'ch1_12', { bond: 100, c4_go: 1, c7_snape: 1, c8_stay: 1, c8_mirror: 1, c9_route: 1, c10_trust: 2, c10_team: 1, c10_end: 1, c10_tell: 1, c11_path: 1 });
     const r = await H.play(p, H.makePolicy({}));
-    ok(r.end.includes('chend'), '到達第十二章完結頁');
-    let c = await reloadContinue(p);
-    ok(c.end && c.end.cls.includes('chend') && !c.inGame, '在章節完結頁離開 →「繼續」回到章節完結頁（不重播最後一句）');
-    await tapSel(p, '.se_btn[data-a=next]'); await p.waitForTimeout(1200);
-    const y0 = await endInfo(p); ok(y0 && y0.cls.includes('yrend'), `進入年級結算：${y0 && y0.ttl}`);
+    // 年級最後一章：最後一句後直接播結局過渡，再進年級結算（不經過章節完結頁）
+    await p.waitForSelector('#vn_end.yrend', { timeout: 15000 }).catch(() => {});
+    const y0 = await endInfo(p); ok(y0 && y0.cls.includes('yrend'), `第十二章玩完直接進入年級結算：${y0 && y0.ttl}（${r.end}）`);
+    let c;
     const s = await sfGet(p); ok(s.endScr && s.endScr.k === 'yr', '記下停在年級結算 ' + JSON.stringify(s.endScr));
     c = await reloadContinue(p);
     ok(c.end && c.end.cls.includes('yrend') && c.end.ttl === y0.ttl && !c.inGame, `重新整理後「繼續」回到年級結算（${c.end && c.end.ttl}）`);

@@ -163,6 +163,7 @@ export function stopAll() { playBgm(""); stopVoice(); }
 
 let voice = null;
 export function stopVoice() { if (voice) { voice.pause(); voice = null; } }
+export function voicePlaying() { return !!(voice && !voice.paused && !voice.ended); }   // 自動模式用：語音還在唸就先不換句
 export function playSe(name, vol = 100) {
   if (!unlocked) return;
   const v = Math.min(1, (cfg().se / 100) * (vol / 100));
