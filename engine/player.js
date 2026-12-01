@@ -342,6 +342,8 @@ export async function startChapter(id, opt = {}) {
   if (!c || !c.ready) { ui.toast("這一章還在製作中"); return; }
   leaveGame();
   ui.closeOverlays();
+  // 章名畫面期間或第一個自動存檔寫入前就關掉遊戲：「繼續」重新開始這一章（第一次自動存檔時清掉）
+  sf.cont = id; delete sf.endScr; saveSf();
   const card = hooks.card ? hooks.card(c) : null;  // 過渡畫面（章名），先蓋住畫面，再在後面準備場景
   // 首頁等章名畫面淡入（0.5 秒）蓋滿之後才移除，否則淡入期間會露出舞台上前一次留下的背景
   if (card) setTimeout(() => hooks.leaveHome && hooks.leaveHome(), 550); else hooks.leaveHome && hooks.leaveHome();
@@ -360,7 +362,7 @@ export async function startChapter(id, opt = {}) {
   sf.unlocked[id] = 1;
   sf.chStart[id] = clone(f);
   sf.head = c.n;
-  delete sf.cont; delete sf.endScr;
+  delete sf.endScr;
   await clearAutosave();
   saveSf();
   ui.resetLog();

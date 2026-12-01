@@ -39,7 +39,7 @@ function load(path) {
 function playBuf(path, vol) {
   const c = getCtx();
   if (!c || vol <= 0) return;
-  if (c.state === "suspended") c.resume().catch(() => {});
+  if (c.state !== "running") c.resume().catch(() => {});
   const go = (b) => {
     if (!b) return;
     const src = c.createBufferSource(), g = c.createGain();
@@ -53,13 +53,18 @@ function playBuf(path, vol) {
 
 function unlock() {
   const c = getCtx();
-  if (c && c.state === "suspended") c.resume().catch(() => {});   // iOS：每次使用者操作時都試著喚醒（切到背景回來會再被暫停）
+  if (c && c.state !== "running") c.resume().catch(() => {});   // iOS：每次使用者操作時都試著喚醒（切到背景回來會再被暫停）
   if (unlocked) return;
   unlocked = true;
   UI_SFX.forEach((n) => load(url("sound", n, "wav")));               // 預載介面音效
   if (bgmName && bgm && bgm.play) bgm.play().catch(() => {});   // 只有退回 <audio> 時才需要；Web Audio 在 resume 後自動出聲
 }
 for (const ev of ["pointerdown", "touchend", "keydown", "click"]) window.addEventListener(ev, unlock, { capture: true });
+// iOS 切到其他 App 再回來：AudioContext 會變成 "interrupted"／"suspended"，回到前景時主動喚醒（不行的話下一次點擊再喚醒）
+function wake() { if (document.hidden || !ctx || ctx.state === "running" || !unlocked) return; ctx.resume().catch(() => {}); }
+document.addEventListener("visibilitychange", wake);
+window.addEventListener("pageshow", wake);
+window.addEventListener("focus", wake);
 
 /* ---------- 介面音效 ----------
    一次點擊只播一個聲音：同一個事件裡先收集，最後只播優先順序最高的那個。
