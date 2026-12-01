@@ -357,7 +357,7 @@
 「等一下輸了，可別在大家面前哭鼻子。」
 @choice 怎麼回她？
 - 「妳會替我加油嗎？」 -> *c7_bf_a | bond+1 c7_bf=1
-- 「史萊哲林今天輸定了。」 -> *c7_bf_b | bond-1 c7_bf=2
+- 「史萊哲林今天輸定了。」 -> *c7_bf_b | bond-2 c7_bf=2
 - 「……謝謝。」 -> *c7_bf_c | bond+1 c7_bf=3
 *c7_bf_a
 #哈利
@@ -619,10 +619,12 @@
 - 「妳在擔心我？」 -> *c7_end_a | bond+2 c7_end=1
 - 「謝謝妳告訴我。」 -> *c7_end_b | bond+1 c7_end=2
 - 「我覺得就是石內卜教授。」 -> *c7_end_c | bond-2 c7_end=3
+- 「……我又沒叫妳擔心。」 -> *c7_end_d | bond-2 c7_end=4
 @elif not c7_snape or c7_snape == 2
 @choice 怎麼回應她？
 - 「妳在擔心我？」 -> *c7_end_a | bond+2 c7_end=1
 - 「謝謝妳告訴我。」 -> *c7_end_b | bond+1 c7_end=2
+- 「……我又沒叫妳擔心。」 -> *c7_end_d | bond-2 c7_end=4
 @endif
 *c7_end_a
 #哈利
@@ -664,6 +666,21 @@
 @face draconia sad
 #
 她瞪著我，然後垂下了眼睛。
+#馬份
+「……算了。你沒事就好。」
+@jump *c7_end_end
+*c7_end_d
+#哈利
+「……我又沒叫妳擔心。」
+@face draconia surprised
+#
+她愣了一下，嘴唇動了動，好像想反駁，卻什麼也沒說出口。
+@face draconia angry
+#馬份
+「……對，你沒有。是我自己多管閒事。」
+@face draconia sad
+#
+她別過臉，聲音低了下去。
 #馬份
 「……算了。你沒事就好。」
 *c7_end_end

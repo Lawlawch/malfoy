@@ -207,7 +207,7 @@
 「哈利，別理她。說不定她故意要把我們帶去錯的地方。」
 @choice 要繼續跟榮恩找路，還是跟馬份走？
 - 繼續跟榮恩找路 -> *c3_lost_a | c3_lost=1
-- 跟馬份走 -> *c3_lost_b | bond+2 c3_lost=2
+- 跟馬份走 -> *c3_lost_b | bond+1 c3_lost=2
 *c3_lost_a
 #哈利
 「……我們自己找吧。」
@@ -598,7 +598,7 @@
 @show draconia panic
 其中一道正朝隔壁桌流過去，眼看就要濺到馬份的袍角，她卻嚇得僵在原地。
 @choice 藥水朝她流過去了！我該怎麼辦？
-- 一把把她拉上長凳 -> *c3_cauldron_a | bond+2 c3_cauldron=1
+- 一把把她拉上長凳 -> *c3_cauldron_a | bond+1 c3_cauldron=1
 - 先去扶倒在地上的奈威 -> *c3_cauldron_b | bond-2 c3_cauldron=2
 *c3_cauldron_a
 #

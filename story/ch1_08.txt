@@ -198,7 +198,7 @@
 #
 我想了想。馬份家是古老的巫師家族，說不定……
 @choice 要不要問她知不知道尼樂‧勒梅？
-- 問她 -> *c8_ask_a | bond+2 c8_ask=1
+- 問她 -> *c8_ask_a | bond+1 c8_ask=1
 - 不問 -> *c8_ask_b | bond-1 c8_ask=2
 *c8_ask_a
 #哈利
@@ -458,7 +458,7 @@
 我低頭看看自己空空的雙手，心裡忽然一緊。
 @choice 我什麼都沒準備……要怎麼回禮？
 - 把衛斯理太太的軟糖分她一半 -> *c8_gift_a | bond+1 c8_gift=1
-- 把洗乾淨的手帕還給她 -> *c8_gift_b | bond+2 c8_gift=2
+- 把洗乾淨的手帕還給她 -> *c8_gift_b | bond+1 c8_gift=2
 - 不回禮 -> *c8_gift_c | bond-1 c8_gift=3
 *c8_gift_a
 #哈利
@@ -729,7 +729,7 @@
 「發什麼呆，波特？這可是打仗。」
 @choice 被她擲中了，我該怎麼回應？
 - 抓起雪球丟回去 -> *c8_snow_a | bond+1 c8_snow=1
-- 「妳偷襲！」 -> *c8_snow_b | c8_snow=2
+- 「妳偷襲！」 -> *c8_snow_b | bond-1 c8_snow=2
 - 躺在雪地上裝死 -> *c8_snow_c | bond+1 c8_snow=3
 *c8_snow_a
 #

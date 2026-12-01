@@ -166,8 +166,9 @@
 月光落在她的側臉上。她沒有看我，說完便安靜了下來，像在等我開口。
 @choice 她說出了心裡話，我該怎麼回應她？
 - 「妳明年一定進得了。」 -> *c5_talk_a | bond+1 c5_talk=1
-- 「那我們一起練習吧。」 -> *c5_talk_b | bond+2 c5_talk=2
-- 「那妳自己呢？妳自己想進嗎？」 -> *c5_talk_c | bond+3 c5_talk=3
+- 「那我們一起練習吧。」 -> *c5_talk_b | bond+1 c5_talk=2
+- 「那妳自己呢？妳自己想進嗎？」 -> *c5_talk_c | bond+2 c5_talk=3
+- 「……就為了這種事，約我半夜出來？」 -> *c5_talk_d | bond-2 c5_talk=4
 *c5_talk_a
 #哈利
 「妳明年一定進得了。妳飛得那麼好。」
@@ -199,6 +200,21 @@
 「……不知道。」
 「有時候，我也分不清楚，自己是因為父親的期待才想進球隊……」
 「還是因為，我本來就真的很喜歡魁地奇。」
+@jump *c5_talk_end
+*c5_talk_d
+#哈利
+「……就為了這種事，約我半夜出來？」
+@face draconia surprised
+#
+她愣住了，剛才那點不好意思，一下子從她臉上退得乾乾淨淨。
+@face draconia angry
+#馬份
+「……『這種事』？」
+「對你來說，大概真的只是『這種事』吧。一年級就進了球隊的人，當然不會懂。」
+@face draconia disdain
+「是我自作多情，跟你說這些。」
+#
+她轉過身，把手背在身後，盯著玻璃櫃裡的獎盃，再也沒有看我。
 *c5_talk_end
 @hidecg
 @show ron disdain
@@ -230,7 +246,7 @@
 #馬份
 「來不及跑了！快找地方躲起來！」
 @choice 要躲在哪裡？
-- 躲進櫃子裡 -> *c5_hide_a | bond+2 c5_hide=1
+- 躲進櫃子裡 -> *c5_hide_a | bond+1 c5_hide=1
 - 躲在桌下 -> *c5_hide_b | bond+1 c5_hide=2
 - 躲進騎士盔甲 -> *c5_hide_c | c5_hide=3
 *c5_hide_a
@@ -881,7 +897,7 @@
 @choice 她想看一看光輪兩千，我該怎麼做？
 - 「好啊。」 -> *c5_broom_a | bond+1 c5_broom=1
 - 「妳是羨慕吧？」 -> *c5_broom_b | bond-1 c5_broom=2
-- 「等我練習完，借妳騎一次？」 -> *c5_broom_c | bond+2 c5_broom=3
+- 「等我練習完，借妳騎一次？」 -> *c5_broom_c | bond+1 c5_broom=3
 - 「這是我的私人東西。」 -> *c5_broom_d | bond-3 c5_broom=4
 *c5_broom_a
 #哈利
