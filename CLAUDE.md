@@ -90,6 +90,13 @@
 - 聊天室的試聽 Artifact 把 mp3 以 base64 嵌在頁面裡：用 Artifact `read` 存下整頁，再用程式取出使用者選的版本，裁頭尾空白、統一音量、改檔名。
 - 劇情效果音 `assets/sound/<名稱>.mp3`；背景音樂 `assets/bgm/<名稱>.mp3`（整首循環）；介面音效 `assets/sound/ui_*.wav`。
 
+**語音（ElevenLabs）**
+- 用 ElevenLabs 連接器生成（目前是第二個帳號；馬份的聲音：`Draconia EN`），模型 `eleven_v4`。
+- 英文台詞由 Claude Code 暫譯、Lawch 確認後才生成；語氣標記（如 `[smug]`、`[angry]`）寫在台詞前。
+- 生成前先估價（`estimate_only`），回報扣了多少點。
+- 下載後：裁頭尾空白、`loudnorm` -16 LUFS、單聲道 96kbps → `assets/voice/<角色>_<章節>_<短名>.mp3`（例：`draconia_ch1_01_fun`）。下載音檔要連 `elevenlabsusercontent.com`（已加進雲端環境的允許清單）。
+- 劇本：在台詞前一行加 `@voice 檔名`，不改台詞文字。
+
 **資產規格**
 - 立繪：`assets/chara/<角色>/[<服裝>/]<表情>.webp`，規格見 `docs/sprite_spec.md`。服裝資料夾名要和 `story.js` 的 `outfits` 一致（曾有 `slytherin_winter` 對 `winter` 的錯）。缺圖用 `tools/make_placeholders.py` 補佔位圖。
 - CG：`assets/cg/<id>.webp`，1408×1408（Grok 方形最高解析度，不放大）。`story.js` 設 `pos`（例如 `"50% 4%"`）作為裁切焦點，橫向、直向共用同一個焦點；由 Claude Code 決定，原則是盡可能保持人物完整。
