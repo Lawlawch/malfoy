@@ -715,8 +715,9 @@
 #vn_etr .glow { position: absolute; inset: 0; mix-blend-mode: screen; pointer-events: none;
   background: radial-gradient(ellipse 60% 50% at 50% 42%, rgba(255, 226, 160, 0.28), transparent 70%);
   animation: vn_etr_glow 5s ease-in-out both; }
-#vn_etr .sweep { position: absolute; inset: -20% -60%; mix-blend-mode: screen; pointer-events: none;
-  background: linear-gradient(105deg, transparent 42%, rgba(255, 240, 200, 0.16) 50%, transparent 58%);
+/* v1.3.8：掃光改成窄光帶（約畫面寬 45%）橫越，原本是畫面 2.2 倍寬的大圖層，很吃記憶體 */
+#vn_etr .sweep { position: absolute; top: -10%; bottom: -10%; left: 0; width: 45%; mix-blend-mode: screen; pointer-events: none;
+  background: linear-gradient(105deg, transparent 20%, rgba(255, 240, 200, 0.16) 50%, transparent 80%);
   animation: vn_etr_sweep 4s ease-in-out 0.6s both; }
 #vn_etr .deco { position: absolute; inset: 0; pointer-events: none; opacity: 0.85; }
 #vn_etr .vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 85% 80% at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.55) 100%); }
@@ -724,7 +725,7 @@
 @keyframes vn_etr_zoom { from { transform: scale(1); } to { transform: scale(1.12); } }
 @keyframes vn_etr_in { from { filter: brightness(0.6) blur(3px); } to { filter: none; } }
 @keyframes vn_etr_glow { 0% { opacity: 0; } 35% { opacity: 1; } 70% { opacity: 0.7; } 100% { opacity: 1; } }
-@keyframes vn_etr_sweep { from { transform: translateX(-60%); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } to { transform: translateX(60%); opacity: 0; } }
+@keyframes vn_etr_sweep { from { transform: translateX(-100%); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } to { transform: translateX(222%); opacity: 0; } }
 @keyframes vn_etr_veil { 0% { opacity: 1; } 18% { opacity: 0; } 88% { opacity: 0; } 100% { opacity: 0.35; } }
 
 /* 設定：文字壓在羊皮紙的污漬與燒痕上會撞色，字色加深（不加光暈） */
@@ -767,3 +768,19 @@
 /* 年級結算：文字疊在亮金背景上較淡，加深陰影與外光 */
 #vn_end.gold .etag, #vn_end.gold .eline { text-shadow: 0 1px 3px rgba(40, 20, 0, 0.95), 0 0 12px rgba(40, 20, 0, 0.8); }
 #vn_end.gold .ettl { filter: drop-shadow(0 2px 3px rgba(40, 20, 0, 0.95)) drop-shadow(0 0 10px rgba(40, 20, 0, 0.7)); }
+
+/* =============================================================
+   v1.3.8：面板（儲思盆、圖鑑、設定、存讀檔、紀錄）或確認框打開時，把底下那頁藏起來、動畫暫停，
+   只留背景圖（撕紙邊的縫隙會露出它）。被蓋住的首頁、結局頁、舞台不再佔繪圖記憶體（iPhone 破圖、當掉的主因）。
+   ============================================================= */
+#game:has(> .vn_scr) > :is(#charas, #cgl, #vn_tag, #msg, #hit, #dim, #choices, #vn_toolbar),
+#game:has(> .vn_scr):has(> #vn_home, > #vn_end) > .stage_bg,
+#game:has(> .vn_scr) > #vn_home > :not(.hbg),
+#game:has(> .vn_scr) > #vn_end { visibility: hidden; }
+#game:has(> .vn_scr) :is(#vn_home, #vn_end) * { animation-play-state: paused; }
+/* 面板上的確認框：不鋪全螢幕暗幕（暗幕會多佔一整個畫面的圖層），改成框本身外圍的深色陰影 */
+#game:has(> .vn_scr) > #vn_confirm { background: transparent; inset: auto; left: 50%; top: 50%; width: 78%; max-width: 640px; transform: translate(-50%, -50%);
+  filter: drop-shadow(0 0 18px rgba(0, 0, 0, 0.9)) drop-shadow(0 10px 40px rgba(0, 0, 0, 0.8)); }
+#game:has(> .vn_scr) > #vn_confirm .vn_cf_box { width: 100%; }
+/* 完結、結算、終結、彩蛋頁是不透明的全螢幕畫面：底下的劇情舞台不必再畫 */
+#game:has(> #vn_end) > :is(.stage_bg, #charas, #cgl, #vn_tag, #msg, #hit, #dim, #choices, #vn_toolbar) { visibility: hidden; }

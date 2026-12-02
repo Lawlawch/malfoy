@@ -82,7 +82,7 @@ function preloadUi() {
   const port = document.documentElement.classList.contains("port") || innerHeight > innerWidth;
   const scr = ["card", "chend", "yrend", "term", "egg"], mine = scr.map((n) => n + (port ? "_p" : "")), other = scr.map((n) => n + (port ? "" : "_p"));
   // 載入畫面已載好紙紋、封蠟、目前方向的首頁圖與章節卡（沒在 4 秒內載完的，這裡會補上；已在快取的不會重抓）
-  const list = ["parchment", "tex_fiber", "tex_grain", "tex_mottle", "tex_speck", "tex_paper", "tex_lite", "tex_metal", ...mine.map((n) => "scr/" + n), "quill.png?v=2", "wax0", "wax1", "wax2", "wax3", ...other.map((n) => "scr/" + n), port ? "home/home_bg_land" : "home/home_bg_port"]
+  const list = ["parchment", "tex_fiber", "tex_grain", "tex_mottle", "tex_speck", "tex_paper", "tex_lite", "tex_metal", ...mine.map((n) => "scr/" + n), "quill.png?v=2", "seal0", "seal1", "seal2", "seal3", ...other.map((n) => "scr/" + n), port ? "home/home_bg_land" : "home/home_bg_port"]
     .map((n) => "./assets/ui/" + (/\.png/.test(n) ? n : n + ".webp"));
   const go = () => {
     list.forEach((u, i) => setTimeout(() => { const im = new Image(); im.decoding = "async"; im.src = u; im.decode?.().catch(() => {}); }, i * 120));
@@ -354,7 +354,7 @@ function showCard(c) {
   if (!P.skip) audio.uiChapter();                  // 章節入場的效果音（略過模式不播；讀檔不經過這裡）
   const first = true;                              // v0.8.2：每一章都用「年級（大）／第X章（小）」的寫法
   const e = el("div#vn_card.first", {},
-    el("div.deco", { html: starSky(G.L.w, G.L.h, SKY_GOLD_CARD) + cardMotes(70) }),
+    el("div.deco", { html: starSky(G.L.w, G.L.h, SKY_GOLD_CARD) + cardMotes(44) }),
     el("div.in", {},
       el("div.star", { html: CARD_STAR }),
       el("div.small", { text: first ? yearName(c.year) : chapterLabel(c).replace("．", "・") }),
@@ -378,10 +378,10 @@ function showCard(c) {
 // 星空：上深下淺的漸層＋藍白星點（部分閃爍）＋四芒小星；不用 CSS 模糊（iPhone 會出黑框）
 const SKY_BLUE = { dot: ["#cfe0ff", "#a9c6ff", "#ffffff"], spark: ["#e4eeff", "#bcd4ff"] };
 const SKY_GOLD = { dot: ["#f6e6bc", "#e8cf8a", "#fff8e8"], spark: ["#fff4d0", "#f0d99a"] };   // 章名畫面：配合墨綠底與金框
-const SKY_GOLD_THIN = { ...SKY_GOLD, n: 140, sparks: 14 };   // 背景圖已有星空：只疊少量閃爍星點
-const SKY_GOLD_CARD = { ...SKY_GOLD, n: 120, sparks: 60 };   // 章名畫面：背景已有細星，多疊閃爍星芒
-const SKY_BLUE_THIN = { ...SKY_BLUE, n: 160, sparks: 18 };
-const SKY_EMBER = { dot: ["#c0503c", "#e08a5a", "#f2c9a0"], spark: ["#e0a080", "#c97a6a"], n: 170, sparks: 10 };   // 終結頁：稀疏的暗紅餘燼
+const SKY_GOLD_THIN = { ...SKY_GOLD, n: 140, sparks: 0 };   // 背景圖已有星空：只疊少量閃爍星點
+const SKY_GOLD_CARD = { ...SKY_GOLD, n: 120, sparks: 0 };   // v1.3.8 章節進入、完結、結局頁不放星芒（省記憶體），改多放光點   // 章名畫面：背景已有細星，多疊閃爍星芒
+const SKY_BLUE_THIN = { ...SKY_BLUE, n: 160, sparks: 0 };
+const SKY_EMBER = { dot: ["#c0503c", "#e08a5a", "#f2c9a0"], spark: ["#e0a080", "#c97a6a"], n: 170, sparks: 0 };   // 終結頁：稀疏的暗紅餘燼
 // 終結頁：從下方緩緩升起、忽明忽暗的火灰餘燼
 function embers(n) {
   let s = "";
@@ -396,9 +396,9 @@ function starSky(W, H, pal = SKY_BLUE) {
   let s = `<svg class="sky" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">`;
   for (let i = 0, N = pal.n || 520; i < N; i++) {
     const x = R() * W, y = R() * H, r = R() < 0.9 ? R() * 0.9 + 0.3 : R() * 1.4 + 1, c = R() < 0.55 ? pal.dot[0] : (R() < 0.5 ? pal.dot[1] : pal.dot[2]);
-    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="${c}" opacity="${(R() * 0.6 + 0.3).toFixed(2)}"${R() < 0.25 ? ` class="tw" style="animation-delay:${(-R() * 3).toFixed(1)}s"` : ""}/>`;
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="${c}" opacity="${(R() * 0.6 + 0.3).toFixed(2)}"${R() < 0.12 ? ` class="tw" style="animation-delay:${(-R() * 3).toFixed(1)}s"` : ""}/>`;
   }
-  for (let i = 0, N = pal.sparks || 26; i < N; i++) {
+  for (let i = 0, N = pal.sparks ?? 26; i < N; i++) {
     const x = R() * W, y = R() * H, k = R() * 7 + 4, q = k * 0.18;
     // 位置放在外層 <g>：閃爍動畫會改寫 path 的 transform（scale），位移若寫在 path 上會被蓋掉，星芒全擠到左上角
     s += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><path class="tw" style="animation-delay:${(-R() * 3).toFixed(1)}s" d="M0 ${-k}L${q} ${-q} ${k} 0 ${q} ${q} 0 ${k} ${-q} ${q} ${-k} 0 ${-q} ${-q}z" fill="${R() < 0.5 ? pal.spark[0] : pal.spark[1]}"/></g>`;
@@ -445,7 +445,7 @@ function starScreen(kind, inner, nextOk, onNext, opts = {}) {
   const pal = opts.pal || "";
   const third = opts.third ? seBtn(opts.third.act, opts.third.label, go(opts.third.fn), "main", pal) : seBtn("next", "下一章", go(onNext), nextOk ? "main" : "off", pal);
   const e = el("div#vn_end." + kind, {},
-    el("div.deco", { html: SE_DEFS + starSky(G.L.w, G.L.h, opts.sky || SKY_BLUE_THIN) + (opts.noFrame ? "" : cardFrameHtml(G.L.w, G.L.h)) + (opts.motes ? cardMotes() : "") + (opts.embers ? embers(26) : "") + (opts.confetti ? confetti(40) : "") }),
+    el("div.deco", { html: SE_DEFS + starSky(G.L.w, G.L.h, opts.sky || SKY_BLUE_THIN) + (opts.noFrame ? "" : cardFrameHtml(G.L.w, G.L.h)) + (opts.motes ? cardMotes(24) : "") + (opts.embers ? embers(24) : "") + (opts.confetti ? confetti(34) : "") }),
     el("div.in", {}, ...inner,
       el("div.btns", {},
         seBtn("home", "返回標題", go(() => showHome()), "", pal),
@@ -505,7 +505,7 @@ function showEndingTransition(year, endId, done, replay = false) {
   const it = story.cgs.ending.find((x) => x.id === endId);
   const cg = el("div.cg");
   if (it) { const u = `./assets/cg/${imgId(it)}.webp`; cg.style.backgroundImage = `url(${u})`; cg.style.backgroundPosition = cgPos(imgId(it)); }
-  const e = el("div#vn_etr" + (replay ? ".replay" : ""), {}, cg, el("div.glow"), el("div.sweep"), el("div.deco", { html: cardMotes(40) }), el("div.vig"), el("div.veil"));
+  const e = el("div#vn_etr" + (replay ? ".replay" : ""), {}, cg, el("div.glow"), el("div.sweep"), el("div.deco", { html: cardMotes(20) }), el("div.vig"), el("div.veil"));
   let over = false;
   const finish = () => {
     if (over) return; over = true; clearTimeout(timer);
@@ -538,7 +538,7 @@ function showTerminal(c, it, rewind) {
 }
 
 // 隱藏結局（彩蛋）：版面同終結頁，改成搞笑的糖果派對風（莓果紫底、往下飄的彩紙、標題彈跳）；背景音樂 curious
-const SKY_CANDY = { dot: ["#ff9cc8", "#7fd8b8", "#f6c443"], spark: ["#ff8fc4", "#f0b400"], n: 90, sparks: 22 };
+const SKY_CANDY = { dot: ["#ff9cc8", "#7fd8b8", "#f6c443"], spark: ["#ff8fc4", "#f0b400"], n: 90, sparks: 0 };
 // 彩紙裡偶爾混入的糖果與跳跳蛙巧克力（小 SVG）
 const SWEETS = [
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 20"><path d="M2 3l8 7-8 7zM38 3l-8 7 8 7z" fill="#ff8fc4"/><ellipse cx="20" cy="10" rx="11" ry="8" fill="#ff5fa8"/><path d="M13 6l14 8M13 12l9 5" stroke="#fff" stroke-width="2"/></svg>`,

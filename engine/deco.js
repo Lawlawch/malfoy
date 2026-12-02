@@ -113,14 +113,10 @@ export function initDeco() {
 /* ---------- 已讀蠟封、鎖 ---------- */
 let sealSeed = 0;
 export function sealHtml(text = "已讀") {
-  // 邊緣不規則的蠟滴（4 種形狀輪流），浮雕光影預先算好（assets/ui/wax0～3.webp）；外圈金環、內圈點線、金字
+  // 邊緣不規則的蠟滴（4 種形狀輪流）。v1.3.8：蠟滴、金環、點線、「已讀」金字預先合成一張圖（assets/ui/seal0～3.webp），不再即時跑浮雕濾鏡
   const k = sealSeed++ % 4;
   return `<svg class="dz_seal" viewBox="0 0 64 64" aria-hidden="true" style="overflow: visible; transform: rotate(${-14 + (sealSeed % 3) * 5}deg)">
-    <image href="assets/ui/wax${k}.webp" x="-8" y="-8" width="80" height="80"/>
-    <circle cx="32" cy="32" r="20" fill="none" stroke="#0b2c1e" stroke-width="2.4" opacity=".55"/>
-    <circle cx="32" cy="32" r="19.4" fill="none" stroke="#d9b86a" stroke-width="1.1" opacity=".9" filter="url(#dzEmboss)"/>
-    <circle cx="32" cy="32" r="16" fill="none" stroke="#d9b86a" stroke-width=".6" stroke-dasharray="1.4 2" opacity=".75"/>
-    <text x="32" y="37.2" text-anchor="middle" font-size="14" font-weight="700" fill="#f0d99a" letter-spacing="0.5" filter="url(#dzEmboss)" style="font-family: var(--vn-serif)">${text}</text>
+    <image href="assets/ui/seal${k}.webp" x="-8" y="-8" width="80" height="80"/>
   </svg>`;
 }
 export const LOCK_HTML = `<svg class="dz_lock" viewBox="0 0 46 46" aria-hidden="true">
