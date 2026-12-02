@@ -68,6 +68,16 @@ export async function preloadChapter(id) {
   } catch (e) {}
 }
 
+// 往後找劇本裡下一首要換的背景音樂，先下載、解碼好，換曲時才能馬上接上（只預載最近的一首）
+export function prefetchNextBgm(script = P.script, from = P.pc) {
+  if (!script) return;
+  const cur = P.state && P.state.stage && P.state.stage.bgm;
+  for (let i = (from || 0) + 1; i < script.cmds.length; i++) {
+    const c = script.cmds[i];
+    if (c.op === "bgm" && c.name && c.name !== "stop" && c.name !== cur) { audio.prefetchBgm(c.name); return; }
+  }
+}
+
 /* ---------- 數值 ---------- */
 function applyFx(fx) {
   const f = P.state.f;
@@ -274,7 +284,7 @@ async function exec(c, token) {
     case "hide": await stage.hide(st, c.id, dur(c.fade)); return;
     case "hideall": await stage.hideAll(st, dur(c.fade)); return;
     case "wait": if (!fast()) await sleep(c.ms); return;
-    case "bgm": st.bgm = c.name; audio.playBgm(c.name, c.fade, c.vol); return;
+    case "bgm": st.bgm = c.name; audio.playBgm(c.name, c.fade, c.vol); prefetchNextBgm(); return;
     case "se": if (!fast()) audio.playSe(c.name, c.vol); return;
     case "voice": if (!fast()) { audio.playVoice(c.name, c.vol); P.voiceNew = true; } return;   // 語音只播到換下一句為止
     case "fx": applyFx(c.fx); return;
@@ -351,6 +361,7 @@ export async function startChapter(id, opt = {}) {
   let script;
   try { script = await loadScript(id); } catch (e) { card && card.close(); ui.toast("讀取劇本失敗"); hooks.home && hooks.home(); return; }
   await loadFonts(script);
+  prefetchNextBgm(script, -1);
   if (card) await card.ready;
   if (token !== P.token) return;
   sf.chStart = sf.chStart || {}; sf.unlocked = sf.unlocked || {};
@@ -536,6 +547,7 @@ export async function loadSnap(snap) {
   await stage.rebuild(P.state.stage);
   if (token !== P.token) return false;
   audio.playBgm(P.state.stage.bgm || "");
+  prefetchNextBgm(script, P.pc - 1);
   enterGame();
   // 停在選項的存檔：把選項前最後一句補回對話框
   const cmd = P.script.cmds[P.pc];

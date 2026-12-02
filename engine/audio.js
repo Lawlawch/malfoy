@@ -104,6 +104,8 @@ export function uiCancel() { pend = null; }
 let slideT = 0;
 export function uiSlide() { const now = performance.now(); if (now - slideT < 70 || !unlocked) return; slideT = now; playBuf(url("sound", "ui_slide", "wav"), Math.min(1, cfg().se / 100) * 0.7); }
 export function uiChapter() { if (DEBUG) (window.VN_SFX = window.VN_SFX || []).push("ui_chapter"); if (unlocked) playBuf(url("sound", "ui_chapter", "wav"), Math.min(1, cfg().se / 100)); }
+// 開關面板時立即播放已收集的介面音效，不等面板畫完（否則畫面卡住時聲音也跟著晚出來）
+export function uiFlushNow() { if (pendT) { clearTimeout(pendT); flushUi(); } }
 function flushUi() {
   const n = pend; pend = null; pendT = 0;
   if (DEBUG && n) (window.VN_SFX = window.VN_SFX || []).push(n);   // 測試用：記錄播放了哪個介面音效
@@ -185,6 +187,11 @@ function playBgmTag(name, fade, vol) {
   if (unlocked) a.play().catch(() => {});
   setTimeout(() => fadeTo(a, masterBgm(), fade), 0);
 }
+// 預先下載、解碼背景音樂（不播放）：開機時的標題曲、劇情中的下一首
+export function prefetchBgm(name) { if (name && getCtx()) loadBgm(name); }
+// 預先下載、解碼介面音效與劇情效果音（AudioContext 還沒被點擊喚醒也能解碼）
+export function preloadUiSfx() { return getCtx() ? Promise.all(UI_SFX.map((n) => load(url("sound", n, "wav")))) : Promise.resolve(); }
+export function preloadSe(names) { if (getCtx()) names.forEach((n) => load(url("sound", n))); }
 export function currentBgm() { return bgmName; }
 export function stopAll() { playBgm(""); stopVoice(); }
 

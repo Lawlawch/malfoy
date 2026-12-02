@@ -15,7 +15,7 @@ const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) process.e
   // 標題畫面
   expect(await sfx(() => tapEl('#vn_home .item[data-a=config]')), ['ui_open'], '標題「設定」→ 打開面板');
   await p.waitForTimeout(300);
-  ok(Object.keys(wavs).length === 6 && Object.values(wavs).every((s) => s === 200), '第一次點擊後預載 6 個介面音效 ' + JSON.stringify(wavs));
+  ok(Object.keys(wavs).length === 8 && Object.values(wavs).every((s) => s === 200), '第一次點擊後預載 8 個介面音效 ' + JSON.stringify(wavs));
   expect(await sfx(() => tapEl('.vn_seg > span:not(.on)')), ['ui_click'], '設定選項');
   expect(await sfx(() => tapEl('.vn_close_btn')), ['ui_close'], '按 ✕ 關閉');
   expect(await sfx(() => tapEl('#vn_home .item[data-a=load]')), ['ui_open'], '標題「讀檔」');

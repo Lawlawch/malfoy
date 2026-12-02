@@ -7,6 +7,7 @@ import { initUI } from "./ui.js";
 import { showHome } from "./screens.js";
 import "./player.js";
 import { initDeco } from "./deco.js";
+import { preloadUiSfx, prefetchBgm } from "./audio.js";
 
 const root = G.root = el("div#game");
 document.body.append(root);
@@ -37,7 +38,17 @@ async function fonts() {
   document.fonts.addEventListener?.("loadingdone", () => G.onResize.forEach((fn) => { try { fn(); } catch (e) {} }));
 }
 
-await fonts();
+// v1.3.7：載入畫面同時把首頁與面板一開始就用得到的小檔案載好、解碼好（最多等 4 秒，沒好就先進首頁，其餘在背景繼續）
+function essentials() {
+  const o = G.land ? "" : "_p";
+  const imgs = ["parchment", "tex_fiber", "tex_grain", "tex_mottle", "tex_speck", "tex_paper", "tex_lite", "tex_metal", "wax0", "wax1", "wax2", "wax3", "scr/card" + o]
+    .map((n) => "./assets/ui/" + n + ".webp").concat("./assets/ui/quill.png?v=2",
+      ...[G.land ? "home_bg_land" : "home_bg_port", "draconia_home", "draconia_home_half", "draconia_home_blink", "title_frame"].map((n) => "./assets/ui/home/" + n + ".webp"));
+  const one = (u) => new Promise((r) => { const im = new Image(); im.onload = () => (im.decode ? im.decode().then(r, r) : r()); im.onerror = r; im.src = u; });
+  return Promise.all([...imgs.map(one), preloadUiSfx()]);
+}
+prefetchBgm("title");                                  // 標題曲：一開始就下載，但不讓載入畫面等它（2.3 MB）
+await Promise.all([fonts(), Promise.race([essentials().catch(() => {}), new Promise((r) => setTimeout(r, 4000))])]);
 showHome();
 const boot = $("#vn_boot");
 if (boot) { boot.classList.add("hide"); setTimeout(() => boot.remove(), 600); }

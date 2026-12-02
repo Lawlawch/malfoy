@@ -5,7 +5,7 @@ import { G, $, el, tap, sf, saveSf, db, cfg, fontPx, story, chapterById, chapter
 import * as ui from "./ui.js";
 import * as audio from "./audio.js";
 import { sealHtml, LOCK_HTML, decorateRange, cardFrameHtml, CARD_STAR, cardRuleHtml, cardMotes } from "./deco.js";
-import { P, hooks, preloadChapter, startChapter, hasContinue, doContinue, makeSave, loadSnap, saveStatus, quitToTitle, setAuto, setSkip, toggleHide, stopAutoSkip, syncTools, rewindTarget, rewind } from "./player.js";
+import { P, hooks, preloadChapter, loadScript, startChapter, hasContinue, doContinue, makeSave, loadSnap, saveStatus, quitToTitle, setAuto, setSkip, toggleHide, stopAutoSkip, syncTools, rewindTarget, rewind } from "./player.js";
 
 /* =============================================================
    首頁
@@ -81,9 +81,20 @@ function preloadUi() {
   if (uiPreloaded) return; uiPreloaded = true;
   const port = document.documentElement.classList.contains("port") || innerHeight > innerWidth;
   const scr = ["card", "chend", "yrend", "term", "egg"], mine = scr.map((n) => n + (port ? "_p" : "")), other = scr.map((n) => n + (port ? "" : "_p"));
-  const list = ["parchment", ...mine.map((n) => "scr/" + n), "quill.png?v=2", "wax0", "wax1", "wax2", "wax3", ...other.map((n) => "scr/" + n)]
+  // 載入畫面已載好紙紋、封蠟、目前方向的首頁圖與章節卡（沒在 4 秒內載完的，這裡會補上；已在快取的不會重抓）
+  const list = ["parchment", "tex_fiber", "tex_grain", "tex_mottle", "tex_speck", "tex_paper", "tex_lite", "tex_metal", ...mine.map((n) => "scr/" + n), "quill.png?v=2", "wax0", "wax1", "wax2", "wax3", ...other.map((n) => "scr/" + n), port ? "home/home_bg_land" : "home/home_bg_port"]
     .map((n) => "./assets/ui/" + (/\.png/.test(n) ? n : n + ".webp"));
-  const go = () => list.forEach((u, i) => setTimeout(() => { const im = new Image(); im.decoding = "async"; im.src = u; }, i * 120));
+  const go = () => {
+    list.forEach((u, i) => setTimeout(() => { const im = new Image(); im.decoding = "async"; im.src = u; im.decode?.().catch(() => {}); }, i * 120));
+    // 全部劇本（純文字，一年級約 390 KB）與劇情效果音：儲思盆點哪一章都不用等劇本，效果音第一次出現也不會晚半拍
+    setTimeout(async () => {
+      const se = new Set();
+      for (const c of story.chapters.filter((x) => x.ready)) {
+        try { (await loadScript(c.id)).cmds.forEach((x) => { if (x.op === "se" && x.name) se.add(x.name); }); } catch (e) {}
+      }
+      audio.preloadSe([...se]);
+    }, list.length * 120);
+  };
   setTimeout(() => (window.requestIdleCallback || ((f) => f()))(go), 600);
 }
 export function hideHome() {
@@ -173,6 +184,8 @@ function openSaveLoad(mode) {
 function openChapters() {
   const S = ui.panel("儲思盆");
   sf.unlocked = sf.unlocked || {}; sf.unlocked[story.chapters[0].id] = 1;
+  // 打開儲思盆時：預載已解鎖章節的第一張背景（點下去、看確認框的這段時間就能載好）
+  setTimeout(() => story.chapters.filter((c) => c.ready && sf.unlocked[c.id]).forEach((c) => preloadChapter(c.id)), 50);
   let yi = 0;
   const CH_SLOTS = 12;   // 每個年級暫定 12 章：沒做好的顯示上鎖格
   function render() {
