@@ -69,7 +69,7 @@ export const speakers = { "德思禮姨丈": "unknown", "佛地魔": "unknown" }
 export const cgs = {
   normal: [
     { id: "cg_robeshop", name: "長袍店的初遇", pos: "50% 10%" },
-    { id: "cg_wandshop", name: "魔杖店．落下的盒子", pos: "50% 36%" },
+    { id: "cg_wandshop", name: "魔杖店．落下的盒子", pos: "50% 30%" },
     { id: "cg_handshake", name: "伸出的手", pos: "50% 25%" },
     { id: "cg_hat",      name: "分類帽下的她", pos: "50% 15%" },
     { id: "cg_song",     name: "星空下的校歌", pos: "50% 70%" },
@@ -112,7 +112,7 @@ export const cgs = {
     { id: "sp_drunk",       name: "一杯倒的救世主", pos: "50% 30%" }    // 隱藏結局 sp_drunk（第十一章魔藥謎題）
   ],
   ending: [   // line：年級結算頁的結局語句（可用 \n 換行）
-    { id: "y1_A", name: "一年級結局：綠色的學院盃", pos: "45% 8%", line: "那一年的學院盃是綠色的。\n可是那天晚上，我一點也不覺得自己輸了。" },
+    { id: "y1_A", name: "一年級結局：綠色的學院盃", pos: "45% 22%", line: "那一年的學院盃是綠色的。\n可是那天晚上，我一點也不覺得自己輸了。" },
     { id: "y1_B", name: "一年級結局：紅與綠之間", pos: "45% 28%", line: "紅色與綠色的旗幟底下，\n她沒有看著獎盃，只是看著我。" },
     { id: "y1_C", name: "一年級結局：隔著人群的約定", pos: "45% 12%", line: "隔著月台上的人群，她說：「寫信給我。」\n我們的友情，從這個夏天重新出發。" },
     { id: "y1_D", name: "一年級結局：三個人的歸途", pos: "50% 25%", line: "那一年，我們三個一起走出了月台。\n九月一日，還會再來。" },
