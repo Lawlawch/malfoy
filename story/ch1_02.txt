@@ -211,7 +211,6 @@
 妙麗幾乎是小跑著衝上台。帽子才剛碰到她的頭頂——
 #分類帽
 「葛來分多！」
-@outfit hermione gryffindor
 @se cheer
 #
 右邊那張長桌響起一陣歡呼。妙麗紅著臉，快步朝那邊走了過去。
@@ -227,7 +226,6 @@
 奈威走上台時被自己的袍子絆了一下，差點直接撞翻四腳凳。
 #分類帽
 「葛來分多！」
-@outfit neville gryffindor
 #
 奈威高興得跳下凳子，一路跑向長桌——頭上還戴著帽子。
 全場哄堂大笑。他滿臉通紅地跑回台前，把帽子放回四腳凳上。
@@ -244,7 +242,6 @@
 #分類帽
 「史萊哲林！」
 @hidecg
-@outfit draconia slytherin
 @face draconia happy
 @se applause
 #
@@ -333,7 +330,6 @@
 榮恩的臉綠得像是吃壞了肚子。帽子剛碰到他的頭——
 #分類帽
 「葛來分多！」
-@outfit ron gryffindor
 #
 我和其他人一起用力鼓掌。榮恩一屁股坐到我旁邊，整個人癱在桌上。
 @face ron happy
@@ -346,8 +342,6 @@
 ; 場景 3　開學宴會
 ;==============================================================
 @scene y1c2_feast
-@outfit crabbe slytherin
-@outfit goyle slytherin
 @bgm hogwarts
 @bg great_hall_night
 @wait 300
@@ -397,9 +391,9 @@
 @hide nick
 @hide ron
 等大家都吃不下了，盤子裡剩下的菜忽然一下子消失。
-下一秒，桌上冒出了堆成小山的甜點：一桶桶冰淇淋、蘋果派、糖漿餡餅、巧克力閃電泡芙、果醬甜甜圈、草莓、果凍、米布丁……
+下一秒，桌上冒出了堆成小山的甜點：一桶桶冰淇淋、蘋果派、糖漿餡餅、果醬甜甜圈、果凍、米布丁……
 我才剛說吃不下，手卻已經伸向了糖漿餡餅。
-@show hermione happy
+@show hermione normal
 妙麗坐在我旁邊，一邊切牛肉，一邊滔滔不絕。
 #妙麗
 「我已經把所有課本背熟了，當然，只希望這樣就夠應付了。你覺得變形學會很難嗎？」
@@ -476,8 +470,6 @@
 @bgm draconia
 @bg entrance_hall_night
 @wait 300
-@outfit crabbe slytherin
-@outfit goyle slytherin
 #
 宴會結束，各學院的級長帶著新生離開大廳。
 入口大廳裡，人潮分成了兩股。

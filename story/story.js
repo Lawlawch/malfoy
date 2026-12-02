@@ -87,7 +87,7 @@ export const cgs = {
     { id: "cg_troll",      name: "山怪背上", pos: "55% 55%" },
     { id: "cg_shield",     name: "護在身後的人", pos: "50% 40%" },
     { id: "cg_candy",      name: "掌心裡的糖", pos: "50% 3%" },
-    { id: "cg_stands",     name: "看台上的她", pos: "45% 54%" },
+    { id: "cg_stands",     name: "看台上的她", pos: "50% 45%" },
     { id: "cg_handkerchief", name: "手帕", pos: "50% 20%" },
     { id: "cg_gift_hall", name: "走廊上的禮物", pos: "50% 25%" },
     { id: "cg_cracker",  name: "拉炮裡的花帽子", pos: "50% 0%" },

@@ -214,7 +214,7 @@ function openGallery() {
   S.root.classList.add("vn_gallery");
   // 終結結局的圖（cg 欄位）只放在「結局 CG」，不在一般 CG 重複出現
   const termCg = new Set(story.cgs.ending.filter((x) => x.cg).map((x) => x.cg));
-  const cats = [{ name: "一般 CG", list: story.cgs.normal.filter((x) => !termCg.has(x.id)), flag: "cgsSeen", base: 0 }, { name: "結局 CG", list: story.cgs.ending.filter((x) => !x.hidden), flag: "endings", base: 900 }, { name: "彩蛋 CG", list: story.cgs.ending.filter((x) => x.hidden), flag: "endings", base: 1000 }];   // 結局 CG #901 起、彩蛋 #1001 起
+  const cats = [{ name: "一般", list: story.cgs.normal.filter((x) => !termCg.has(x.id)), flag: "cgsSeen", base: 0 }, { name: "結局", list: story.cgs.ending.filter((x) => !x.hidden), flag: "endings", base: 900 }, { name: "彩蛋", list: story.cgs.ending.filter((x) => x.hidden), flag: "endings", base: 1000 }];   // 結局 CG #901 起、彩蛋 #1001 起
   let cat = 0, page = 0;
   function render() {
     tabs(S, cats.map((c) => c.name), cat, (i) => { cat = i; page = 0; render(); });
@@ -224,7 +224,7 @@ function openGallery() {
     C.list.slice(page * 6, page * 6 + 6).forEach((it, ix) => {
       const no = C.base + page * 6 + ix + 1, got = !!(sf[C.flag] && sf[C.flag][it.id]);
       const th = el("div.thumb");
-      if (got) { const ph = el("span.ph", { text: it.name }); th.append(ph); tryImg(imgId(it), (u) => { th.style.backgroundImage = `url(${u})`; th.style.backgroundPosition = cgPos(imgId(it)); ph.remove(); }); }
+      if (got) tryImg(imgId(it), (u) => { th.style.backgroundImage = `url(${u})`; th.style.backgroundPosition = cgPos(imgId(it)); });   // 圖還沒載入時格子留空（名稱已在下方）
       else th.append(el("span.q", { text: "？" }));
       const item = el("div.vn_cg_item" + (got ? "" : ".locked"), {}, th, el("div.nm", { text: "#" + no + " " + (got ? it.name : "？？？") }));
       if (got) tap(item, () => viewCG(it, no));

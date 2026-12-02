@@ -2,15 +2,15 @@
 ;==============================================================
 ; 場景 1　第二天早上
 ;==============================================================
+@scene y1c3_breakfast
+@bgm daily
+@bg great_hall_day
 @outfit draconia slytherin
 @outfit ron gryffindor
 @outfit hermione gryffindor
 @outfit neville gryffindor
 @outfit crabbe slytherin
 @outfit goyle slytherin
-@scene y1c3_breakfast
-@bgm daily
-@bg great_hall_day
 @wait 300
 #
 第二天早上，我是被榮恩的鼾聲吵醒的。
@@ -171,7 +171,7 @@
 @wait 300
 #
 第一堂課是變形學。吃完早餐，我和榮恩提早出了門，心想這樣總不會遲到。
-霍格華茲的樓梯會在你踩到一半的時候轉向。有些門要客氣地拜託，有些門要搔它的癢才肯開。
+霍格華茲的樓梯會在你踩到一半的時候轉向，有些門要客氣地拜託，有些門要搔它的癢才肯開。
 我們爬上一道樓梯，它就轉到另一邊去；推開一扇門，後面卻是一堵牆。
 @show ron panic
 #榮恩
@@ -247,7 +247,7 @@
 #
 她丟下這句話，就帶著克拉和高爾，往反方向跑走了。
 @hide draconia
-@face ron normal
+@face ron disdain
 #榮恩
 「……溫室不是在城堡外面嗎？」
 #
@@ -403,6 +403,7 @@
 #馬份
 「哼。不打擾你們用功了。」
 @hide draconia
+@face hermione normal
 #
 那天下午，妙麗把整本魔藥學課本的重點都畫給我看。
 我記住的大概只有三成。剩下的七成，全在合上課本的那一刻飄走了。
@@ -847,7 +848,8 @@
 @tag 幕間
 #
 同一個晚上，史萊哲林的交誼廳。
-綠色的燈光映著湖底的窗。克拉和高爾坐在壁爐前，正把馬份那盒糖果一顆接一顆地塞進嘴裡。
+綠色的燈光映著湖底的窗。
+克拉和高爾坐在壁爐前，正把馬份那盒糖果一顆接一顆地塞進嘴裡。
 @show draconia normal
 @show pansy happy
 #潘西

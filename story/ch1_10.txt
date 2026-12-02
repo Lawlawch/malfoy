@@ -84,6 +84,7 @@
 @bgm draconia
 #哈利
 「告密的人是潘西吧。」
+@face draconia surprised
 @face pansy surprised
 #
 潘西的笑容僵了一下。
@@ -101,9 +102,7 @@
 「你說什麼！」
 #
 潘西氣得咬緊牙關，卻一句話也說不出來。
-@face draconia surprised
 馬份很快地看了我一眼，又低下頭去。
-我隱約看到，她好像輕輕笑了一聲。
 *c10_trust_end
 @hideall
 @elif c9_route == 2
@@ -399,28 +398,28 @@
 黑影抬起頭來。銀色的血，從兜帽底下滴了下來。
 @hidecg
 @if c10_team == 1
-@face draconia panic
+@show draconia panic
 @choice 黑影朝我們爬過來了！
 - 把她護在身後 -> *c10_shadow_a | bond+3 c10_shadow=1
 - 拉著她一起跑 -> *c10_shadow_b | bond+2 c10_shadow=2
 - 叫她先跑 -> *c10_shadow_c | bond+1 c10_shadow=3
 - 看清楚兜帽底下的臉 -> *c10_shadow_d | c10_shadow=4
 @elif c10_team == 2
-@face hermione panic
+@show hermione panic
 @choice 黑影朝我們爬過來了！
 - 把她護在身後 -> *c10_shadow_a | c10_shadow=1
 - 拉著她一起跑 -> *c10_shadow_b | c10_shadow=2
 - 叫她先跑 -> *c10_shadow_c | c10_shadow=3
 - 看清楚兜帽底下的臉 -> *c10_shadow_d | c10_shadow=4
 @elif c10_team == 3
-@face neville panic
+@show neville panic
 @choice 黑影朝我們爬過來了！
 - 把他護在身後 -> *c10_shadow_a | c10_shadow=1
 - 拉著他一起跑 -> *c10_shadow_b | c10_shadow=2
 - 叫他先跑 -> *c10_shadow_c | c10_shadow=3
 - 看清楚兜帽底下的臉 -> *c10_shadow_d | c10_shadow=4
 @elif c10_team == 4
-@face pansy panic
+@show pansy panic
 #潘西
 「呀啊啊啊——！」
 #
@@ -617,7 +616,8 @@
 「……不知道。」
 #翡冷翠
 「殺死獨角獸，是非常可怕的罪。」
-「喝下牠的血，就算只剩最後一口氣，也能活下去。可是，從那一刻起，活下來的只會是被詛咒的生命。」
+「喝下牠的血，就算只剩最後一口氣，也能活下去。」
+「可是，從那一刻起，活下來的只會是被詛咒的生命。」
 #哈利
 「誰會做這種事？」
 #翡冷翠
@@ -780,7 +780,7 @@
 #潘西
 「妮雅？妳怎麼會跟波特……」
 #哈利
-「潘西。獎盃室那晚、查理的信，還有天文塔那晚的事，都是妳做的吧。」
+「潘西。獎盃室那晚，還有天文塔那晚的事，都是妳做的吧。」
 @if c4_go == 1
 #馬份
 「獎盃室那晚的事，我早就猜到是妳做的。」
@@ -810,7 +810,11 @@
 @face pansy cry
 #
 潘西張了張嘴，眼淚一下子湧了出來。
+#潘西
+「……妮雅，妳以前從來不會用這種語氣跟我說話。」
+「我們從小就認識了……結果妳寧可要他，也不要我嗎？」
 @hide pansy
+#
 她哭著轉身跑走了。
 馬份看著她的背影，好一會兒都沒有說話。
 #馬份
@@ -839,7 +843,8 @@
 @bgm class
 @bg great_hall_day
 期末考到了。
-天氣熱得要命，考場裡悶得像烤爐。我們要讓鳳梨在桌上跳踢踏舞，把老鼠變成鼻煙盒，還要調一鍋遺忘藥水。
+天氣熱得要命，考場裡悶得像烤爐。
+我們要讓鳳梨在桌上跳踢踏舞，把老鼠變成鼻煙盒，還要調一鍋遺忘藥水。
 我的額頭一直在抽痛。自從林子裡那晚之後，我幾乎夜夜都夢見那個戴兜帽的黑影。
 @if c10_end == 1
 #
@@ -925,10 +930,19 @@
 「我不該跟你們說這個的！忘掉，全部忘掉！」
 @hide hagrid
 @bg entrance_hall_day
-@show ron panic
+#哈利
+「一個全程戴著兜帽的陌生人，剛好帶著一顆龍蛋，剛好在酒吧裡遇到一直想養龍的海格。」
+「他根本不是想送海格一條龍。他是想從海格嘴裡，套出怎麼通過毛毛。」
+@show ron surprised
+#榮恩
+「……而海格真的告訴他了。」
+#哈利
+「會這麼想知道毛毛弱點的人，只有一個——就是一直想闖過活板門、偷走魔法石的人。」
 @show hermione panic
 #妙麗
-「他已經知道怎麼對付毛毛了！我們得去告訴鄧不利多！」
+「……石內卜。」
+「他已經知道怎麼讓毛毛睡著了！我們得去告訴鄧不利多！」
+@hideall
 @show mcgonagall
 #
 我們在入口大廳碰到了麥教授。
@@ -954,12 +968,13 @@
 他走遠之後，我們三個面面相覷。
 #哈利
 「今晚，我就要穿過那扇活板門。」
+@show ron surprised
 #榮恩
 「你瘋了嗎？」
 #哈利
 「鄧不利多不在。石內卜今晚一定會動手。要是他拿到魔法石，佛地魔就會回來了。」
 「我不能就這樣等著。」
-@face hermione normal
+@show hermione normal
 #妙麗
 「……那我們也一起去。」
 @face ron normal
