@@ -61,8 +61,30 @@ function unlock() {
 }
 for (const ev of ["pointerdown", "touchend", "keydown", "click"]) window.addEventListener(ev, unlock, { capture: true });
 // iOS 切到其他 App 再回來：AudioContext 會變成 "interrupted"／"suspended"，回到前景時主動喚醒（不行的話下一次點擊再喚醒）
-function wake() { if (document.hidden || !ctx || ctx.state === "running" || !unlocked) return; ctx.resume().catch(() => {}); }
+// v1.3.6：鎖定螢幕再打開後，iOS 的 AudioContext 常常顯示 running 卻沒有任何輸出，resume 救不回來。
+// 所以離開前景超過 1 秒再回來時，直接關掉舊的 AudioContext、建一個新的，並重新播放當下的背景音樂。
+let hiddenAt = 0;
+function rebuild() {
+  const old = ctx, name = bgmName, vol = bgmVol;
+  if (!old) return;
+  ctx = null; bufs.clear(); loading.clear(); bgmBufs.clear(); bgmTok++;
+  bgm = null; bgmName = "";
+  try { old.close(); } catch (e) {}
+  const c = getCtx();
+  if (c && c.state !== "running") c.resume().catch(() => {});   // 不在使用者操作中可能失敗；下一次點擊時 unlock() 會再喚醒
+  if (unlocked) UI_SFX.forEach((n) => load(url("sound", n, "wav")));
+  if (name) playBgm(name, 600, vol);
+}
+function wake() {
+  if (document.hidden) { if (!hiddenAt) hiddenAt = Date.now(); return; }
+  const away = hiddenAt ? Date.now() - hiddenAt : 0;
+  hiddenAt = 0;
+  if (!ctx || !unlocked) return;
+  if (away > 1000) rebuild();
+  else if (ctx.state !== "running") ctx.resume().catch(() => {});
+}
 document.addEventListener("visibilitychange", wake);
+window.addEventListener("pagehide", () => { if (!hiddenAt) hiddenAt = Date.now(); });
 window.addEventListener("pageshow", wake);
 window.addEventListener("focus", wake);
 
