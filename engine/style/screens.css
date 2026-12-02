@@ -705,23 +705,23 @@
 /* 標題維持深棕：面板標題、年級名、對話紀錄的人名 */
 .vn_sys_title, .vn_year_name, .vn_year_arrow, .vn_log_name { color: #2e170a !important; }
 
-/* ---------- 結局過渡（年級最後一句之後，6 秒，接年級結算） ---------- */
+/* ---------- 結局過渡（年級最後一句之後，10 秒，接年級結算；v1.3.9 由 5 秒改 10 秒，掃光同步放慢） ---------- */
 #vn_etr { position: absolute; inset: 0; z-index: 44; overflow: hidden; background: #000; cursor: pointer; }
 #vn_etr.replay { z-index: 46; animation: vn_fadein 0.5s ease both; transition: opacity 0.6s ease; }
 #vn_etr.out { opacity: 0; pointer-events: none; }
 #vn_end .cg.replay { cursor: pointer; }
 #vn_etr .cg { position: absolute; inset: -1%; background: #0a0806 center / cover no-repeat; transform-origin: 50% 45%;
-  animation: vn_etr_zoom 5.5s cubic-bezier(.25, .1, .3, 1) both, vn_etr_in 1.4s ease both; }
+  animation: vn_etr_zoom 10.5s cubic-bezier(.25, .1, .3, 1) both, vn_etr_in 1.4s ease both; }
 #vn_etr .glow { position: absolute; inset: 0; mix-blend-mode: screen; pointer-events: none;
   background: radial-gradient(ellipse 60% 50% at 50% 42%, rgba(255, 226, 160, 0.28), transparent 70%);
-  animation: vn_etr_glow 5s ease-in-out both; }
+  animation: vn_etr_glow 10s ease-in-out both; }
 /* v1.3.8：掃光改成窄光帶（約畫面寬 45%）橫越，原本是畫面 2.2 倍寬的大圖層，很吃記憶體 */
 #vn_etr .sweep { position: absolute; top: -10%; bottom: -10%; left: 0; width: 45%; mix-blend-mode: screen; pointer-events: none;
   background: linear-gradient(105deg, transparent 20%, rgba(255, 240, 200, 0.16) 50%, transparent 80%);
-  animation: vn_etr_sweep 4s ease-in-out 0.6s both; }
+  animation: vn_etr_sweep 8s ease-in-out 1s both; }
 #vn_etr .deco { position: absolute; inset: 0; pointer-events: none; opacity: 0.85; }
 #vn_etr .vig { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 85% 80% at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.55) 100%); }
-#vn_etr .veil { position: absolute; inset: 0; background: #000; pointer-events: none; animation: vn_etr_veil 5s linear both; }
+#vn_etr .veil { position: absolute; inset: 0; background: #000; pointer-events: none; animation: vn_etr_veil 10s linear both; }
 @keyframes vn_etr_zoom { from { transform: scale(1); } to { transform: scale(1.12); } }
 @keyframes vn_etr_in { from { filter: brightness(0.6) blur(3px); } to { filter: none; } }
 @keyframes vn_etr_glow { 0% { opacity: 0; } 35% { opacity: 1; } 70% { opacity: 0.7; } 100% { opacity: 1; } }

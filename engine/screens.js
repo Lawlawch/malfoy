@@ -499,7 +499,7 @@ function showYearEnd(year, endId, next) {
 
 // 結局過渡：年級最後一句之後，結局 CG 全螢幕、緩慢放大＋光暈與金色光點，播 ending；5 秒後（或點擊略過）轉入年級結算（音樂不中斷）。
 // replay：在年級結算頁點 CG 重看，疊在結算頁上面，結束後淡出回到結算頁；ending 已在播，不會重播。
-const ETR_MS = 5000;
+const ETR_MS = 10000;
 function showEndingTransition(year, endId, done, replay = false) {
   $("#vn_etr")?.remove();
   const it = story.cgs.ending.find((x) => x.id === endId);
