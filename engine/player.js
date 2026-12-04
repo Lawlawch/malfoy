@@ -57,7 +57,7 @@ export async function loadFonts(r) {
   r.fontsOk = true;
 }
 
-// 預先下載一章的劇本與第一張背景（停在首頁時呼叫，按下開始後就不用等網路）
+// 預先下載一章的劇本與第一張背景（停在首頁或儲思盆點章節時呼叫）
 export async function preloadChapter(id) {
   try {
     const c = chapterById(id); if (!c || !c.ready) return;
@@ -66,6 +66,34 @@ export async function preloadChapter(id) {
     if (b) new Image().src = stage.bgUrl(b.name);
     loadFonts(s);
   } catch (e) {}
+}
+
+// 首頁「繼續」精準預載：有自動存檔就只載那一章的劇本與當下背景圖（1 張）；否則只載第一章
+export async function preloadContinue() {
+  try {
+    if (sf.cont) { await preloadChapter(sf.cont); return; }
+    if (sf.auto && sf.auto.fmt === SAVE_FORMAT) {
+      const snap = await db.get("snap", "auto");
+      if (snap && snap.ch) {
+        const c = chapterById(snap.ch);
+        if (c && c.ready) {
+          const s = await loadScript(snap.ch);
+          if (snap.stage && snap.stage.bg) new Image().src = stage.bgUrl(snap.stage.bg);
+          loadFonts(s);
+          return;
+        }
+      }
+    }
+    await preloadChapter(story.chapters[0].id);
+  } catch (e) {}
+}
+
+// 進入章節／讀檔時，只預載該章有用到的劇情效果音（避免開機一次解碼全 12 章所有音效）
+function preloadChapterSe(script) {
+  if (!script) return;
+  const se = new Set();
+  script.cmds.forEach((x) => { if (x.op === "se" && x.name) se.add(x.name); });
+  if (se.size) audio.preloadSe([...se]);
 }
 
 // 往後找劇本裡下一首要換的背景音樂，先下載、解碼好，換曲時才能馬上接上（只預載最近的一首）
@@ -362,6 +390,7 @@ export async function startChapter(id, opt = {}) {
   try { script = await loadScript(id); } catch (e) { card && card.close(); ui.toast("讀取劇本失敗"); hooks.home && hooks.home(); return; }
   await loadFonts(script);
   prefetchNextBgm(script, -1);
+  preloadChapterSe(script);
   if (card) await card.ready;
   if (token !== P.token) return;
   sf.chStart = sf.chStart || {}; sf.unlocked = sf.unlocked || {};
@@ -548,6 +577,7 @@ export async function loadSnap(snap) {
   if (token !== P.token) return false;
   audio.playBgm(P.state.stage.bgm || "");
   prefetchNextBgm(script, P.pc - 1);
+  preloadChapterSe(script);
   enterGame();
   // 停在選項的存檔：把選項前最後一句補回對話框
   const cmd = P.script.cmds[P.pc];

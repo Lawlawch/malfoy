@@ -5,20 +5,20 @@ import { G, $, el, tap, sf, saveSf, db, cfg, fontPx, story, chapterById, chapter
 import * as ui from "./ui.js";
 import * as audio from "./audio.js";
 import { sealHtml, LOCK_HTML, decorateRange, cardFrameHtml, CARD_STAR, cardRuleHtml, cardMotes } from "./deco.js";
-import { P, hooks, preloadChapter, loadScript, startChapter, hasContinue, doContinue, makeSave, loadSnap, saveStatus, quitToTitle, setAuto, setSkip, toggleHide, stopAutoSkip, syncTools, rewindTarget, rewind } from "./player.js";
+import { P, hooks, preloadChapter, preloadContinue, startChapter, hasContinue, doContinue, makeSave, loadSnap, saveStatus, quitToTitle, setAuto, setSkip, toggleHide, stopAutoSkip, syncTools, rewindTarget, rewind } from "./player.js";
 
 /* =============================================================
    首頁
    ============================================================= */
 const HOME = "./assets/ui/home/";
-const HOME_IMGS = ["home_bg_land", "home_bg_port", "draconia_home", "draconia_home_half", "draconia_home_blink", "title_frame"];
+const homeBgName = () => (G.land ? "home_bg_land" : "home_bg_port");
 let homeTimers = [], homeOff = null;
 const reduceMotion = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-HOME_IMGS.forEach((n) => { const i = new Image(); i.src = HOME + n + ".webp"; });   // 預載：避免眨眼閃白
+["draconia_home", "draconia_home_half", "draconia_home_blink", "title_frame"].forEach((n) => { const i = new Image(); i.src = HOME + n + ".webp"; });   // 預載：避免眨眼閃白（背景圖只載當前方向，由 essentials / showHome 處理）
 
-// 眨眼：半閉 → 閉 → 半閉 → 原圖，各約 50ms；每 4–7 秒一次，偶爾連眨兩下
+// 眨眼：半閉 → 閉 → 半閉 → 原圖，各約 50ms；每 4–7 秒一次，偶爾連眨兩下（面板開著時跳過，不觸發底層重繪）
 function blinkLoop(ch) {
-  const set = (e) => { ch.dataset.e = e; };
+  const set = (e) => { if (!G.root.querySelector(".vn_scr, #vn_confirm")) ch.dataset.e = e; };
   const once = (t0) => [[0, "1"], [50, "2"], [100, "1"], [150, "0"]].forEach(([d, e]) => homeTimers.push(setTimeout(() => set(e), t0 + d)));
   const next = () => homeTimers.push(setTimeout(() => { once(0); if (Math.random() < 0.25) once(260); next(); }, 4000 + Math.random() * 3000));
   next();
@@ -43,10 +43,11 @@ export function showHome(panelName) {
   items.forEach(([a, label]) => menu.append(tap(el("div.item", { "data-a": a, text: label }), () => homeAction(a))));
   const img = (n, c) => el("img" + (c ? "." + c : ""), { src: HOME + n + ".webp", alt: "", draggable: "false" });
   const still = reduceMotion();
+  const bgImg = img(homeBgName(), "bg");
   const ch = el("div.hch", { "data-e": "0" }, img("draconia_home", "e0"), img("draconia_home_half", "e1"), img("draconia_home_blink", "e2"), still ? null : el("div.shine"));
   const lv = still ? [] : leaves(8);
   const h = el("div#vn_home", {},
-    el("div.hl.hbg", {}, img("home_bg_land", "l"), img("home_bg_port", "p")),
+    el("div.hl.hbg", {}, bgImg),
     ...lv.slice(0, 3),                                                 // 立繪後方的光葉
     ch,
     el("div.hl.hvig"),
@@ -55,47 +56,28 @@ export function showHome(panelName) {
     menu);
   G.root.append(h);
   blinkLoop(ch);
-  if (!still) {                                                        // 視差：滑鼠／裝置傾斜
-    const setP = (x, y) => { h.style.setProperty("--px", Math.max(-1, Math.min(1, x)).toFixed(3)); h.style.setProperty("--py", Math.max(-1, Math.min(1, y)).toFixed(3)); };
-    const mm = (e) => { const r = h.getBoundingClientRect(); setP((e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); };
-    const touch = matchMedia("(hover: none)").matches || navigator.maxTouchPoints > 0;
-    if (touch) {
-      // 手機：iOS 要使用者允許才拿得到傾斜資料，所以不用感應，改成自動緩慢漂移（兩個不同週期，走出不重複的軌跡）
-      let raf = 0;
-      const t0 = performance.now();
-      const tick = (t) => { const s = (t - t0) / 1000; setP(Math.sin(s * 2 * Math.PI / 9) * 0.85, Math.sin(s * 2 * Math.PI / 13 + 1) * 0.7); raf = requestAnimationFrame(tick); };
-      raf = requestAnimationFrame(tick);
-      homeOff = () => cancelAnimationFrame(raf);
-    } else h.addEventListener("pointermove", mm);   // 電腦：跟著滑鼠
-  }
-  preloadChapter(story.chapters[0].id);
-  if (sf.cont) preloadChapter(sf.cont);
+  // 轉向時才切換另一張首頁背景，避免開機同時把橫直兩張大圖都解碼進記憶體
+  const onResize = () => {
+    if (!h.isConnected) { setTimeout(() => { const i = G.onResize.indexOf(onResize); if (i >= 0) G.onResize.splice(i, 1); }, 0); return; }
+    const nextSrc = HOME + homeBgName() + ".webp";
+    if (!bgImg.getAttribute("src").endsWith(nextSrc.slice(1))) bgImg.src = nextSrc;
+  };
+  G.onResize.push(onResize);
+  homeOff = () => { const i = G.onResize.indexOf(onResize); if (i >= 0) G.onResize.splice(i, 1); };
+  // 首頁停穩後才做單一目標精準預載（自動存檔的那一章＋當下背景，或第一章），不與秒開儲思盆搶資源
+  homeTimers.push(setTimeout(() => { if (!G.root.querySelector(".vn_scr, #vn_confirm")) preloadContinue(); }, 800));
   preloadUi();
   if (panelName) openPanel(panelName);
 }
-// 介面圖預先下載：面板羊皮紙、章名／完結／終結畫面背景、羽毛筆、封蠟。
-// 這些圖寫在 CSS 或要等畫面打開才建立，不先下載的話，第一次打開時會先露出底下的舊紋理或空白零點幾秒。
-// 首頁出現後才在背景下載（只做一次），不跟首頁圖搶頻寬；先載目前方向用的，再載另一個方向的。
+// 高優先度介面圖補載：只補目前方向會馬上用到的章名卡與面板紙紋（不強制 decode 全套結算／終結／反方向大圖，也不全載 12 章劇本與 14 個音效）
 let uiPreloaded = false;
 function preloadUi() {
   if (uiPreloaded) return; uiPreloaded = true;
-  const port = document.documentElement.classList.contains("port") || innerHeight > innerWidth;
-  const scr = ["card", "chend", "yrend", "term", "egg"], mine = scr.map((n) => n + (port ? "_p" : "")), other = scr.map((n) => n + (port ? "" : "_p"));
-  // 載入畫面已載好紙紋、封蠟、目前方向的首頁圖與章節卡（沒在 4 秒內載完的，這裡會補上；已在快取的不會重抓）
-  const list = ["parchment", "tex_fiber", "tex_grain", "tex_mottle", "tex_speck", "tex_paper", "tex_lite", "tex_metal", ...mine.map((n) => "scr/" + n), "quill.png?v=2", "seal0", "seal1", "seal2", "seal3", ...other.map((n) => "scr/" + n), port ? "home/home_bg_land" : "home/home_bg_port"]
+  const port = !G.land;
+  const list = ["parchment", "tex_paper", "tex_lite", "tex_metal", "tex_mottle", "tex_grain", "scr/card" + (port ? "_p" : ""), "quill.png?v=2", "seal0", "seal1", "seal2", "seal3"]
     .map((n) => "./assets/ui/" + (/\.png/.test(n) ? n : n + ".webp"));
-  const go = () => {
-    list.forEach((u, i) => setTimeout(() => { const im = new Image(); im.decoding = "async"; im.src = u; im.decode?.().catch(() => {}); }, i * 120));
-    // 全部劇本（純文字，一年級約 390 KB）與劇情效果音：儲思盆點哪一章都不用等劇本，效果音第一次出現也不會晚半拍
-    setTimeout(async () => {
-      const se = new Set();
-      for (const c of story.chapters.filter((x) => x.ready)) {
-        try { (await loadScript(c.id)).cmds.forEach((x) => { if (x.op === "se" && x.name) se.add(x.name); }); } catch (e) {}
-      }
-      audio.preloadSe([...se]);
-    }, list.length * 120);
-  };
-  setTimeout(() => (window.requestIdleCallback || ((f) => f()))(go), 600);
+  const go = () => list.forEach((u, i) => setTimeout(() => { const im = new Image(); im.decoding = "async"; im.src = u; }, i * 120));
+  setTimeout(() => (window.requestIdleCallback || ((f) => f()))(go), 800);
 }
 export function hideHome() {
   homeTimers.forEach(clearTimeout); homeTimers = [];
@@ -114,6 +96,7 @@ async function homeAction(a) {
 }
 
 export function openPanel(name) {
+  $("#vn_boot")?.remove();   // 秒開面板時立即清掉仍在淡出的開機畫面，避免三層全螢幕疊加
   stopAutoSkip();
   ({ save: () => openSaveLoad("save"), load: () => openSaveLoad("load"), chapters: openChapters, gallery: openGallery, config: openConfig })[name]?.();
 }
@@ -184,8 +167,6 @@ function openSaveLoad(mode) {
 function openChapters() {
   const S = ui.panel("儲思盆");
   sf.unlocked = sf.unlocked || {}; sf.unlocked[story.chapters[0].id] = 1;
-  // 打開儲思盆時：預載已解鎖章節的第一張背景（點下去、看確認框的這段時間就能載好）
-  setTimeout(() => story.chapters.filter((c) => c.ready && sf.unlocked[c.id]).forEach((c) => preloadChapter(c.id)), 50);
   let yi = 0;
   const CH_SLOTS = 12;   // 每個年級暫定 12 章：沒做好的顯示上鎖格
   function render() {
@@ -203,6 +184,7 @@ function openChapters() {
       if (!open) { list.append(el("div.vn_ch_row.locked", {}, el("span.lock", { html: LOCK_HTML }))); continue; }
       const row = el("div.vn_ch_row", {}, el("span.no", { text: "第" + NUM_CN[c.n] + "章" }), el("span.nm", { text: c.title }), sf.done && sf.done[c.id] ? el("span.done", { "aria-label": "已讀", html: sealHtml() }) : null);
       tap(row, async () => {
+        preloadChapter(c.id);   // 點下某一章時才預載那一章（確認框與章名卡期間即可載完）
         const note = sf.head !== undefined && c.n > sf.head && !!(sf.chStart && sf.chStart[c.id]);   // 沿用舊時間線留下的進度
         const auto = hasContinue();
         if (note || auto) {
