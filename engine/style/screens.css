@@ -10,17 +10,15 @@
   font-family: var(--vn-serif);
   user-select: none; -webkit-user-select: none;
   touch-action: manipulation;
-  --px: 0; --py: 0;                       /* 視差：-1～1，由 screens.js 依滑鼠／傾斜更新 */
 }
 #vn_home .hl { position: absolute; inset: 0; pointer-events: none; }
 #vn_home .hl > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-#vn_home .hbg { translate: calc(var(--px) * -4px) calc(var(--py) * -4px); scale: 1.012; }
-#vn_home .hbg .p, .port #vn_home .hbg .l { display: none; }
-.port #vn_home .hbg .p { display: block; }
-/* 立繪：三張疊在同一位置，眨眼切 opacity；呼吸以底邊為支點 */
+/* 電腦與手機統一純 CSS 緩慢漂移視差：開面板時由 animation-play-state: paused 自動凍結 */
+#vn_home .hbg { scale: 1.015; animation: vn_hdrift_bg 14s ease-in-out infinite; }
+/* 立繪：三張疊在同一位置，眨眼切 opacity；呼吸以底邊為支點，與水平漂移各自獨立合成 */
 #vn_home .hch {
-  position: absolute; aspect-ratio: 981 / 1338; translate: calc(-50% + var(--px) * -8px) calc(var(--py) * -8px);
-  transform-origin: 50% 100%; animation: vn_hbreath 4s ease-in-out infinite;
+  position: absolute; aspect-ratio: 981 / 1338; translate: -50% 0;
+  transform-origin: 50% 100%; animation: vn_hbreath 4s ease-in-out infinite, vn_hdrift_ch 14s ease-in-out infinite;
   filter: drop-shadow(-10px 8px 14px rgba(10, 5, 0, 0.45));
 }
 .land #vn_home .hch { height: 120.4%; left: 68%; top: 7.4%; }
@@ -44,12 +42,14 @@
   background: #78f0aa; box-shadow: 0 0 10px 3px rgba(120, 240, 170, 0.55); filter: blur(0.6px);
   animation: vn_hleaf linear infinite, vn_hflicker ease-in-out infinite alternate;
 }
+@keyframes vn_hdrift_bg { 0%, 100% { translate: 0 0; } 25% { translate: -3.5px -2.5px; } 50% { translate: 1px 3px; } 75% { translate: 3.5px -1.5px; } }
+@keyframes vn_hdrift_ch { 0%, 100% { translate: -50% 0; } 25% { translate: calc(-50% - 6.5px) -4.5px; } 50% { translate: calc(-50% + 2px) 5px; } 75% { translate: calc(-50% + 6.5px) -3px; } }
 @keyframes vn_hbreath { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.005); } }
 @keyframes vn_hshine { 0% { background-position: 0 100%; } 45%, 100% { background-position: 0 -100%; } }
 @keyframes vn_hleaf { 0% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(var(--dx), 56vh) rotate(160deg); } 100% { transform: translate(calc(var(--dx) * -0.4), 112vh) rotate(320deg); } }
 @keyframes vn_hflicker { 0% { opacity: 0.25; } 100% { opacity: 0.9; } }
 @media (prefers-reduced-motion: reduce) {
-  #vn_home .hch .shine, #vn_home .leaf { animation: none; }
+  #vn_home .hbg, #vn_home .hch, #vn_home .hch .shine, #vn_home .leaf { animation: none; }
   #vn_home .leaf, #vn_home .hch .shine { display: none; }
 }
 /* 標題：框＋網頁字 */
@@ -249,23 +249,14 @@
   box-shadow: var(--p-burn); clip-path: var(--torn); color: var(--p-ink);
 }
 #vn_confirm .vn_cf_box { position: relative; }
-/* 燒焦邊：只在部分邊段加深色焦痕（跟撕紙邊的燒焦波浪段對齊） */
+/* 燒焦邊：精簡為 4 個邊緣焦痕漸層，大幅降低 iOS WebKit 光柵化開銷 */
 .vn_sys_panel::after, #vn_confirm .vn_cf_box::after, .vn_endcard::after {
   content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 5;
   background:
-    radial-gradient(ellipse 7.5% 6.0% at 15.2% 0.0%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 10.6% 6.0% at 83.0% 0.0%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.0% 7.5% at 100.0% 25.5%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.0% 8.3% at 100.0% 48.9%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.0% 11.1% at 100.0% 87.5%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 6.5% 6.0% at 59.5% 100.0%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 8.6% 6.0% at 42.2% 100.0%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.2% 6.0% at 15.8% 100.0%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.5% 6.0% at 6.0% 100.0%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.0% 8.4% at 0.0% 89.6%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.0% 10.3% at 0.0% 79.2%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.0% 9.7% at 0.0% 44.0%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%),
-    radial-gradient(ellipse 7.0% 11.3% at 0.0% 7.7%, rgba(22,10,2,0.95) 0%, rgba(60,28,6,0.7) 35%, rgba(110,60,16,0.25) 65%, rgba(110,60,16,0) 100%);
+    radial-gradient(ellipse 14% 7% at 18% 0%, rgba(22,10,2,0.85) 0%, rgba(60,28,6,0.45) 45%, rgba(110,60,16,0) 100%),
+    radial-gradient(ellipse 14% 7% at 84% 0%, rgba(22,10,2,0.85) 0%, rgba(60,28,6,0.45) 45%, rgba(110,60,16,0) 100%),
+    radial-gradient(ellipse 9% 14% at 100% 60%, rgba(22,10,2,0.85) 0%, rgba(60,28,6,0.45) 45%, rgba(110,60,16,0) 100%),
+    radial-gradient(ellipse 16% 7% at 24% 100%, rgba(22,10,2,0.85) 0%, rgba(60,28,6,0.45) 45%, rgba(110,60,16,0) 100%);
 }
 .vn_sys_head { border-bottom: 1px solid var(--p-line); background: linear-gradient(180deg, rgba(90, 50, 16, 0.18), rgba(90, 50, 16, 0)); }
 .vn_sys_title, #vn_confirm .vn_cf_title { font-style: italic; color: var(--p-ink-title); text-shadow: 0 1px 0 rgba(255, 240, 200, 0.35); }
@@ -536,14 +527,10 @@
 .land .vn_gallery .vn_scr_foot { grid-column: 2; grid-row: 3; border-top: 0; }
 .land .vn_cg_grid { grid-template-columns: repeat(3, 1fr); gap: 14px 22px; }
 
-/* ---------- v0.2.2 破紙邊的層次：外層（下層紙，較淺、纖維外露）＋上層紙（另一條破邊，內縮寬窄不一）---------- */
+/* ---------- v0.2.2 破紙邊的層次：外層（下層紙，較淺）＋上層紙（另一條破邊，內縮寬窄不一）---------- */
 .vn_sys_panel, #vn_confirm .vn_cf_box, .vn_endcard {
   isolation: isolate; box-shadow: none !important;
-  background:
-    var(--vn-fiber), var(--vn-grain),
-    radial-gradient(ellipse 60% 50% at 30% 30%, rgba(255, 246, 220, 0.5), rgba(255, 246, 220, 0) 70%),
-    linear-gradient(170deg, #ead8ad 0%, #dcc392 55%, #cdb07a 100%) !important;
-  background-blend-mode: multiply, multiply, normal, normal !important;
+  background: linear-gradient(170deg, #e5d2a4 0%, #d5bc88 55%, #c4a66e 100%) !important;
 }
 .vn_sys_panel::before, #vn_confirm .vn_cf_box::before, .vn_endcard::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
@@ -601,9 +588,9 @@
 @media (hover: hover) { #game .vn_scr.vn_sys .vn_slot.empty:hover { filter: none; } }
 /* 章號小籤 */
 #game .vn_ch_row .no { padding: 6px 18px; color: #f0d9a8 !important; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.7); font-size: 19px; }
-/* 已讀蠟封 */
+/* 已讀蠟封（陰影已直接烤進 seal0~3.webp，不再跑即時 CSS filter） */
 #game .vn_ch_row .done { width: 60px; height: 60px; flex: 0 0 60px; margin: -10px -6px -10px 0; padding: 0 !important; background: none !important; box-shadow: none !important; border: 0 !important; }
-.dz_seal { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 2px 2px rgba(20, 10, 2, 0.5)); }
+.dz_seal { display: block; width: 100%; height: 100%; overflow: visible; }
 /* 未解鎖的鎖 */
 #game .vn_ch_row .lock { width: 46px; height: 46px; margin: 0; border: 0 !important; border-radius: 0; background: none !important; }
 #game .vn_ch_row .lock::before { display: none; }
@@ -777,6 +764,6 @@
 #game:has(> .vn_scr):has(> #vn_home, > #vn_end) > .stage_bg,
 #game:has(> .vn_scr) > #vn_home > :not(.hbg),
 #game:has(> .vn_scr) > #vn_end { visibility: hidden; }
-#game:has(> .vn_scr) :is(#vn_home, #vn_end) * { animation-play-state: paused; }
+#game:has(> .vn_scr) :is(#vn_home, #vn_end) * { animation: none !important; }
 /* 完結、結算、終結、彩蛋頁是不透明的全螢幕畫面：底下的劇情舞台不必再畫 */
 #game:has(> #vn_end) > :is(.stage_bg, #charas, #cgl, #vn_tag, #msg, #hit, #dim, #choices, #vn_toolbar) { visibility: hidden; }
