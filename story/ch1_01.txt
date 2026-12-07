@@ -66,28 +66,36 @@
 @outfit draconia casual
 @show draconia normal
 #馬份
+@voice draconia_ch1_01_001
 「袖口再收半吋。上次那件，母親說看起來像借來的。」
 #
 摩金夫人在她身後連聲答應，手上的針動得更快了。
 直到這時，她才從鏡子裡注意到我。
 #馬份
+@voice draconia_ch1_01_002
 「你也是霍格華茲的新生嗎？」
 #
 她連看都沒看我一眼，視線還停在鏡子裡自己的袍子上。
 #哈利
 「嗯，今年入學。」
 #馬份
+@voice draconia_ch1_01_003
 「我也是。今天父母帶我來買學校用品。」
+@voice draconia_ch1_01_004
 「父親和母親在隔壁幫我挑課本和看飛天掃帚，我就先過來量尺寸了。」
 @hidecg
 @face draconia smug
+@voice draconia_ch1_01_005
 「……對了，你可別跟別人說。」
+@voice draconia_ch1_01_006
 「我打算帶飛天掃帚去學校。藏在行李最底下，沒人會發現。」
 #哈利
 「……通知單上不是寫新生不能帶嗎？」
 @face draconia happy
 #馬份
+@voice draconia_ch1_01_007
 「就是不能帶，才有意思！」
+@voice draconia_ch1_01_008
 「一年級新生連魁地奇球隊都不能進，真沒道理！」
 #
 飛天掃帚、魁地奇。我連這兩個詞是什麼意思都不太明白。
@@ -99,6 +107,7 @@
 我把手往袖子裡縮了縮。
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_009
 「看你的表情，你該不會連魁地奇是什麼都不知道吧？」
 @choice 她問我知不知道魁地奇，我該怎麼回答？
 - 「不知道。」 -> *c1_open_a | bond+1 c1_open=1
@@ -109,15 +118,20 @@
 「……不知道。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_01_010
 「……你還真的不知道？」
 @face draconia happy
 #
 她愣了一下，嘴角卻慢慢揚了起來，像是終於找到了可以炫耀的對象。
 #馬份
+@voice draconia_ch1_01_011
 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」
 @face draconia smug
+@voice draconia_ch1_01_012
 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」
+@voice draconia_ch1_01_013
 「明年要是還進不了學院代表隊，我可丟不起這個臉。」
+@voice draconia_ch1_01_014
 「算了，以後再慢慢教你。」
 @jump *c1_open_end
 *c1_open_b
@@ -125,7 +139,9 @@
 「跟妳有什麼關係？」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_01_015
 「哼。不敢說就是不知道吧。」
+@voice draconia_ch1_01_016
 「看你這樣子，大概連掃帚都沒見過吧。」
 #
 她沒有笑我，只是輕輕哼了一聲，又轉回去看鏡子。
@@ -137,27 +153,38 @@
 我腦中浮現的，是某種裹著糖霜的點心。
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_017
 「哼。看你那一臉什麼都不知道的樣子。」
+@voice draconia_ch1_01_011
 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」
+@voice draconia_ch1_01_012
 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」
+@voice draconia_ch1_01_013
 「明年要是還進不了學院代表隊，我可丟不起這個臉。」
+@voice draconia_ch1_01_014
 「算了，以後再慢慢教你。」
 *c1_open_end
 @face draconia normal
 #馬份
+@voice draconia_ch1_01_022
 「你知道自己會分到哪個學院嗎？」
 #哈利
 「……不知道。」
 #馬份
+@voice draconia_ch1_01_023
 「也是，沒有人真的知道。不過我一定是史萊哲林，我們家的人全都是。」
+@voice draconia_ch1_01_024
 「你父母也是巫師吧？」
 #哈利
 「……他們過世了。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_01_025
 「……喔。抱歉。」
 @face draconia normal
+@voice draconia_ch1_01_026
 「不過他們一定是巫師吧。父親說，霍格華茲根本不該收那些家裡不是巫師的人。」
+@voice draconia_ch1_01_027
 「那些人連魔法界的規矩都不懂。」
 #
 她說得理所當然，像在背一段早就背熟的課文。
@@ -186,17 +213,20 @@
 他像個巨大的孩子，整張臉幾乎快貼到玻璃上，大咧咧地招著手。
 揮得太用力，其中一支冰淇淋的頂端啪地掉在他的靴子上。他好像沒發現。
 #馬份
+@voice draconia_ch1_01_028
 「那個人……是你的朋友？」
 @face draconia disdain
 #
 她順著我的視線望出去，聲音一下子冷了下來。
 #馬份
+@voice draconia_ch1_01_029
 「那種沒文化的野人，居然也能在斜角巷隨便走。」
 #
 我看著窗外那個捧著冰淇淋的大個子。
 今天凌晨，他撞破門，帶來一個壓扁了一角的生日蛋糕。
 那是這十一年來，第一個記得我生日的人。
 #馬份
+@voice draconia_ch1_01_030
 「聽說他是霍格華茲的獵場看守？學校還真是什麼人都收。」
 @choice 她說海格是野人，我該怎麼回應？
 - 「把那句話收回去。」 -> *c1_hagrid_a | bond-2 c1_hagrid=1
@@ -207,14 +237,18 @@
 「他是我的朋友。把那句話收回去。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_01_031
 「……你認真的？」
 #
 她沒想到我會這樣說，一時間接不上話。
 @face draconia cute
 #馬份
+@voice draconia_ch1_01_032
 「我又沒說錯……他……」
 @face draconia disdain
+@voice draconia_ch1_01_033
 「哼。隨便你，看來你的眼光也就這樣。」
+@voice draconia_ch1_01_034
 「好心提醒你還不領情。」
 @jump *c1_hagrid_end
 *c1_hagrid_b
@@ -222,6 +256,7 @@
 「我不覺得有什麼問題。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_035
 「聽說他笨手笨腳的，連自己的房子都能燒掉，哪裡沒問題？」
 #哈利
 「妳只是聽說而已。」
@@ -230,7 +265,9 @@
 她張了張嘴，卻什麼也沒說出口。
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_036
 「哼。隨便你，反正你什麼也不懂。」
+@voice draconia_ch1_01_037
 「我父親說的話，還從來沒錯過。」
 @jump *c1_hagrid_end
 *c1_hagrid_c
@@ -238,7 +275,9 @@
 我握緊拳頭，什麼也沒說，只是低下頭，看著自己的鞋尖。
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_038
 「那種野蠻的傢伙，本來就不值得結交。」
+@voice draconia_ch1_01_039
 「聰明人懂得挑選朋友。你最好也學著點。」
 #
 她用眼角打量我，像在等我附和。
@@ -257,7 +296,9 @@
 我付了錢，抱著新袍子走到店門口。
 那女孩也跟了出來，站在我身旁，雙手背在身後。
 #馬份
+@voice draconia_ch1_01_040
 「等等……」
+@voice draconia_ch1_01_041
 「對了，我還不知道你的名字。」
 #哈利
 「哈利。哈利‧波特。」
@@ -265,6 +306,7 @@
 #
 她愣住了。灰色的眼睛睜大，視線不自覺地飄向我額前的頭髮。
 #馬份
+@voice draconia_ch1_01_042
 「……波特？那個波特？」
 #
 驚訝只在她臉上停了一瞬，很快就被她壓了回去。
@@ -273,14 +315,18 @@
 「妳認識我？」
 @face draconia happy
 #馬份
+@voice draconia_ch1_01_043
 「怎麼可能不認識，你可是魔法界的大名人！」
 @face draconia smug
+@voice draconia_ch1_01_044
 「哼，難怪那種大塊頭會急著討好你。」
 #哈利
 「那妳呢？妳叫什麼名字？」
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_045
 「想知道我的名字？」
+@voice draconia_ch1_01_046
 「我正要去買魔杖。跟我一起去，我就告訴你。」
 @choice 要跟她一起去買魔杖嗎？
 - 「好，一起去。」 -> *c1_wand_a | c1_wand=1
@@ -290,6 +336,7 @@
 「好，一起去。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_047
 「……算你聰明。」
 #
 她得意地揚起下巴，嘴角翹得高高的，像剛打贏了一場勝仗。
@@ -301,10 +348,14 @@
 「我得先去找海格。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_01_048
 「那個大塊頭到底有什麼好！」
+@voice draconia_ch1_01_049
 「哼……隨便你。」
 @face draconia cute
+@voice draconia_ch1_01_050
 「不過，你一定要記得我。」
+@voice draconia_ch1_01_051
 「波特，九月一日見。到時我會來找你的。」
 #
 她抬起下巴，轉身離開，淺金色的長髮在人群裡一閃就不見了。
@@ -325,6 +376,7 @@
 「歡迎。又是一年開學的時候了。」
 「小姐，先從妳開始。妳用哪隻手拿魔杖？」
 #馬份
+@voice draconia_ch1_01_052
 「右手。」
 #
 他用軟尺量她的手臂、肩膀，一次又一次，嘴裡喃喃唸著數字。
@@ -344,6 +396,7 @@
 「……那個帽架，是我曾祖父留下來的。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_01_053
 「……這家店的魔杖是不是有問題？」
 #奧利凡德
 「不是魔杖的問題，小姐。是它們還沒認出妳。」
@@ -369,10 +422,12 @@
 睜開眼睛的時候，她的臉就在我面前，近得連睫毛都數得清。
 @face draconia shy
 #馬份
+@voice draconia_ch1_01_054
 「……你、你在幹什麼？」
 #哈利
 「妳沒事吧？」
 #馬份
+@voice draconia_ch1_01_055
 「誰、誰要你救啊！我自己也躲得開！」
 #
 她一把推開我，轉過身去。
@@ -386,10 +441,12 @@
 她整個人撞進我懷裡，盒子在我們身後嘩啦啦地砸成一堆。
 @face draconia shy
 #馬份
+@voice draconia_ch1_01_056
 「放、放手！我自己站得穩！」
 #
 嘴上這麼說，被我抓著的那隻手，卻沒有抽回去。
 #馬份
+@voice draconia_ch1_01_057
 「……別把我的手腕弄疼了。」
 @jump *c1_box_end
 *c1_box_c
@@ -400,6 +457,7 @@
 盒子轟地砸在她身邊。她抱著頭蹲了下來，幸好沒有受傷。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_01_058
 「……你剛才，躲得倒是挺快。」
 #
 她拍掉身上的灰塵，沒有再看我。
@@ -427,6 +485,7 @@
 @face draconia happy
 身後傳來「噗」的一聲。我回頭，她正用手摀著嘴，肩膀抖個不停。
 #馬份
+@voice draconia_ch1_01_059
 「我、我只是打噴嚏。」
 #
 我看了一眼門邊那個還倒在地上的帽架。
@@ -456,12 +515,15 @@
 棕色的、黃褐色的、灰色的。牠們睜著圓圓的眼睛，一動也不動。
 @show draconia normal
 #馬份
+@voice draconia_ch1_01_060
 「霍格華茲准許帶一隻寵物。貓、貓頭鷹，或是蟾蜍。」
+@voice draconia_ch1_01_061
 「我已經有一隻鵰鴞了，不用再買。」
 @face draconia smug
 #
 她看了看門口那幾籠，嫌棄地皺起鼻子。
 #馬份
+@voice draconia_ch1_01_062
 「這些都太普通了。你在這裡等著。」
 #
 她推開門走了進去。
@@ -470,20 +532,25 @@
 @show draconia happy
 籠子裡是一隻雪白的貓頭鷹。牠歪著頭，正看著我。
 #馬份
+@voice draconia_ch1_01_063
 「這隻很安靜，也很漂亮。就這隻吧。錢我已經付了。」
 #哈利
 「等等，我自己……」
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_064
 「不用。這是你陪我挑魔杖的謝禮。」
 @face draconia shy
+@voice draconia_ch1_01_065
 「只是剛好看那隻順眼而已。你、你可別想太多。」
 #
 我接過籠子，裡頭雪白的貓頭鷹把頭湊近鐵欄，輕輕啄了啄我的手指。
 @face draconia normal
 #馬份
+@voice draconia_ch1_01_066
 「我得去找父母了，不然會被罵。」
 @face draconia happy
+@voice draconia_ch1_01_067
 「波特，九月一日見。到時我會來找你的。」
 @hide draconia
 #
@@ -750,6 +817,7 @@
 車廂安靜了不到一分鐘，門猛地被人推開。這次連敲門都沒有。
 @show draconia happy
 #馬份
+@voice draconia_ch1_01_068
 「波特，又見面了。」
 #
 那頭淺金色的長髮出現在門口，灰色的眼睛居高臨下地看著我。
@@ -757,12 +825,15 @@
 她的目光這才掃向我身邊的榮恩。
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_069
 「紅頭髮，舊袍子，還有一件打了補丁的外套。」
+@voice draconia_ch1_01_070
 「你一定是衛斯理家的。一家都是紅頭髮，這是你們的標誌嗎？」
 @face ron angry
 #榮恩
 「妳說什麼？」
 #馬份
+@voice draconia_ch1_01_071
 「沒什麼。只是覺得有點好笑。生了這麼多孩子，連長袍都要輪流穿，真有辦法養得起嗎？」
 #
 榮恩的耳朵一下子紅了，手裡的巧克力蛙被他捏得變了形。
@@ -770,20 +841,25 @@
 她轉過頭來看著我，語氣忽然輕快起來。
 @if c1_wand == 1
 #馬份
+@voice draconia_ch1_01_072
 「上次光顧著挑魔杖，連名字都忘了告訴你。」
 @elif c1_wand == 2
 #馬份
+@voice draconia_ch1_01_073
 「上次你急著走，我還來不及自我介紹。」
 @endif
 @showcg cg_handshake
 #馬份
+@voice draconia_ch1_01_074
 「我是跩珂妮雅‧馬份。叫我馬份就好。」
 #
 馬份。我完全沒聽過這個姓氏，但身旁榮恩的臉色卻一下子沉了下來。
 @face draconia normal
 #馬份
+@voice draconia_ch1_01_075
 「巫師家族有好有壞。你剛來，什麼都不認得，我可以教你。」
 @face draconia disdain
+@voice draconia_ch1_01_076
 「別跟這種人混在一起。跟我來，我給你介紹真正值得結交的人。」
 #
 她朝我伸出手。手指細長，指甲修得整整齊齊。
@@ -801,8 +877,10 @@
 她的手比我想的還要涼，卻握得很緊。
 @face draconia happy
 #馬份
+@voice draconia_ch1_01_077
 「哼，看來你還分得清輕重。」
 @face draconia smug
+@voice draconia_ch1_01_078
 「開學之後，我期待你的表現。波特。」
 #
 馬份哼了一聲，帶著那兩個女孩轉身離開了車廂。
@@ -830,6 +908,7 @@
 @hidecg
 @face draconia angry
 #馬份
+@voice draconia_ch1_01_079
 「……你會後悔的。」
 @hide draconia
 #
@@ -846,15 +925,18 @@
 @hidecg
 @face draconia surprised
 #馬份
+@voice draconia_ch1_01_080
 「……什麼？要我向他道歉？」
 #
 她瞪大了眼睛，好像聽到了世界上最不可思議的話。
 @face draconia angry
 #馬份
+@voice draconia_ch1_01_081
 「馬份家，從來不會向人道歉！」
 #
 她的臉氣得通紅，卻沒有走。她盯著我看了很久，才哼了一聲，轉身離開。
 #馬份
+@voice draconia_ch1_01_082
 「……我會記住你的，波特。」
 @hide draconia
 @face ron happy
@@ -927,24 +1009,30 @@
 @if c1_hand == 1
 @face draconia shy
 #馬份
+@voice draconia_ch1_01_083
 「這邊。」
 #
 她拍了拍身旁的空位，下巴卻抬得高高的。
 #馬份
+@voice draconia_ch1_01_084
 「別誤會。她們兩個坐不滿，剛好多一個位子而已。」
 @elif c1_hand == 2
 @face draconia disdain
 #馬份
+@voice draconia_ch1_01_085
 「……你不是分得出誰好誰壞嗎？怎麼，還是來了？」
 #哈利
 「這條船看起來比較不會翻。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_01_086
 「哼。馬份的船，當然不會沉。」
 @elif c1_hand == 3
 @face draconia cute
 #馬份
+@voice draconia_ch1_01_087
 「船上還有位子。你要坐就坐，我可沒有邀請你。」
+@voice draconia_ch1_01_088
 「……先說好，馬份家可不會道歉的。」
 #
 她說得很小聲，眼睛卻一直盯著水面。
@@ -957,12 +1045,15 @@
 她往旁邊挪了一點。只挪了一點點。
 @endif
 #馬份
+@voice draconia_ch1_01_089
 「介紹一下。這是克拉，那是高爾。」
+@voice draconia_ch1_01_090
 「她們家跟我們家，從祖父那一輩就認識了。」
 #
 左邊的女孩頭髮剛好過肩，髮尾微微捲起，朝我點了點頭，一個字也沒說。
 右邊的女孩低著頭，啃著一塊不知道從哪裡拿出來的蛋糕。
 #馬份
+@voice draconia_ch1_01_091
 「不用跟她們說話，她們也沒什麼話好說。不過很可靠。」
 @show crabbe
 #克拉
@@ -971,17 +1062,20 @@
 #高爾
 「嗯。」
 #馬份
+@voice draconia_ch1_01_092
 「……看吧。」
 #
 月光灑在湖面上，也落在她那頭淺金色的長髮上。
 比在長袍店裡看到的還要漂亮。我一時看得出神。
 @face draconia cute
 #馬份
+@voice draconia_ch1_01_093
 「……你、你在看什麼？」
 #哈利
 「沒、沒什麼。我在看……湖。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_01_094
 「湖在下面。」
 #
 我趕緊低頭，認真地看起了湖。

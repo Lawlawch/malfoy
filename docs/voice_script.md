@@ -4,7 +4,8 @@
 
 - 聲音：ElevenLabs **Elowen**（`3bMMFnv44fDwVPsFtKwZ`），模型 `eleven_v4`
 - 流程：Claude Code 翻譯 → Antigravity 校對 → Lawch 確認 → Claude Code 生成
-- 狀態：`✅ 已生成`（檔名列在備註）、空白＝未生成
+- 狀態：`✅ 已生成`，備註的編號即檔名 `draconia_<章>_<編號>.mp3`（例：`✅ 016` → `draconia_ch1_01_016.mp3`）；空白＝未生成
+- 編號規則：依章內台詞順序分配，一旦分配就固定；新增台詞接續最大號，刪除的號碼不重用；共用音檔的句子沿用第一次出現的編號
 
 ## 翻譯規則
 
@@ -23,100 +24,100 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 69 |  | normal | 「袖口再收半吋。上次那件，母親說看起來像借來的。」 | [sighs] Take the cuffs in another half inch. Mother said the last one looked borrowed. | ✅ `draconia_ch1_01_cuffs` |
-| 74 |  | normal | 「你也是霍格華茲的新生嗎？」 | [curious] Are you starting at Hogwarts too? | ✅ `draconia_ch1_01_newstudent` |
-| 80 |  | normal | 「我也是。今天父母帶我來買學校用品。」 | So am I. My parents brought me to buy my school things today. | ✅ `draconia_ch1_01_me_too` |
-| 81 |  | normal | 「父親和母親在隔壁幫我挑課本和看飛天掃帚，我就先過來量尺寸了。」 | Father and Mother are next door picking out my textbooks and looking at broomsticks, so I came here first to be fitted. | ✅ `draconia_ch1_01_next_door` |
-| 84 |  | smug | 「……對了，你可別跟別人說。」 | [whispers] ...By the way, don't you dare tell anyone. | ✅ `draconia_ch1_01_secret` |
-| 85 |  | smug | 「我打算帶飛天掃帚去學校。藏在行李最底下，沒人會發現。」 | [smug] I'm planning to bring a broomstick to school. Hidden at the very bottom of my trunk, no one will ever know. | ✅ `draconia_ch1_01_broom` |
-| 90 |  | happy | 「就是不能帶，才有意思！」 | [chuckles] That's exactly what makes it fun! | ✅ `draconia_ch1_01_fun` |
-| 91 |  | happy | 「一年級新生連魁地奇球隊都不能進，真沒道理！」 | [exasperated] It's completely ridiculous that first-years aren't even allowed on the Quidditch team! | ✅ `draconia_ch1_01_nosense` |
-| 102 |  | smug | 「看你的表情，你該不會連魁地奇是什麼都不知道吧？」 | [scoffs] Look at you... don't tell me you don't even know what Quidditch is? | ✅ `draconia_ch1_01_quidditch` |
-| 112 | c1_open_a | surprised | 「……你還真的不知道？」 | [surprised] ...You really don't know? | ✅ `draconia_ch1_01_really` |
-| 117 | c1_open_a | happy | 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」 | [excited] It's a game played on broomsticks, up in the air. The best sport in the whole wizarding world. Nothing else comes close. |  |
-| 119 | c1_open_a | smug | 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」 | [smug] I've been flying at home since I was little. I'm steadier on a broom than anyone. |  |
-| 120 | c1_open_a | smug | 「明年要是還進不了學院代表隊，我可丟不起這個臉。」 | If I don't make my house team next year, I'll never live it down. |  |
-| 121 | c1_open_a | smug | 「算了，以後再慢慢教你。」 | [sighs] Oh, never mind. I'll teach you properly some other time. |  |
-| 128 | c1_open_b | disdain | 「哼。不敢說就是不知道吧。」 | [scoffs] Hmph. If you won't say, then you don't know. |  |
-| 129 | c1_open_b | disdain | 「看你這樣子，大概連掃帚都沒見過吧。」 | Looking at you, I doubt you've ever even seen a broomstick. |  |
-| 140 | c1_open_c | smug | 「哼。看你那一臉什麼都不知道的樣子。」 | [scoffs] Hmph. You've got 'no idea' written all over your face. |  |
-| 141 | c1_open_c | smug | 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」 | [excited] It's a game played on broomsticks, up in the air. The best sport in the whole wizarding world. Nothing else comes close. | 同 L117 |
-| 142 | c1_open_c | smug | 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」 | [smug] I've been flying at home since I was little. I'm steadier on a broom than anyone. | 同 L119 |
-| 143 | c1_open_c | smug | 「明年要是還進不了學院代表隊，我可丟不起這個臉。」 | If I don't make my house team next year, I'll never live it down. | 同 L120 |
-| 144 | c1_open_c | smug | 「算了，以後再慢慢教你。」 | [sighs] Oh, never mind. I'll teach you properly some other time. | 同 L121 |
-| 148 |  | normal | 「你知道自己會分到哪個學院嗎？」 | [curious] Do you know which house you'll be in? |  |
-| 152 |  | normal | 「也是，沒有人真的知道。不過我一定是史萊哲林，我們家的人全都是。」 | No, nobody really knows, I suppose. But I'll be in Slytherin. My whole family has been. |  |
-| 153 |  | normal | 「你父母也是巫師吧？」 | Your parents are wizards too, aren't they? |  |
-| 158 |  | surprised | 「……喔。抱歉。」 | [hesitant] ...Oh. Sorry. |  |
-| 160 |  | normal | 「不過他們一定是巫師吧。父親說，霍格華茲根本不該收那些家裡不是巫師的人。」 | But they must have been wizards. Father says Hogwarts shouldn't let in people who don't come from wizarding families at all. |  |
-| 161 |  | normal | 「那些人連魔法界的規矩都不懂。」 | They don't even know how things are done in our world. |  |
-| 189 |  | normal | 「那個人……是你的朋友？」 | [curious] That man... is he your friend? |  |
-| 194 |  | disdain | 「那種沒文化的野人，居然也能在斜角巷隨便走。」 | [cold] Fancy letting a great savage like that wander about Diagon Alley. |  |
-| 200 |  | disdain | 「聽說他是霍格華茲的獵場看守？學校還真是什麼人都收。」 | [scoffs] He's the gamekeeper at Hogwarts, isn't he? Honestly, the school will take anyone. |  |
-| 210 | c1_hagrid_a | surprised | 「……你認真的？」 | [surprised] ...You're serious? |  |
-| 215 | c1_hagrid_a | cute | 「我又沒說錯……他……」 | [hesitant] I wasn't wrong, though... he's... |  |
-| 217 | c1_hagrid_a | disdain | 「哼。隨便你，看來你的眼光也就這樣。」 | [scoffs] Hmph. Suit yourself. Clearly your taste isn't up to much. |  |
-| 218 | c1_hagrid_a | disdain | 「好心提醒你還不領情。」 | I was only trying to warn you, and that's the thanks I get. |  |
-| 225 | c1_hagrid_b | smug | 「聽說他笨手笨腳的，連自己的房子都能燒掉，哪裡沒問題？」 | [smug] I heard he's so clumsy he set fire to his own house. How is that not a problem? |  |
-| 233 | c1_hagrid_b | smug | 「哼。隨便你，反正你什麼也不懂。」 | [scoffs] Hmph. Suit yourself. You don't understand anything anyway. |  |
-| 234 | c1_hagrid_b | smug | 「我父親說的話，還從來沒錯過。」 | Father has never once been wrong. |  |
-| 241 | c1_hagrid_c | smug | 「那種野蠻的傢伙，本來就不值得結交。」 | [smug] Brutes like him simply aren't worth knowing. |  |
-| 242 | c1_hagrid_c | smug | 「聰明人懂得挑選朋友。你最好也學著點。」 | Clever people choose their friends carefully. You'd do well to learn that. |  |
-| 260 |  | normal | 「等等……」 | [hesitant] Wait... |  |
-| 261 |  | normal | 「對了，我還不知道你的名字。」 | I still don't know your name. |  |
-| 268 |  | surprised | 「……波特？那個波特？」 | [gasps] ...Potter? THE Potter? |  |
-| 276 |  | happy | 「怎麼可能不認識，你可是魔法界的大名人！」 | [excited] Of course I do! You're famous in the wizarding world! |  |
-| 278 |  | smug | 「哼，難怪那種大塊頭會急著討好你。」 | [scoffs] Hmph. No wonder that great lump is so keen to please you. |  |
-| 283 |  | smug | 「想知道我的名字？」 | [teasing] You want to know my name? |  |
-| 284 |  | smug | 「我正要去買魔杖。跟我一起去，我就告訴你。」 | I'm off to buy my wand. Come with me, and I'll tell you. |  |
-| 293 | c1_wand_a | smug | 「……算你聰明。」 | [smug] ...Clever boy. |  |
-| 304 | c1_wand_b | angry | 「那個大塊頭到底有什麼好！」 | [angry] What is so special about that great oaf?! |  |
-| 305 | c1_wand_b | angry | 「哼……隨便你。」 | [scoffs] Hmph... fine. Suit yourself. |  |
-| 307 | c1_wand_b | cute | 「不過，你一定要記得我。」 | [embarrassed] But you'd better remember me. |  |
-| 308 | c1_wand_b | cute | 「波特，九月一日見。到時我會來找你的。」 | See you on the first of September, Potter. I'll come and find you. |  |
-| 328 |  | normal | 「右手。」 | My right. |  |
-| 347 |  | angry | 「……這家店的魔杖是不是有問題？」 | [annoyed] ...Is there something wrong with the wands in this shop? |  |
-| 372 | c1_box_a | shy | 「……你、你在幹什麼？」 | [flustered] ...Wh-what do you think you're doing? |  |
-| 376 | c1_box_a | shy | 「誰、誰要你救啊！我自己也躲得開！」 | [flustered] Wh-who asked you to save me?! I could have got out of the way myself! |  |
-| 389 | c1_box_b | shy | 「放、放手！我自己站得穩！」 | [flustered] L-let go! I can stand perfectly well on my own! |  |
-| 393 | c1_box_b | shy | 「……別把我的手腕弄疼了。」 | [whispers] ...Don't hurt my wrist. |  |
-| 403 | c1_box_c | disdain | 「……你剛才，躲得倒是挺快。」 | [cold] ...You were awfully quick to get out of the way just now. |  |
-| 430 |  | happy | 「我、我只是打噴嚏。」 | [flustered] I-I was only sneezing. |  |
-| 459 |  | normal | 「霍格華茲准許帶一隻寵物。貓、貓頭鷹，或是蟾蜍。」 | You're allowed to bring one pet to Hogwarts. A cat, an owl, or a toad. |  |
-| 460 |  | normal | 「我已經有一隻鵰鴞了，不用再買。」 | I've already got an eagle owl, so I don't need another. |  |
-| 465 |  | smug | 「這些都太普通了。你在這裡等著。」 | [scoffs] These are all far too ordinary. Wait here. |  |
-| 473 |  | happy | 「這隻很安靜，也很漂亮。就這隻吧。錢我已經付了。」 | [happy] This one's quiet, and it's pretty. This one, then. I've already paid. |  |
-| 478 |  | smug | 「不用。這是你陪我挑魔杖的謝禮。」 | [smug] Don't bother. It's a thank-you for coming with me to choose my wand. |  |
-| 480 |  | shy | 「只是剛好看那隻順眼而已。你、你可別想太多。」 | [embarrassed] I just happened to like the look of it, that's all. D-don't go getting ideas. |  |
-| 485 |  | normal | 「我得去找父母了，不然會被罵。」 | I'd better go and find my parents, or I'll be told off. |  |
-| 487 |  | happy | 「波特，九月一日見。到時我會來找你的。」 | [happy] See you on the first of September, Potter. I'll come and find you. | 語氣與 L308 不同，分開生成 |
-| 753 |  | happy | 「波特，又見面了。」 | [happy] Potter. We meet again. |  |
-| 760 |  | smug | 「紅頭髮，舊袍子，還有一件打了補丁的外套。」 | [smug] Red hair, second-hand robes, and a patched-up jumper. |  |
-| 761 |  | smug | 「你一定是衛斯理家的。一家都是紅頭髮，這是你們的標誌嗎？」 | You must be a Weasley. The whole lot of you have red hair. Is that your family crest? |  |
-| 766 |  | smug | 「沒什麼。只是覺得有點好笑。生了這麼多孩子，連長袍都要輪流穿，真有辦法養得起嗎？」 | [scoffs] Nothing. I just find it a bit funny. So many children, they have to take turns with the robes. Can your family even afford them all? |  |
-| 773 |  | happy | 「上次光顧著挑魔杖，連名字都忘了告訴你。」 | [happy] Last time I was so busy choosing my wand, I forgot to tell you my name. |  |
-| 776 |  | happy | 「上次你急著走，我還來不及自我介紹。」 | [happy] Last time you rushed off before I could introduce myself. |  |
-| 780 |  | happy | 「我是跩珂妮雅‧馬份。叫我馬份就好。」 | I'm Draconia Malfoy. Just call me Malfoy. |  |
-| 785 |  | normal | 「巫師家族有好有壞。你剛來，什麼都不認得，我可以教你。」 | Some wizarding families are much better than others. You're new, you don't know who's who. I can teach you. |  |
-| 787 |  | disdain | 「別跟這種人混在一起。跟我來，我給你介紹真正值得結交的人。」 | [cold] Don't mix with the wrong sort. Come with me, and I'll introduce you to people actually worth knowing. |  |
-| 804 | c1_hand_a | happy | 「哼，看來你還分得清輕重。」 | [happy] Hmph. So you can tell what matters after all. |  |
-| 806 | c1_hand_a | smug | 「開學之後，我期待你的表現。波特。」 | [smug] I'm expecting great things from you once term starts, Potter. |  |
-| 833 | c1_hand_b | angry | 「……你會後悔的。」 | [angry] ...You'll regret this. |  |
-| 849 | c1_hand_c | surprised | 「……什麼？要我向他道歉？」 | [surprised] ...What? Apologise to HIM? |  |
-| 854 | c1_hand_c | angry | 「馬份家，從來不會向人道歉！」 | [angry] A Malfoy never apologises to anyone! |  |
-| 858 | c1_hand_c | angry | 「……我會記住你的，波特。」 | [cold] ...I'll remember this, Potter. |  |
-| 930 | c1_boat_b | shy | 「這邊。」 | [embarrassed] Over here. |  |
-| 934 | c1_boat_b | shy | 「別誤會。她們兩個坐不滿，剛好多一個位子而已。」 | Don't get the wrong idea. Those two don't fill the boat, so there happens to be a spare seat. That's all. |  |
-| 938 | c1_boat_b | disdain | 「……你不是分得出誰好誰壞嗎？怎麼，還是來了？」 | [cold] ...Didn't you say you could tell the right sort from the wrong? And yet here you are? |  |
-| 943 | c1_boat_b | smug | 「哼。馬份的船，當然不會沉。」 | [smug] Hmph. A Malfoy's boat would never sink. |  |
-| 947 | c1_boat_b | cute | 「船上還有位子。你要坐就坐，我可沒有邀請你。」 | [embarrassed] There's room in the boat. Sit if you like. I certainly didn't invite you. |  |
-| 948 | c1_boat_b | cute | 「……先說好，馬份家可不會道歉的。」 | [whispers] ...And just so you know, a Malfoy doesn't apologise. |  |
-| 960 | c1_boat_b | normal | 「介紹一下。這是克拉，那是高爾。」 | Let me introduce you. This is Crabbe, and that's Goyle. |  |
-| 961 | c1_boat_b | normal | 「她們家跟我們家，從祖父那一輩就認識了。」 | Our families have known each other since our grandfathers' day. |  |
-| 966 | c1_boat_b | normal | 「不用跟她們說話，她們也沒什麼話好說。不過很可靠。」 | You needn't talk to them. They haven't much to say anyway. But they're reliable. |  |
-| 974 | c1_boat_b | normal | 「……看吧。」 | [sighs] ...See? |  |
-| 980 | c1_boat_b | cute | 「……你、你在看什麼？」 | [flustered] ...Wh-what are you looking at? |  |
-| 985 | c1_boat_b | normal | 「湖在下面。」 | The lake is down there. |  |
+| 69 |  | normal | 「袖口再收半吋。上次那件，母親說看起來像借來的。」 | [sighs] Take the cuffs in another half inch. Mother said the last one looked borrowed. | ✅ `001` |
+| 74 |  | normal | 「你也是霍格華茲的新生嗎？」 | [curious] Are you starting at Hogwarts too? | ✅ `002` |
+| 80 |  | normal | 「我也是。今天父母帶我來買學校用品。」 | So am I. My parents brought me to buy my school things today. | ✅ `003` |
+| 81 |  | normal | 「父親和母親在隔壁幫我挑課本和看飛天掃帚，我就先過來量尺寸了。」 | Father and Mother are next door picking out my textbooks and looking at broomsticks, so I came here first to be fitted. | ✅ `004` |
+| 84 |  | smug | 「……對了，你可別跟別人說。」 | [whispers] ...By the way, don't you dare tell anyone. | ✅ `005` |
+| 85 |  | smug | 「我打算帶飛天掃帚去學校。藏在行李最底下，沒人會發現。」 | [smug] I'm planning to bring a broomstick to school. Hidden at the very bottom of my trunk, no one will ever know. | ✅ `006` |
+| 90 |  | happy | 「就是不能帶，才有意思！」 | [chuckles] That's exactly what makes it fun! | ✅ `007` |
+| 91 |  | happy | 「一年級新生連魁地奇球隊都不能進，真沒道理！」 | [exasperated] It's completely ridiculous that first-years aren't even allowed on the Quidditch team! | ✅ `008` |
+| 102 |  | smug | 「看你的表情，你該不會連魁地奇是什麼都不知道吧？」 | [scoffs] Look at you... don't tell me you don't even know what Quidditch is? | ✅ `009` |
+| 112 | c1_open_a | surprised | 「……你還真的不知道？」 | [surprised] ...You really don't know? | ✅ `010` |
+| 117 | c1_open_a | happy | 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」 | [excited] It's a game played on broomsticks, up in the air. The best sport in the whole wizarding world. Nothing else comes close. | ✅ `011` |
+| 119 | c1_open_a | smug | 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」 | [smug] I've been flying at home since I was little. I'm steadier on a broom than anyone. | ✅ `012` |
+| 120 | c1_open_a | smug | 「明年要是還進不了學院代表隊，我可丟不起這個臉。」 | If I don't make my house team next year, I'll never live it down. | ✅ `013` |
+| 121 | c1_open_a | smug | 「算了，以後再慢慢教你。」 | [sighs] Oh, never mind. I'll teach you properly some other time. | ✅ `014` |
+| 128 | c1_open_b | disdain | 「哼。不敢說就是不知道吧。」 | [scoffs] Hmph. If you won't say, then you don't know. | ✅ `015` |
+| 129 | c1_open_b | disdain | 「看你這樣子，大概連掃帚都沒見過吧。」 | Looking at you, I doubt you've ever even seen a broomstick. | ✅ `016` |
+| 140 | c1_open_c | smug | 「哼。看你那一臉什麼都不知道的樣子。」 | [scoffs] Hmph. You've got 'no idea' written all over your face. | ✅ `017` |
+| 141 | c1_open_c | smug | 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」 | [excited] It's a game played on broomsticks, up in the air. The best sport in the whole wizarding world. Nothing else comes close. | ✅ 共用 `011` |
+| 142 | c1_open_c | smug | 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」 | [smug] I've been flying at home since I was little. I'm steadier on a broom than anyone. | ✅ 共用 `012` |
+| 143 | c1_open_c | smug | 「明年要是還進不了學院代表隊，我可丟不起這個臉。」 | If I don't make my house team next year, I'll never live it down. | ✅ 共用 `013` |
+| 144 | c1_open_c | smug | 「算了，以後再慢慢教你。」 | [sighs] Oh, never mind. I'll teach you properly some other time. | ✅ 共用 `014` |
+| 148 |  | normal | 「你知道自己會分到哪個學院嗎？」 | [curious] Do you know which house you'll be in? | ✅ `022` |
+| 152 |  | normal | 「也是，沒有人真的知道。不過我一定是史萊哲林，我們家的人全都是。」 | No, nobody really knows, I suppose. But I'll be in Slytherin. My whole family has been. | ✅ `023` |
+| 153 |  | normal | 「你父母也是巫師吧？」 | Your parents are wizards too, aren't they? | ✅ `024` |
+| 158 |  | surprised | 「……喔。抱歉。」 | [hesitant] ...Oh. Sorry. | ✅ `025` |
+| 160 |  | normal | 「不過他們一定是巫師吧。父親說，霍格華茲根本不該收那些家裡不是巫師的人。」 | But they must have been wizards. Father says Hogwarts shouldn't let in people who don't come from wizarding families at all. | ✅ `026` |
+| 161 |  | normal | 「那些人連魔法界的規矩都不懂。」 | They don't even know how things are done in our world. | ✅ `027` |
+| 189 |  | normal | 「那個人……是你的朋友？」 | [curious] That man... is he your friend? | ✅ `028` |
+| 194 |  | disdain | 「那種沒文化的野人，居然也能在斜角巷隨便走。」 | [cold] Fancy letting a great savage like that wander about Diagon Alley. | ✅ `029` |
+| 200 |  | disdain | 「聽說他是霍格華茲的獵場看守？學校還真是什麼人都收。」 | [scoffs] He's the gamekeeper at Hogwarts, isn't he? Honestly, the school will take anyone. | ✅ `030` |
+| 210 | c1_hagrid_a | surprised | 「……你認真的？」 | [surprised] ...You're serious? | ✅ `031` |
+| 215 | c1_hagrid_a | cute | 「我又沒說錯……他……」 | [hesitant] I wasn't wrong, though... he's... | ✅ `032` |
+| 217 | c1_hagrid_a | disdain | 「哼。隨便你，看來你的眼光也就這樣。」 | [scoffs] Hmph. Suit yourself. Clearly your taste isn't up to much. | ✅ `033` |
+| 218 | c1_hagrid_a | disdain | 「好心提醒你還不領情。」 | I was only trying to warn you, and that's the thanks I get. | ✅ `034` |
+| 225 | c1_hagrid_b | smug | 「聽說他笨手笨腳的，連自己的房子都能燒掉，哪裡沒問題？」 | [smug] I heard he's so clumsy he set fire to his own house. How is that not a problem? | ✅ `035` |
+| 233 | c1_hagrid_b | smug | 「哼。隨便你，反正你什麼也不懂。」 | [scoffs] Hmph. Suit yourself. You don't understand anything anyway. | ✅ `036` |
+| 234 | c1_hagrid_b | smug | 「我父親說的話，還從來沒錯過。」 | Father has never once been wrong. | ✅ `037` |
+| 241 | c1_hagrid_c | smug | 「那種野蠻的傢伙，本來就不值得結交。」 | [smug] Brutes like him simply aren't worth knowing. | ✅ `038` |
+| 242 | c1_hagrid_c | smug | 「聰明人懂得挑選朋友。你最好也學著點。」 | Clever people choose their friends carefully. You'd do well to learn that. | ✅ `039` |
+| 260 |  | normal | 「等等……」 | [hesitant] Wait... | ✅ `040` |
+| 261 |  | normal | 「對了，我還不知道你的名字。」 | I still don't know your name. | ✅ `041` |
+| 268 |  | surprised | 「……波特？那個波特？」 | [gasps] ...Potter? THE Potter? | ✅ `042` |
+| 276 |  | happy | 「怎麼可能不認識，你可是魔法界的大名人！」 | [excited] Of course I do! You're famous in the wizarding world! | ✅ `043` |
+| 278 |  | smug | 「哼，難怪那種大塊頭會急著討好你。」 | [scoffs] Hmph. No wonder that great lump is so keen to please you. | ✅ `044` |
+| 283 |  | smug | 「想知道我的名字？」 | [teasing] You want to know my name? | ✅ `045` |
+| 284 |  | smug | 「我正要去買魔杖。跟我一起去，我就告訴你。」 | I'm off to buy my wand. Come with me, and I'll tell you. | ✅ `046` |
+| 293 | c1_wand_a | smug | 「……算你聰明。」 | [smug] ...Clever boy. | ✅ `047` |
+| 304 | c1_wand_b | angry | 「那個大塊頭到底有什麼好！」 | [angry] What is so special about that great oaf?! | ✅ `048` |
+| 305 | c1_wand_b | angry | 「哼……隨便你。」 | [scoffs] Hmph... fine. Suit yourself. | ✅ `049` |
+| 307 | c1_wand_b | cute | 「不過，你一定要記得我。」 | [embarrassed] But you'd better remember me. | ✅ `050` |
+| 308 | c1_wand_b | cute | 「波特，九月一日見。到時我會來找你的。」 | See you on the first of September, Potter. I'll come and find you. | ✅ `051` |
+| 328 |  | normal | 「右手。」 | My right. | ✅ `052` |
+| 347 |  | angry | 「……這家店的魔杖是不是有問題？」 | [annoyed] ...Is there something wrong with the wands in this shop? | ✅ `053` |
+| 372 | c1_box_a | shy | 「……你、你在幹什麼？」 | [flustered] ...Wh-what do you think you're doing? | ✅ `054` |
+| 376 | c1_box_a | shy | 「誰、誰要你救啊！我自己也躲得開！」 | [flustered] Wh-who asked you to save me?! I could have got out of the way myself! | ✅ `055` |
+| 389 | c1_box_b | shy | 「放、放手！我自己站得穩！」 | [flustered] L-let go! I can stand perfectly well on my own! | ✅ `056` |
+| 393 | c1_box_b | shy | 「……別把我的手腕弄疼了。」 | [whispers] ...Don't hurt my wrist. | ✅ `057` |
+| 403 | c1_box_c | disdain | 「……你剛才，躲得倒是挺快。」 | [cold] ...You were awfully quick to get out of the way just now. | ✅ `058` |
+| 430 |  | happy | 「我、我只是打噴嚏。」 | [flustered] I-I was only sneezing. | ✅ `059` |
+| 459 |  | normal | 「霍格華茲准許帶一隻寵物。貓、貓頭鷹，或是蟾蜍。」 | You're allowed to bring one pet to Hogwarts. A cat, an owl, or a toad. | ✅ `060` |
+| 460 |  | normal | 「我已經有一隻鵰鴞了，不用再買。」 | I've already got an eagle owl, so I don't need another. | ✅ `061` |
+| 465 |  | smug | 「這些都太普通了。你在這裡等著。」 | [scoffs] These are all far too ordinary. Wait here. | ✅ `062` |
+| 473 |  | happy | 「這隻很安靜，也很漂亮。就這隻吧。錢我已經付了。」 | [happy] This one's quiet, and it's pretty. This one, then. I've already paid. | ✅ `063` |
+| 478 |  | smug | 「不用。這是你陪我挑魔杖的謝禮。」 | [smug] Don't bother. It's a thank-you for coming with me to choose my wand. | ✅ `064` |
+| 480 |  | shy | 「只是剛好看那隻順眼而已。你、你可別想太多。」 | [embarrassed] I just happened to like the look of it, that's all. D-don't go getting ideas. | ✅ `065` |
+| 485 |  | normal | 「我得去找父母了，不然會被罵。」 | I'd better go and find my parents, or I'll be told off. | ✅ `066` |
+| 487 |  | happy | 「波特，九月一日見。到時我會來找你的。」 | [happy] See you on the first of September, Potter. I'll come and find you. | ✅ `067` |
+| 753 |  | happy | 「波特，又見面了。」 | [happy] Potter. We meet again. | ✅ `068` |
+| 760 |  | smug | 「紅頭髮，舊袍子，還有一件打了補丁的外套。」 | [smug] Red hair, second-hand robes, and a patched-up jumper. | ✅ `069` |
+| 761 |  | smug | 「你一定是衛斯理家的。一家都是紅頭髮，這是你們的標誌嗎？」 | You must be a Weasley. The whole lot of you have red hair. Is that your family crest? | ✅ `070` |
+| 766 |  | smug | 「沒什麼。只是覺得有點好笑。生了這麼多孩子，連長袍都要輪流穿，真有辦法養得起嗎？」 | [scoffs] Nothing. I just find it a bit funny. So many children, they have to take turns with the robes. Can your family even afford them all? | ✅ `071` |
+| 773 |  | happy | 「上次光顧著挑魔杖，連名字都忘了告訴你。」 | [happy] Last time I was so busy choosing my wand, I forgot to tell you my name. | ✅ `072` |
+| 776 |  | happy | 「上次你急著走，我還來不及自我介紹。」 | [happy] Last time you rushed off before I could introduce myself. | ✅ `073` |
+| 780 |  | happy | 「我是跩珂妮雅‧馬份。叫我馬份就好。」 | I'm Draconia Malfoy. Just call me Malfoy. | ✅ `074` |
+| 785 |  | normal | 「巫師家族有好有壞。你剛來，什麼都不認得，我可以教你。」 | Some wizarding families are much better than others. You're new, you don't know who's who. I can teach you. | ✅ `075` |
+| 787 |  | disdain | 「別跟這種人混在一起。跟我來，我給你介紹真正值得結交的人。」 | [cold] Don't mix with the wrong sort. Come with me, and I'll introduce you to people actually worth knowing. | ✅ `076` |
+| 804 | c1_hand_a | happy | 「哼，看來你還分得清輕重。」 | [happy] Hmph. So you can tell what matters after all. | ✅ `077` |
+| 806 | c1_hand_a | smug | 「開學之後，我期待你的表現。波特。」 | [smug] I'm expecting great things from you once term starts, Potter. | ✅ `078` |
+| 833 | c1_hand_b | angry | 「……你會後悔的。」 | [angry] ...You'll regret this. | ✅ `079` |
+| 849 | c1_hand_c | surprised | 「……什麼？要我向他道歉？」 | [surprised] ...What? Apologise to HIM? | ✅ `080` |
+| 854 | c1_hand_c | angry | 「馬份家，從來不會向人道歉！」 | [angry] A Malfoy never apologises to anyone! | ✅ `081` |
+| 858 | c1_hand_c | angry | 「……我會記住你的，波特。」 | [cold] ...I'll remember this, Potter. | ✅ `082` |
+| 930 | c1_boat_b | shy | 「這邊。」 | [embarrassed] Over here. | ✅ `083` |
+| 934 | c1_boat_b | shy | 「別誤會。她們兩個坐不滿，剛好多一個位子而已。」 | Don't get the wrong idea. Those two don't fill the boat, so there happens to be a spare seat. That's all. | ✅ `084` |
+| 938 | c1_boat_b | disdain | 「……你不是分得出誰好誰壞嗎？怎麼，還是來了？」 | [cold] ...Didn't you say you could tell the right sort from the wrong? And yet here you are? | ✅ `085` |
+| 943 | c1_boat_b | smug | 「哼。馬份的船，當然不會沉。」 | [smug] Hmph. A Malfoy's boat would never sink. | ✅ `086` |
+| 947 | c1_boat_b | cute | 「船上還有位子。你要坐就坐，我可沒有邀請你。」 | [embarrassed] There's room in the boat. Sit if you like. I certainly didn't invite you. | ✅ `087` |
+| 948 | c1_boat_b | cute | 「……先說好，馬份家可不會道歉的。」 | [whispers] ...And just so you know, a Malfoy doesn't apologise. | ✅ `088` |
+| 960 | c1_boat_b | normal | 「介紹一下。這是克拉，那是高爾。」 | Let me introduce you. This is Crabbe, and that's Goyle. | ✅ `089` |
+| 961 | c1_boat_b | normal | 「她們家跟我們家，從祖父那一輩就認識了。」 | Our families have known each other since our grandfathers' day. | ✅ `090` |
+| 966 | c1_boat_b | normal | 「不用跟她們說話，她們也沒什麼話好說。不過很可靠。」 | You needn't talk to them. They haven't much to say anyway. But they're reliable. | ✅ `091` |
+| 974 | c1_boat_b | normal | 「……看吧。」 | [sighs] ...See? | ✅ `092` |
+| 980 | c1_boat_b | cute | 「……你、你在看什麼？」 | [flustered] ...Wh-what are you looking at? | ✅ `093` |
+| 985 | c1_boat_b | normal | 「湖在下面。」 | The lake is down there. | ✅ `094` |
 
 ## ch1_02　第二章　分院儀式
 
