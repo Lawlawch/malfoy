@@ -49,6 +49,7 @@
 @bgm wonder
 @bg malkin_shop
 @wait 300
+@outfit draconia casual
 #
 店裡飄著布料和薰香的味道，害我低頭看了一眼自己身上這件表哥穿剩的寬大舊衣。
 @show malkin
@@ -645,6 +646,10 @@
 @bgm wonder
 @bg train_compartment
 @wait 300
+@outfit ron casual
+@outfit hermione casual
+@outfit crabbe casual
+@outfit goyle casual
 #
 車廂裡幾乎坐滿了人。我找到一間空的，剛坐下沒多久，門就被拉開了。
 @show ron normal

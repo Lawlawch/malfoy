@@ -178,6 +178,7 @@
 @bgm hogwarts
 @bg great_hall_night
 @wait 300
+@outfit neville casual
 #
 大廳的門一打開，我忘了怎麼呼吸。
 上千支蠟燭飄在半空中，照亮了四張長得望不見盡頭的桌子。
@@ -426,6 +427,7 @@
 我再看過去的時候，他已經轉開了視線。疤也不痛了。
 可是那種被看穿的感覺，好一陣子都沒有散去。
 我收回望向教職員席的視線，卻不小心對上了另一雙眼睛。
+@show draconia normal
 史萊哲林的長桌上，她正隔著整個大廳看著我。
 @if c1_box == 1
 #
@@ -437,6 +439,7 @@
 @endif
 #
 然後她轉回去，若無其事地繼續吃她的布丁。
+@hide draconia
 @show dumbledore normal
 吃完甜點，鄧不利多又站了起來。大廳安靜下來。
 #鄧不利多

@@ -41,7 +41,7 @@ async function fonts() {
 // v1.3.7：載入畫面同時把首頁與面板一開始就用得到的小檔案載好、解碼好（最多等 4 秒，沒好就先進首頁，其餘在背景繼續）
 function essentials() {
   const o = G.land ? "" : "_p";
-  const imgs = ["parchment", "tex_fiber", "tex_grain", "tex_mottle", "tex_speck", "tex_paper", "tex_lite", "tex_metal", "seal0", "seal1", "seal2", "seal3", "scr/card" + o]
+  const imgs = ["parchment", "tex_grain", "tex_mottle", "tex_paper", "tex_lite", "tex_metal", "seal0", "seal1", "seal2", "seal3", "scr/card" + o]
     .map((n) => "./assets/ui/" + n + ".webp").concat("./assets/ui/quill.png?v=2",
       ...[G.land ? "home_bg_land" : "home_bg_port", "draconia_home", "draconia_home_half", "draconia_home_blink", "title_frame"].map((n) => "./assets/ui/home/" + n + ".webp"));
   const one = (u) => new Promise((r) => { const im = new Image(); im.onload = () => (im.decode ? im.decode().then(r, r) : r()); im.onerror = r; im.src = u; });
