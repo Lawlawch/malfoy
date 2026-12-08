@@ -1,30 +1,9 @@
 # 馬份語音英文譯稿（一年級第一至十二章）
 
-語音用的英文台詞。只翻馬份（跩珂妮雅）的台詞；劇本文字以 `story/*.txt` 為準，這份只管英文配音稿。
+只翻馬份（跩珂妮雅）的台詞。翻譯規則與專有名詞見 [`README.md`](README.md)。
 
 - 聲音：ElevenLabs **Elowen**（`3bMMFnv44fDwVPsFtKwZ`），模型 `eleven_v4`
-- 流程：Claude Code 翻譯 → Antigravity 校對 → Lawch 確認 → Claude Code 生成
-- 狀態：`✅ 已生成`，備註的編號即檔名 `draconia_<章>_<編號>.mp3`（例：`✅ 016` → `draconia_ch1_01_016.mp3`）；空白＝未生成
-- 編號規則：依章內台詞順序分配，一旦分配就固定；新增台詞接續最大號，刪除的號碼不重用；共用音檔的句子沿用第一次出現的編號
-
-## 翻譯規則
-
-1. **語氣標籤**：放在方括號內，可以組合使用（v1.5.0 起）：
-   - **單一標籤**：句首一個，例如 `[smug]`。常用：`[sighs]` `[whispers]` `[chuckles]` `[laughs]` `[scoffs]` `[gasps]` `[surprised]` `[curious]` `[smug]` `[teasing]` `[happy]` `[excited]` `[sad]` `[crying]` `[angry]` `[shouting]` `[cold]` `[nervous]` `[hesitant]` `[embarrassed]` `[flustered]` `[annoyed]` `[exasperated]`。
-   - **疊加**：句首連寫兩個，同時表現兩種情緒，例如 `[hurt][angry]`、`[embarrassed][whispers]`、`[hesitant][embarrassed]`。最多兩個。
-   - **句中轉折**：情緒在句中改變時，在轉折處再放一個，例如 `[crying] Yes, you're a Gryffindor. [whispers] But to me, you're Potter.`、`[smug] I'll be in Slytherin. [embarrassed] ...Hmph.`。一句最多兩段。
-   - **描述式與聲音動作**：可用短語或動作，例如 `[trying not to cry]` `[hurt]` `[relieved]` `[determined]` `[quietly]` `[softly]` `[panicked]` `[terrified]` `[screaming]` `[hopeful]` `[sniffs]`。
-   - **害羞**：一般的害羞照用 `[embarrassed]`（難為情）、`[flustered]`（慌張、結巴嘴硬）、`[hesitant]`（說不出口）；含蓄、內斂的害羞用 `[bashful]`（例：小聲承認心意、被稱讚時不吭聲）。
-   - 原則：馬份「嘴硬心軟」的句子（逞強後轉害羞、生氣裡帶受傷、哭著罵人）優先用複合標籤；平鋪直敘的句子維持單一標籤或不加。標籤一律放在完整句子或子句之前，不放在單字中間。
-2. **不用星號**強調（v4 可能唸出來或忽略）；要加重語氣用全大寫單字（例：`NOT`、`THE Potter`），少用。
-3. **英式用詞**：Mother／Father、first-years、trunk、jumper、apologise、term、told off。
-4. **口吻**：十一歲的純血大小姐，驕傲、嘴硬；害羞時結巴（`Wh-what`、`I-I`），中文「你、你」→ 英文 `Y-you`。
-5. **省略號**照原文保留（`...`），破折號用 `—`。
-6. **專有名詞**：波特 Potter、衛斯理 Weasley、克拉 Crabbe、高爾 Goyle、潘西 Pansy、隆巴頓 Longbottom、格蘭傑 Granger、麥教授 Professor McGonagall、石內卜教授 Professor Snape、鄧不利多 Dumbledore、史萊哲林 Slytherin、葛來分多 Gryffindor、魁地奇 Quidditch、搜捕手 Seeker、記憶球 Remembrall、巧克力蛙 Chocolate Frog、鵰鴞 eagle owl、獵場看守 gamekeeper、純血 pure-blood、黑魔王 the Dark Lord、學校董事 school governor、巫師決鬥 wizard's duel、獎盃室 trophy room、魔鬼網 Devil's Snare、藥草學 Herbology、龐芮夫人 Madam Pomfrey、雷文克勞 Ravenclaw、吼叫信（紅色信封）Howler、去去，武器走 Expelliarmus、學院盃 House Cup、選拔 trials。
-7. **重複台詞**：不同分支裡中英文和語氣標籤都相同的句子，共用同一個音檔（備註會寫「同 Lxx」）；字一樣但情境語氣不同就分開生成。
-8. **行號**會隨劇本加指令而位移，插 `@voice` 時以台詞文字定位。
-
-
+- 口吻：十一歲的純血大小姐，驕傲、嘴硬；害羞時結巴。「嘴硬心軟」的句子優先用複合標籤。
 
 ## ch1_01　第一章　長袍店裡的陌生人
 

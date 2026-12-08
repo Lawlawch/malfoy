@@ -41,7 +41,7 @@
 | `engine/deco.js` | 裝飾元件（封蠟、鎖、卡片框、星芒） |
 | `engine/style/theme.css`、`screens.css` | 外觀 |
 | `story/*.txt`、`story/story.js` | 劇本與設定（章節、角色、表情、服裝、CG、結局）。語法見 `story/README.md` |
-| `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記 |
+| `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（`README.md` 規則，`draconia.md`、`ron.md`、`hermione.md` 依角色分檔） |
 | `CHANGELOG.md` | v0.8.1 以前的版本紀錄（新紀錄寫在 README） |
 | `tools/check_story.mjs` | 劇本檢查（每次動劇本都要跑） |
 | `tools/fix_sprite.py` | 立繪修透底、轉 WebP |

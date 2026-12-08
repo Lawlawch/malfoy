@@ -12,7 +12,7 @@
 | `index.html`、`engine/` | 入口與引擎程式 |
 | `story/` | 劇本（`*.txt`，寫法見 `story/README.md`）與設定 `story.js` |
 | `assets/` | 背景、立繪、CG、頭像、音樂、效果音、字型、介面圖 |
-| `docs/` | `characters.md` 角色設定、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格 |
+| `docs/` | `characters.md` 角色設定、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格、`voice_script/` 語音英文譯稿（依角色分檔） |
 | `tools/` | 劇本檢查、資產產生器、自動化測試（`tools/test/`） |
 
 ## 功能
