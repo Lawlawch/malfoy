@@ -116,6 +116,7 @@
 「妳還回他一個。你們兩個……很熟嘛？」
 @face draconia shy
 #馬份
+@voice draconia_ch1_03_001
 「誰、誰跟他熟！是他先挑釁的！」
 #潘西
 「喔～是他先的啊～」
@@ -126,6 +127,7 @@
 「史萊哲林跟救世主乾杯，這件事要是傳出去……」
 @face draconia shy
 #馬份
+@voice draconia_ch1_03_002
 「我、我只是剛好在喝南瓜汁！」
 #潘西
 「喝到嗆到的那種？」
@@ -136,6 +138,7 @@
 「可是人家根本沒在看妳。好可憐喔～」
 @face draconia angry
 #馬份
+@voice draconia_ch1_03_003
 「我才沒在看他！我是在看……天花板！」
 #潘西
 「天花板在上面。」
@@ -184,23 +187,29 @@
 @show draconia smug
 馬份抱著課本，克拉和高爾跟在她後面，看樣子正要去上課。
 #馬份
+@voice draconia_ch1_03_004
 「喲，波特。還有衛斯理。」
+@voice draconia_ch1_03_005
 「開學第一天就在走廊上原地打轉？」
+@voice draconia_ch1_03_006
 「葛來分多的方向感，跟你們的品味一樣差。」
 @face ron angry
 #榮恩
 「關妳什麼事！」
 @face draconia normal
 #馬份
+@voice draconia_ch1_03_007
 「你們要去哪裡？變形學教室？」
 #
 她看了我們一眼，朝旁邊的另一條走廊揚了揚下巴。
 #馬份
+@voice draconia_ch1_03_008
 「往這邊。穿過那幅掛毯，上一層樓，右轉第二扇門。」
 #榮恩
 「……妳怎麼知道？」
 @face draconia smug
 #馬份
+@voice draconia_ch1_03_009
 「馬份從不會迷路。」
 @face ron disdain
 #榮恩
@@ -213,6 +222,7 @@
 「……我們自己找吧。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_03_010
 「……隨便你。遲到了可別怪我。」
 #
 她轉身就走，克拉面無表情地跟在後面，高爾嘴裡還塞著半塊點心。
@@ -236,6 +246,7 @@
 「哈利！」
 @face draconia happy
 #馬份
+@voice draconia_ch1_03_011
 「算你識相。跟緊一點，別又走丟了。」
 #
 她走在前面，掀開一幅掛毯，後面竟然藏著一條窄窄的樓梯。
@@ -243,6 +254,7 @@
 上課的鐘聲剛好響起。
 @face draconia shy
 #馬份
+@voice draconia_ch1_03_012
 「我、我只是順路而已！」
 #
 她丟下這句話，就帶著克拉和高爾，往反方向跑走了。
@@ -308,11 +320,13 @@
 她一發現我，立刻把課本闔上。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_03_013
 「波、波特？你來這裡做什麼？」
 #哈利
 「預習魔藥學。妳也是？」
 @face draconia smug
 #馬份
+@voice draconia_ch1_03_014
 「馬份才不需要預習。這些東西，我不用看也懂。」
 #哈利
 「妳的羽毛筆還沾著墨水。」
@@ -339,15 +353,19 @@
 @if c1_box == 1
 @face draconia cute
 #馬份
+@voice draconia_ch1_03_015
 「……這次倒是沒有整個人撲過來。」
 #哈利
 「這次沒有東西掉下來。」
 #馬份
+@voice draconia_ch1_03_016
 「哼。算你學乖了。」
 @elif not c1_box or c1_box == 2 or c1_box == 3
 @face draconia cute
 #馬份
+@voice draconia_ch1_03_017
 「……我、我自己也拿得到。」
+@voice draconia_ch1_03_018
 「只是懶得爬而已。」
 #哈利
 「是的，是的。」
@@ -359,6 +377,7 @@
 「要不要我幫妳扶著梯子？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_03_019
 「誰需要你扶！我又不是小孩子！」
 #
 她氣呼呼地爬上梯子。我還是伸手扶住了梯腳。
@@ -366,6 +385,7 @@
 梯子晃了一下，她緊緊抓住書架，低頭瞪我。
 @face draconia cute
 #馬份
+@voice draconia_ch1_03_020
 「……不准放手。」
 @jump *c3_shelf_end
 *c3_shelf_c
@@ -374,6 +394,7 @@
 身後傳來梯子嘎吱嘎吱的聲響，緊接著是一聲小小的驚呼，還有書本摔落地面的悶響。
 @face draconia angry
 #馬份
+@voice draconia_ch1_03_021
 「你、你什麼都沒看到！」
 *c3_shelf_end
 @face draconia normal
@@ -389,7 +410,9 @@
 馬份上下打量了她一眼。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_03_022
 「格蘭傑？……沒聽過的姓氏。」
+@voice draconia_ch1_03_023
 「家裡是麻瓜吧？真搞不懂霍格華茲怎麼連這種人都收。」
 @face hermione angry
 #
@@ -401,6 +424,7 @@
 兩個女孩對看了一會兒。空氣好像比剛才冷了一點。
 @face draconia smug
 #馬份
+@voice draconia_ch1_03_024
 「哼。不打擾你們用功了。」
 @hide draconia
 @face hermione normal
@@ -576,6 +600,7 @@
 「妮雅，妳在笑什麼？被扣分的可是葛來分多喔。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_03_025
 「我才沒有笑！」
 @hide pansy
 *c3_answer_end
@@ -608,15 +633,18 @@
 @if c1_box == 2
 @face draconia shy
 #馬份
+@voice draconia_ch1_03_026
 「……你、你為什麼每次都抓我的手腕！」
 @elif not c1_box or c1_box == 1 or c1_box == 3
 @face draconia shy
 #馬份
+@voice draconia_ch1_03_027
 「別抓我手腕！」
 @endif
 #哈利
 「不然要抓哪裡？」
 #馬份
+@voice draconia_ch1_03_028
 「……哼。」
 #
 她抽回手，卻沒有跳下長凳，而是站在我旁邊，一直等到地上的藥水不再蔓延。
@@ -632,6 +660,7 @@
 @face draconia angry
 馬份也跳上了長凳，提著冒煙的袍角，咬牙切齒。
 #馬份
+@voice draconia_ch1_03_029
 「……這是我新做的袍子。」
 *c3_cauldron_end
 @hide draconia
@@ -652,36 +681,48 @@
 @show draconia normal
 @if c2_rival == 1
 #馬份
+@voice draconia_ch1_03_030
 「你說我們是朋友？」
 @face draconia smug
+@voice draconia_ch1_03_031
 「看你今天這副樣子……我還真不想承認認識你。」
 @elif c2_rival == 2
 #馬份
+@voice draconia_ch1_03_032
 「第一回合，我贏了，波特。」
 @face draconia smug
+@voice draconia_ch1_03_033
 「被扣分的人，可沒資格說要打敗我。」
 @elif c2_rival == 3
 #馬份
+@voice draconia_ch1_03_034
 「巧克力蛙的卡片，我還在等。」
 @face draconia smug
+@voice draconia_ch1_03_035
 「看你今天這麼慘，就再給你一點時間好了。」
 @endif
 @if c3_lost == 2
 #馬份
+@voice draconia_ch1_03_036
 「……還有，今天沒迷路吧？」
 #哈利
 「妳怎麼知道我又迷路？」
 #馬份
+@voice draconia_ch1_03_037
 「隨便猜也猜得到。」
 @endif
 @if c3_answer == 1
 @face draconia cute
 #馬份
+@voice draconia_ch1_03_038
 「對了……下次自己把課本背好。」
+@voice draconia_ch1_03_039
 「我可不會每次都幫你。」
 @elif c3_answer == 3
 #馬份
+@voice draconia_ch1_03_040
 「不過，你今天頂撞石內卜教授的時候……」
+@voice draconia_ch1_03_041
 「還挺有膽量的嘛。」
 @endif
 @hide draconia
@@ -869,8 +910,11 @@
 「妳跟他的關係，好像不錯嘛？」
 @face draconia smug
 #馬份
+@voice draconia_ch1_03_042
 「妳搞錯了。」
+@voice draconia_ch1_03_043
 「波特不是純血出身。可是，他是打敗黑魔王的那個男孩。」
+@voice draconia_ch1_03_044
 「這種人留在葛來分多，簡直是浪費。遲早，他都應該要被馬份家所用。」
 @face pansy happy
 #潘西
@@ -878,6 +922,7 @@
 「說得真好聽～我看，是妳自己想把他留在身邊吧？」
 @face draconia shy
 #馬份
+@voice draconia_ch1_03_045
 「才、才不是！我、我要睡了！」
 @hideall
 #

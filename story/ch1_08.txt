@@ -27,7 +27,9 @@
 @show draconia smug
 馬份從史萊哲林的長桌那邊走過來，克拉和高爾跟在後面。
 #馬份
+@voice draconia_ch1_08_001
 「喲，衛斯理。你也要留校？」
+@voice draconia_ch1_08_002
 「我懂了。家裡沒錢讓你回去，對吧？」
 @face ron angry
 #
@@ -54,6 +56,7 @@
 「我才是真正沒有家可以回去的那個。」
 @face draconia sad
 #馬份
+@voice draconia_ch1_08_003
 「我只是說說而已……」
 #
 她嘴上這麼說，眼神卻閃了一下，好像有點心虛。
@@ -74,6 +77,7 @@
 她愣了一下，好像沒想到我會問這個。
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_004
 「……當然。莊園每年都會辦聖誕舞會。」
 #
 她說得很平淡，一點都不像在炫耀。
@@ -85,21 +89,27 @@
 她揮手示意克拉和高爾先回長桌，又看了看四周，這才往我這邊靠近一步，壓低聲音。
 @face draconia shy
 #馬份
+@voice draconia_ch1_08_005
 「……那天幫你抹臉的事，不准說出去。」
+@voice draconia_ch1_08_006
 「還有，手帕洗了沒？」
 #哈利
 「……還沒。」
 #馬份
+@voice draconia_ch1_08_007
 「白、白痴！」
+@voice draconia_ch1_08_008
 「那個……」
 #
 她的視線飄來飄去，就是不看我。
 #馬份
+@voice draconia_ch1_08_009
 「聖、聖誕假……你留在學校，打算做什麼？」
 #
 我還沒開口，她就清了清喉嚨，又抬起了下巴。
 @face draconia smug
 #馬份
+@voice draconia_ch1_08_010
 「算了，反正一定很無聊吧。整座城堡空蕩蕩的，你就跟幽靈作伴好了。」
 #
 她嘴上這麼說，手卻一直揪著圍巾的尾巴。
@@ -115,6 +125,7 @@
 她眨了眨眼，臉上的神情微微一頓。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_08_011
 「……喔。果然很無聊。」
 #
 她的嘴角垮了下來，轉身就走。
@@ -131,8 +142,11 @@
 #
 她的臉一下子紅透了，連耳朵都是紅的。
 #馬份
+@voice draconia_ch1_08_012
 「誰、誰要陪你……」
+@voice draconia_ch1_08_013
 「我、我是說……我考慮看看！只是考慮！」
+@voice draconia_ch1_08_014
 「才、才不是因為你！是家裡的舞會太無聊了！」
 #
 她說完，一溜煙地跑走了，差點撞上海格的聖誕樹。
@@ -140,7 +154,9 @@
 @set c8_stay=0
 @face draconia shy
 #馬份
+@voice draconia_ch1_08_015
 「我、我才不要！父親在家等我。」
+@voice draconia_ch1_08_016
 「……你自己好好待著吧。」
 #
 她說完便快步離去，連頭也沒有回。
@@ -151,8 +167,10 @@
 「我會寫信給妳。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_08_017
 「……寫信？」
 @face draconia cute
+@voice draconia_ch1_08_018
 「隨、隨便你。我又不一定會回。」
 #
 她嘴上這麼說，走的時候，腳步卻輕快了不少。
@@ -193,8 +211,10 @@
 「馬份？妳是不是在跟蹤我們？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_08_019
 「誰跟蹤你們！圖書館又不是你家開的！」
 @face draconia smug
+@voice draconia_ch1_08_020
 「倒是你們三個，鬼鬼祟祟的，在找什麼？」
 #
 我想了想。馬份家是古老的巫師家族，說不定……
@@ -206,22 +226,28 @@
 「妳有沒有聽過一個叫尼樂‧勒梅的人？」
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_021
 「尼樂‧勒梅？」
 #
 她偏著頭想了一會兒。
 #馬份
+@voice draconia_ch1_08_022
 「……沒聽過。」
 @face draconia smug
+@voice draconia_ch1_08_023
 「不過，我家的書房，比這裡的書還多。」
 @if c8_stay == 1
 #馬份
+@voice draconia_ch1_08_024
 「我……寫信叫母親幫忙找找看好了。」
 @elif not c8_stay
 #馬份
+@voice draconia_ch1_08_025
 「放假回家的時候，我幫你翻翻看好了。」
 @endif
 @face draconia cute
 #馬份
+@voice draconia_ch1_08_026
 「別、別誤會！我只是好奇而已！」
 @hide draconia
 @face ron disdain
@@ -236,6 +262,7 @@
 「沒什麼。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_08_027
 「……哼。不說就算了。」
 @hide draconia
 #
@@ -268,17 +295,21 @@
 馬份猛地把信紙翻過去蓋住，卻沒發現潘西早就走到她身後了。
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_028
 「沒什麼。寫信給父親而已。」
 #潘西
 「喔。」
 @face pansy happy
 「對了，聖誕假我去妳家玩好不好？就像以前一樣。」
 #馬份
+@voice draconia_ch1_08_029
 「……不用了。」
+@voice draconia_ch1_08_030
 「父親最近很忙，未必有空招待客人。」
 #
 她把信紙摺好，收進口袋，站了起來。
 #馬份
+@voice draconia_ch1_08_031
 「我先回房了。晚安，潘西。」
 @hide draconia
 #
@@ -321,6 +352,7 @@
 #潘西
 「妮雅，那我走囉。聖誕快樂。」
 #馬份
+@voice draconia_ch1_08_032
 「聖誕快樂。」
 @hide pansy
 #
@@ -328,13 +360,16 @@
 @if c8_ask == 1
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_033
 「書的事……我寫信叫母親幫忙找了。」
+@voice draconia_ch1_08_034
 「有消息的話，再、再告訴你。」
 @endif
 @face draconia shy
 #
 她別過臉，小聲地說。
 #馬份
+@voice draconia_ch1_08_035
 「……我才不是因為你才留下來的。」
 #
 她說完就跑掉了。
@@ -357,6 +392,7 @@
 @face draconia happy
 走到門口的時候，她回過頭來。
 #馬份
+@voice draconia_ch1_08_036
 「聖誕快樂。」
 @jump *c8_bye_end
 *c8_bye_b
@@ -368,6 +404,7 @@
 @face draconia happy
 走到門口的時候，她回過頭來。
 #馬份
+@voice draconia_ch1_08_037
 「……回來見。」
 @jump *c8_bye_end
 *c8_bye_c
@@ -432,26 +469,34 @@
 #哈利
 「……妳在這裡等多久了？」
 #馬份
+@voice draconia_ch1_08_038
 「我、我剛好經過而已！」
 #
 史萊哲林的交誼廳在地窖。這裡是八樓。
 @face draconia shy
 #馬份
+@voice draconia_ch1_08_039
 「給、給你。」
 @showcg cg_gift_hall
+@voice draconia_ch1_08_040
 「順、順便買的！不要誤會！」
 #
 我拆開包裹。裡面是一雙黑色的針織手套，織得又軟又密，手背上繡著一個小小的金探子。
 摸起來又輕又暖，一看就知道很貴。
 #馬份
+@voice draconia_ch1_08_041
 「你在走廊上老是把手縮在袖子裡，看了就礙眼。」
+@voice draconia_ch1_08_042
 「搜捕手的手要是凍壞了，還抓什麼金探子。」
+@voice draconia_ch1_08_043
 「……我才沒有一直盯著你的手看！」
 @hidecg
 @if c8_ask == 1
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_044
 「對了，母親回信了。」
+@voice draconia_ch1_08_045
 「她說書房裡找不到那個人，不過我會繼續幫忙找的。」
 @endif
 #
@@ -470,6 +515,7 @@
 「這是榮恩的媽媽做的。很好吃。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_08_046
 「……你拿衛斯理家的東西送我？」
 #
 我這才想起，馬份家和衛斯理家一向不和。
@@ -480,6 +526,7 @@
 她愣了一下，把那盒軟糖往懷裡一縮。
 @face draconia cute
 #馬份
+@voice draconia_ch1_08_047
 「不用……又沒說不要。」
 @jump *c8_gift_end
 *c8_gift_b
@@ -491,22 +538,28 @@
 「這個……給妳。聖誕快樂。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_08_048
 「這是……回禮？」
 @face draconia angry
+@voice draconia_ch1_08_049
 「這、這本來就是我的東西！」
 #
 她狠狠瞪了我一會兒，氣勢卻慢慢洩了下來，最後不甘心地嘟起嘴巴。
 @face draconia cute
 #馬份
+@voice draconia_ch1_08_050
 「……白痴。」
+@voice draconia_ch1_08_051
 「這不算數……你還欠我一份禮物。」
 @face draconia shy
+@voice draconia_ch1_08_052
 「……你該不會偷偷拿起來聞過吧？」
 #哈利
 「妳當我是什麼？」
 #
 我絕對不會說，其實真的有。
 #馬份
+@voice draconia_ch1_08_053
 「哼。」
 @jump *c8_gift_end
 *c8_gift_c
@@ -521,8 +574,11 @@
 她看了看我空空的手，嘴角稍微垂了一下，然後很快又揚了起來。
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_054
 「沒關係。馬份不缺什麼。」
+@voice draconia_ch1_08_055
 「只要我寫信給父親，什麼都能買到。」
+@voice draconia_ch1_08_056
 「手套好好用就是了。」
 *c8_gift_end
 @hide draconia
@@ -642,10 +698,10 @@
 「哈利，快來！弗雷和喬治在湖邊堆了一座雪堡！」
 #
 我們才剛跑出去，一顆雪球就擦著我的耳朵飛了過去。
-@show fred
+@show fred normal
 #弗雷
 「你們來晚了。今天的目標比較特別。」
-@show george
+@show george normal
 #喬治
 「看那邊。」
 #
@@ -677,6 +733,7 @@
 身後傳來踩雪的腳步聲。
 @show draconia disdain
 #馬份
+@voice draconia_ch1_08_057
 「吃飽了就跑到雪地裡大呼小叫，你們葛來分多是小孩子嗎？」
 #
 馬份圍著厚厚的圍巾，鼻尖凍得紅紅的。
@@ -684,6 +741,7 @@
 「要一起玩嗎？」
 @face draconia smug
 #馬份
+@voice draconia_ch1_08_058
 「打雪仗？無聊死了。我才不玩那種——」
 @se snowball
 #
@@ -697,7 +755,9 @@
 @showcg cg_snowball
 然後，她慢慢彎下腰，抓起了一大把雪。
 #馬份
+@voice draconia_ch1_08_059
 「……誰丟的？」
+@voice draconia_ch1_08_060
 「衛斯理，你們全都給我站好。」
 @se snowball
 #
@@ -725,6 +785,7 @@
 雪水順著眼鏡往下滴。她站在不遠處，手裡還捏著第二顆。
 @face draconia smug
 #馬份
+@voice draconia_ch1_08_061
 「發什麼呆，波特？這可是打仗。」
 @choice 被她擲中了，我該怎麼回應？
 - 抓起雪球丟回去 -> *c8_snow_a | bond+1 c8_snow=1
@@ -738,6 +799,7 @@
 @face draconia happy
 又笑著彎腰去抓雪。
 #馬份
+@voice draconia_ch1_08_062
 「你完蛋了，波特！」
 #
 接下來，我們你一顆、我一顆，誰也不讓誰。
@@ -747,11 +809,13 @@
 「妳偷襲！」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_08_063
 「戰場上哪有什麼偷襲。」
 #
 她說完又丟了一顆過來。這次正中我的額頭。
 @face draconia smug
 #馬份
+@voice draconia_ch1_08_064
 「這叫戰術。」
 @jump *c8_snow_end
 *c8_snow_c
@@ -760,11 +824,13 @@
 雪地上安靜了幾秒。然後，踩雪的腳步聲急急地靠近。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_08_065
 「……波特？喂，你、你沒事吧？」
 #
 她蹲下來，探頭看我。我抓起一把雪，往她臉上一撒。
 @face draconia angry
 #馬份
+@voice draconia_ch1_08_066
 「你、你這個騙子！」
 *c8_snow_end
 @bgm warm
@@ -776,11 +842,13 @@
 她低頭看著我手上的手套。是她送的那雙。
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_067
 「……你今天也有戴。」
 #哈利
 「很暖。」
 @face draconia cute
 #馬份
+@voice draconia_ch1_08_068
 「……那當然。我挑的東西。」
 #
 她鬆開我的手，自己把頭上的雪拍掉。耳朵紅得跟鼻尖一個顏色。
@@ -869,20 +937,24 @@
 「這裡。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_08_069
 「呀——！」
 #
 她嚇得差點叫出聲，我趕緊掀開斗篷，把她拉了進來。
 @showcg cg_cloak
 #馬份
+@voice draconia_ch1_08_070
 「這、這是什麼斗篷？我的腳不見了！」
 #哈利
 「隱形斗篷。聖誕禮物。」
 #馬份
+@voice draconia_ch1_08_071
 「隱形斗篷……？你從哪裡弄來這麼稀有的東西？」
 #
 斗篷底下很擠。她的肩膀貼著我的手臂，我聞得到她頭髮上淡淡的香味。
 @face draconia shy
 #馬份
+@voice draconia_ch1_08_072
 「……不准靠太近。」
 #哈利
 「斗篷就這麼大。」
@@ -893,6 +965,7 @@
 「昨天晚上，我發現了一面奇怪的鏡子。它會照出……很特別的東西。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_08_073
 「……什麼特別的東西？」
 #哈利
 「妳看了就知道。」
@@ -910,8 +983,11 @@
 @showcg cg_mirror_her
 我看不見她看到的東西，我只看得到她的背影，和她慢慢抬起來的手。
 #馬份
+@voice draconia_ch1_08_074
 「……父親站在我後面。」
+@voice draconia_ch1_08_075
 「他把手放在我肩上……在對我笑。」
+@voice draconia_ch1_08_076
 「好像我做了什麼……讓他很驕傲的事。」
 #
 她的聲音很輕，輕得幾乎聽不見。
@@ -927,6 +1003,7 @@
 過了很久，她才慢慢收回手，輕聲開口。
 @face draconia sad
 #馬份
+@voice draconia_ch1_08_077
 「……你呢？你看到什麼？」
 #哈利
 「我的爸爸和媽媽。」
@@ -935,6 +1012,7 @@
 她愣了一下，轉過頭來看我。那雙灰色的眼睛，在黑暗裡顯得格外清澈。
 @face draconia sad
 #馬份
+@voice draconia_ch1_08_078
 「……你想念他們嗎？」
 #
 從來沒有人這樣問過我。我望著鏡子裡那兩張微笑的臉，喉頭微微發緊。
@@ -943,6 +1021,7 @@
 #
 她垂下眼簾，輕輕點了一下頭。
 #馬份
+@voice draconia_ch1_08_079
 「……這樣啊。」
 #
 那天晚上，我們誰都沒有再說話，只是並肩站著，各自望著鏡中的倒影。
@@ -1011,6 +1090,7 @@
 榮恩問我到底怎麼了，我沒有回答。
 @show draconia sad
 #馬份
+@voice draconia_ch1_08_080
 「波特，你最近到底——」
 @hide draconia
 #
@@ -1067,10 +1147,12 @@
 我走出教室的時候，走廊的陰影裡站著一個人。
 @show draconia normal
 #馬份
+@voice draconia_ch1_08_081
 「……我就知道你還會再來。」
 #哈利
 「妳在這裡等多久了？」
 #馬份
+@voice draconia_ch1_08_082
 「剛、剛好經過而已。」
 #
 這裡離地窖很遠。
@@ -1078,13 +1160,17 @@
 「鄧不利多說，鏡子明天就要搬走了。」
 @face draconia sad
 #馬份
+@voice draconia_ch1_08_083
 「……是嗎。」
 #
 她低下頭，安靜了一會兒。
 #馬份
+@voice draconia_ch1_08_084
 「其實，那樣也好。」
+@voice draconia_ch1_08_085
 「再看下去，我大概會一直站在那裡，不想走了。」
 @face draconia normal
+@voice draconia_ch1_08_086
 「……晚安，波特。」
 @hide draconia
 @endif

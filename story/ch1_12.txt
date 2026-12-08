@@ -138,18 +138,24 @@
 #龐芮夫人
 「馬份小姐！還要等一下——」
 #馬份
+@voice draconia_ch1_12_001
 「我已經等了三天了。」
+@voice draconia_ch1_12_002
 「妳再阻止，我就寫信給父親！」
 #
 龐芮夫人看著她，終究還是無奈地嘆了口氣，沒有再攔著她。
 @hide pomfrey
 @face draconia cry
 #馬份
+@voice draconia_ch1_12_003
 「你說過，你一定會平安回來。」
+@voice draconia_ch1_12_004
 「結果呢？昏了三天！」
 @if c11_word == 1
 #馬份
+@voice draconia_ch1_12_005
 「還有，進去之前你說什麼？」
+@voice draconia_ch1_12_006
 「『要是我有什麼事？』——結果你還真的出事了！」
 @endif
 #哈利
@@ -157,29 +163,39 @@
 「下次，我不會再瞞著妳了。」
 @face draconia cute
 #馬份
+@voice draconia_ch1_12_007
 「……說好了。」
+@voice draconia_ch1_12_008
 「以後不管去哪裡，都一定要帶上我。」
+@voice draconia_ch1_12_009
 「畢竟沒有本小姐盯著，你這笨蛋什麼事都做不好。」
 #哈利
 「好的，好的。」
 #馬份
+@voice draconia_ch1_12_010
 「還有，你都不知道，那支笛子有多難吹。我吹到嘴唇都麻了。」
 #哈利
 「喔——那還真是辛苦啊。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_12_011
 「我是認真的！」
 @face draconia normal
+@voice draconia_ch1_12_012
 「話說，葛來分多對雷文克勞的決賽，你應該還沒聽說吧。」
+@voice draconia_ch1_12_013
 「輸得真是慘不忍睹。」
 #哈利
 「……我們輸了？」
 #馬份
+@voice draconia_ch1_12_014
 「你連這個都不知道？」
 @face draconia smug
+@voice draconia_ch1_12_015
 「明年選拔，我會讓你親眼看看，史萊哲林的搜捕手是什麼樣子。」
 @if c5_talk == 2
 #馬份
+@voice draconia_ch1_12_016
 「……所以這個暑假，你得陪我練習。這是你自己說的。」
 @elif c5_talk == 3
 #
@@ -190,6 +206,7 @@
 就在這時，門外傳來榮恩和妙麗的聲音。
 @face draconia cute
 #馬份
+@voice draconia_ch1_12_017
 「我、我才不要跟那兩個土包子擠在一起！我之後再來。」
 @hide draconia
 @endif
@@ -253,12 +270,16 @@
 她坐在床邊，兩條手臂都纏著繃帶，頭髮的尾端被修剪過，短了一小截。
 她沒有躺在病床上，看起來精神好得很。
 #馬份
+@voice draconia_ch1_12_018
 「吵死了，衛斯理。整間病房都聽得到你在吹牛。」
 @face draconia smug
+@voice draconia_ch1_12_019
 「三百年來最慘的敗仗……這下可真是名留青史了。」
+@voice draconia_ch1_12_020
 「明年，還是乖乖讓我來抓金探子吧。」
 @if c5_talk == 2
 #馬份
+@voice draconia_ch1_12_021
 「……暑假你也別偷懶。說好要一起練習的。」
 @elif c5_talk == 3
 #
@@ -274,24 +295,29 @@
 「凍火咒只能用來對付普通的火焰！那種咒語根本擋不住魔法火焰！」
 @face draconia angry
 #馬份
+@voice draconia_ch1_12_022
 「……至少擋住了一半。」
 #妙麗
 「妳的手都燒成那樣了！」
 @face draconia sad
 #馬份
+@voice draconia_ch1_12_023
 「別說了。這種事要是被父親知道，我一定會收到紅色信封。」
 @face hermione normal
 #妙麗
 「對了，馬份其實還替你檢查過傷勢喔，榮恩。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_12_024
 「格蘭傑！」
 @face ron surprised
 #榮恩
 「真的假的？馬份居然會關心我？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_12_025
 「閉嘴，衛斯理！」
+@voice draconia_ch1_12_026
 「是你倒在棋盤上，害我們差點過不去！」
 @face ron disdain
 #榮恩
@@ -299,6 +325,7 @@
 「……反正，謝了。」
 @face draconia cute
 #馬份
+@voice draconia_ch1_12_027
 「……哼。」
 #
 這大概是他們兩個認識以來，第一次沒有吵起來。
@@ -311,6 +338,7 @@
 「馬份小姐，妳的繃帶明天就能拆了。在那之前，不准亂動。」
 @show draconia disdain
 #馬份
+@voice draconia_ch1_12_028
 「我又沒有亂動。」
 @hide pomfrey
 #
@@ -319,6 +347,7 @@
 「馬份。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_029
 「……幹嘛？」
 #哈利
 「為什麼要穿過那道火？」
@@ -327,29 +356,39 @@
 @if c10_shadow == 1
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_030
 「在禁忌森林，你擋在我前面。」
 @face draconia smug
+@voice draconia_ch1_12_031
 「馬份家的人，從不欠別人人情。」
 @elif c10_shadow == 2
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_032
 「在禁忌森林，是你拉著我跑的。」
 @face draconia smug
+@voice draconia_ch1_12_033
 「這次只是換我拉你一把而已。」
 @elif c10_shadow == 3
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_034
 「我在禁忌森林就說過了，我才不會丟下你。」
 @face draconia smug
+@voice draconia_ch1_12_035
 「馬份說話算話。」
 @endif
 @face draconia shy
 #馬份
+@voice draconia_ch1_12_036
 「還不是因為你一個人跑進去，讓人放心不下。」
 @face draconia smug
+@voice draconia_ch1_12_037
 「你看，最後還不是我救了你。」
 @face draconia cute
+@voice draconia_ch1_12_027
 「……哼。」
+@voice draconia_ch1_12_039
 「我、我要回去躺著了。龐芮夫人說我不能一直坐著。」
 @hide draconia
 #
@@ -395,16 +434,22 @@
 #
 她慢慢地走到床邊，低著頭。
 #馬份
+@voice draconia_ch1_12_040
 「……我才沒有擔心你。」
 @face draconia normal
+@voice draconia_ch1_12_041
 「看你這副樣子，應該是死不了。」
 @face draconia disdain
+@voice draconia_ch1_12_042
 「話說，葛來分多對雷文克勞的決賽，你聽說了吧？」
+@voice draconia_ch1_12_013
 「輸得真是慘不忍睹。」
 @face draconia smug
+@voice draconia_ch1_12_015
 「明年選拔，我會讓你親眼看看，史萊哲林的搜捕手是什麼樣子。」
 @if c5_talk == 2
 #馬份
+@voice draconia_ch1_12_016
 「……所以這個暑假，你得陪我練習。這是你自己說的。」
 @elif c5_talk == 3
 #
@@ -414,6 +459,7 @@
 @if c11_word == 4
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_046
 「……你之前說，回來以後要把全部的事告訴我。」
 #
 我把那天晚上的事，簡單地告訴了她。她一句話也沒有插嘴。
@@ -425,22 +471,26 @@
 #
 之後，她告訴我，她是怎麼在毛毛旁邊吹了整整一個晚上的笛子。
 #馬份
+@voice draconia_ch1_12_047
 「你都不知道，那支笛子有多難吹。我吹到嘴唇都麻了。」
 #哈利
 「喔——那還真是辛苦啊。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_12_011
 「我是認真的！」
 #
 她瞪著我喘了口氣，隨即卻垂下眼簾，忽然安靜了下來。
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_049
 「隆巴頓的事，不是我出的主意。天文塔那晚，去告密的人也不是我。」
 @if c10_trust == 1
 #哈利
 「……對不起。我之前還懷疑過妳。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_050
 「哼。現在知道自己有多蠢了？」
 @elif c10_trust == 2
 #哈利
@@ -450,9 +500,11 @@
 她愣了一下。
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_051
 「……算你還算有點眼光。」
 @endif
 #馬份
+@voice draconia_ch1_12_052
 「馬份家的人向來光明磊落，才不屑用那種手段。」
 @show pomfrey
 #龐芮夫人
@@ -514,6 +566,7 @@
 #
 馬份皺起眉，下巴習慣性地抬了起來。
 #馬份
+@voice draconia_ch1_12_053
 「我沒打算接受野人的道謝。」
 #哈利
 「馬份……」
@@ -530,6 +583,7 @@
 過了幾秒，她不自在地別開臉，耳朵微微泛紅，嘴上卻還是不肯服輸。
 @face draconia shy
 #馬份
+@voice draconia_ch1_12_054
 「……誰跟他是朋友了。」
 #
 海格哈哈大笑起來，震得病床邊的糖果罐都跟著晃動。
@@ -601,6 +655,7 @@
 歡呼的人群中，她站了起來，優雅地坐在桌邊，抬起下巴，隔著兩張長桌朝我挑了挑眉。
 @showcg y1_A
 #馬份
+@voice draconia_ch1_12_055
 「看到了沒，波特？今年，是我贏了。」
 @show ron angry
 #榮恩
@@ -619,13 +674,16 @@
 #哈利
 「別太囂張，明年我會贏回來。」
 #馬份
+@voice draconia_ch1_12_056
 「你就慢慢等吧，波特。」
+@voice draconia_ch1_12_057
 「不過明年，還會是史萊哲林。」
 @jump *c12_feast_end
 *c12_feast_b
 #哈利
 「恭喜妳。」
 #馬份
+@voice draconia_ch1_12_058
 「哼。你本來就該恭喜我。」
 @jump *c12_feast_end
 *c12_feast_c
@@ -633,6 +691,7 @@
 我實在忍不住，笑出了聲。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_12_059
 「……你發什麼神經？有什麼好笑的。」
 @face draconia happy
 #
@@ -649,10 +708,12 @@
 「妮雅……妳、妳的手，沒事吧？」
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_060
 「沒事。」
 #
 兩個人沉默了一會兒。
 #馬份
+@voice draconia_ch1_12_061
 「潘西，暑假要來我家玩嗎？」
 @face pansy happy
 #
@@ -668,17 +729,22 @@
 @hide pansy
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_062
 「波特。暑假的時候……我會寫信給你。」
+@voice draconia_ch1_12_063
 「你一定要回信。聽到沒有？」
 #哈利
 「聽到了。」
 #馬份
+@voice draconia_ch1_12_064
 「真的？」
 #哈利
 「是啊。我會讓嘿美送信給妳。」
 #馬份
+@voice draconia_ch1_12_065
 「這才像樣。」
 @face draconia cute
+@voice draconia_ch1_12_066
 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」
 @elif c11_path == 2 or c11_path == 3
 #鄧不利多
@@ -772,6 +838,7 @@
 「要不是你們多那十分，今年就是我們贏了。」
 @show draconia smug
 #馬份
+@voice draconia_ch1_12_067
 「要不是我在上面守著，你們連活板門都爬不出來，衛斯理。」
 @face ron angry
 #榮恩
@@ -782,28 +849,37 @@
 @if c11_path == 2
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_062
 「波特。暑假的時候……我會寫信給你。」
+@voice draconia_ch1_12_063
 「你一定要回信。聽到沒有？」
 #哈利
 「聽到了。」
 #馬份
+@voice draconia_ch1_12_064
 「真的？」
 #哈利
 「是啊。我會讓嘿美送信給妳。」
 #馬份
+@voice draconia_ch1_12_065
 「這才像樣。」
 @face draconia cute
+@voice draconia_ch1_12_066
 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」
 @elif c11_path == 3
 @face draconia normal
 #馬份
+@voice draconia_ch1_12_073
 「波特。暑假別太鬆懈了，二年級開學後可不會再讓你那麼好過。」
 @face draconia sad
+@voice draconia_ch1_12_074
 「還有，那個……暑假的時候……」
 #哈利
 「嗯？」
 #馬份
+@voice draconia_ch1_12_075
 「……算了。沒什麼。」
+@voice draconia_ch1_12_076
 「九月見。」
 #
 她轉身走了。我總覺得，她剛才好像想說些什麼。
@@ -849,20 +925,28 @@
 宴會結束後，我在入口大廳碰到了她。她一個人站在樓梯口，好像在等人，又好像不是。
 @show draconia normal
 #馬份
+@voice draconia_ch1_12_077
 「……波特。」
+@voice draconia_ch1_12_078
 「全校都在傳，你在地底下差點丟了命。」
 #哈利
 「差一點而已。」
 #馬份
+@voice draconia_ch1_12_079
 「到底……發生了什麼事？」
 #
 我把那天晚上的事，簡單地告訴了她。她一句話也沒有插嘴。
 #馬份
+@voice draconia_ch1_12_080
 「原來如此。」
+@voice draconia_ch1_12_081
 「幸好你沒死在裡面。」
+@voice draconia_ch1_12_082
 「要是你才一年級就這麼退場，史萊哲林贏起來也太沒意思了。」
 @face draconia smug
+@voice draconia_ch1_12_083
 「今年就先讓你們得意一次。」
+@voice draconia_ch1_12_084
 「明年開學，我會以史萊哲林的身分，親手把學院盃贏回來。」
 @if c5_talk == 2
 #
@@ -874,6 +958,7 @@
 這一次，她說的是「我」，而不是「父親」。
 @endif
 #馬份
+@voice draconia_ch1_12_085
 「……九月見，波特。」
 #
 她朝我點了點頭，轉身走下了地窖的樓梯。
@@ -900,7 +985,9 @@
 連我的魔藥學也及格了。在走廊上碰到她的時候，她瞄了一眼我的成績單。
 @show draconia smug
 #馬份
+@voice draconia_ch1_12_086
 「及格？那當然。也不想想是誰的紙條。」
+@voice draconia_ch1_12_087
 「不過下次，別想再靠我。」
 #
 她把自己的成績單收得好好的，只露出一角——魔藥學那一欄，是全年級最高分。
@@ -910,8 +997,10 @@
 在走廊上碰到她的時候，她一把就抽走了我的成績單。
 @show draconia disdain
 #馬份
+@voice draconia_ch1_12_088
 「魔藥學，及格邊緣。」
 @face draconia smug
+@voice draconia_ch1_12_089
 「暑假的時候，我會在信裡出作業給你。你敢不寫就試試看。」
 @hide draconia
 @elif c11_path == 3
@@ -919,6 +1008,7 @@
 經過入口大廳的時候，史萊哲林那群人裡，傳來了她的聲音。
 @show draconia normal
 #馬份
+@voice draconia_ch1_12_090
 「波特。聽說你考得還不差。」
 #
 她只說了這麼一句，就跟著潘西走了。
@@ -960,16 +1050,19 @@
 馬份回頭看了我一眼，然後當著她母親的面，朝我走了過來。
 @face draconia smug
 #馬份
+@voice draconia_ch1_12_091
 「波特。九月一日，不准遲到。」
 #水仙
 「小水仙，那位是……？」
 @face draconia happy
 #馬份
+@voice draconia_ch1_12_092
 「……我的朋友。」
 #水仙
 「喔。你就是小水仙在信裡常常提到的波特。」
 @face draconia panic
 #馬份
+@voice draconia_ch1_12_093
 「母親！」
 #
 信裡常常提到的……波特？
@@ -979,12 +1072,15 @@
 她的母親若有所思地看著我。然後，微微地笑了一下。
 @face draconia cute
 #馬份
+@voice draconia_ch1_12_094
 「……只是個笨蛋而已。」
+@voice draconia_ch1_12_095
 「再見，波特。」
 #哈利
 「九月一日見。」
 @if c1_wand == 1
 #馬份
+@voice draconia_ch1_12_096
 「記得那隻貓頭鷹是我挑的。暑假別讓牠閒著。」
 @endif
 #
@@ -1015,6 +1111,7 @@
 「小水仙，那位是……？」
 @face draconia happy
 #馬份
+@voice draconia_ch1_12_092
 「……我的朋友。」
 #
 她的母親若有所思地看著我。然後，微微地笑了一下。

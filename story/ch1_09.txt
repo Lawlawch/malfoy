@@ -31,6 +31,7 @@
 #
 馬份的臉一下子白了。
 #馬份
+@voice draconia_ch1_09_001
 「妳、妳在說什麼？」
 #潘西
 「沒什麼呀。」
@@ -49,26 +50,33 @@
 @show draconia normal
 她一看到我，就甩開克拉和高爾，走了過來。
 #馬份
+@voice draconia_ch1_09_002
 「波特。聖誕節過得怎樣？」
 #哈利
 「很好。妳呢？」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_09_003
 「無聊死了。莊園的舞會，每年都是那幾個大人在互相吹捧。」
+@voice draconia_ch1_09_004
 「還有，你信裡說的雪仗……還真是夠幼稚。」
 @face draconia cute
+@voice draconia_ch1_09_005
 「……下次要打，記得叫我。」
 @if c8_gift == 1
 @face draconia cute
 #馬份
+@voice draconia_ch1_09_006
 「……話說那個軟糖，勉強還算能入口啦。」
 @elif c8_gift == 2
 @face draconia angry
 #馬份
+@voice draconia_ch1_09_007
 「對了！你、你居然把手帕當聖誕禮物寄給我？！」
 #哈利
 「妳說洗乾淨了才准還妳。」
 #馬份
+@voice draconia_ch1_09_008
 「我又不是那個意思！」
 @face draconia cute
 #
@@ -78,10 +86,12 @@
 #
 她看了看我的手。我戴著那雙手套。
 #馬份
+@voice draconia_ch1_09_009
 「……至少有在用嘛。」
 @endif
 @face draconia normal
 #馬份
+@voice draconia_ch1_09_010
 「總、總之，我先走了。」
 @endif
 @hideall
@@ -230,10 +240,12 @@
 我走過去，擋在她面前。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_09_011
 「……波特？」
 #哈利
 「為什麼妳要這樣做？」
 #馬份
+@voice draconia_ch1_09_012
 「什麼？」
 #哈利
 「昨天奈威的事，妳也在場吧。」
@@ -248,8 +260,11 @@
 她沉默了一會兒，然後抬起下巴。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_09_013
 「為什麼我要阻止？」
+@voice draconia_ch1_09_014
 「不過是個葛來分多，關我什麼事。」
+@voice draconia_ch1_09_015
 「隆巴頓好歹也是個巫師，自己的麻煩就該自己解決，用不著別的學院替他出頭。」
 @choice 我該怎麼回她？
 - 「我也是葛來分多。」 -> *c9_ask_a | bond-2 c9_ask=1 c9_route=1
@@ -264,12 +279,17 @@
 她愣住了。嘴唇動了動，好一會兒都說不出話來。
 @face draconia normal
 #馬份
+@voice draconia_ch1_09_016
 「是啊……你也是葛來分多。」
+@voice draconia_ch1_09_017
 「不是史萊哲林，我差點就忘了。」
+@voice draconia_ch1_09_018
 「我幫你？別往自己臉上貼金了，波特。」
+@voice draconia_ch1_09_019
 「那不過是一時興起，不代表我對你們學院有什麼好感。」
 @if c1_hand == 2
 #馬份
+@voice draconia_ch1_09_020
 「……反正你不是一向分得出誰好誰壞嗎？」
 #
 那是在霍格華茲特快車上，我拒絕她的時候說過的話。
@@ -280,13 +300,18 @@
 我什麼也沒說，只是看著她。
 @face draconia angry
 #馬份
+@voice draconia_ch1_09_021
 「……你幹嘛這樣看著我？有話就直說啊！」
+@voice draconia_ch1_09_022
 「你剛才是不是想問，是不是我叫潘西這麼做的？」
+@voice draconia_ch1_09_023
 「在你眼中，史萊哲林的人就是這麼卑鄙，我一直都是個壞人，對吧。」
 #
 我張了張嘴，還是沒有開口。
 #馬份
+@voice draconia_ch1_09_024
 「我沒打算解釋，也不會道歉。」
+@voice draconia_ch1_09_025
 「馬份從不向人低頭。」
 @jump *c9_ask_end
 *c9_ask_c
@@ -302,7 +327,9 @@
 她的嘴唇微微發抖，灰色的眼睛死死盯著我，彷彿不敢相信這句話是我說出口的。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_09_026
 「是啊……」
+@voice draconia_ch1_09_027
 「……隨便你怎麼想。」
 *c9_ask_end
 #
@@ -663,6 +690,7 @@
 #
 她沉默了好一會兒。
 #馬份
+@voice draconia_ch1_09_028
 「……路過。」
 #麥教授
 「半夜一點，路過天文塔的樓梯口？」
@@ -697,6 +725,7 @@
 過了好一會兒，她才開口。
 @show draconia disdain
 #馬份
+@voice draconia_ch1_09_029
 「波特先生，請問什麼事？」
 #
 冷冰冰的一句話，讓我想說的話全都卡在喉嚨裡。

@@ -53,20 +53,25 @@
 下了船之後，馬份就一直走在我旁邊。進了房間，她也很自然地站到我身邊。
 @show draconia smug
 #馬份
+@voice draconia_ch1_02_001
 「你看起來很緊張啊，波特。」
 #哈利
 「妳不緊張嗎？」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_02_002
 「緊張？我？」
 @face draconia smug
+@voice draconia_ch1_02_003
 「我一定是史萊哲林。馬份家的人都是，有什麼好緊張的。」
 #
 她說得很篤定，手指卻一直揪著裙襬，把墨綠色的天鵝絨揪出了一道道皺摺。
 #哈利
 「我連怎麼分院都不知道。」
 #馬份
+@voice draconia_ch1_02_004
 「這還不簡單。」
+@voice draconia_ch1_02_005
 「就是……就是一種測驗，很難的那種。」
 #哈利
 「什麼樣的測驗？」
@@ -75,6 +80,7 @@
 她張了張嘴，視線慢慢飄向天花板。
 @face draconia cute
 #馬份
+@voice draconia_ch1_02_006
 「那、那種事，到時候你就知道了！」
 #
 看來她也不知道。
@@ -110,8 +116,10 @@
 她這才發現自己還抓著我的袖子，一把甩開。
 克拉和高爾互看了一眼，一個字也沒說。
 #馬份
+@voice draconia_ch1_02_007
 「我、我才沒有被嚇到！」
 @face draconia angry
+@voice draconia_ch1_02_008
 「是那個胖胖的幽靈突然從我旁邊穿過去！太沒禮貌了！」
 @choice 她說自己才沒有被嚇到，我該怎麼回應？
 - 「嗯，我也被嚇了一跳。」 -> *c2_wait_a | bond+1 c2_wait=1
@@ -125,8 +133,10 @@
 她愣了一下，好像沒想到我會這樣說。
 @face draconia normal
 #馬份
+@voice draconia_ch1_02_009
 「……對吧？突然從牆裡跑出來，誰都會嚇到的。」
 @face draconia smug
+@voice draconia_ch1_02_010
 「我只是……比較有禮貌，沒有尖叫而已。」
 @face draconia happy
 #
@@ -137,8 +147,10 @@
 「可是妳剛才抓著我的袖子。」
 @face draconia shy
 #馬份
+@voice draconia_ch1_02_011
 「那、那是……我怕你被嚇到跌倒！」
 @face draconia angry
+@voice draconia_ch1_02_012
 「我是在扶你！你應該謝謝我才對！」
 #
 她瞪著我，臉從蒼白一路紅到了耳根。
@@ -146,6 +158,7 @@
 #高爾
 「……她剛才抓得很緊。」
 #馬份
+@voice draconia_ch1_02_013
 「高爾！」
 @hide goyle
 @jump *c2_wait_end
@@ -156,8 +169,10 @@
 #
 她的臉色一下子沉了下來。
 #馬份
+@voice draconia_ch1_02_014
 「……你再說一次試試看。」
 @face draconia disdain
+@voice draconia_ch1_02_015
 「馬份家的人什麼都不怕。今天的事，你最好忘掉。」
 #
 她轉過身背對我，直到麥教授回來，都沒有再看我一眼。
@@ -179,6 +194,8 @@
 @bg great_hall_night
 @wait 300
 @outfit neville casual
+@outfit fred gryffindor
+@outfit george gryffindor
 #
 大廳的門一打開，我忘了怎麼呼吸。
 上千支蠟燭飄在半空中，照亮了四張長得望不見盡頭的桌子。
@@ -304,8 +321,8 @@
 #
 右邊的長桌瞬間炸開前所未有的歡呼聲。
 @hide mcgonagall
-@show fred left
-@show george
+@show fred normal
+@show george normal
 兩個長得一模一樣的紅髮男生跳上椅子，揮著手大喊。
 #弗雷
 「我們有波特了！」
@@ -481,23 +498,32 @@
 @show draconia normal
 @if c1_hand == 1
 #馬份
+@voice draconia_ch1_02_016
 「葛來分多啊……算了。」
 @face draconia smug
+@voice draconia_ch1_02_017
 「你在火車上握過我的手。可別以為分了學院，就能當作沒這回事。」
+@voice draconia_ch1_02_018
 「跟我做朋友，絕不會讓你吃虧。你想要什麼，馬份家都能幫你弄到。」
 @elif c1_hand == 2
 #馬份
+@voice draconia_ch1_02_019
 「葛來分多。哼，我早就猜到了。」
 @face draconia smug
+@voice draconia_ch1_02_020
 「分得出誰好誰壞的人，當然要去那種地方。」
 @face draconia cute
+@voice draconia_ch1_02_021
 「不過本小姐心情好，你要是真的想跟我做朋友……也不是不可以。」
 @elif c1_hand == 3
 #馬份
+@voice draconia_ch1_02_022
 「葛來分多……結果你還是去了那種地方啊？」
 @face draconia smug
+@voice draconia_ch1_02_023
 「算了……倒是挺像你會去的地方。」
 @face draconia cute
+@voice draconia_ch1_02_024
 「反正你要是想跟我做朋友……也不是不可以的。」
 @endif
 @if c1_wand == 1
@@ -505,11 +531,13 @@
 #
 她的視線往下，落在我的袍子上。上面沾著一根白色的羽毛。
 #馬份
+@voice draconia_ch1_02_025
 「那隻貓頭鷹，你取名字了嗎？」
 #哈利
 「嘿美。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_02_026
 「……還算有品味。配得上我挑的貓頭鷹。」
 @endif
 @face draconia normal
@@ -520,10 +548,12 @@
 「哈利，別理她。走了。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_02_027
 「我在跟波特說話，衛斯理。輪不到你插嘴。」
 #榮恩
 「他是我們葛來分多的人！」
 #馬份
+@voice draconia_ch1_02_028
 「那又怎樣？他在斜角巷就先認識我了。」
 @face draconia smug
 #
@@ -532,7 +562,9 @@
 @face draconia normal
 樓梯上下，好幾個人都停下來看著我們。她臉上的得意一下子收了起來。
 #馬份
+@voice draconia_ch1_02_029
 「不過既然你是葛來分多，那你就要知道……葛來分多和史萊哲林，從來就是死對頭。」
+@voice draconia_ch1_02_030
 「從今天起，我們就是敵人了。」
 @choice 她說我們是敵人了，我該怎麼回答？
 - 「妳不是說我們是朋友嗎？」 -> *c2_rival_a | bond+2 c2_rival=1
@@ -546,13 +578,16 @@
 她張了張嘴，好像準備好的台詞，一下子全忘了。
 @face draconia shy
 #馬份
+@voice draconia_ch1_02_031
 「我、我哪有說！我說的是『可以』，又沒說『已經是』！」
+@voice draconia_ch1_02_032
 「而、而且，兩個學院本來就不合，這又不是你說了算的事！」
 #
 明明剛才是她先說要做朋友的，現在卻說這不是我能決定的事。
 她轉身就走，走了兩步，又停下來。
 @face draconia cute
 #馬份
+@voice draconia_ch1_02_033
 「……晚安，波特。」
 @jump *c2_rival_end
 *c2_rival_b
@@ -560,7 +595,9 @@
 「那就來吧，我會打敗妳。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_02_034
 「……很好。你可別後悔。」
+@voice draconia_ch1_02_035
 「到時候別指望我會對你手下留情。」
 #
 她轉身走下地窖的樓梯，嘴角卻是揚起來的。
@@ -570,6 +607,7 @@
 「敵人也可以一起吃巧克力蛙吧？」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_02_036
 「……什麼？」
 #哈利
 「我還剩三盒。卡片可以給妳。」
@@ -577,14 +615,17 @@
 她瞪著我，好像在判斷我是不是腦袋被分類帽壓壞了。
 @face draconia shy
 #馬份
+@voice draconia_ch1_02_037
 「……誰、誰要你的巧克力蛙。我自己買得起。」
 @face draconia cute
+@voice draconia_ch1_02_038
 「……有鄧不利多以外的卡片嗎？」
 @show crabbe
 #克拉
 「……我要。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_02_039
 「沒人問妳！」
 @hide crabbe
 *c2_rival_end

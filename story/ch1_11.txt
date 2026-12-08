@@ -116,6 +116,7 @@
 走廊的陰影裡，有人在等我們。
 @show draconia smug
 #馬份
+@voice draconia_ch1_11_001
 「你們太慢了。」
 #
 她嘴角掛著慣有的傲氣，但攥著魔杖的指節卻泛白，在走廊微光下顯得格外緊繃。
@@ -138,11 +139,13 @@
 「……唉。反正我也沒有反對的權利。三票對一票，通過。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_11_002
 「哼。我可不是為了你們。」
 @face draconia normal
 #
 她走到我身邊，小聲地說。
 #馬份
+@voice draconia_ch1_11_003
 「……走吧，波特。」
 @elif c11_path == 2 or c11_path == 3
 #
@@ -151,6 +154,7 @@
 是她。月光落在她淺金色的頭髮上。
 我們明明披著隱形斗篷，她不可能看見才對，她卻偏過頭，目光準準地落在了我們這邊。
 #馬份
+@voice draconia_ch1_11_004
 「……波特。我知道你在那裡。」
 #
 我掀開了斗篷的一角。
@@ -159,22 +163,29 @@
 「她怎麼會在這裡？」
 @hide ron
 #馬份
+@voice draconia_ch1_11_005
 「四樓禁區平常連幽靈都不來，卻傳來三個人的腳步聲和喘氣聲。」
 @face draconia sad
+@voice draconia_ch1_11_006
 「下午我看見你，那副欲言又止的樣子就知道不對勁了。」
 @if c11_path == 2
 @face draconia angry
 #馬份
+@voice draconia_ch1_11_007
 「你是不是打算瞞著我，偷偷穿過那扇活板門？」
+@voice draconia_ch1_11_008
 「為什麼不告訴我？」
 @face draconia sad
+@voice draconia_ch1_11_009
 「難道……你還在生我的氣嗎？」
 #哈利
 「不是這樣的。下面太危險了，我不想把妳也捲進來。」
 「而且，要是我有什麼三長兩短，還得靠妳幫我通知姨丈呢……」
 @face draconia angry
 #馬份
+@voice draconia_ch1_11_010
 「閉嘴，波特！」
+@voice draconia_ch1_11_011
 「這種話不准亂說！」
 #哈利
 「我只是開個玩笑……」
@@ -182,17 +193,22 @@
 #
 她嘴上還在逞強，眼眶卻已經泛紅了。
 #馬份
+@voice draconia_ch1_11_012
 「笨蛋……」
+@voice draconia_ch1_11_013
 「那麼……至少讓我在這裡等你回來。」
 @elif c11_path == 3
 #
 她看著我，什麼也沒有問。
 #馬份
+@voice draconia_ch1_11_014
 「你們要去做的事……很危險吧。」
 #
 我張了張嘴，卻不知道該怎麼回答。
 #馬份
+@voice draconia_ch1_11_015
 「不用說，我不會問。」
+@voice draconia_ch1_11_016
 「我只是……希望你們平安無事。」
 #
 自從那天之後，我們一直沒有好好說過話。
@@ -216,9 +232,12 @@
 「記得，要是我有什麼事……」
 @face draconia angry
 #馬份
+@voice draconia_ch1_11_017
 「波特！我剛才說了什麼？」
+@voice draconia_ch1_11_018
 「你再說一次那種話，我就先把你丟給那隻三頭犬！」
 @face draconia cute
+@voice draconia_ch1_11_019
 「……烏鴉嘴。」
 @jump *c11_word_end
 *c11_word_b
@@ -226,6 +245,7 @@
 「謝謝妳在這裡等我。」
 @face draconia shy
 #馬份
+@voice draconia_ch1_11_020
 「誰、誰要你謝了。」
 @jump *c11_word_end
 *c11_word_c
@@ -234,11 +254,14 @@
 @if c4_go == 1
 @face draconia disdain
 #馬份
+@voice draconia_ch1_11_021
 「……那隻三個頭的怪物？」
+@voice draconia_ch1_11_022
 「要不要我乾脆把牠牽回葛來分多的寢室，給你養？」
 @elif c4_go == 2
 @face draconia disdain
 #馬份
+@voice draconia_ch1_11_023
 「……誰是毛毛？」
 #
 對了，馬份還不知道三頭犬的事。
@@ -249,11 +272,14 @@
 「等我回來，再把全部的事告訴妳。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_11_024
 「……這可是你說的。」
 *c11_word_end
 @face draconia sad
 #馬份
+@voice draconia_ch1_11_025
 「要小心。」
+@voice draconia_ch1_11_026
 「……我在這裡等你。你要是不回來，我就去告訴麥教授。」
 @endif
 @hideall
@@ -271,6 +297,7 @@
 @if c11_path == 1
 @show draconia panic
 #馬份
+@voice draconia_ch1_11_027
 「波特！快！」
 @endif
 #
@@ -286,6 +313,7 @@
 #
 她從我手上接過了木笛。
 #馬份
+@voice draconia_ch1_11_028
 「……我先吹著。你們快下去，我隨後就跟上。」
 #
 她把笛子放到嘴邊。笛聲斷斷續續的，可是毛毛沒有醒。
@@ -295,6 +323,7 @@
 #
 馬份從我手上接過了木笛。
 #馬份
+@voice draconia_ch1_11_029
 「……我來吹。你們快下去。」
 #
 她把笛子放到嘴邊。笛聲斷斷續續的，可是毛毛沒有醒。
@@ -336,6 +365,7 @@
 @if c11_path == 1
 @show draconia panic
 #馬份
+@voice draconia_ch1_11_030
 「不要掙扎！這是魔鬼網！越動，它纏得越緊！」
 @show hermione panic
 #妙麗
@@ -357,12 +387,14 @@
 @if c11_path == 1
 @face draconia smug
 #馬份
+@voice draconia_ch1_11_031
 「……還好有人藥草學有在聽課。」
 @face hermione happy
 #妙麗
 「妳是在誇我嗎？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_11_032
 「才、才不是。」
 @endif
 @hideall
@@ -386,6 +418,7 @@
 @if c11_path == 1
 @show draconia angry
 #馬份
+@voice draconia_ch1_11_033
 「別亂揮手，衛斯理！你越揮，牠們越興奮！」
 @endif
 #
@@ -443,7 +476,9 @@
 「馬份，妳從左邊！我從右邊！」
 @show draconia disdain
 #馬份
+@voice draconia_ch1_11_034
 「別命令我，波特！」
+@voice draconia_ch1_11_035
 「還有，別以為只有你會飛。」
 #
 她嘴上這麼說，卻已經騎著掃帚，從左邊包抄了過去。
@@ -451,7 +486,9 @@
 我們同時伸出了手。我的指尖先碰到了鑰匙——只比她快了一點點。
 @face draconia smug
 #馬份
+@voice draconia_ch1_11_036
 「……剛才是我讓你的。」
+@voice draconia_ch1_11_037
 「不過，還算可以嘛。」
 @hidecg
 *c11_key_end
@@ -477,12 +514,14 @@
 @if c11_path == 1
 @show draconia normal
 #馬份
+@voice draconia_ch1_11_038
 「那我當另一個城堡。」
 @face ron disdain
 #榮恩
 「……妳會下棋嗎？」
 @face draconia smug
 #馬份
+@voice draconia_ch1_11_039
 「比你好就是了。」
 #榮恩
 「哈！待會輸了可別哭著叫我救妳。」
@@ -499,6 +538,7 @@
 它舉起石頭長劍指向她的方向——再下一輪，就輪到它吃子了。
 @face draconia panic
 #馬份
+@voice draconia_ch1_11_040
 「……！」
 @choice 馬份有危險，我該怎麼做？
 - 「馬份，快躲開！」 -> *c11_chess_a | c11_chess=1
@@ -532,6 +572,7 @@
 緊接著下一個回合，榮恩的騎士從側面衝了過去，一舉把那個白騎士打成了碎片。
 @face draconia normal
 #馬份
+@voice draconia_ch1_11_041
 「……衛斯理，算你厲害。」
 @face ron normal
 #榮恩
@@ -570,16 +611,20 @@
 馬份第一個衝到榮恩旁邊，蹲下來看了看他的傷勢。
 @face draconia normal
 #馬份
+@voice draconia_ch1_11_042
 「……只是昏過去而已。他沒事。」
 #
 她站起來，拍了拍袍子上的灰，接著轉過頭瞪著我和妙麗。
 @face draconia angry
 #馬份
+@voice draconia_ch1_11_043
 「不准說出去。」
 #哈利
 「什麼事？」
 #馬份
+@voice draconia_ch1_11_044
 「我替衛斯理檢查傷勢的事！」
+@voice draconia_ch1_11_045
 「要是讓他知道，他一定會囂張起來，到處胡說八道。」
 @face hermione happy
 #
@@ -645,7 +690,9 @@
 @if c11_path == 1
 @show draconia smug
 #馬份
+@voice draconia_ch1_11_046
 「左邊第二瓶和右邊第二瓶既然一樣，就不可能是往前或回頭的藥。那兩種都只有一瓶。」
+@voice draconia_ch1_11_047
 「所以那兩瓶，不是毒藥，就是酒。」
 @face hermione surprised
 #妙麗
@@ -653,6 +700,7 @@
 @face hermione happy
 「妳的魔藥學真的很好耶。」
 #馬份
+@voice draconia_ch1_11_048
 「那還用說。」
 @endif
 @face hermione normal
@@ -687,12 +735,15 @@
 #
 我感覺身旁有道視線在瞪著我，轉頭看去，馬份正抱著手臂。
 #馬份
+@voice draconia_ch1_11_049
 「……幹嘛？」
 #哈利
 「妳沒有什麼要跟我說嗎？」
 #馬份
+@voice draconia_ch1_11_050
 「……別死掉。」
 @face draconia smug
+@voice draconia_ch1_11_051
 「不然明年就沒有人跟我搶金探子了。」
 @endif
 #
@@ -742,11 +793,14 @@
 @if c11_path == 1
 @face draconia angry
 #馬份
+@voice draconia_ch1_11_052
 「波特！你居然在這種時候喝醉——」
 #
 她看看滿地的碎玻璃，又看看前後兩道火焰，臉色越來越白。
 #馬份
+@voice draconia_ch1_11_053
 「……我們現在要怎麼出去？」
+@voice draconia_ch1_11_054
 「我發誓，要是活著出去，以後絕對不讓你碰任何一瓶藥水。」
 @endif
 @hideall
@@ -794,6 +848,7 @@
 #
 馬份衝過去的時候，哈利已經一動也不動了。
 #馬份
+@voice draconia_ch1_11_055
 「……波特？」
 #
 冰冷的地板上，只有一副碎掉的圓框眼鏡，還有一個摔碎的瓶子。
@@ -838,6 +893,7 @@
 馬份卻舉起了魔杖，盯著那道黑色的火焰。
 她緊握著魔杖，並不打算照哈利的話回頭。
 #馬份
+@voice draconia_ch1_11_056
 「可別太快死在裡面啊，波特。」
 @hideall
 @tag off
@@ -1031,6 +1087,7 @@
 #
 馬份穿過那道黑色的火焰時，房間裡已經沒有任何聲音了。
 #馬份
+@voice draconia_ch1_11_055
 「……波特？」
 #
 鏡子前面的地板上，只有一副碎掉的圓框眼鏡。
@@ -1040,6 +1097,7 @@
 四樓那間房的活板門被推開了。騎著掃帚飛上來的，只有榮恩和妙麗。
 @show draconia panic
 #馬份
+@voice draconia_ch1_11_058
 「波特呢？」
 #
 她把木笛塞進妙麗手裡，頭也不回地跑向麥教授的辦公室。
@@ -1070,8 +1128,10 @@
 @hidecg
 @if c11_path == 1
 #馬份
+@voice draconia_ch1_11_059
 「去去，武器走！」
 #
+@se spell_cast
 一道紅光從門口射了過來，奎若手上的魔杖飛了出去。
 他痛得抱住焦黑的雙手，哀嚎著倒在一旁。
 @show draconia panic
@@ -1084,13 +1144,16 @@
 @bgm stop fade=3000
 @showcg cg_blur
 #馬份
+@voice draconia_ch1_11_060
 「波特！波特！」
 #
 一抹淺金色的頭髮，垂在我的眼前。
 有什麼溫熱的東西，一滴一滴地落在我的臉上。
 ……是眼淚嗎？
 #馬份
+@voice draconia_ch1_11_061
 「笨蛋……你給我醒過來……」
+@voice draconia_ch1_11_062
 「不准死……你聽到沒有……」
 @hidecg
 @hide draconia

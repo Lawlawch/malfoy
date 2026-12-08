@@ -35,8 +35,8 @@ export const characters = {
   mcgonagall:  { name: "麥教授",   faces: ["normal", "angry"] },
   sorting_hat: { name: "分類帽",   faces: ["normal"] },
   neville:     { name: "奈威",     faces: ["normal", "happy", "sad", "cry", "panic"], outfits: ["casual", "gryffindor"], outfit: "casual" },
-  fred:        { name: "弗雷",     faces: ["normal"] },
-  george:      { name: "喬治",     faces: ["normal"] },
+  fred:        { name: "弗雷",     faces: ["normal"], outfits: ["casual", "gryffindor"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 F）、gryffindor 葛來分多校服
+  george:      { name: "喬治",     faces: ["normal"], outfits: ["casual", "gryffindor"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 G）、gryffindor 葛來分多校服
   dumbledore:  { name: "鄧不利多", faces: ["normal", "happy"] },
   percy:       { name: "派西",     faces: ["normal"] },
   pansy:       { name: "潘西",     faces: ["normal", "happy", "sad", "angry", "smug", "disdain", "surprised", "panic", "cry"] },

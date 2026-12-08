@@ -45,6 +45,7 @@
 我掉轉光輪，朝看台俯衝下去，在她面前停住。
 @show draconia surprised
 #馬份
+@voice draconia_ch1_06_001
 「你、你幹嘛突然飛過來！」
 #哈利
 「這句話應該是我問妳吧？」
@@ -52,6 +53,7 @@
 「波特！金探子不在看台上！」
 @face draconia shy
 #馬份
+@voice draconia_ch1_06_002
 「快、快回去練習啦！你們隊長在叫你！」
 #
 我只好飛回去。回頭看的時候，她還站在那裡。
@@ -75,10 +77,12 @@
 @show draconia normal
 直到我走近，她才像是剛回過神一樣，馬上挺直了背。
 #馬份
+@voice draconia_ch1_06_003
 「我、我只是路過。」
 #哈利
 「路過魁地奇球場？史萊哲林的地窖在城堡的另一頭耶。」
 #馬份
+@voice draconia_ch1_06_004
 「散、散步不行嗎！」
 #
 她嘴上這麼說，視線卻一直往我手上的光輪兩千飄。
@@ -91,22 +95,27 @@
 「要騎騎看嗎？」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_06_005
 「……真、真的可以？」
 @if c5_broom == 1
 @face draconia cute
 #馬份
+@voice draconia_ch1_06_006
 「上次只拿了一下……這次總可以騎了吧？」
 @elif c5_broom == 2
 @face draconia smug
 #馬份
+@voice draconia_ch1_06_007
 「我、我只是想確認一下，它到底值不值得我父親買十把。」
 @elif c5_broom == 3
 @face draconia smug
 #馬份
+@voice draconia_ch1_06_008
 「哼。你說過要借我騎的，我可沒忘。」
 @elif c5_broom == 4
 @face draconia disdain
 #馬份
+@voice draconia_ch1_06_009
 「哼。現在把你的『私人東西』借我了？那我就勉為其難幫你鑑定一下吧。」
 @endif
 @showcg cg_pitch_solo
@@ -117,11 +126,14 @@
 原來她飛起來的時候，是會笑的。
 她降落在我面前，臉頰紅撲撲的，頭髮亂成一團。
 #馬份
+@voice draconia_ch1_06_010
 「……比學校那些破掃帚好太多了。」
 @hidecg
 @face draconia shy
+@voice draconia_ch1_06_011
 「謝……」
 @face draconia cute
+@voice draconia_ch1_06_012
 「……沒什麼。」
 @jump *c6_fly_end
 *c6_fly_b
@@ -129,22 +141,27 @@
 「一起飛吧。光輪借妳，我去拿一把學校的掃帚。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_06_005
 「……真、真的可以？」
 @if c5_broom == 1
 @face draconia cute
 #馬份
+@voice draconia_ch1_06_006
 「上次只拿了一下……這次總可以騎了吧？」
 @elif c5_broom == 2
 @face draconia smug
 #馬份
+@voice draconia_ch1_06_007
 「我、我只是想確認一下，它到底值不值得我父親買十把。」
 @elif c5_broom == 3
 @face draconia smug
 #馬份
+@voice draconia_ch1_06_008
 「哼。你說過要借我騎的，我可沒忘。」
 @elif c5_broom == 4
 @face draconia disdain
 #馬份
+@voice draconia_ch1_06_009
 「哼。現在把你的『私人東西』借我了？那我就勉為其難幫你鑑定一下吧。」
 @endif
 #
@@ -153,6 +170,7 @@
 等我飛上去的時候，她已經在空中等我了。
 @face draconia smug
 #馬份
+@voice draconia_ch1_06_018
 「波特，你那把破掃帚，追得上我嗎？」
 #
 她說完就衝了出去。我拚命追在後面。
@@ -162,6 +180,7 @@
 @face draconia happy
 降落的時候，我們兩個都喘得說不出話。
 #馬份
+@voice draconia_ch1_06_019
 「……下次換你騎光輪，我騎那把破掃帚，照樣贏你。」
 @jump *c6_fly_end
 *c6_fly_c
@@ -169,8 +188,10 @@
 「天快黑了，我先回去了。」
 @face draconia sad
 #馬份
+@voice draconia_ch1_06_020
 「……喔。」
 @face draconia disdain
+@voice draconia_ch1_06_021
 「那、那你快回去啊，誰要你陪了。」
 #
 她轉身就走，走得很快。
@@ -181,6 +202,7 @@
 #
 天色暗下來了。她把光輪還給我，低頭理了理頭髮。
 #馬份
+@voice draconia_ch1_06_022
 「……今天的事，不准跟任何人說。」
 @endif
 @hide draconia
@@ -299,9 +321,12 @@
 「……妳在這裡幹嘛？」
 @face draconia normal
 #馬份
+@voice draconia_ch1_06_023
 「剛、剛好經過而已。」
 @face draconia smug
+@voice draconia_ch1_06_024
 「倒是你，波特。沒有我在旁邊提醒，你有沒有認真上課？」
+@voice draconia_ch1_06_025
 「聽說你們早上學了漂浮咒。該不會連一根羽毛都飄不起來吧？」
 #
 我抽出魔杖，對準她懷裡的那疊書。
@@ -311,10 +336,12 @@
 最上面那本書晃了一下，勉強浮起一點點，又「啪」地掉回她懷裡。
 @face draconia happy
 #馬份
+@voice draconia_ch1_06_026
 「……噗。被我說中了吧？」
 #
 她把書往臂彎裡一夾，伸手抓住了我握魔杖的手腕。
 #馬份
+@voice draconia_ch1_06_027
 「笨死了。手腕要這樣——一揮、一點。」
 #
 她帶著我的手，在空中比了一次。
@@ -322,6 +349,7 @@
 @face draconia shy
 她好像這時才發現自己抓著我的手，耳根一下子紅了，卻沒有馬上放開。
 #馬份
+@voice draconia_ch1_06_028
 「看、看什麼。唸啊。」
 @choice 她還抓著我的手，我該怎麼做？
 - 乖乖唸咒 -> *c6_lesson_a | bond+1 c6_lesson=1
@@ -334,11 +362,13 @@
 這一次，兩本書搖搖晃晃地飄了起來，一路升到她的鼻子前面。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_06_029
 「哇——！」
 #
 她這才甩開我的手，手忙腳亂地把書撈回懷裡抱緊，接著清了清喉嚨。
 @face draconia happy
 #馬份
+@voice draconia_ch1_06_030
 「……還勉強算可以吧。是我教得好。」
 @jump *c6_lesson_end
 *c6_lesson_b
@@ -346,10 +376,12 @@
 「妳的手好涼。」
 @face draconia shy
 #馬份
+@voice draconia_ch1_06_031
 「……！誰、誰叫你注意這種事的！」
 #
 她的手縮了一下，最後還是沒有放開，只是握得更用力了，像是在賭氣。
 #馬份
+@voice draconia_ch1_06_032
 「少廢話，快唸！」
 #哈利
 「溫、溫咖癲啦唯啊薩。」
@@ -357,11 +389,13 @@
 兩本書搖搖晃晃地飄了起來，一路升到她通紅的臉前面。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_06_029
 「哇——！」
 #
 她這才甩開我的手，手忙腳亂地把書撈回懷裡抱緊，接著清了清喉嚨。
 @face draconia happy
 #馬份
+@voice draconia_ch1_06_030
 「……還勉強算可以吧。是我教得好。」
 @jump *c6_lesson_end
 *c6_lesson_c
@@ -371,6 +405,7 @@
 #
 她像被燙到一樣，一下子鬆開了手。
 #馬份
+@voice draconia_ch1_06_035
 「……哼。隨便你。」
 #
 我照著剛才的手勢揮了一下，卻怎麼也想不起來，最後那一點該往哪裡點。
@@ -380,7 +415,9 @@
 最上面那本書抖了一下，浮起不到一指高，又「啪」地掉回她懷裡。
 @face draconia smug
 #馬份
+@voice draconia_ch1_06_036
 「……噗。」
+@voice draconia_ch1_06_037
 「看吧。不聽本小姐的，就是這種下場。」
 #
 她抱緊懷裡的書，下巴抬得高高的，一副「你求我我也不教了」的樣子。
@@ -390,7 +427,9 @@
 她看了一眼站在我旁邊的榮恩。榮恩從中午到現在，一直垂頭喪氣的。
 @face draconia smug
 #馬份
+@voice draconia_ch1_06_038
 「衛斯理，你那張臉是怎麼回事？」
+@voice draconia_ch1_06_039
 「該不會是咒語學不會，被教授罵了吧？」
 @face ron angry
 #榮恩
@@ -402,6 +441,7 @@
 馬份抱著書，愣在原地。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_06_040
 「……衛斯理是喝錯魔藥了嗎？突然發什麼脾氣。」
 #
 我在想，到底該不該跟馬份說，榮恩和妙麗的事。
@@ -420,12 +460,17 @@
 榮恩說的那句話被妙麗聽見了，她哭著跑走，連下午的課也沒有來。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_06_041
 「……就這樣？」
+@voice draconia_ch1_06_042
 「這次我難得同意衛斯理。」
+@voice draconia_ch1_06_043
 「畢竟是麻瓜家庭出身的土包子，以為學會一個咒語、多讀兩本書，就能到處顯擺。」
+@voice draconia_ch1_06_044
 「那股麻瓜味，怎樣都洗不掉。」
 @if c3_lib == 1
 #馬份
+@voice draconia_ch1_06_045
 「上次在圖書館也是，一開口就報上全名和學院，好像怕別人不知道她多用功。」
 @endif
 @choice 她也說了這種話，我該怎麼回應？
@@ -440,11 +485,14 @@
 她愣住了。這是我第一次用這種語氣跟她說話。
 @face draconia sad
 #馬份
+@voice draconia_ch1_06_046
 「……兇、兇什麼。」
 #
 她抱緊懷裡的書，嘴唇抿得緊緊的，眼神難得閃躲了一下。
 #馬份
+@voice draconia_ch1_06_047
 「……這算什麼。」
+@voice draconia_ch1_06_048
 「……我只是實話實說而已。」
 @jump *c6_shut_end
 *c6_shut_b
@@ -452,6 +500,7 @@
 我什麼也沒說，只是看著她。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_06_049
 「……幹嘛這樣看我？我又沒說錯。」
 #哈利
 「我沒說什麼。」
@@ -460,7 +509,9 @@
 她抱緊懷裡的書，嘴唇抿得緊緊的，眼神難得閃躲了一下。
 @face draconia sad
 #馬份
+@voice draconia_ch1_06_047
 「……這算什麼。」
+@voice draconia_ch1_06_048
 「……我只是實話實說而已。」
 @jump *c6_shut_end
 *c6_shut_c
@@ -468,9 +519,12 @@
 「即使如此，妙麗也是很努力的。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_06_052
 「……你在替那個萬事通說話？」
 @face draconia angry
+@voice draconia_ch1_06_053
 「哼。你該不會以為只有她才用功吧？」
+@voice draconia_ch1_06_054
 「我只是不屑像她那樣在課堂上出風頭罷了！」
 #
 說完這句話，她似乎察覺到自己的反應有些太激動，連忙清了清嗓子轉開視線。
@@ -478,6 +532,7 @@
 「那妳是承認，妙麗是個很努力的人吧？」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_06_055
 「……無聊，我懶得跟你爭這個。」
 *c6_shut_end
 @jump *c6_tell_end
@@ -486,7 +541,9 @@
 「沒什麼。他今天心情不好。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_06_056
 「波特，你說謊的技術還是一樣爛。」
+@voice draconia_ch1_06_057
 「算了……你不想說就算了。」
 #
 她轉身走了，可是走到樓梯口，又回頭看了我一眼。
@@ -675,6 +732,7 @@
 @showcg cg_shield
 @show draconia angry
 #馬份
+@voice draconia_ch1_06_058
 「溫咖癲啦唯啊薩！」
 #
 那塊碎片停在了半空中，離妙麗的頭只差一點點。
@@ -682,12 +740,14 @@
 她讓碎片落到一旁，衝到妙麗身邊，張開雙手擋在她前面。
 @face draconia panic
 #馬份
+@voice draconia_ch1_06_059
 「格、格蘭傑！妳沒事吧！」
 #
 妙麗愣愣地看著她，連哭都忘了。
 山怪又揮起了木棒。
 @face draconia angry
 #馬份
+@voice draconia_ch1_06_060
 「衛斯理！漂浮咒！快！」
 #
 榮恩被她一吼，慌忙抽出魔杖，對準山怪手上的木棒。
@@ -768,6 +828,7 @@
 我看了她一眼，沒有開口。
 @face draconia shy
 #馬份
+@voice draconia_ch1_06_061
 「我……我只是剛好來洗手。」
 #石內卜
 「剛好。」
@@ -779,11 +840,13 @@
 「她是來找妙麗的。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_06_062
 「誰、誰是來找她的！」
 @face draconia shy
 #
 她的臉一下子紅到了耳根。
 #馬份
+@voice draconia_ch1_06_061
 「我……我只是剛好來洗手。」
 #石內卜
 「剛好。」
@@ -853,6 +916,7 @@
 #
 馬份別過臉，語氣卻不像平常那樣帶刺。
 #馬份
+@voice draconia_ch1_06_064
 「……我沒打算跟麻瓜家庭出身的傢伙打好關係。昨晚，只是路過。」
 #妙麗
 「我也還是不認同妳那套純血的想法。」
@@ -862,14 +926,17 @@
 @face draconia angry
 @if c6_snape == 1
 #馬份
+@voice draconia_ch1_06_065
 「我、我都說了，是路過！」
 @elif c6_snape == 2 or c6_snape == 3
 #馬份
+@voice draconia_ch1_06_066
 「我、我只是剛好去洗手而已！」
 @endif
 #妙麗
 「是嗎？那我就當是這樣吧。」
 #馬份
+@voice draconia_ch1_06_067
 「哼。」
 #
 妙麗笑了。那是我第一次看見她對馬份笑。
@@ -877,6 +944,7 @@
 #榮恩
 「……這個世界是怎麼了？」
 #馬份
+@voice draconia_ch1_06_068
 「閉嘴，衛斯理。」
 @face ron angry
 #榮恩
@@ -890,13 +958,18 @@
 @hide hermione
 @hide ron
 #馬份
+@voice draconia_ch1_06_069
 「波特，你等一下。」
 @face draconia angry
+@voice draconia_ch1_06_070
 「你昨晚是瘋了嗎？跑去跟山怪打架？」
+@voice draconia_ch1_06_071
 「你為什麼不叫我？那種咒語，我比衛斯理熟練多了！」
 @face draconia sad
+@voice draconia_ch1_06_072
 「……要是你出了什麼事……」
 @face draconia cute
+@voice draconia_ch1_06_073
 「我、我是說！要是你出了事，誰來當我的對手！」
 #
 她說得很大聲，耳根卻瞬間紅透了。

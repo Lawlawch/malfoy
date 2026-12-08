@@ -9,7 +9,8 @@
    背景音樂（v1.2.5 起）也用 Web Audio：iOS 不會把它當成「正在播放」的媒體放進控制中心，
    而且淡入淡出用 GainNode，iPhone 上也能真的漸弱（<audio> 的音量在 iOS 不能調）。
    每首整首解碼放進記憶體，只快取最近 3 首；不支援 Web Audio 的瀏覽器退回 new Audio()。
-   語音維持 new Audio()。
+   語音（v1.4.5 起）也用 Web Audio：iPhone 上 new Audio() 每句都要等下載與媒體播放器啟動，約慢 0.45 秒才出聲。
+   改成播到某句時先預載後面幾句語音並解碼，輪到時直接從記憶體播；只快取最近 8 句。
    ============================================================= */
 import { cfg, DEBUG } from "./core.js";
 
@@ -195,9 +196,30 @@ export function preloadSe(names) { if (getCtx()) names.forEach((n) => load(url("
 export function currentBgm() { return bgmName; }
 export function stopAll() { playBgm(""); stopVoice(); }
 
-let voice = null;
-export function stopVoice() { if (voice) { voice.pause(); voice = null; } }
-export function voicePlaying() { return !!(voice && !voice.paused && !voice.ended); }   // 自動模式用：語音還在唸就先不換句
+let voice = null, voiceTok = 0;
+const voiceBufs = new Map(), VOICE_KEEP = 8;   // 語音解碼後約 1 MB／句，只留最近幾句
+function loadVoice(name) {
+  const path = url("voice", name);
+  if (voiceBufs.has(path)) { const b = voiceBufs.get(path); voiceBufs.delete(path); voiceBufs.set(path, b); return b; }   // 移到最新
+  const p = fetch(path).then((r) => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+    .then((ab) => new Promise((res, rej) => { const q = ctx.decodeAudioData(ab, res, rej); if (q && q.then) q.then(res, rej); }))
+    .catch(() => null);
+  voiceBufs.set(path, p);
+  p.then((b) => { if (!b) voiceBufs.delete(path); else if (voiceBufs.get(path) === p) voiceBufs.set(path, b); });
+  while (voiceBufs.size > VOICE_KEEP) voiceBufs.delete(voiceBufs.keys().next().value);
+  return p;
+}
+// 預先下載、解碼接下來幾句語音（不播放）
+export function prefetchVoice(names) { if (getCtx()) names.forEach((n) => loadVoice(n)); }
+export function stopVoice() {
+  voiceTok++;
+  if (!voice) return;
+  if (voice.pause) voice.pause();
+  else { voice.done = true; try { voice.src && voice.src.stop(); } catch (e) {} voice.gain.disconnect(); }
+  voice = null;
+}
+// 自動模式用：語音還在唸（或還在載入）就先不換句
+export function voicePlaying() { return !!(voice && (voice.pause ? !voice.paused && !voice.ended : !voice.done)); }
 export function playSe(name, vol = 100) {
   if (!unlocked) return;
   const v = Math.min(1, (cfg().se / 100) * (vol / 100));
@@ -209,9 +231,27 @@ export function playSe(name, vol = 100) {
 export function playVoice(name, vol = 100) {
   stopVoice();
   if (!unlocked) return;
-  voice = new Audio(url("voice", name));
-  voice.volume = Math.min(1, (cfg().voice / 100) * (vol / 100));
-  voice.play().catch(() => {});
+  const v = Math.min(1, (cfg().voice / 100) * (vol / 100));
+  const c = getCtx();
+  if (!c) {                                    // 不支援 Web Audio 的瀏覽器
+    voice = new Audio(url("voice", name));
+    voice.volume = v;
+    voice.play().catch(() => {});
+    return;
+  }
+  if (c.state !== "running") c.resume().catch(() => {});
+  const g = c.createGain(); g.gain.value = v; g.connect(c.destination);
+  const cur = { gain: g, src: null, done: false };
+  voice = cur;
+  const tok = voiceTok;
+  const go = (b) => {
+    if (tok !== voiceTok || !b) { if (tok === voiceTok) { cur.done = true; g.disconnect(); } return; }
+    const src = c.createBufferSource(); src.buffer = b; src.connect(g);
+    src.onended = () => { cur.done = true; };
+    src.start(0); cur.src = src;
+  };
+  const b = loadVoice(name);
+  if (b && !b.then) go(b); else b.then(go);   // 已預載：馬上播；沒預載：下載、解碼完再播
 }
 // 設定畫面調音量時立即套用
 export function applyVolumes() { if (!bgm) return; if (bgm.gain) rampGain(bgm.gain, masterBgm(), 0); else { clearInterval(bgm._ft); bgm.volume = masterBgm(); } }

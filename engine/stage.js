@@ -24,7 +24,11 @@ export const bgUrl = (name) => `./assets/bg/${BG_RENAMED[name] || name}.webp`;
 // 立繪路徑：有服裝的角色是 assets/chara/<角色>/<服裝>/<表情>.webp，沒有的是 assets/chara/<角色>/<表情>.webp
 export function charaUrl(id, face, outfit) {
   const ch = story.characters[id];
-  if (ch && ch.outfits) return `./assets/chara/${id}/${ch.outfits.includes(outfit) ? outfit : (ch.outfit || ch.outfits[0])}/${face}.webp`;
+  if (ch && ch.outfits) {
+    let o = ch.outfits.includes(outfit) ? outfit : (ch.outfit || ch.outfits[0]);
+    if (ch.outfitFallback && ch.outfitFallback[o]) o = ch.outfitFallback[o];   // 該服裝的立繪還沒做好：暫用另一套（story.js 的 outfitFallback）
+    return `./assets/chara/${id}/${o}/${face}.webp`;
+  }
   return `./assets/chara/${id}/${face}.webp`;
 }
 const urlOf = (c) => charaUrl(c.id, c.face, c.outfit);

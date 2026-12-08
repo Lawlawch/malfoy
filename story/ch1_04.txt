@@ -27,7 +27,9 @@
 到了大廳，史萊哲林的長桌那邊特別熱鬧。
 @show draconia smug
 #馬份
+@voice draconia_ch1_04_001
 「飛行課？那種東西，我五歲就會了。」
+@voice draconia_ch1_04_002
 「去年暑假，我還差點撞上一架麻瓜的直升機。」
 @show pansy happy
 #潘西
@@ -55,6 +57,7 @@
 #潘西
 「哎？妮雅剛才又跟波特乾杯嗎？」
 #馬份
+@voice draconia_ch1_04_003
 「才、才沒有！我只是在喝南瓜汁！」
 #潘西
 「喔～每次都剛好在喝南瓜汁呀～」
@@ -70,6 +73,7 @@
 「波特剛才在看妳呢，妳不繼續看他嗎？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_04_004
 「潘西！」
 #
 整個早餐時間，我總覺得有一道視線在偷偷往這邊看。
@@ -160,6 +164,7 @@
 馬份抬起頭，眼神一下子冷了下來。
 @face draconia smug
 #馬份
+@voice draconia_ch1_04_005
 「哦，是嗎？那我替他放到樹梢上，讓隆巴頓自己爬上去拿好了。」
 @hide ron
 #
@@ -182,15 +187,19 @@
 她愣了一下，好像沒想到我會用這種語氣跟她說話。
 @face draconia smug
 #馬份
+@voice draconia_ch1_04_006
 「我才不要。」
 @if c1_open == 1 or c1_open == 3
 #馬份
+@voice draconia_ch1_04_007
 「你還記得在斜角巷的時候，我跟你說過的話嗎？」
 @elif c1_open == 2
 #馬份
+@voice draconia_ch1_04_008
 「我可是從小就在騎掃帚的。」
 @endif
 #馬份
+@voice draconia_ch1_04_009
 「現在就讓你見識一下。」
 @jump *c4_chase_end
 *c4_chase_b
@@ -198,8 +207,10 @@
 「馬份！給我放下！」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_04_010
 「我才不要。」
 @face draconia smug
+@voice draconia_ch1_04_011
 「有種就上來拿啊，波特！」
 @jump *c4_chase_end
 *c4_chase_c
@@ -207,8 +218,10 @@
 「比賽吧，看誰更快。」
 @face draconia happy
 #馬份
+@voice draconia_ch1_04_012
 「好啊！誰怕誰！」
 @face draconia smug
+@voice draconia_ch1_04_013
 「到時候輸了，可別哭著找教授告狀！」
 *c4_chase_end
 #
@@ -225,6 +238,7 @@
 好像我天生就知道該怎麼飛。往前傾，掃帚就往前衝；往後拉，它就往上爬。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_04_014
 「你……真的是第一次騎？」
 #
 我沒有回答，壓低掃帚柄，朝她追了過去。
@@ -233,6 +247,7 @@
 最後，我的掃帚和她的並排在了一起。
 @face draconia smug
 #馬份
+@voice draconia_ch1_04_015
 「……哼。我就勉強承認你有點實力吧。這記憶球就……」
 #哈利
 「小心！」
@@ -250,7 +265,9 @@
 她的手很涼，抓得很緊。我感覺得到，她在發抖。
 @face draconia shy
 #馬份
+@voice draconia_ch1_04_016
 「笨、笨蛋！我沒事！」
+@voice draconia_ch1_04_017
 「記憶球要掉到地上了！」
 @hidecg
 #
@@ -384,9 +401,13 @@
 @show draconia sad
 是馬份。她好像在這裡等了很久，袍子的下襬還沾著草屑。
 #馬份
+@voice draconia_ch1_04_018
 「……怎麼樣？」
+@voice draconia_ch1_04_019
 「麥教授說了什麼？你、你不會真的被退學了吧？」
+@voice draconia_ch1_04_020
 「如果被退學的話……我會寫信給父親，叫他讓學校撤銷這個決定。」
+@voice draconia_ch1_04_021
 「父親是學校的董事。他說的話，校長也要聽。」
 #
 她說得很快，好像怕自己一停下來，就說不下去了。
@@ -399,8 +420,11 @@
 「麥教授邀請我加入球隊了。搜捕手……不過木透要我保密，妳別說出去。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_04_022
 「……什麼？」
+@voice draconia_ch1_04_023
 「一年級……進代表隊？」
+@voice draconia_ch1_04_024
 「……這怎麼可能？」
 #
 她愣了好一會兒，然後很快地別過臉。
@@ -410,7 +434,9 @@
 「沒事。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_04_025
 「沒事？麥教授把你抓走，會是沒事？」
+@voice draconia_ch1_04_026
 「波特，你說謊的技術爛透了。」
 #
 她一直盯著我，盯到我受不了。
@@ -418,7 +444,9 @@
 「……好吧。麥教授要我加入葛來分多的球隊。當搜捕手。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_04_027
 「……一年級？進代表隊？」
+@voice draconia_ch1_04_024
 「……這怎麼可能？」
 #
 她愣了好一會兒，然後很快地別過臉。
@@ -428,31 +456,38 @@
 「我……被開除了。」
 @face draconia cry
 #馬份
+@voice draconia_ch1_04_029
 「……真的？」
 #
 她的眼眶一下子紅了。
 #馬份
+@voice draconia_ch1_04_030
 「不行！我現在就去寫信，父親一定有辦法——」
 #
 她轉身就要跑。看著她急成那樣，我心裡既感動又有點過意不去，忍不住嘴角一揚。
 @face draconia angry
 #馬份
+@voice draconia_ch1_04_031
 「……你在笑什麼？」
+@voice draconia_ch1_04_032
 「你都快被開除了，還笑得出來！」
 #哈利
 「騙妳的。麥教授要我加入葛來分多的球隊，當搜捕手。」
 #馬份
+@voice draconia_ch1_04_033
 「你、你這個人！」
 #
 她氣得滿臉通紅，舉起手作勢要打我，最後還是放了下來。
 *c4_ask_end
 @face draconia normal
 #馬份
+@voice draconia_ch1_04_034
 「哼……算你運氣好。」
 #
 她沒有再多說什麼，轉身走下了樓梯。
 走到一半，她停下來，沒有回頭。
 #馬份
+@voice draconia_ch1_04_035
 「……恭喜你。」
 @hide draconia
 #
@@ -514,21 +549,29 @@
 @bgm draconia
 @show draconia normal
 #馬份
+@voice draconia_ch1_04_036
 「波特。」
+@voice draconia_ch1_04_037
 「一年級就當上搜捕手，挺威風的嘛。」
 @face draconia smug
+@voice draconia_ch1_04_038
 「以第一次騎掃帚來說，勉強還算可以吧。」
 #
 明明在天上的時候，她還一臉震驚地問我是不是第一次騎。
 #馬份
+@voice draconia_ch1_04_039
 「不過，總不能一直讓葛來分多出風頭。」
+@voice draconia_ch1_04_040
 「我也要讓大家見識一下，史萊哲林的厲害。」
 @face draconia normal
+@voice draconia_ch1_04_041
 「我要用行動證明給你看——真正有資格上場的人，是我。」
+@voice draconia_ch1_04_042
 「就今晚吧。巫師決鬥，只准用魔杖，不准碰到對方。」
 #哈利
 「……巫師決鬥？」
 #馬份
+@voice draconia_ch1_04_043
 「你該不會連巫師決鬥是什麼都沒聽過吧？」
 @face ron disdain
 #榮恩
@@ -539,19 +582,23 @@
 「我來當他的見證人。妳的呢？」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_04_044
 「克拉。」
 @show crabbe
 #
 克拉在她身後點了點頭。
 @face draconia normal
 #馬份
+@voice draconia_ch1_04_045
 「午夜十二點，獎盃室見。那裡從來不上鎖。」
 #哈利
 「為什麼一定要用決鬥來較量？」
 @face draconia normal
 #馬份
+@voice draconia_ch1_04_046
 「要不是我拿走記憶球，你哪有機會被麥教授看到？」
 @face draconia cute
+@voice draconia_ch1_04_047
 「你能進球隊，有一半是我的功勞。所以，你不能不來！」
 #
 她說得理直氣壯，眼睛卻不太敢看我。
@@ -570,8 +617,11 @@
 「好，我會去。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_04_048
 「哼，這才像話。」
+@voice draconia_ch1_04_049
 「波特，希望你能撐得久一點。」
+@voice draconia_ch1_04_050
 「要是敢爽約或遲到，你就等著瞧。」
 #
 我也不知道為什麼要答應。
@@ -589,8 +639,11 @@
 她眼神黯了下來，嘴唇輕輕動了動，像是嚥下了沒說出口的話。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_04_051
 「哼。」
+@voice draconia_ch1_04_052
 「馬份說話算話。」
+@voice draconia_ch1_04_053
 「無論你來不來，我都會在那裡等你。」
 *c4_go_end
 @hide draconia

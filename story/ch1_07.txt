@@ -222,33 +222,43 @@
 隔天早上，我一個人去上變形學，在樓梯口被一個熟悉的聲音叫住。
 @show draconia smug
 #馬份
+@voice draconia_ch1_07_001
 「喲，波特。」
 @if c7_book == 1
 #馬份
+@voice draconia_ch1_07_002
 「聽說你跟石內卜教授說，那本魁地奇的書是課本？」
+@voice draconia_ch1_07_003
 「說謊之前，能不能先看一下封面？」
 @elif c7_book == 2
 #馬份
+@voice draconia_ch1_07_004
 「聽說石內卜教授沒收了你的書？連圖書館的規矩都不懂，扣五分真是活該。」
 @elif c7_book == 3
 #馬份
+@voice draconia_ch1_07_005
 「聽說你當面頂撞石內卜教授？葛來分多一口氣被扣了十五分？」
 #
 她嘴上在嘲笑，眼睛裡卻好像有一點……佩服？
 #馬份
+@voice draconia_ch1_07_006
 「……膽子倒是不小嘛。」
 @endif
 #馬份
+@voice draconia_ch1_07_007
 「怎麼，比賽前一天還在臨時抱佛腳？連規則都還沒搞懂嗎？」
 #
 她抬著下巴，一副看好戲的樣子。我沒接話，只是看著她，她這才有些不自在地移開視線。
 @face draconia normal
 #馬份
+@voice draconia_ch1_07_008
 「……所以呢？」
 #哈利
 「所以什麼？」
 #馬份
+@voice draconia_ch1_07_009
 「星期六啊。你、你到底準備得怎麼樣了？」
+@voice draconia_ch1_07_010
 「光輪有沒有好好保養？木透有沒有教你，博格朝你飛過來的時候要怎麼閃？」
 #
 她說得很快，眼睛卻一直沒有看我。
@@ -260,7 +270,9 @@
 她整個人僵住了，張開嘴又閉上，一時像找不到詞來接話。
 @face draconia shy
 #馬份
+@voice draconia_ch1_07_011
 「誰、誰關心你了！」
+@voice draconia_ch1_07_012
 「我只是……只是要確定史萊哲林贏得夠漂亮而已！要是你一上場就摔下來，我們贏了也不光彩！」
 #
 她的臉頰一下子漲得通紅，連耳尖都跟著發燙。
@@ -279,6 +291,7 @@
 「妳還記得四樓那隻三頭犬嗎？」
 @face draconia normal
 #馬份
+@voice draconia_ch1_07_013
 「……當然記得。我又不是你。」
 #哈利
 「還有萬聖節山怪那晚——妳有沒有注意到，石內卜教授走進女生廁所時，走路一拐一拐的？」
@@ -290,7 +303,9 @@
 甚至那隻山怪，說不定就是他放進來引開大家的。
 @face draconia angry
 #馬份
+@voice draconia_ch1_07_014
 「石內卜教授才不會做這種事！」
+@voice draconia_ch1_07_015
 「他是史萊哲林的院長。你只是因為他討厭你，就什麼壞事都往他身上推！」
 #哈利
 「我親眼看到他的腿。他自己說的，三個頭，盯不住。」
@@ -298,9 +313,12 @@
 #
 她咬著嘴唇，好一會兒都沒有說話。
 #馬份
+@voice draconia_ch1_07_016
 「……好吧。」
+@voice draconia_ch1_07_017
 「我會盯著石內卜教授，然後我就能證明，是你搞錯了。」
 @face draconia cute
+@voice draconia_ch1_07_018
 「我、我才不是為了你！是為了石內卜教授的名譽！」
 @jump *c7_snape_end
 *c7_snape_b
@@ -312,20 +330,26 @@
 #
 她瞇起眼睛看了我一會兒。
 #馬份
+@voice draconia_ch1_07_019
 「波特，你好像有什麼事瞞著我。」
 #哈利
 「……沒有。」
 #
 她怎麼知道的？
 #馬份
+@voice draconia_ch1_07_020
 「全都寫在你臉上了。」
+@voice draconia_ch1_07_021
 「不說就算了。哼，隨便你。」
 *c7_snape_end
 @endif
 @face draconia cute
 #馬份
+@voice draconia_ch1_07_022
 「總、總之，星期六不准摔下來。」
+@voice draconia_ch1_07_023
 「別丟史萊哲林的臉——」
+@voice draconia_ch1_07_024
 「我、我是說，丟你們葛來分多的臉！」
 #
 她說完，轉身就跑，淺金色的頭髮在背後甩來甩去。
@@ -358,12 +382,15 @@
 @show draconia normal
 一陣腳步聲在我們桌邊停了下來。是馬份，克拉和高爾跟在她後面。
 #馬份
+@voice draconia_ch1_07_025
 「早啊，波特。臉色這麼差？」
 @if c4_ask == 3
 #馬份
+@voice draconia_ch1_07_026
 「原來是被開除去當搜捕手啊。」
 @endif
 #馬份
+@voice draconia_ch1_07_027
 「等一下輸了，可別在大家面前哭鼻子。」
 @choice 怎麼回她？
 - 「妳會替我加油嗎？」 -> *c7_bf_a | bond+1 c7_bf=1
@@ -374,9 +401,12 @@
 「妳會替我加油嗎？」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_07_028
 「哈？」
 @face draconia angry
+@voice draconia_ch1_07_029
 「我、我是史萊哲林的人！當然是替史萊哲林加油！」
+@voice draconia_ch1_07_030
 「你是睡昏頭了嗎！」
 @jump *c7_bf_end
 *c7_bf_b
@@ -384,7 +414,9 @@
 「史萊哲林今天輸定了。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_07_031
 「哼。臉都白成這樣了，還在嘴硬。」
+@voice draconia_ch1_07_032
 「等一下被博格打下掃帚，可別說我沒提醒你。」
 @jump *c7_bf_end
 *c7_bf_c
@@ -392,8 +424,10 @@
 「……謝謝。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_07_033
 「謝什麼？我是在嘲笑你耶。」
 @face draconia shy
+@voice draconia_ch1_07_034
 「……白痴。」
 *c7_bf_end
 @if bond >= 70
@@ -404,7 +438,9 @@
 然後，她在桌子底下伸過手來，將一顆包著糖紙的糖按進我的掌心。
 是一顆糖。金色的糖紙，我認得——是她那盒糖果裡的。
 #馬份
+@voice draconia_ch1_07_035
 「記得吃飽……」
+@voice draconia_ch1_07_036
 「還有，小心點。」
 #
 她的聲音小得幾乎聽不見。說完，她就抽回手，快步轉身追上克拉她們走了。
@@ -438,6 +474,7 @@
 她跟著克拉和高爾走了幾步，又停了下來。
 她沒有回頭，只丟下一句話。
 #馬份
+@voice draconia_ch1_07_037
 「小心點。」
 @hide draconia
 @endif
@@ -588,43 +625,58 @@
 「……妳怎麼在這裡？」
 @if c7_snape == 1
 #馬份
+@voice draconia_ch1_07_038
 「……我一直盯著石內卜教授。」
+@voice draconia_ch1_07_039
 「你的掃帚開始亂飛之後，他的眼睛就一直盯著你，眨都沒眨，嘴巴裡不停在唸著什麼。」
+@voice draconia_ch1_07_040
 「然後，格蘭傑不知道從哪裡冒出來，從教職員看台的後面擠了過去。」
+@voice draconia_ch1_07_041
 「下一秒，石內卜教授的袍子就著火了。」
+@voice draconia_ch1_07_042
 「沒過幾秒，你的掃帚就恢復正常了。」
 #
 她頓了一下，皺起眉頭。
 @face draconia disdain
 #馬份
+@voice draconia_ch1_07_043
 「可是這不代表跟石內卜教授有關。」
 @elif not c7_snape or c7_snape == 2
 #馬份
+@voice draconia_ch1_07_044
 「你的掃帚到底怎麼了？好端端的，怎麼會突然亂飛？」
+@voice draconia_ch1_07_045
 「光輪兩千是最新型的掃帚，不可能自己壞掉。」
 @face draconia surprised
+@voice draconia_ch1_07_046
 「……是有人對它下了咒嗎？」
 #
 我想起那一點藍色的火光。
 @face draconia normal
 #馬份
+@voice draconia_ch1_07_047
 「還有，剛才教職員看台那邊也出了事。石內卜教授的袍子，突然就著火了。」
+@voice draconia_ch1_07_048
 「這場比賽，奇怪的地方也太多了吧。」
 @endif
 @face draconia sad
 #
 她低下頭，聲音一下子變小了。
 #馬份
+@voice draconia_ch1_07_049
 「……幸好你沒事。」
+@voice draconia_ch1_07_050
 「嚇死人了。」
 @if c4_save == 1
 #馬份
+@voice draconia_ch1_07_051
 「……飛行課那天，你抓住我的時候，是不是也是這種感覺。」
 @endif
 #
 我愣住了。
 @face draconia cute
 #馬份
+@voice draconia_ch1_07_052
 「我、我是說，你要是在我面前摔死了，我會做惡夢的！就這樣而已！」
 @if c7_snape == 1
 @choice 怎麼回應她？
@@ -643,12 +695,15 @@
 「妳在擔心我？」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_07_053
 「誰、誰擔心你了！」
 @face draconia shy
+@voice draconia_ch1_07_054
 「我只是……我只是……」
 #
 她找了半天，好像找不到下一句話。最後，她別過臉，小聲地說。
 #馬份
+@voice draconia_ch1_07_055
 「……一點點而已。」
 @jump *c7_end_end
 *c7_end_b
@@ -660,11 +715,14 @@
 @if c7_snape == 1
 @face draconia normal
 #馬份
+@voice draconia_ch1_07_056
 「……不用謝。我說過我會盯著的。」
+@voice draconia_ch1_07_057
 「我只是說到做到而已。」
 @elif not c7_snape or c7_snape == 2
 @face draconia normal
 #馬份
+@voice draconia_ch1_07_058
 「……不用謝。我只是剛好看到而已。」
 @endif
 @jump *c7_end_end
@@ -673,12 +731,15 @@
 「我覺得就是石內卜教授。他想害我。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_07_059
 「我沒說是他！你別亂下定論！」
+@voice draconia_ch1_07_060
 「你就是一定要認定是他，對不對？」
 @face draconia sad
 #
 她瞪著我，然後垂下了眼睛。
 #馬份
+@voice draconia_ch1_07_061
 「……算了。你沒事就好。」
 @jump *c7_end_end
 *c7_end_d
@@ -689,21 +750,25 @@
 她愣了一下，嘴唇動了動，好像想反駁，卻什麼也沒說出口。
 @face draconia angry
 #馬份
+@voice draconia_ch1_07_062
 「……對，你沒有。是我自己多管閒事。」
 @face draconia sad
 #
 她瞪著我，然後垂下了眼睛。
 #馬份
+@voice draconia_ch1_07_061
 「……算了。你沒事就好。」
 *c7_end_end
 @face draconia normal
 #
 她抬起頭看我，然後皺起了眉頭。
 #馬份
+@voice draconia_ch1_07_064
 「……你的臉。」
 #哈利
 「我的臉怎麼了？」
 #馬份
+@voice draconia_ch1_07_065
 「髒死了。全是泥巴。」
 #
 大概是剛才摔在草地上的時候沾到的。我還沒來得及伸手去擦，她已經從口袋裡拿出了一條手帕。
@@ -712,49 +777,65 @@
 她靠得很近。近得我能聞到手帕上淡淡的香味，能看清楚她垂下來的睫毛。
 我一動也不敢動。
 #馬份
+@voice draconia_ch1_07_066
 「……別動。還有一點。」
 #
 過了好一會兒，她才停下手。隨即像是猛然回過神來，雙肩瞬間繃緊。
 @face draconia shy
 #馬份
+@voice draconia_ch1_07_067
 「剩、剩下的你自己擦！」
 @hidecg
 #
 她把手帕一把塞進我手裡，退開了一大步。
 #馬份
+@voice draconia_ch1_07_068
 「還有，洗乾淨了才准還我！」
+@voice draconia_ch1_07_069
 「不准跟別人說！聽到沒有！」
 @if c5_talk == 2
 @face draconia normal
 #
 她低頭沉默了片刻，再抬眼時，語氣裡少了平常的尖銳。
 #馬份
+@voice draconia_ch1_07_070
 「……那天晚上，你說要陪我練習。」
+@voice draconia_ch1_07_071
 「今天看你在天上追金探子的時候，我就在想——換作是我，一定抓得比你漂亮。」
 @face draconia smug
+@voice draconia_ch1_07_072
 「所以，說好的練習，你可別想賴掉。」
+@voice draconia_ch1_07_073
 「……明年，我一定會進代表隊。」
+@voice draconia_ch1_07_074
 「到時候，換我來抓金探子！你給我等著！」
 #哈利
 「好。我陪妳練。」
 @face draconia cute
 #馬份
+@voice draconia_ch1_07_075
 「……哼。」
 @elif c5_talk == 3
 @face draconia normal
 #
 她低頭沉默了片刻，再抬眼時，語氣裡少了平常的尖銳。
 #馬份
+@voice draconia_ch1_07_076
 「……那天晚上，你問我，我自己想不想進代表隊。」
+@voice draconia_ch1_07_077
 「我後來一直在想。」
+@voice draconia_ch1_07_078
 「今天，看你在天上追金探子的時候……我就知道答案了。」
 @face draconia smug
+@voice draconia_ch1_07_073
 「……明年，我一定會進代表隊。」
+@voice draconia_ch1_07_074
 「到時候，換我來抓金探子！你給我等著！」
 #哈利
 「好。我等妳。」
 @face draconia cute
 #馬份
+@voice draconia_ch1_07_075
 「……哼。」
 @endif
 @show pansy angry
@@ -764,6 +845,7 @@
 通道的另一頭，潘西站在那裡。她沒有笑。
 @face draconia surprised
 #馬份
+@voice draconia_ch1_07_082
 「潘、潘西……」
 #潘西
 「走了。大家都在交誼廳等妳。」

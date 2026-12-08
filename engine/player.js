@@ -106,6 +106,17 @@ export function prefetchNextBgm(script = P.script, from = P.pc) {
   }
 }
 
+// 往後找接下來 3 句語音，先下載、解碼好，輪到時才能和文字同時出聲（只往後看 300 個指令）
+export function prefetchNextVoice(script = P.script, from = P.pc, n = 3) {
+  if (!script) return;
+  const names = [];
+  for (let i = (from || 0) + 1; i < script.cmds.length && i <= from + 300 && names.length < n; i++) {
+    const c = script.cmds[i];
+    if (c.op === "voice" && c.name && !names.includes(c.name)) names.push(c.name);
+  }
+  if (names.length) audio.prefetchVoice(names);
+}
+
 /* ---------- 數值 ---------- */
 function applyFx(fx) {
   const f = P.state.f;
@@ -314,7 +325,7 @@ async function exec(c, token) {
     case "wait": if (!fast()) await sleep(c.ms); return;
     case "bgm": st.bgm = c.name; audio.playBgm(c.name, c.fade, c.vol); prefetchNextBgm(); return;
     case "se": if (!fast()) audio.playSe(c.name, c.vol); return;
-    case "voice": if (!fast()) { audio.playVoice(c.name, c.vol); P.voiceNew = true; } return;   // 語音只播到換下一句為止
+    case "voice": if (!fast()) { audio.playVoice(c.name, c.vol); P.voiceNew = true; prefetchNextVoice(); } return;   // 語音只播到換下一句為止
     case "fx": applyFx(c.fx); return;
     case "jump": return P.script.labels[c.target];
     case "jf": {
@@ -390,6 +401,7 @@ export async function startChapter(id, opt = {}) {
   try { script = await loadScript(id); } catch (e) { card && card.close(); ui.toast("讀取劇本失敗"); hooks.home && hooks.home(); return; }
   await loadFonts(script);
   prefetchNextBgm(script, -1);
+  prefetchNextVoice(script, -1);
   preloadChapterSe(script);
   if (card) await card.ready;
   if (token !== P.token) return;
@@ -577,6 +589,7 @@ export async function loadSnap(snap) {
   if (token !== P.token) return false;
   audio.playBgm(P.state.stage.bgm || "");
   prefetchNextBgm(script, P.pc - 1);
+  prefetchNextVoice(script, P.pc - 1);
   preloadChapterSe(script);
   enterGame();
   // 停在選項的存檔：把選項前最後一句補回對話框

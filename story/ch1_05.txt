@@ -117,13 +117,16 @@
 「妳的見證人呢？」
 @face draconia normal
 #馬份
+@voice draconia_ch1_05_001
 「克、克拉睡過頭了。」
+@voice draconia_ch1_05_002
 「沒有見證人，決鬥就不算數。所以……決鬥取消。」
 @face ron disdain
 #榮恩
 「……就這樣？」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_05_003
 「好了，衛斯理，沒你的事了。你可以滾了。」
 @face ron angry
 #榮恩
@@ -132,6 +135,7 @@
 #
 馬份抽出了魔杖。
 #馬份
+@voice draconia_ch1_05_004
 「叫你滾還敢頂嘴，衛斯理，你是想在這裡試試我的魔杖嗎？」
 #榮恩
 「來啊！誰怕誰！」
@@ -148,18 +152,27 @@
 @showcg cg_duel
 她走到一個玻璃櫃前，看著裡面一座小小的魁地奇獎盃。
 #馬份
+@voice draconia_ch1_05_005
 「我從小就有一個夢想，一年級就進學院代表隊。」
+@voice draconia_ch1_05_006
 「父親說，馬份家的人，什麼都要做到第一。」
+@voice draconia_ch1_05_007
 「所以今天聽到你進了球隊……算了，你飛得確實還不錯。」
+@voice draconia_ch1_05_008
 「可是也有一點嫉妒。」
 @face draconia sad
+@voice draconia_ch1_05_009
 「今天下午，我去找了石內卜教授。」
+@voice draconia_ch1_05_010
 「我問他，既然麥教授可以為你破例，史萊哲林為什麼不行。」
+@voice draconia_ch1_05_011
 「他只說，規定就是規定。」
+@voice draconia_ch1_05_012
 「要是我明年還進不了球隊，父親一定會很失望。」
 #
 她沉默了一下，嘴角扯出一個很淡的笑。
 #馬份
+@voice draconia_ch1_05_013
 「……什麼證明不證明的，我只是不甘心而已。」
 #
 原來我在樓梯口想的，沒有猜錯。
@@ -174,8 +187,11 @@
 「妳明年一定進得了。妳飛得那麼好。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_05_014
 「……那還用你說。」
+@voice draconia_ch1_05_015
 「我可是騎掃帚的天才。」
+@voice draconia_ch1_05_016
 「等我明年進了史萊哲林代表隊，你們葛來分多就別想再贏我們任何一場。」
 @jump *c5_talk_end
 *c5_talk_b
@@ -183,9 +199,12 @@
 「那我們一起練習吧。」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_05_017
 「一起？葛來分多的搜捕手，跟史萊哲林的人一起練習？」
+@voice draconia_ch1_05_018
 「你、你是白痴嗎？」
 @face draconia cute
+@voice draconia_ch1_05_019
 「……你、你要是不怕被人說閒話的話。」
 @jump *c5_talk_end
 *c5_talk_c
@@ -197,8 +216,11 @@
 @face draconia sad
 過了很久，她才很小聲地說。
 #馬份
+@voice draconia_ch1_05_020
 「……不知道。」
+@voice draconia_ch1_05_021
 「有時候，我也分不清楚，自己是因為父親的期待才想進球隊……」
+@voice draconia_ch1_05_022
 「還是因為，我本來就真的很喜歡魁地奇。」
 @jump *c5_talk_end
 *c5_talk_d
@@ -209,9 +231,12 @@
 她愣住了，剛才那點不好意思，一下子從她臉上退得乾乾淨淨。
 @face draconia angry
 #馬份
+@voice draconia_ch1_05_023
 「……『這種事』？」
+@voice draconia_ch1_05_024
 「對你來說，大概真的只是『這種事』吧。一年級就進了球隊的人，當然不會懂。」
 @face draconia disdain
+@voice draconia_ch1_05_025
 「是我自作多情，跟你說這些。」
 #
 她轉過身，把手背在身後，盯著玻璃櫃裡的獎盃，再也沒有看我。
@@ -222,14 +247,17 @@
 「喂喂，你們兩個是不是忘了我還在這裡？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_05_026
 「誰叫你要跟來！」
 #榮恩
 「是誰半夜約別人出來決鬥的？」
 #馬份
+@voice draconia_ch1_05_027
 「我約的是波特，不是你！」
 #榮恩
 「那妳怎麼不白天約？」
 #馬份
+@voice draconia_ch1_05_028
 「白、白天人太多了！」
 #
 兩個人越吵越大聲，完全忘了這裡是半夜的城堡。
@@ -244,6 +272,7 @@
 「乖寶貝，聞一聞。他們應該就在附近……」
 @face draconia panic
 #馬份
+@voice draconia_ch1_05_029
 「來不及跑了！快找地方躲起來！」
 @choice 要躲在哪裡？
 - 躲進櫃子裡 -> *c5_hide_a | bond+1 c5_hide=1
@@ -259,6 +288,7 @@
 我聽得見她又急又輕的呼吸，還有咚咚咚的聲響，分不清是我的心跳，還是她的。
 @face draconia shy
 #馬份
+@voice draconia_ch1_05_030
 「……你、你的手肘。」
 #哈利
 「……對不起。」
@@ -270,6 +300,7 @@
 我們三個一起鑽進了長桌底下，但那點狹窄的空間根本塞不下三個人。
 我被夾在兩個人中間，擠得連氣都喘不過來。
 #馬份
+@voice draconia_ch1_05_031
 「……擠死了。衛斯理，往那邊去一點！」
 #
 她越過我，用手肘狠狠頂了榮恩一下。
@@ -277,6 +308,7 @@
 #榮恩
 「痛！妳這個暴力女……」
 #馬份
+@voice draconia_ch1_05_032
 「噓！」
 @hideall
 @jump *c5_hide_end
@@ -285,6 +317,7 @@
 房間的角落，立著一副騎士盔甲。我拉著她躲到盔甲後面，榮恩鑽到了旁邊的玻璃櫃後頭。
 我們只好縮著身子蹲在後面，盔甲冰冷的金屬手肘正好抵著她的頭。
 #馬份
+@voice draconia_ch1_05_033
 「……好痛。」
 #哈利
 「噓。」
@@ -309,6 +342,7 @@
 「……是妳告密的吧！」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_05_034
 「不、不是我說的！」
 #哈利
 「別吵了。妙麗和奈威呢？」
@@ -327,6 +361,7 @@
 嘩啦一聲巨響。盔甲倒了一地，聲音在走廊裡來回迴盪，大概整座城堡都聽見了。
 @show draconia angry
 #馬份
+@voice draconia_ch1_05_035
 「衛斯理！你這個大笨蛋！」
 @show filch
 #飛七
@@ -447,13 +482,16 @@
 #
 馬份推開榮恩，抽出魔杖。
 #馬份
+@voice draconia_ch1_05_036
 「阿咯哈呣啦。」
+@se unlock
 #
 喀的一聲，門開了。
 @face ron surprised
 #榮恩
 「……妳怎麼會這個？」
 #馬份
+@voice draconia_ch1_05_037
 「這麼簡單的咒語，馬份當然會。」
 @hideall
 @bgm stop fade=3000
@@ -463,6 +501,7 @@
 飛七的腳步聲，慢慢地遠去了。
 @show draconia normal
 #馬份
+@voice draconia_ch1_05_038
 「……好險。」
 #
 她長長鬆了一口氣，卻忽然微微一僵。
@@ -497,6 +536,7 @@
 #
 我一把握緊她的手腕，使勁拉著她轉身就往門口衝。
 #馬份
+@voice draconia_ch1_05_039
 「呃！痛……」
 #
 她被我拖著跑，跌跌撞撞，可是一直沒有鬆開手。
@@ -521,6 +561,7 @@
 魔杖的尖端，只冒出了幾點火花。
 三顆頭一起撲了下來。
 #馬份
+@voice draconia_ch1_05_040
 「波特——！」
 #
 我最後聽到的，是眼鏡掉在石板地上的聲音。
@@ -550,12 +591,15 @@
 @show draconia panic
 @show ron panic
 #馬份
+@voice draconia_ch1_05_041
 「……你們，看到了嗎？」
 #榮恩
 「看到什麼？三顆頭？我看得很清楚！」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_05_042
 「不是那個，笨蛋。那隻狗的腳底下。」
+@voice draconia_ch1_05_043
 「牠站在一扇活板門上面。牠在看守什麼東西。」
 #
 我和榮恩對看了一眼。我們兩個都只顧著看那三顆頭了。
@@ -564,29 +608,35 @@
 「……我們得回去了。要是再碰到飛七，今晚就真的完了。」
 @face draconia smug
 #馬份
+@voice draconia_ch1_05_044
 「這大概是你今晚說過唯一一句有用的話，衛斯理。」
 @face draconia normal
 #
 她得往下走，回地窖去。臨下台階前，她卻停住了腳步。
 #馬份
+@voice draconia_ch1_05_045
 「……今晚的事，誰都不准說。」
+@voice draconia_ch1_05_046
 「聽到沒有，衛斯理？」
 @face ron surprised
 #榮恩
 「妳連史萊哲林的人都不說？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_05_047
 「你把我當成什麼人了！」
 @face ron angry
 #榮恩
 「我也不想跟任何人說，我半夜跟馬份一起被三頭犬追。」
 @face draconia disdain
 #馬份
+@voice draconia_ch1_05_048
 「哼。」
 @face draconia cute
 #
 她看了我一眼，好像還想說什麼，最後還是嚥了回去。
 #馬份
+@voice draconia_ch1_05_049
 「……晚安。」
 #
 說完，她便轉身跑下樓梯了。
@@ -610,6 +660,7 @@
 妙麗抽出魔杖，對著門鎖唸了一個咒語。
 #妙麗
 「阿咯哈呣啦。」
+@se unlock
 #
 喀的一聲，門開了。
 @hide hermione
@@ -773,6 +824,7 @@
 @show draconia sad
 是馬份。她白皙的眼下，也掛著一圈淡淡的青影。
 #馬份
+@voice draconia_ch1_05_050
 「……你昨晚，沒有來。」
 @choice 她說我昨晚沒有來，我該怎麼回答？
 - 「我去了。」 -> *c5_reply_a | bond+1 c5_reply=1
@@ -783,10 +835,12 @@
 「我去了。只是去得太晚了。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_05_051
 「……是嗎。」
 #
 她看了我一會兒，好像不知道該不該相信。
 #馬份
+@voice draconia_ch1_05_052
 「……下次，不准遲到。」
 #
 她轉身走回了史萊哲林的長桌。
@@ -803,6 +857,7 @@
 她盯著那張包裝紙，愣住了。
 @face draconia cute
 #馬份
+@voice draconia_ch1_05_053
 「……笨、笨蛋。去那麼晚，有什麼用。」
 #
 她一把抓起包裝紙，塞進口袋，頭也不回地走了。可是她的耳朵是紅的。
@@ -818,6 +873,7 @@
 「我已經說了，我不想跟妳決鬥。」
 @face draconia normal
 #馬份
+@voice draconia_ch1_05_054
 「……嗯。」
 #
 她沒再說話，轉身走了，背影看起來比平常還要小。
@@ -904,7 +960,9 @@
 @face draconia shy
 最後，她彷彿費了極大的力氣，才微微低下頭。
 #馬份
+@voice draconia_ch1_05_055
 「……可以讓我看一看嗎？」
+@voice draconia_ch1_05_056
 「光輪兩千。只、只看一眼就好。」
 @face ron surprised
 #
@@ -925,6 +983,7 @@
 @showcg cg_broom
 我把掃帚遞給她。她雙手接過去，捧在懷裡，好像捧著什麼寶物。
 #馬份
+@voice draconia_ch1_05_057
 「……真漂亮。」
 #
 她說得很小聲。那是我第一次聽見她用這麼溫柔的語氣說話。
@@ -935,14 +994,17 @@
 「妳是羨慕吧？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_05_058
 「誰、誰羨慕了！」
 @face draconia smug
+@voice draconia_ch1_05_059
 「這種掃帚，我寫信給父親，要買十把都行。」
 @face ron happy
 #榮恩
 「那妳幹嘛還低著頭求哈利給妳看？」
 @face draconia angry
 #馬份
+@voice draconia_ch1_05_060
 「閉嘴，衛斯理！」
 @jump *c5_broom_end
 *c5_broom_c
@@ -950,12 +1012,15 @@
 「等我練習完，借妳騎一次？」
 @face draconia surprised
 #馬份
+@voice draconia_ch1_05_061
 「……真、真的？」
 #
 她的眼睛一下子亮了。可是下一秒，她就發現克拉和高爾都在看她。
 @face draconia shy
 #馬份
+@voice draconia_ch1_05_062
 「哼。誰稀罕。」
+@voice draconia_ch1_05_063
 「……什麼時候？」
 @face ron angry
 #榮恩
@@ -970,12 +1035,15 @@
 她伸到一半的手停在半空中，慢慢地收了回去。
 @face draconia angry
 #馬份
+@voice draconia_ch1_05_064
 「……私人東西？」
 #
 她一個字一個字地重複了一遍，臉上漲得通紅。
 @face draconia smug
 #馬份
+@voice draconia_ch1_05_065
 「哼，不過是一把爛掃帚。」
+@voice draconia_ch1_05_066
 「這種東西，我寫信給父親，十把都有！」
 #
 克拉和高爾在她身後點頭，卻沒敢笑出聲。
@@ -984,6 +1052,7 @@
 「哈！吹牛誰不會，我倒要看看是不是真的有十把。」
 @face draconia angry
 #馬份
+@voice draconia_ch1_05_060
 「閉嘴，衛斯理！」
 *c5_broom_end
 @face draconia normal
@@ -991,6 +1060,7 @@
 上課的鐘聲響了。馬份清了清喉嚨，轉身走下通往地窖的樓梯。
 走了兩步，她停下來，沒有回頭。
 #馬份
+@voice draconia_ch1_05_068
 「……好好練習。別摔下來了，波特。」
 @hide draconia
 @face ron disdain

@@ -9,6 +9,7 @@
 | growl.mp3 | Freesound #398908 | quadraslayer | CC0（疊三層） |
 | cheer.mp3 | Freesound #371339 | Johanneskristjansson | CC BY 3.0（加殘響） |
 | troll_roar.mp3 | Freesound #48688 | Sea Fury | CC BY 3.0（加回音） |
-| fire_whoosh、train_whistle、hooves、whistle、cauldron_hiss、egg_crack | 程式合成 | — | — |
+| unlock.mp3 | Freesound #43707 | digifishmusic | CC BY 4.0（補低頻與走廊殘響） |
+| fire_whoosh、train_whistle、hooves、whistle、cauldron_hiss、egg_crack、scream、spell_cast | 程式合成 | — | — |
 
-CC BY 的三個（applause、cheer、troll_roar）須在遊戲內標註作者。
+CC BY 的四個（applause、cheer、troll_roar、unlock）須在遊戲內標註作者。
