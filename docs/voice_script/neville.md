@@ -22,9 +22,9 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 85 |  |  | 「……哈利？」 | [sleepy] ...Harry? |  |
+| 85 |  | normal | 「……哈利？」 | [sleepy] ...Harry? |  |
 | 90 |  | panic | 「別、別丟下我一個人。這裡好暗……」 | [scared] D-don't leave me here on my own. It's so dark... |  |
-| 435 | *c5_hide_end | panic | 「哇啊！」 | [screaming] Waaah! |  |
+| 435 | *c5_hide_end | panic | 「哇啊！」 | [screaming] Aaaah! |  |
 
 ## ch1_09　第九章　挪威脊背龍
 
@@ -52,9 +52,9 @@
 | 378 | *c10_team_c | sad | 「要是我沒有跑出去，你們也許就不會被扣那麼多分了。」 | If I hadn't gone out, maybe you wouldn't have lost so many points. |  |
 | 382 | *c10_team_c | sad | 「可是……我連一個鎖腿咒都解不開……」 | [sad] But... I can't even undo a Leg-Locker Curse... |  |
 | 383 | *c10_team_c | sad | 「大家一定覺得，我根本不該進葛來分多。」 | Everyone must think I should never have been put in Gryffindor. |  |
-| 504 | *c10_shadow_b | panic | 「哈、哈利！」 | [panicked] H-Harry! |  |
-| 535 | *c10_shadow_c | panic | 「我、我不走！我……我也是葛來分多！」 | [trembling][determined] I-I'm not leaving! I... I'm a Gryffindor too! |  |
-| 555 | *c10_shadow_d | panic | 「哈、哈利！」 | [panicked] H-Harry! | 同 L504 |
+| 504 | *c10_shadow_b |  | 「哈、哈利！」 | [panicked] H-Harry! |  |
+| 535 | *c10_shadow_c |  | 「我、我不走！我……我也是葛來分多！」 | [trembling][determined] I-I'm not leaving! I... I'm a Gryffindor too! |  |
+| 555 | *c10_shadow_d |  | 「哈、哈利！」 | [panicked] H-Harry! | 同 L504 |
 
 ## ch1_11　第十一章　活板門之下
 
@@ -63,6 +63,6 @@
 | 34 |  | panic | 「你們……又要出去了，對不對？」 | [suspicious] You're... going out again, aren't you? |  |
 | 38 |  | panic | 「我不會讓你們出去的！你們會害葛來分多又被扣分！」 | [determined] I won't let you go out! You'll get Gryffindor into even more trouble! |  |
 | 42 |  | panic | 「我……我會跟你們打！」 | [trembling] I'll... I'll fight you! |  |
-| 56 | *c11_nev_a | panic | 「你、你們每次都這樣說……」 | [upset] Y-you always say that... |  |
-| 57 | *c11_nev_a | panic | 「上次你們半夜溜出去，葛來分多被扣了那麼多分，大家到現在都還不肯跟你們說話！」 | Last time you sneaked out at night, Gryffindor lost all those points, and nobody's spoken to you since! |  |
-| 58 | *c11_nev_a | panic | 「我不會再相信你們了！」 | [shouting] I'm not going to believe you any more! |  |
+| 56 | *c11_nev_a |  | 「你、你們每次都這樣說……」 | [upset] Y-you always say that... |  |
+| 57 | *c11_nev_a |  | 「上次你們半夜溜出去，葛來分多被扣了那麼多分，大家到現在都還不肯跟你們說話！」 | Last time you sneaked out at night, Gryffindor lost all those points, and nobody's spoken to you since! |  |
+| 58 | *c11_nev_a |  | 「我不會再相信你們了！」 | [shouting] I won't believe you any more! |  |

@@ -650,7 +650,7 @@
 @hide hermione
 @bgm stop fade=3000
 @bg entrance_hall_night
-@show filch
+@show filch normal
 #飛七
 「哎呀呀……」
 「這下，你們可有大麻煩了。」

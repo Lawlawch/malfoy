@@ -10,7 +10,7 @@
 海格領著我們爬上一段長長的石階，來到一扇巨大的橡木門前。
 他舉起巨大的拳頭，在厚重的橡木門上重重敲了三下。
 門開了。站在門後的，是一位穿著翠綠色長袍、頭髮盤得一絲不苟的女巫。
-@show mcgonagall
+@show mcgonagall normal
 #麥教授
 「歡迎來到霍格華茲。我是麥教授。」
 「開學宴會馬上就要開始。在入座之前，你們要先分配學院。」
@@ -179,7 +179,7 @@
 *c2_wait_end
 @hide draconia
 @endif
-@show mcgonagall
+@show mcgonagall normal
 #
 門開了，麥教授走了回來。
 #麥教授
@@ -220,7 +220,7 @@
 全場響起掌聲。帽子朝四張桌子各鞠了一躬，然後安靜下來。
 看來不用考試也不用施法，只要戴上帽子就好。我鬆了一口氣，卻又立刻緊張起來。
 要是帽子看穿我的腦袋，發現裡面什麼都沒有，怎麼辦？
-@show mcgonagall
+@show mcgonagall normal
 #麥教授
 「我叫到名字的人，上來坐到凳子上，戴上帽子。」
 「妙麗‧格蘭傑！」
@@ -330,7 +330,7 @@
 「我們有波特了！」
 @hide fred
 @hide george
-@show mcgonagall left
+@show mcgonagall normal
 #
 我摘下帽子，腳步發軟地走向葛來分多的長桌。
 經過時，我忍不住往史萊哲林那邊看了一眼。

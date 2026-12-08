@@ -17,7 +17,7 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 723 |  | normal | 「是、是誰……這、這太不像話了……」 | [stammering] Wh-who... this is... most improper... |  |
+| 720 |  | normal | 「是、是誰……這、這太不像話了……」 | [stammering] Wh-who... th-this is... most improper... |  |
 
 ## ch1_09　第九章　挪威脊背龍
 
@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | 386 |  | panic | 「我、我不懂……為什麼要約、約在這種地方，賽佛勒斯……」 | [stammering] I-I don't see... why m-meet here, of all places, Severus... |  |
 | 391 |  | panic | 「可、可是，賽佛勒斯，我……」 | [stammering] B-but Severus, I... |  |
-| 396 |  | panic | 「我、我不知道你在說……」 | [stammering] I-I don't know what you— |  |
+| 396 |  | panic | 「我、我不知道你在說……」 | [stammering] I-I don't know what you mean— |  |
 
 ## ch1_10　第十章　禁忌森林
 
@@ -53,4 +53,4 @@
 | 970 |  | evil | 「你看到什麼了？」 | [impatient] What do you see? |  |
 | 1005 | *c11_lie_end | panic | 「主人，您的身體還不夠強壯——」 | [nervous] Master, you are not strong enough— |  |
 | 1039 | *c11_lie_end | panic | 「主人，我抓不住他——我的手——！」 | [screaming] Master, I can't hold him — my hands—! |  |
-| 1120 | *c11_fight_end | evil | 「啊啊啊啊——！」 | [screaming] Aaaaaargh—! |  |
+| 1120 | *c11_fight_end |  | 「啊啊啊啊——！」 | [screaming] Aaaaaargh—! |  |

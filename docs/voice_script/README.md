@@ -29,10 +29,10 @@
    - **描述式與聲音動作**：可用短語或動作，例如 `[trying not to cry]` `[hurt]` `[relieved]` `[determined]` `[quietly]` `[softly]` `[panicked]` `[terrified]` `[screaming]` `[hopeful]` `[sniffs]`。
    - **害羞**：一般的害羞照用 `[embarrassed]`（難為情）、`[flustered]`（慌張、結巴嘴硬）、`[hesitant]`（說不出口）；含蓄、內斂的害羞用 `[bashful]`（例：小聲承認心意、被稱讚時不吭聲）。
    - 原則（馬份）：「嘴硬心軟」的句子（逞強後轉害羞、生氣裡帶受傷、哭著罵人）優先用複合標籤；平鋪直敘的句子維持單一標籤或不加。標籤一律放在完整句子或子句之前，不放在單字中間。
-2. **不用星號**強調（v4 可能唸出來或忽略）；要加重語氣用全大寫單字（例：`NOT`、`THE Potter`），少用。
+2. **不用星號、波浪號**：星號強調、`~` 拉長音 v4 可能唸出來或停頓異常，拉長改用 `Oooh`、`...`；要加重語氣用全大寫單字（例：`NOT`、`THE Potter`），少用。
 3. **英式用詞**：Mother／Father、first-years、trunk、jumper、apologise、term、told off。
 4. **口吻**：各角色的口吻寫在各自的檔案開頭。共通：結巴寫成 `Wh-what`、`I-I`，中文「你、你」→ 英文 `Y-you`。
 5. **省略號**照原文保留（`...`），破折號用 `—`。
-6. **專有名詞**：波特 Potter、衛斯理 Weasley、克拉 Crabbe、高爾 Goyle、潘西 Pansy、隆巴頓 Longbottom、格蘭傑 Granger、麥教授 Professor McGonagall、石內卜教授 Professor Snape、鄧不利多 Dumbledore、史萊哲林 Slytherin、葛來分多 Gryffindor、魁地奇 Quidditch、搜捕手 Seeker、記憶球 Remembrall、巧克力蛙 Chocolate Frog、鵰鴞 eagle owl、獵場看守 gamekeeper、純血 pure-blood、黑魔王 the Dark Lord、學校董事 school governor、巫師決鬥 wizard's duel、獎盃室 trophy room、斑斑 Scabbers、愛落 Errol、《霍格華茲：一段歷史》Hogwarts: A History、柏蒂全口味豆 Bertie Bott's Every Flavour Beans、差點沒頭的尼克 Nearly Headless Nick、級長 prefect、男學生會長 Head Boy、巫師棋 wizard chess、毛毛 Fluffy、蘿蔔（龍）Norbert、魔法石 the Philosopher's Stone、長生不老藥 the Elixir of Life、尼樂‧勒梅 Nicolas Flamel、整整石化 Petrificus Totalus、凍火咒 Flame-Freezing Charm、芽菜教授 Professor Sprout、飛七 Filch、皮皮鬼 Peeves、魔鬼網 Devil's Snare、藥草學 Herbology、龐芮夫人 Madam Pomfrey、雷文克勞 Ravenclaw、吼叫信（紅色信封）Howler、去去，武器走 Expelliarmus、學院盃 House Cup、選拔 trials。
+6. **專有名詞**：波特 Potter、衛斯理 Weasley、克拉 Crabbe、高爾 Goyle、潘西 Pansy、隆巴頓 Longbottom、格蘭傑 Granger、麥教授 Professor McGonagall、石內卜教授 Professor Snape、鄧不利多 Dumbledore、史萊哲林 Slytherin、葛來分多 Gryffindor、魁地奇 Quidditch、搜捕手 Seeker、記憶球 Remembrall、巧克力蛙 Chocolate Frog、鵰鴞 eagle owl、獵場看守 gamekeeper、純血 pure-blood、黑魔王 the Dark Lord、學校董事 school governor、巫師決鬥 wizard's duel、獎盃室 trophy room、斑斑 Scabbers、愛落 Errol、《霍格華茲：一段歷史》Hogwarts: A History、柏蒂全口味豆 Bertie Bott's Every Flavour Beans、差點沒頭的尼克 Nearly Headless Nick、級長 prefect、男學生會長 Head Boy、巫師棋 wizard chess、毛毛 Fluffy、蘿蔔（龍）Norbert、魔法石 the Philosopher's Stone（每場首次或重點處用全稱，之後代稱用 the Stone）、長生不老藥 the Elixir of Life、尼樂‧勒梅 Nicolas Flamel、整整石化 Petrificus Totalus、凍火咒 Flame-Freezing Charm、芽菜教授 Professor Sprout、飛七 Filch、皮皮鬼 Peeves、魔鬼網 Devil's Snare、藥草學 Herbology、龐芮夫人 Madam Pomfrey、雷文克勞 Ravenclaw、吼叫信（紅色信封）Howler、去去，武器走 Expelliarmus、學院盃 House Cup、選拔 trials。
 7. **重複台詞**：不同分支裡中英文和語氣標籤都相同的句子，共用同一個音檔（備註會寫「同 Lxx」）；字一樣但情境語氣不同就分開生成。
 8. **行號**會隨劇本加指令而位移，插 `@voice` 時以台詞文字定位。

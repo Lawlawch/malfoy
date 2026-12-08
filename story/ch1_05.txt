@@ -80,7 +80,7 @@
 @hide hermione
 #
 走廊的角落裡，忽然傳來一聲含糊的夢話。
-@show neville
+@show neville normal
 #奈威
 「……哈利？」
 #
@@ -323,7 +323,7 @@
 「噓。」
 @hideall
 *c5_hide_end
-@show filch
+@show filch normal
 #
 門被推開了。
 #飛七
@@ -363,7 +363,7 @@
 #馬份
 @voice draconia_ch1_05_035
 「衛斯理！你這個大笨蛋！」
-@show filch
+@show filch normal
 #飛七
 「在那邊！跑不掉的！」
 @hide filch
@@ -428,7 +428,7 @@
 #
 另一頭的門外，是一條長長的走廊，兩旁站滿了一副副騎士盔甲。
 我們四個壓低身子，貼近陰影一步一步往前摸索。
-@show neville
+@show neville normal
 走到一半，一隻老鼠從我們腳邊竄了過去。
 @face neville panic
 #奈威
@@ -437,7 +437,7 @@
 奈威驚叫一聲，一把抓住榮恩，兩個人一起撞上了旁邊的一副盔甲。
 @se item_drop
 嘩啦一聲巨響。盔甲倒了一地，聲音在走廊裡來回迴盪，大概整座城堡都聽見了。
-@show filch
+@show filch normal
 #飛七
 「在那邊！跑不掉的！」
 @hide filch

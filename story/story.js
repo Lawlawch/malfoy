@@ -50,7 +50,6 @@ export const characters = {
   peeves:      { name: "皮皮鬼",   faces: ["normal"], alpha: 0.7 },   // alpha：立繪半透明（幽靈）
   nick:        { name: "差點沒頭的尼克", faces: ["normal"], alpha: 0.7 },   // 葛來分多的幽靈（第二章新增）
   flint:       { name: "弗林",     faces: ["normal"] },
-  pince:       { name: "平斯夫人", faces: ["normal"] },
   pomfrey:     { name: "龐芮夫人", faces: ["normal"] },
   narcissa:    { name: "水仙", faces: ["normal"] },
   lucius:      { name: "魯休思", faces: ["normal", "smug", "angry"] },   // 馬份的父親；smug＝囂張挑釁的閉嘴冷笑、angry＝冷漠沉著的狂怒

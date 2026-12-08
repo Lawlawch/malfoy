@@ -95,7 +95,7 @@
 | 456 | *c3_shelf_end | sad | 「……說真的，下棋是我在家裡唯一贏得過哥哥們的事。」 | [sad] ...Honestly, chess is the only thing I've ever beaten my brothers at. |  |
 | 457 | *c3_shelf_end | sad | 「比爾是男學生會長，查理是魁地奇隊長，派西是級長，弗雷和喬治……很會惹麻煩。」 | Bill was Head Boy, Charlie was Quidditch captain, Percy's a prefect, and Fred and George... are brilliant at causing trouble. |  |
 | 458 | *c3_shelf_end | sad | 「不管我做什麼，都有人已經做過了。」 | [sighs] Whatever I do, someone's already done it. |  |
-| 465 | *c3_shelf_end | happy | 「……對耶。」 | [surprised] ...Hey, yeah. |  |
+| 465 | *c3_shelf_end | happy | 「……對耶。」 | [surprised] ...Oh, yeah. |  |
 | 466 | *c3_shelf_end | happy | 「再來一盤！這次我讓你一個城堡！」 | [excited] Another game! I'll give you a castle this time! |  |
 | 731 | *c3_cauldron_end | angry | 「別理她。今天真是糟透了。」 | [annoyed] Ignore her. What a rubbish day. |  |
 | 734 | *c3_cauldron_end | angry | 「不過，她上課時為什麼要暗中幫你？」 | [curious] Still, why was she secretly helping you in class? |  |
@@ -120,7 +120,7 @@
 | 545 |  | disdain | 「……他剛剛說的是『頂多』吧？」 | [suspicious] ...Did he just say 'at most'? |  |
 | 578 |  | disdain | 「他當然聽過！」 | [annoyed] Course he has! |  |
 | 582 |  | disdain | 「我來當他的見證人。妳的呢？」 | [smug] I'm his second. Who's yours? |  |
-| 661 | *c4_go_end | disdain | 「這是我們的事。」 | [annoyed] It's none of your business. |  |
+| 661 | *c4_go_end |  | 「這是我們的事。」 | [annoyed] It's none of your business. |  |
 
 ## ch1_05　第五章　午夜決鬥
 
@@ -129,7 +129,7 @@
 | 20 |  | normal | 「時間快到了。離約好的午夜，還有半個鐘頭。」 | [whispers] Nearly time. Half an hour till midnight. |  |
 | 24 |  | normal | 「小聲點。現在是宵禁時間，要是被飛七或者級長撞見，我們就完了。」 | [whispers] Keep it down. It's after curfew — if Filch or a prefect catches us, we're dead. |  |
 | 40 |  | normal | 「你睡不著？」 | [whispers] Can't sleep? |  |
-| 47 |  | angry | 「她在耍你啦。馬份家的人，哪會半夜乖乖等人。」 | [whispers] She's having you on. A Malfoy, waiting around for someone in the middle of the night? Yeah, right. |  |
+| 47 |  | angry | 「她在耍你啦。馬份家的人，哪會半夜乖乖等人。」 | [whispers] She's having you on. A Malfoy, waiting round for someone in the middle of the night? As if. |  |
 | 54 |  | disdain | 「……唉。」 | [sighs] ...Ugh. |  |
 | 55 |  | disdain | 「我就知道你想去。走吧，我當你的見證人。」 | I knew you'd want to go. Come on, I'll be your second. |  |
 | 70 |  | angry | 「走了，哈利。」 | [annoyed] Come on, Harry. |  |
@@ -148,15 +148,15 @@
 | 410 | *c5_hide_end | surprised | 「……那是什麼？」 | [curious] ...What's that? |  |
 | 480 |  | panic | 「鎖住了！完蛋了！」 | [panicked] It's locked! We're done for! |  |
 | 492 |  | surprised | 「……妳怎麼會這個？」 | [surprised] ...How do you know that one? |  |
-| 532 | *c5_fluffy_a | panic | 「等等我！」 | [panicked] Wait for me! |  |
-| 544 | *c5_fluffy_b | panic | 「等等我！」 | [panicked] Wait for me! | 同 L532 |
+| 532 | *c5_fluffy_a |  | 「等等我！」 | [panicked] Wait for me! |  |
+| 544 | *c5_fluffy_b |  | 「等等我！」 | [panicked] Wait for me! | 同 L532 |
 | 597 | *c5_fluffy_end | panic | 「看到什麼？三顆頭？我看得很清楚！」 | [panicked] Seen what? Three heads? I saw those just fine! |  |
 | 608 | *c5_fluffy_end | panic | 「……我們得回去了。要是再碰到飛七，今晚就真的完了。」 | [nervous] ...We've got to get back. If we run into Filch again, we really are done for. |  |
 | 623 | *c5_fluffy_end | surprised | 「妳連史萊哲林的人都不說？」 | [surprised] You won't even tell the Slytherins? |  |
 | 630 | *c5_fluffy_end | angry | 「我也不想跟任何人說，我半夜跟馬份一起被三頭犬追。」 | [annoyed] I don't want anyone knowing I got chased by a three-headed dog with Malfoy in the middle of the night either. |  |
 | 646 | *c5_fluffy_end | angry | 「……飛七說，有人跟他告密。」 | [quietly] ...Filch said someone tipped him off. |  |
 | 647 | *c5_fluffy_end | angry | 「真的不是她嗎？」 | Are you sure it wasn't her? |  |
-| 716 | *c5_fluffy2_d | panic | 「哈利——！」 | [screaming] Harry—! |  |
+| 716 | *c5_fluffy2_d |  | 「哈利——！」 | [screaming] Harry—! |  |
 | 763 | *c5_fluffy2_end | angry | 「我就說吧。是馬份叫飛七來的。她從一開始就是在設陷阱。」 | [angry] Told you. Malfoy sent Filch. She set the whole thing up from the start. |  |
 | 769 | *c5_fluffy2_end | disdain | 「哼。你還真是信任那位大小姐啊。」 | [scoffs] Hmph. You really do trust Her Ladyship, don't you? |  |
 | 770 | *c5_fluffy2_end | disdain | 「我就說過，馬份家的人說話沒一句可信。」 | I told you, you can't believe a word a Malfoy says. |  |
@@ -166,11 +166,11 @@
 | 804 |  | angry | 「我可沒這麼說！我只是說……大概、可能、也許不是她。」 | [flustered] I never said that! I'm just saying... it maybe, possibly, might not have been her. |  |
 | 817 |  | disdain | 「我還是覺得是她叫飛七來的。」 | [scoffs] I still reckon she sent Filch. |  |
 | 821 |  | disdain | 「你才認識她沒多久！」 | [annoyed] You've hardly known her five minutes! |  |
-| 849 | *c5_reply_a | disdain | 「呵！演得倒挺像那麼一回事。」 | [scoffs] Ha! Good act, I'll give her that. |  |
+| 849 | *c5_reply_a |  | 「呵！演得倒挺像那麼一回事。」 | [scoffs] Ha! Good act, I'll give her that. |  |
 | 867 | *c5_reply_b | surprised | 「……她真的在那裡等你？」 | [surprised] ...She really waited for you there? |  |
 | 869 | *c5_reply_b | normal | 「不過，這也不代表告密的人不是她。」 | Still doesn't mean she wasn't the one who told. |  |
-| 882 | *c5_reply_c | normal | 「說得好。對付馬份家的人，就是要這樣。」 | [smug] Well said. That's how you deal with a Malfoy. |  |
-| 883 | *c5_reply_c | normal | 「況且告密的人本就是她，還真會裝模作樣。」 | Besides, she's the one who told on us. What a performance. |  |
+| 882 | *c5_reply_c |  | 「說得好。對付馬份家的人，就是要這樣。」 | [smug] Well said. That's how you deal with a Malfoy. |  |
+| 883 | *c5_reply_c |  | 「況且告密的人本就是她，還真會裝模作樣。」 | Besides, she's the one who told on us. What a performance. |  |
 | 917 | *c5_reply_end | angry | 「……她真是個萬事通。」 | [annoyed] ...She's such a know-it-all. |  |
 | 918 | *c5_reply_end | angry | 「我就不懂，怎麼會有人想跟她做朋友。」 | I don't get how anyone could want to be friends with her. |  |
 | 927 | *c5_reply_end | surprised | 「光輪兩千！」 | [gasps] A Nimbus Two Thousand! |  |
@@ -197,7 +197,7 @@
 | 600 |  | normal | 「好吧！我們去。可是別讓派西看到。」 | [determined] All right! Let's go. But don't let Percy see us. |  |
 | 628 |  | surprised | 「鑰匙插在門上！我們可以把牠鎖在裡面！」 | [excited] The key's in the door! We can lock it in! |  |
 | 633 |  | happy | 「成功了！」 | [relieved] We did it! |  |
-| 640 |  | panic | 「……糟糕，那是女生廁所！」 | [panicked] ...Oh no, that's the girls' bathroom! |  |
+| 640 |  | panic | 「……糟糕，那是女生廁所！」 | [panicked] ...Oh no, that's the girls' toilets! |  |
 | 698 | *c6_troll_d | panic | 「哈利，快躲開！」 | [shouting] Harry, get out of the way! |  |
 | 760 | *c6_troll_end | angry | 「溫咖癲啦唯啊薩！」 | [shouting] Wingardium Leviosa! |  |
 | 876 | *c6_snape_end | normal | 「謝……謝謝。」 | [embarrassed] Th... thanks. |  |
@@ -217,7 +217,7 @@
 | 104 | *c7_book_end | disdain | 「被什麼咬？說不定是他自己養在地窖裡的怪東西。最好咬狠一點。」 | [scoffs] Bitten by what? Probably some freaky thing he keeps down in the dungeons. Hope it bit him hard. |  |
 | 190 | *c7_door_end | normal | 「妳那時候又不跟我們說話。」 | [smug] You weren't speaking to us at the time. |  |
 | 200 | *c7_door_end | surprised | 「……說不定，那隻山怪就是他放進來的！」 | [excited] ...Maybe he let the troll in himself! |  |
-| 207 | *c7_door_end | disdain | 「妳該不會以為，當上老師的就全都是好人吧？」 | [scoffs] You don't seriously think every teacher's a good guy, do you? |  |
+| 207 | *c7_door_end | disdain | 「妳該不會以為，當上老師的就全都是好人吧？」 | [scoffs] You don't seriously think every teacher's one of the good ones, do you? |  |
 | 371 |  | normal | 「吃一片吐司嘛。」 | Have a bit of toast. |  |
 | 460 | *c7_bf_end | angry | 「喂！為什麼你吃得下她給的，卻吃不下我給的吐司？」 | [indignant] Oi! How come you can eat what she gives you, but not my toast? |  |
 | 465 | *c7_bf_end | disdain | 「那我現在把果醬抹成三倍厚，你吃不吃？」 | [sulky] What if I put three times as much jam on it? Would you eat it then? |  |
@@ -229,34 +229,34 @@
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
 | 194 |  | sad | 「我們已經翻了快兩個星期了……」 | [sighs] We've been searching for nearly two weeks... |  |
-| 211 |  | angry | 「馬份？妳是不是在跟蹤我們？」 | [suspicious] Malfoy? Are you following us? |  |
-| 255 | *c8_ask_a | disdain | 「你居然去問馬份？」 | [surprised] You actually asked Malfoy? |  |
-| 341 |  | surprised | 「……她怎麼還在？」 | [surprised] ...What's she still doing here? |  |
-| 434 |  | happy | 「聖誕快樂，哈利！」 | [excited] Happy Christmas, Harry! |  |
-| 438 |  | happy | 「你看你的床尾！禮物！」 | [excited] Look at the end of your bed! Presents! |  |
-| 448 |  | happy | 「……那是我媽織的。她每年都會幫我們每個人織一件。」 | [embarrassed] ...Mum made that. She knits us all one every year. |  |
-| 449 |  | happy | 「我跟她說你不會收到什麼禮物，所以……」 | I told her you weren't expecting any presents, so... |  |
-| 454 |  | happy | 「那、那是……隱形斗篷！」 | [gasps] Th-that's... an Invisibility Cloak! |  |
-| 602 | *c8_gift_end | happy | 「……你在看什麼？」 | [curious] ...What are you looking at? |  |
-| 615 | *c8_gift_end | surprised | 「那、那不是馬份家的鵰鴞嗎？」 | [surprised] Th-that's the Malfoys' eagle owl, isn't it? |  |
-| 638 | *c8_gift_end | disdain | 「馬份送你禮物？她是不是吃錯藥了？」 | [scoffs] Malfoy sent you a present? Has she taken the wrong potion or something? |  |
-| 650 | *c8_gift2_a | angry | 「那是我媽做的耶！」 | [outraged] My mum made those! |  |
-| 651 | *c8_gift2_a | angry | 「你居然拿去送給馬份？」 | And you're giving them to Malfoy? |  |
-| 660 | *c8_gift2_b | surprised | 「……你把她的手帕當成聖誕禮物寄回去？」 | [surprised] ...You sent her own handkerchief back as a Christmas present? |  |
-| 664 | *c8_gift2_b | surprised | 「……我覺得這不是重點。」 | [deadpan] ...I don't think that's the point. |  |
-| 665 | *c8_gift2_b | surprised | 「她一定會發瘋。」 | [laughs] She's going to go mental. |  |
-| 698 |  | happy | 「哈利，快來！弗雷和喬治在湖邊堆了一座雪堡！」 | [excited] Harry, come on! Fred and George have built a snow fort by the lake! |  |
-| 728 |  | happy | 「哈！正中紅心！」 | [laughs] Ha! Bullseye! |  |
-| 752 |  | surprised | 「不、不是我！是雪堡那邊飛過來的！」 | [panicked] I-it wasn't me! It came from over by the fort! |  |
-| 766 |  | surprised | 「噗——！我、我就說了不是我丟的！」 | [spluttering] Pfff—! I-I said it wasn't me! |  |
-| 767 |  | surprised | 「妳這個瘋女人！」 | [shouting] You madwoman! |  |
-| 1038 | *c8_mirror_b | surprised | 「一面能照出你爸媽的鏡子？不會吧，真的嗎？」 | [whispers] A mirror that shows your mum and dad? No way. Really? |  |
-| 1046 | *c8_mirror_b | normal | 「……什麼也沒有啊。只有你跟我。」 | [confused] ...There's nothing there. Just you and me. |  |
-| 1053 | *c8_mirror_b | surprised | 「……哈利！你看！」 | [gasps] ...Harry! Look! |  |
-| 1055 | *c8_mirror_b | happy | 「是我！我變成學生會主席了！別著徽章，跟比爾一樣！」 | [excited] It's me! I'm Head Boy! I've got the badge on, same as Bill! |  |
-| 1056 | *c8_mirror_b | happy | 「我還拿著魁地奇盃！我是隊長！」 | And I'm holding the Quidditch Cup! I'm captain! |  |
-| 1062 | *c8_mirror_b | normal | 「你覺得……這面鏡子會預知未來嗎？」 | [curious] Do you think... this mirror shows the future? |  |
-| 1066 | *c8_mirror_b | normal | 「別擠啦，再看一會兒就好！」 | [whining] Stop shoving, just a bit longer! |  |
+| 208 |  | angry | 「馬份？妳是不是在跟蹤我們？」 | [suspicious] Malfoy? Are you following us? |  |
+| 252 | *c8_ask_a | disdain | 「你居然去問馬份？」 | [surprised] You actually asked Malfoy? |  |
+| 338 |  | surprised | 「……她怎麼還在？」 | [surprised] ...What's she still doing here? |  |
+| 431 |  | happy | 「聖誕快樂，哈利！」 | [excited] Happy Christmas, Harry! |  |
+| 435 |  | happy | 「你看你的床尾！禮物！」 | [excited] Look at the end of your bed! Presents! |  |
+| 445 |  | happy | 「……那是我媽織的。她每年都會幫我們每個人織一件。」 | [embarrassed] ...Mum made that. She knits us all one every year. |  |
+| 446 |  | happy | 「我跟她說你不會收到什麼禮物，所以……」 | I told her you weren't expecting any presents, so... |  |
+| 451 |  | happy | 「那、那是……隱形斗篷！」 | [gasps] Th-that's... an Invisibility Cloak! |  |
+| 599 | *c8_gift_end | happy | 「……你在看什麼？」 | [curious] ...What are you looking at? |  |
+| 612 | *c8_gift_end | surprised | 「那、那不是馬份家的鵰鴞嗎？」 | [surprised] Th-that's the Malfoys' eagle owl, isn't it? |  |
+| 635 | *c8_gift_end | disdain | 「馬份送你禮物？她是不是吃錯藥了？」 | [scoffs] Malfoy sent you a present? Has she taken the wrong potion or something? |  |
+| 647 | *c8_gift2_a | angry | 「那是我媽做的耶！」 | [outraged] My mum made those! |  |
+| 648 | *c8_gift2_a | angry | 「你居然拿去送給馬份？」 | And you're giving them to Malfoy? |  |
+| 657 | *c8_gift2_b | surprised | 「……你把她的手帕當成聖誕禮物寄回去？」 | [surprised] ...You sent her own handkerchief back as a Christmas present? |  |
+| 661 | *c8_gift2_b | surprised | 「……我覺得這不是重點。」 | [deadpan] ...I don't think that's the point. |  |
+| 662 | *c8_gift2_b | surprised | 「她一定會發瘋。」 | [laughs] She's going to go mental. |  |
+| 695 |  | happy | 「哈利，快來！弗雷和喬治在湖邊堆了一座雪堡！」 | [excited] Harry, come on! Fred and George have built a snow fort by the lake! |  |
+| 725 |  | happy | 「哈！正中紅心！」 | [laughs] Ha! Bullseye! |  |
+| 749 |  | surprised | 「不、不是我！是雪堡那邊飛過來的！」 | [panicked] I-it wasn't me! It came from over by the fort! |  |
+| 763 |  | surprised | 「噗——！我、我就說了不是我丟的！」 | [spluttering] Pfff—! I-I said it wasn't me! |  |
+| 764 |  | surprised | 「妳這個瘋女人！」 | [shouting] You madwoman! |  |
+| 1035 | *c8_mirror_b | surprised | 「一面能照出你爸媽的鏡子？不會吧，真的嗎？」 | [whispers] A mirror that shows your mum and dad? No way. Really? |  |
+| 1043 | *c8_mirror_b | normal | 「……什麼也沒有啊。只有你跟我。」 | [confused] ...There's nothing there. Just you and me. |  |
+| 1050 | *c8_mirror_b | surprised | 「……哈利！你看！」 | [gasps] ...Harry! Look! |  |
+| 1052 | *c8_mirror_b | happy | 「是我！我變成學生會主席了！別著徽章，跟比爾一樣！」 | [excited] It's me! I'm Head Boy! I've got the badge on, same as Bill! |  |
+| 1053 | *c8_mirror_b | happy | 「我還拿著魁地奇盃！我是隊長！」 | And I'm holding the Quidditch Cup! I'm captain! |  |
+| 1059 | *c8_mirror_b | normal | 「你覺得……這面鏡子會預知未來嗎？」 | [curious] Do you think... this mirror shows the future? |  |
+| 1063 | *c8_mirror_b | normal | 「別擠啦，再看一會兒就好！」 | [whining] Stop shoving, just a bit longer! |  |
 
 ## ch1_09　第九章　挪威脊背龍
 
@@ -279,7 +279,7 @@
 |---|---|---|---|---|---|
 | 22 |  | normal | 「別理他們。過幾個星期，大家就會忘了。」 | [softly] Ignore them. Give it a few weeks and everyone'll forget. |  |
 | 42 |  | angry | 「原來是妳！妳還有臉坐在那裡？一定是妳去跟麥教授告密的！」 | [angry] So it was you! And you've got the nerve to sit there? You must have been the one who told McGonagall! |  |
-| 81 | *c10_trust_b | angry | 「哈利！」 | [angry] Harry! |  |
+| 81 | *c10_trust_b |  | 「哈利！」 | [angry] Harry! |  |
 | 122 | *c10_trust_end | angry | 「潘西自己也被扣了二十分，在囂張什麼！」 | [angry] Pansy lost twenty points herself! What's she so smug about? |  |
 | 786 |  | surprised | 「嗯……誰啊？你們回來了！海格怎麼這麼晚才放人？」 | [sleepy] Mm... who's that? You're back! Why did Hagrid keep you so late? |  |
 | 801 |  | panic | 「別再說那個名字了！」 | [panicked][whispers] Stop saying the name! |  |
@@ -305,7 +305,7 @@
 | 379 |  | panic | 「那就生火啊！」 | [shouting] So light a fire! |  |
 | 383 |  | panic | 「妳是女巫耶！」 | [exasperated][shouting] Are you a witch or not?! |  |
 | 417 |  | panic | 「哎喲！它啄我耳朵！」 | [panicked] Ow! It pecked my ear! |  |
-| 452 | *c11_key_b | panic | 「哈利！剛剛那一下，木透要是看到，一定會感動到哭出來！」 | [excited] Harry! If Wood had seen that, he'd have cried! |  |
+| 452 | *c11_key_b |  | 「哈利！剛剛那一下，木透要是看到，一定會感動到哭出來！」 | [excited] Harry! If Wood had seen that, he'd have cried! |  |
 | 459 | *c11_key_c | happy | 「交給我吧！」 | [excited] Leave it to me! |  |
 | 468 | *c11_key_c | disdain | 「妳剛剛根本沒看路吧？」 | [teasing] You weren't even looking where you were going, were you? |  |
 | 512 |  | normal | 「我們要下一盤棋，贏了才能過去。」 | We've got to play our way across. |  |
@@ -333,19 +333,19 @@
 | 252 |  | sad | 「沒有搜捕手，弗雷就自告奮勇代替你上場。」 | [sighs] No Seeker, so Fred volunteered to take your place. |  |
 | 253 |  | sad | 「他追著一道金光飛了半個球場，最後抓到的是一隻迷路的貓頭鷹。」 | [groans] He chased a flash of gold halfway across the pitch, and what he caught was a lost owl. |  |
 | 258 |  | sad | 「木透比賽一結束，就把自己鎖在更衣室裡。」 | Wood locked himself in the changing rooms the second the match ended. |  |
-| 259 |  | sad | 「喬治說，他到現在還在裡面，拿頭撞置物櫃。」 | [laughs] George says he's still in there, banging his head against the lockers. |  |
+| 259 |  | sad | 「喬治說，他到現在還在裡面，拿頭撞置物櫃。」 | [sighs] George says he's still in there, banging his head against the lockers. |  |
 | 290 |  | surprised | 「她怎麼也在這裡？」 | [surprised] What's she doing here as well? |  |
 | 315 |  | surprised | 「真的假的？馬份居然會關心我？」 | [surprised] You're joking. Malfoy, worried about me? |  |
 | 324 |  | disdain | 「嘖……嘴巴還是這麼壞。」 | [scoffs] Tch... still got a mouth on her. |  |
 | 325 |  | disdain | 「……反正，謝了。」 | [embarrassed] ...Anyway. Thanks. |  |
 | 400 |  | surprised | 「對了，我們剛才在門口差點撞到的……是馬份吧？她怎麼會比我們還早來？」 | [curious] Hang on, that was Malfoy we nearly crashed into at the door, wasn't it? How'd she get here before us? |  |
 | 406 |  | normal | 「我們跟她說你一個人留在底下，她臉色刷地白了，二話不說就往城堡裡衝去找麥教授。」 | When we told her you were still down there on your own, she went white and ran straight off to find McGonagall without a word. |  |
-| 407 |  | normal | 「雖然我很不想承認，不過……這次的確是她的功勞。」 | [grudgingly] I really don't want to admit it, but... this time, she did good. |  |
+| 407 |  | normal | 「雖然我很不想承認，不過……這次的確是她的功勞。」 | [grudgingly] I really don't want to admit it, but... this time, she did well. |  |
 | 412 |  | shy | 「我是說過啦……可是凡事總有例外，行了吧！」 | [flustered] I did say that... but there are exceptions to everything, all right! |  |
 | 523 |  | disdain | 「大概是來看你笑話的吧。」 | [scoffs] Probably came to have a laugh at you. |  |
 | 662 |  | angry | 「我們輸了！我們居然輸給了史萊哲林！」 | [groans] We lost! We actually lost to Slytherin! |  |
 | 663 |  | angry | 「明年一定要贏回來！」 | [determined] We're winning it back next year! |  |
-| 774 | *c12_feast_end | surprised | 「平、平手？我們跟史萊哲林平手？」 | [shocked] A t-tie? We tied with Slytherin? |  |
+| 774 | *c12_feast_end | surprised | 「平、平手？我們跟史萊哲林平手？」 | [shocked] A d-draw? We drew with Slytherin? |  |
 | 838 | *c12_feast2_end | disdain | 「要不是你們多那十分，今年就是我們贏了。」 | [grumbling] If it weren't for your extra ten points, we'd have won this year. |  |
 | 845 | *c12_feast2_end | angry | 「妳——！」 | [angry] Why, you—! |  |
 | 1154 |  | happy | 「暑假你一定要來我家玩，哈利。」 | [happy] You've got to come and stay with us over the summer, Harry. |  |

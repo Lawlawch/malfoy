@@ -9,9 +9,9 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 762 |  |  | 「你們有沒有看見一隻蟾蜍？奈威的蟾蜍不見了。」 | Has anyone seen a toad? Neville's lost one. |  |
-| 766 |  |  | 「我已經找遍前面的車廂了。我叫妙麗‧格蘭傑。」 | I've already searched the carriages up front. I'm Hermione Granger. |  |
-| 770 |  |  | 「你要施咒嗎？那就施給我看看。」 | [curious] Oh, are you doing magic? Let's see it, then. |  |
+| 762 |  | normal | 「你們有沒有看見一隻蟾蜍？奈威的蟾蜍不見了。」 | Has anyone seen a toad? Neville's lost one. |  |
+| 766 |  | normal | 「我已經找遍前面的車廂了。我叫妙麗‧格蘭傑。」 | I've already searched the carriages up front. I'm Hermione Granger. |  |
+| 770 |  | normal | 「你要施咒嗎？那就施給我看看。」 | [curious] Oh, are you doing magic? Let's see it, then. |  |
 | 778 |  | normal | 「你確定那是真的咒語嗎？聽起來不太像。」 | [hesitant] Are you sure that's a real spell? It doesn't sound much like one. |  |
 | 779 |  | normal | 「對了，你鼻子旁邊沾到東西了。」 | Oh, and you've got dirt on your nose, by the way. |  |
 | 786 |  | surprised | 「你是哈利‧波特！我讀過你的事，好幾本書裡都有寫。」 | [excited] You're Harry Potter! I've read all about you, you're in several books. |  |
@@ -41,7 +41,7 @@
 | 157 | *c3_breakfast_end | normal | 「和史萊哲林一起上。」 | With the Slytherins. |  |
 | 162 | *c3_breakfast_end | normal | 「而且是石內卜教授教的。他是史萊哲林的院長。」 | And Professor Snape teaches it. He's Head of Slytherin. |  |
 | 275 | *c3_lost_end | happy | 「哈利，宴會那天說好的，記得嗎？」 | Harry, remember what we agreed at the feast? |  |
-| 276 | *c3_lost_end | happy | 「今天下午沒課，我們去圖書館預習魔藥學。星期五就要上課了。」 | We've no lessons this afternoon. Let's go to the library and read ahead for Potions. Class is on Friday. |  |
+| 276 | *c3_lost_end | happy | 「今天下午沒課，我們去圖書館預習魔藥學。星期五就要上課了。」 | We've no lessons this afternoon. Let's go to the library and read ahead for Potions. Our lesson's on Friday. |  |
 | 290 | *c3_lib_a | happy | 「太好了！走吧，去晚了好位子就沒了。」 | [happy] Brilliant! Come on, or all the good seats will be gone. |  |
 | 303 | *c3_lib_b | angry | 「隨便你們。星期五上課的時候，別說我沒提醒過。」 | [annoyed] Fine, suit yourselves. Just don't say I didn't warn you on Friday. |  |
 | 313 | *c3_lib_end | normal | 「我去找《一千種神奇藥草與蕈類》。你在這附近等我，別亂跑。」 | I'm going to find One Thousand Magical Herbs and Fungi. Wait around here — and don't wander off. |  |
@@ -67,13 +67,13 @@
 | 67 |  | angry | 「我會告訴派西。他是級長，他會阻止你們——」 | I'll tell Percy. He's a prefect, he'll stop you— |  |
 | 79 |  | sad | 「……現在怎麼辦？」 | [nervous] ...What do we do now? |  |
 | 106 |  | angry | 「我跟奈威在外面等。你們最好快一點，被抓到我可不管。」 | [whispers] Neville and I will wait out here. Be quick — if you get caught, I'm not covering for you. |  |
-| 267 | *c5_talk_end | angry | 「哈利！有人來了！」 | [panicked] Harry! Someone's coming! |  |
+| 267 | *c5_talk_end |  | 「哈利！有人來了！」 | [panicked] Harry! Someone's coming! |  |
 | 401 | *c5_hide_end | angry | 「既然沒有人，我們就該馬上回去。」 | [annoyed] If nobody's here, we should go back right now. |  |
 | 446 | *c5_hide_end | panic | 「快跑！大家一起走，別落單！」 | [panicked] Run! All together — don't get separated! |  |
 | 455 | *c5_hide_end | panic | 「皮皮鬼，拜託你——」 | [panicked] Peeves, please— |  |
 | 658 | *c5_fluffy_end | angry | 「讓開！」 | [determined] Move! |  |
 | 662 | *c5_fluffy_end | angry | 「阿咯哈呣啦。」 | Alohomora. |  |
-| 693 | *c5_fluffy2_a | panic | 「哈利！快走！」 | [panicked] Harry! Come on! |  |
+| 693 | *c5_fluffy2_a |  | 「哈利！快走！」 | [panicked] Harry! Come on! |  |
 | 744 | *c5_fluffy2_end | angry | 「你們兩個，滿意了吧？」 | [angry] Well? Are you two happy now? |  |
 | 745 | *c5_fluffy2_end | angry | 「我們差點被退學。更糟的是，差點被殺死。」 | We could have been expelled. Worse, we could have been killed. |  |
 | 750 | *c5_fluffy2_end | normal | 「……算了。」 | [sighs] ...Never mind. |  |
@@ -93,7 +93,7 @@
 | 237 |  | normal | 「你唸錯了。是溫咖癲啦唯啊薩，『啊』那個音要拉長。」 | You're saying it wrong. It's Wing-gar-dium Levi-o-sa — make the 'gar' nice and long. |  |
 | 244 |  | normal | 「溫咖癲啦唯啊薩。」 | Wingardium Leviosa. |  |
 | 267 |  | cry | 「對、對不起，我不是故意偷聽……」 | [crying] S-sorry, I didn't mean to overhear... |  |
-| 637 |  | cry | 「呀啊啊啊啊啊——！」 | [screaming] Aaaaaargh—! |  |
+| 637 |  |  | 「呀啊啊啊啊啊——！」 | [screaming] Aaaaaargh—! |  |
 | 789 |  | sad | 「麥教授，是我的錯。」 | [nervous] Professor McGonagall, it was my fault. |  |
 | 790 |  | sad | 「我讀過很多關於山怪的書，以為自己能對付牠。」 | I've read all about trolls. I thought I could handle it on my own. |  |
 | 793 |  | sad | 「要不是哈利、榮恩和馬份來找我，我現在已經死了。」 | If Harry, Ron and Malfoy hadn't come to find me, I'd be dead now. |  |
@@ -126,7 +126,7 @@
 | 204 | *c7_door_end | angry | 「鄧不利多教授那麼信任他，他怎麼可能去偷學校嚴加看守的東西？」 | Professor Dumbledore trusts him. Why would he try to steal something the school's guarding so carefully? |  |
 | 375 |  | normal | 「哈利，你需要體力。搜捕手可是對方最常盯上衝撞的位置。」 | [worried] Harry, you need your strength. Seekers are always the ones who get fouled. |  |
 | 468 | *c7_bf_end | normal | 「榮恩，重點好像不是甜不甜……」 | [sighs] Ron, I don't think sweetness is the point... |  |
-| 875 |  | angry | 「所以我就跑過去，把他的袍子點著了。」 | [smug] So I ran over and set his robes on fire. |  |
+| 875 |  | angry | 「所以我就跑過去，把他的袍子點著了。」 | [defiant] So I ran over and set his robes on fire. |  |
 | 876 |  | angry | 「只燒了一點點！而且他一分心，咒語就斷了。」 | [flustered] Only a tiny bit! And once he got distracted, the curse broke. |  |
 | 901 |  | angry | 「可是海格，有人想偷那個東西！」 | [urgent] But Hagrid, someone's trying to steal it! |  |
 
@@ -135,7 +135,7 @@
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
 | 196 |  | normal | 「一定是在禁書區。普通的書裡沒有，那就只剩那裡了。」 | [determined] It must be in the Restricted Section. If it isn't in the ordinary books, that's the only place left. |  |
-| 258 | *c8_ask_a | normal | 「其實……這是個好主意。純血家族的藏書，說不定真的有。」 | [thoughtful] Actually... that's a good idea. An old pure-blood family's library might really have something. |  |
+| 255 | *c8_ask_a | normal | 「其實……這是個好主意。純血家族的藏書，說不定真的有。」 | [thoughtful] Actually... that's a good idea. An old pure-blood family's library might really have something. |  |
 
 ## ch1_09　第九章　挪威脊背龍
 
@@ -171,11 +171,11 @@
 | 351 | *c10_team_b | sad | 「下星期就要期末考了，我們卻在這裡……」 | [nervous] Exams are next week, and we're out here... |  |
 | 352 | *c10_team_b | sad | 「我從來沒有這麼晚還在外面，而且這裡可是鄧不利多明令禁止的地方。」 | I've never been out this late, and this is somewhere Dumbledore's strictly forbidden. |  |
 | 356 | *c10_team_b | sad | 「話是這麼說……可是一百五十分啊，哈利。葛來分多這輩子沒被扣過那麼多分。」 | [sighs] I know... but a hundred and fifty points, Harry. Gryffindor's never lost that many in its life. |  |
-| 357 | *c10_team_b | sad | 「而且，要是海格養龍的事曝光了，該怎麼辦？」 | [worried] And what if Hagrid's dragon comes out? |  |
+| 357 | *c10_team_b | sad | 「而且，要是海格養龍的事曝光了，該怎麼辦？」 | [worried] And what if someone finds out about Hagrid's dragon? |  |
 | 364 | *c10_team_b | normal | 「……你說得對。」 | [determined] ...You're right. |  |
-| 496 | *c10_shadow_b | panic | 「哈利！你怎麼了？」 | [panicked] Harry! What's wrong? |  |
-| 527 | *c10_shadow_c | panic | 「別傻了！我怎麼可能丟下你！」 | [determined] Don't be stupid! As if I'd leave you behind! |  |
-| 552 | *c10_shadow_d | panic | 「哈利，不要過去！」 | [screaming] Harry, don't go near it! |  |
+| 496 | *c10_shadow_b |  | 「哈利！你怎麼了？」 | [panicked] Harry! What's wrong? |  |
+| 527 | *c10_shadow_c |  | 「別傻了！我怎麼可能丟下你！」 | [determined] Don't be stupid! As if I'd leave you behind! |  |
+| 552 | *c10_shadow_d |  | 「哈利，不要過去！」 | [screaming] Harry, don't go near it! |  |
 | 757 | *c10_shadow_end | angry | 「妳居然丟下哈利，自己一個人跑了！」 | [angry] You left Harry and ran off on your own! |  |
 | 813 |  | sad | 「只要鄧不利多還在霍格華茲，他就絕對不敢動你一根寒毛。」 | [determined] As long as Dumbledore's at Hogwarts, he won't dare lay a finger on you. |  |
 | 1019 |  | panic | 「……石內卜。」 | [gasps] ...Snape. |  |
@@ -199,7 +199,7 @@
 | 471 | *c11_key_c | shy | 「我、我有看！大概……有看一點！」 | [flustered] I-I was! Probably... a bit! |  |
 | 594 | *c11_chess_end | panic | 「不行！」 | [panicked] No! |  |
 | 637 | *c11_chess_end | cry | 「榮恩！榮恩！」 | [crying] Ron! Ron! |  |
-| 641 | *c11_chess_end | cry | 「……他只是昏過去了。」 | [relieved] ...He's just knocked out. |  |
+| 641 | *c11_chess_end | cry | 「……他只是昏過去了。」 | [relieved][crying] ...He's just knocked out. |  |
 | 648 | *c11_chess_end | normal | 「……嗯。我們走吧。」 | [sniffs] ...Yes. Let's go. |  |
 | 672 |  | happy | 「這是邏輯謎題！不用魔法也解得開。」 | [excited] It's logic! A puzzle — no magic needed at all. |  |
 | 673 |  | happy | 「很多了不起的巫師，其實一點邏輯都沒有。換成他們，大概會被困在這裡一輩子。」 | Loads of the greatest wizards haven't got an ounce of logic. They'd be stuck in here forever. |  |
@@ -235,13 +235,13 @@
 | 292 |  | angry | 「她是跟著哈利穿過火焰的人，榮恩。」 | She's the one who followed Harry through the fire, Ron. |  |
 | 294 |  | angry | 「說到這個……妳實在太魯莽了！」 | [angry] Speaking of which... that was completely reckless of you! |  |
 | 295 |  | angry | 「凍火咒只能用來對付普通的火焰！那種咒語根本擋不住魔法火焰！」 | The Flame-Freezing Charm only works on ordinary fire! It's no use at all against magical flames! |  |
-| 301 |  | angry | 「妳的手都燒成那樣了！」 | [angry] Your arms are burnt to pieces! |  |
+| 301 |  | angry | 「妳的手都燒成那樣了！」 | [angry] Look at the state of your arms! |  |
 | 308 |  | normal | 「對了，馬份其實還替你檢查過傷勢喔，榮恩。」 | [teasing] Oh, and Ron, Malfoy actually checked you over for injuries. |  |
-| 403 |  | normal | 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」 | It's thanks to Malfoy. She kept playing that flute the whole time, so we could climb out past Fluffy. |  |
+| 403 |  |  | 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」 | It's thanks to Malfoy. She kept playing that flute the whole time, so we could climb out past Fluffy. |  |
 | 415 |  | happy | 「我也覺得，馬份不是壞人。」 | [happy] I don't think Malfoy's a bad person either. |  |
-| 519 |  | happy | 「對了，哈利。昨天晚上，我在醫院廂房外面看到馬份。」 | [thoughtful] Oh, Harry. Last night, I saw Malfoy outside the hospital wing. |  |
-| 520 |  | happy | 「她在門口站了很久，最後還是走了。」 | She stood at the door for ages, and then she left. |  |
+| 519 |  |  | 「對了，哈利。昨天晚上，我在醫院廂房外面看到馬份。」 | [thoughtful] Oh, Harry. Last night, I saw Malfoy outside the hospital wing. |  |
+| 520 |  |  | 「她在門口站了很久，最後還是走了。」 | She stood at the door for ages, and then she left. |  |
 | 666 |  | happy | 「你看看哈利。輸了還笑得那麼開心。」 | [laughs] Look at Harry. He lost, and he's still grinning. |  |
-| 777 | *c12_feast_end | happy | 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」 | [excited] A tie's still a win, Ron! Half the House Cup is ours! |  |
+| 777 | *c12_feast_end | happy | 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」 | [excited] A draw's still a win, Ron! Half the House Cup is ours! |  |
 | 1156 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. |  |
 | 1210 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | 同 L1156 |

@@ -910,7 +910,7 @@
 穿過黑色的火焰，是最後一個房間。
 裡面已經有人在了。
 不是石內卜。
-@show quirrell
+@show quirrell normal
 #哈利
 「……是你？」
 @face quirrell evil

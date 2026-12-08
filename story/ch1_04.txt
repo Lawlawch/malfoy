@@ -82,7 +82,7 @@
 @hide pansy
 #
 這時，一隻貓頭鷹把一個小包裹丟到奈威的盤子裡。
-@show neville
+@show neville normal
 @face neville happy
 #奈威
 「是奶奶寄來的！」
@@ -289,7 +289,7 @@
 遠處傳來榮恩興奮的歡呼，妙麗則驚魂未定地摀著嘴。
 不遠處，馬份也正騎著掃帚緩緩降落。
 @hidecg
-@show mcgonagall
+@show mcgonagall normal
 #麥教授
 「哈利‧波特！」
 #
@@ -325,7 +325,7 @@
 我跟著麥教授穿過入口大廳，走上大理石樓梯。她一句話也沒說。
 我一定會被退學的。我腦子裡只剩下這句話。
 德思禮家的櫥櫃。達力的嘲笑。我好不容易才離開的那個地方。
-@show mcgonagall
+@show mcgonagall normal
 麥教授在一間教室門口停下，往裡頭喊出了一個高大的男生。
 @show wood
 他叫木透，是葛來分多魁地奇隊的隊長。
@@ -528,10 +528,10 @@
 「我發誓不說！一個字都不說！」
 #
 話才說完，兩顆紅頭髮的腦袋就從榮恩背後冒了出來。
-@show fred
+@show fred normal
 #弗雷
 「恭喜啦，哈利。木透都跟我們說了。」
-@show george
+@show george normal
 #喬治
 「我們也在隊上，當打擊手。」
 #弗雷

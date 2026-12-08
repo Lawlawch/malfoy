@@ -135,7 +135,7 @@
 @wait 300
 #
 晚上十一點，飛七提著燈在入口大廳等我們。
-@show filch
+@show filch normal
 #飛七
 「跟我來。」
 「以前啊，犯了錯的學生，要用鐵鍊吊在地牢裡好幾天……可惜，現在不流行了。」
@@ -940,7 +940,7 @@
 墨水濺得我滿臉都是。
 我正手忙腳亂的時候，坐在隔壁的她，悄悄把一支新的羽毛筆推了過來。
 考完之後，我在走廊上叫住了她。
-@show draconia
+@show draconia normal
 @face draconia normal
 #哈利
 「羽毛筆，還妳。」
@@ -1019,7 +1019,7 @@
 「……石內卜。」
 「他已經知道怎麼讓毛毛睡著了！我們得去告訴鄧不利多！」
 @hideall
-@show mcgonagall
+@show mcgonagall normal
 #
 我們在入口大廳碰到了麥教授。
 #麥教授

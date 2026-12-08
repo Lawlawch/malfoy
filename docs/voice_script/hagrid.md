@@ -12,9 +12,9 @@
 |---|---|---|---|---|---|
 | 21 |  | happy | 「這就是斜角巷，哈利。你的學校用品，全都得在這兒買。」 | [proud] This is Diagon Alley, Harry. Everythin' yeh need fer school, yeh'll get here. |  |
 | 25 |  | happy | 「那當然。往後你就會習慣的。」 | [chuckles] Course they are. Yeh'll get used to it. |  |
-| 32 |  | normal | 「這兒的小車開得也太野了，坐得我胃裡直翻騰，得回酒吧喝點提神的才行。」 | [groans] Them carts are a menace. Turned me stomach right over. I'll need a pick-me-up back at the pub. |  |
+| 32 |  | normal | 「這兒的小車開得也太野了，坐得我胃裡直翻騰，得回酒吧喝點提神的才行。」 | [groans] Them carts are a menace. Turned me stomach righ' over. I'll need a pick-me-up back at the pub. |  |
 | 33 |  | normal | 「長袍你自己去買吧，就在前面，摩金夫人長袍店。很好找。」 | Yeh go an' get yer robes. It's just up there — Madam Malkin's. Can't miss it. |  |
-| 38 |  | happy | 「放心，這兒沒人會吃了你。買完到酒吧找我就行。」 | [warmly] Don' worry, no one's gonna eat yeh. Come an' find me at the pub when yer done. |  |
+| 38 |  | happy | 「放心，這兒沒人會吃了你。買完到酒吧找我就行。」 | [warmly] Don' worry, no one's goin' ter eat yeh. Come an' find me at the pub when yer done. |  |
 | 210 |  | happy | 「哈利！我給你帶了冰淇淋！」 | [cheerful][shouting] Harry! I've brought yeh an ice cream! |  |
 | 568 |  | happy | 「哈利！我還以為你在這兒迷路了呢。冰淇淋全融化啦，我只好替你解決掉囉。」 | [laughs] Harry! Thought yeh'd got lost. The ice creams all melted, so I had ter finish 'em off fer yeh. |  |
 | 574 |  | sad | 「這是……我本來還想送你一隻貓頭鷹當生日禮物呢。」 | [surprised] That's... an' there was me thinkin' I'd get yeh an owl fer yer birthday. |  |
@@ -23,8 +23,8 @@
 | 596 |  | happy | 「走，帶你去買魔杖。這兒就屬奧利凡德那家店最棒，包準你喜歡。」 | Come on, let's get yer wand. Ollivander's is the best there is — yeh'll love it. |  |
 | 648 |  | happy | 「還差一樣。生日快樂，哈利。」 | [warmly] One more thing. Happy birthday, Harry. |  |
 | 654 |  | happy | 「廢話！德思禮一家肯定沒送過你什麼好東西。拿去吧，別跟我客氣！」 | [gruffly] Course it's fer you! Bet them Dursleys never gave yeh anythin' decent. Go on, take it — no arguin'! |  |
-| 968 |  | happy | 「一年級！一年級新生往這邊走！」 | [shouting] Firs' years! Firs' years over here! |  |
-| 972 |  | happy | 「來，這兒一條船最多坐四個。當心腳下，可別撲通掉進湖裡啦！」 | Right, no more'n four to a boat. Mind yer step — don' go fallin' in the lake! |  |
+| 968 |  | happy | 「一年級！一年級新生往這邊走！」 | [cheerful][shouting] Firs' years! Firs' years over here! |  |
+| 972 |  | happy | 「來，這兒一條船最多坐四個。當心腳下，可別撲通掉進湖裡啦！」 | Righ', no more'n four to a boat. Mind yer step — don' go fallin' in the lake! |  |
 | 1094 | *c1_boat_end | happy | 「前面，抬頭看。那就是霍格華茲。」 | [softly] Up ahead. Look up. That's Hogwarts. |  |
 | 1100 | *c1_boat_end | happy | 「大家低頭！」 | [shouting] Heads down! |  |
 
@@ -43,10 +43,10 @@
 | 796 |  | normal | 「我不是說史萊哲林每個人都壞。但是……」 | I'm not sayin' everyone in Slytherin's bad. But... |  |
 | 797 |  | normal | 「那些走上歪路的巫師，沒有一個不是從史萊哲林出來的。」 | There's not a single witch or wizard who went bad who wasn't in Slytherin. |  |
 | 799 |  | sad | 「那個人也是。他以前就是史萊哲林的。」 | [darkly] You-Know-Who was one too. He was in Slytherin. |  |
-| 813 | *c3_hagrid_a | sad | 「你跟你爸媽一樣，總是相信別人。」 | [sighs] Yer just like yer mum an' dad. Always ready ter trust people. |  |
-| 814 | *c3_hagrid_a | sad | 「這沒什麼不好，哈利。只是……你自個兒多留神，別傷著了。」 | [gently] Tha's no bad thing, Harry. Jus'... watch yerself, eh? Don' get hurt. |  |
+| 813 | *c3_hagrid_a |  | 「你跟你爸媽一樣，總是相信別人。」 | [sighs] Yer just like yer mum an' dad. Always ready ter trust people. |  |
+| 814 | *c3_hagrid_a |  | 「這沒什麼不好，哈利。只是……你自個兒多留神，別傷著了。」 | [gently] Tha's no bad thing, Harry. Jus'... watch yerself, eh? Don' get hurt. |  |
 | 824 | *c3_hagrid_b | happy | 「好孩子。」 | [warmly] Good lad. |  |
-| 834 | *c3_hagrid_c | happy | 「哎呀！」 | [yelps] Oh, blimey! |  |
+| 834 | *c3_hagrid_c |  | 「哎呀！」 | [yelps] Oh, blimey! |  |
 | 851 | *c3_hagrid_end | normal | 「再來一塊岩石餅吧，哈利！」 | [too loudly] Have another rock cake, Harry! |  |
 
 ## ch1_07　第七章　魁地奇首戰
@@ -70,12 +70,12 @@
 | 452 |  | happy | 「贏來的呀！昨晚我在村子那兒的酒吧，跟一個陌生人打牌贏的。」 | [proud] Won it! Las' night, down at the pub in the village. Playin' cards with a stranger. |  |
 | 453 |  | happy | 「看他那模樣，簡直急著想把這顆蛋塞到我這兒呢。」 | Seemed quite glad ter get rid of it, ter be honest. |  |
 | 469 |  | happy | 「牠真漂亮，對吧？」 | [delighted] Isn' he beautiful? |  |
-| 470 |  | happy | 「我要叫牠蘿蔔。」 | I'm gonna call him Norbert. |  |
+| 470 |  | happy | 「我要叫牠蘿蔔。」 | I'm goin' ter call him Norbert. |  |
 | 474 |  | happy | 「看哪！牠認得媽咪！」 | [delighted] Look at that! He knows his mummy! |  |
 | 481 |  | normal | 「有人！」 | [alarmed] Someone's there! |  |
-| 493 | *c9_chase_a | normal | 「跑掉了，看那身袍子是個學生。」 | [panting] Gone. Saw the robes — it was a student. |  |
-| 500 | *c9_chase_b | normal | 「跑掉了，看那身袍子是個學生。」 | [panting] Gone. Saw the robes — it was a student. | 同 L493 |
-| 516 | *c9_chase_end | normal | 「可是牠還這麼小……」 | [pleading] But he's so little... |  |
+| 493 | *c9_chase_a |  | 「跑掉了，看那身袍子是個學生。」 | [panting] Gone. Saw the robes — it was a student. |  |
+| 500 | *c9_chase_b |  | 「跑掉了，看那身袍子是個學生。」 | [panting] Gone. Saw the robes — it was a student. | 同 L493 |
+| 516 | *c9_chase_end |  | 「可是牠還這麼小……」 | [pleading] But he's so little... |  |
 | 560 |  | sad | 「我給牠裝了一袋老鼠，還有一瓶白蘭地，路上餓了可以吃……」 | [sniffles] I've packed him some rats, an' some brandy fer the journey, in case he gets peckish... |  |
 | 561 |  | sad | 「再見了，蘿蔔……媽咪不會忘記你的……」 | [crying] Bye-bye, Norbert... Mummy'll never forget yeh... |  |
 
@@ -87,13 +87,13 @@
 | 151 |  | normal | 「看到地上這些銀亮亮的東西沒？是獨角獸的血。我們今晚得在這兒找到那隻受傷的可憐傢伙。」 | See this silvery stuff on the ground? That's unicorn blood. We've got ter find the poor thing that's hurt tonight. |  |
 | 152 |  | normal | 「我們分兩組。一組跟我，一組帶著牙牙。要是遇到麻煩，就用魔杖發射紅色火花。」 | We'll split into two groups. One with me, one with Fang. Any trouble, send up red sparks with yer wands. |  |
 | 170 |  | normal | 「哈利，你跟誰一組？」 | Harry, who're yeh goin' with? |  |
-| 200 | *c10_team_a | normal | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. |  |
-| 345 | *c10_team_b | normal | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. | 同 L200 |
-| 370 | *c10_team_c | normal | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. | 同 L200 |
-| 397 | *c10_team_d | normal | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. | 同 L200 |
+| 200 | *c10_team_a |  | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. |  |
+| 345 | *c10_team_b |  | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. | 同 L200 |
+| 370 | *c10_team_c |  | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. | 同 L200 |
+| 397 | *c10_team_d |  | 「好，你們兩個帶牙牙走這邊。小心點。」 | Righ', you two take Fang this way. Be careful. | 同 L200 |
 | 696 | *c10_shadow_end | sad | 「你們沒事吧？我聽見森林裡有動靜，還以為出了什麼大事！」 | [worried] Yeh all righ'? I heard somethin' in the forest — thought somethin' terrible had happened! |  |
 | 703 | *c10_shadow_end | normal | 「馬份家的小姑娘，這兒沒嚇著妳吧？」 | [gently] Malfoy lass, the forest didn' give yeh too much of a fright, did it? |  |
-| 720 | *c10_shadow_end | normal | 「你們沒事吧？我聽見森林裡有動靜，還以為出了什麼大事！」 | [worried] Yeh all righ'? I heard somethin' in the forest — thought somethin' terrible had happened! | 同 L696 |
+| 720 | *c10_shadow_end |  | 「你們沒事吧？我聽見森林裡有動靜，還以為出了什麼大事！」 | [worried] Yeh all righ'? I heard somethin' in the forest — thought somethin' terrible had happened! | 同 L696 |
 | 745 | *c10_shadow_end | normal | 「謝天謝地……今晚這兒太危險了，勞動服務到此為止，快回城堡去吧。」 | [relieved] Thank goodness... it's too dangerous out here tonight. Detention's over — back ter the castle with yeh. |  |
 | 748 | *c10_shadow_end | normal | 「你沒事吧？我聽見森林裡有動靜，還以為出了什麼大事！」 | [worried] Yeh all righ'? I heard somethin' in the forest — thought somethin' terrible had happened! |  |
 | 768 | *c10_shadow_end | normal | 「好了，別吵了。今晚這兒實在不安全，你們快回城堡去吧。」 | All righ', that's enough. It's not safe out here tonight — off back ter the castle, the lot of yeh. |  |
@@ -110,8 +110,8 @@
 | 540 |  | sad | 「你差點就沒命了，哈利……全都是因為我……」 | [sobbing] Yeh nearly died, Harry... an' all 'cause o' me... |  |
 | 545 |  | happy | 「……我、我差點忘了。我有東西要給你。」 | [sniffs] ...I-I nearly forgot. I've got somethin' fer yeh. |  |
 | 552 |  | happy | 「我寫信給你爸媽以前的老同學，跟他們討來的。我知道你這兒一張都沒有……」 | [gently] I wrote ter all yer mum an' dad's old school friends, askin' fer photos. Knew yeh didn' have any... |  |
-| 564 |  | normal | 「馬份家的小姑娘……我聽鄧不利多說了。」 | [awkward] The Malfoy lass... Dumbledore told me. |  |
+| 564 |  | normal | 「馬份家的小姑娘……我聽鄧不利多說了。」 | [awkward] Malfoy lass... Dumbledore told me. |  |
 | 565 |  | normal | 「謝謝妳衝過那道黑火，救了哈利一命。」 | Thank yeh fer goin' through that black fire an' savin' Harry's life. |  |
 | 577 |  | happy | 「以前我總說史萊哲林沒好人……」 | [warmly] I always used ter say there's no good in Slytherin... |  |
-| 578 |  | happy | 「看來這回是我看走眼了。妳是個好孩子。」 | Looks like I got it wrong this time. Yer a good kid. |  |
+| 578 |  | happy | 「看來這回是我看走眼了。妳是個好孩子。」 | Looks like I got it wrong this time. Yer a good lass. |  |
 | 579 |  | happy | 「多謝妳成為哈利的朋友。」 | Thank yeh fer bein' Harry's friend. |  |
