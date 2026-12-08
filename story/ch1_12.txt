@@ -218,6 +218,7 @@
 @show ron normal
 @show hermione cry
 #妙麗
+@voice hermione_ch1_12_001
 「哈利！」
 #
 妙麗衝過來，差一點就要撲到我身上，最後還是忍住了。
@@ -228,6 +229,7 @@
 「不過說真的，那盤棋是我這輩子下過最精采的一盤！」
 @face hermione normal
 #妙麗
+@voice hermione_ch1_12_002
 「他被白皇后打昏了。是我把他叫醒的。」
 @face ron angry
 #榮恩
@@ -235,6 +237,7 @@
 @face ron sad
 「對了，還有一個壞消息。」
 #妙麗
+@voice hermione_ch1_12_003
 「榮恩，他才剛醒過來——」
 #榮恩
 「他遲早會知道的！」
@@ -253,6 +256,7 @@
 「他追著一道金光飛了半個球場，最後抓到的是一隻迷路的貓頭鷹。」
 @face hermione sad
 #妙麗
+@voice hermione_ch1_12_004
 「木透說，這是葛來分多三百年來輸得最慘的一次。」
 #榮恩
 「木透比賽一結束，就把自己鎖在更衣室裡。」
@@ -261,6 +265,7 @@
 「我應該去跟他道歉。」
 @face hermione angry
 #妙麗
+@voice hermione_ch1_12_005
 「你先給我躺好！」
 @if c11_path == 1
 @bgm draconia
@@ -289,15 +294,19 @@
 #榮恩
 「她怎麼也在這裡？」
 #妙麗
+@voice hermione_ch1_12_006
 「她是跟著哈利穿過火焰的人，榮恩。」
 @face hermione angry
+@voice hermione_ch1_12_007
 「說到這個……妳實在太魯莽了！」
+@voice hermione_ch1_12_008
 「凍火咒只能用來對付普通的火焰！那種咒語根本擋不住魔法火焰！」
 @face draconia angry
 #馬份
 @voice draconia_ch1_12_022
 「……至少擋住了一半。」
 #妙麗
+@voice hermione_ch1_12_009
 「妳的手都燒成那樣了！」
 @face draconia sad
 #馬份
@@ -305,6 +314,7 @@
 「別說了。這種事要是被父親知道，我一定會收到紅色信封。」
 @face hermione normal
 #妙麗
+@voice hermione_ch1_12_010
 「對了，馬份其實還替你檢查過傷勢喔，榮恩。」
 @face draconia angry
 #馬份
@@ -400,6 +410,7 @@
 「對了，我們剛才在門口差點撞到的……是馬份吧？她怎麼會比我們還早來？」
 @endif
 #妙麗
+@voice hermione_ch1_12_011
 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」
 @face ron normal
 #榮恩
@@ -412,6 +423,7 @@
 「我是說過啦……可是凡事總有例外，行了吧！」
 @face hermione happy
 #妙麗
+@voice hermione_ch1_12_012
 「我也覺得，馬份不是壞人。」
 @show pomfrey
 #龐芮夫人
@@ -516,7 +528,9 @@
 @endif
 @elif c11_path == 4
 #妙麗
+@voice hermione_ch1_12_013
 「對了，哈利。昨天晚上，我在醫院廂房外面看到馬份。」
+@voice hermione_ch1_12_014
 「她在門口站了很久，最後還是走了。」
 @face ron disdain
 #榮恩
@@ -663,6 +677,7 @@
 「明年一定要贏回來！」
 @show hermione happy
 #妙麗
+@voice hermione_ch1_12_015
 「你看看哈利。輸了還笑得那麼開心。」
 @hide ron
 @hide hermione
@@ -774,6 +789,7 @@
 「平、平手？我們跟史萊哲林平手？」
 @show hermione happy
 #妙麗
+@voice hermione_ch1_12_016
 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」
 @show pansy disdain
 #潘西
@@ -1153,6 +1169,7 @@
 #榮恩
 「暑假你一定要來我家玩，哈利。」
 #妙麗
+@voice hermione_ch1_12_017
 「我也會寫信給你們的。」
 #哈利
 「一定。我也會寫信給你們。」
@@ -1207,6 +1224,7 @@
 #榮恩
 「暑假你一定要來我家玩，哈利。」
 #妙麗
+@voice hermione_ch1_12_017
 「我也會寫信給你們的。」
 #哈利
 「一定。我也會寫信給你們。」

@@ -203,6 +203,7 @@
 身旁傳來一個熟悉的、有點驕傲的聲音。
 @show hermione happy
 #妙麗
+@voice hermione_ch1_02_001
 「那是施了魔法的天花板，看起來和外面的天空一樣。我在《霍格華茲：一段歷史》裡讀過。」
 @hide hermione
 #
@@ -414,15 +415,19 @@
 @show hermione normal
 妙麗坐在我旁邊，一邊切牛肉，一邊滔滔不絕。
 #妙麗
+@voice hermione_ch1_02_002
 「我已經把所有課本背熟了，當然，只希望這樣就夠應付了。你覺得變形學會很難嗎？」
 #哈利
 「我……還沒翻開過。」
 @face hermione surprised
 #妙麗
+@voice hermione_ch1_02_003
 「什麼？」
 @face hermione normal
+@voice hermione_ch1_02_004
 「這樣可不行，開學前一定要先預習，不然會跟不上進度的。」
 @face hermione happy
+@voice hermione_ch1_02_005
 「有空的時候，你跟我一起去圖書館看書吧，有不懂的地方可以問我。」
 @hide hermione
 #

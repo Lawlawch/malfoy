@@ -26,6 +26,7 @@
 #榮恩
 「妳怎麼什麼都會啊？」
 #妙麗
+@voice hermione_ch1_07_001
 「書上都有寫。你只要肯翻開來看。」
 #
 我手上拿著一本《穿越歷史的魁地奇》。是妙麗從圖書館借給我的，說比賽前多了解一點總沒錯。
@@ -87,6 +88,7 @@
 「……你瘋了吧，整整十五分啊！」
 @face hermione angry
 #妙麗
+@voice hermione_ch1_07_002
 「哈利！你怎麼可以這樣頂撞教授！」
 #哈利
 「……就是忍不住嘛。」
@@ -104,6 +106,7 @@
 「被什麼咬？說不定是他自己養在地窖裡的怪東西。最好咬狠一點。」
 @face hermione angry
 #妙麗
+@voice hermione_ch1_07_003
 「榮恩！」
 #
 我沒有笑。城堡裡，有什麼東西能把一個教授咬成那樣？
@@ -157,20 +160,24 @@
 @show hermione normal
 我一路跑回交誼廳。榮恩和妙麗還坐在壁爐邊等我。
 #妙麗
+@voice hermione_ch1_07_004
 「書拿回來了嗎？」
 #哈利
 「……沒有。」
 @if c7_book == 1
 @face hermione angry
 #妙麗
+@voice hermione_ch1_07_005
 「我就知道。誰叫你跟他說那是課本，封面上明明就畫著一支掃帚。」
 @elif c7_book == 2
 @face hermione sad
 #妙麗
+@voice hermione_ch1_07_006
 「那是我從圖書館借來的……要是還不回去，我會被罰的。」
 @elif c7_book == 3
 @face hermione angry
 #妙麗
+@voice hermione_ch1_07_007
 「我就知道。你這樣頂撞教授，他怎麼可能會還給你。」
 @endif
 #
@@ -178,17 +185,21 @@
 @if c4_go == 1
 @face hermione surprised
 #妙麗
+@voice hermione_ch1_07_008
 「等一下。三頭犬？什麼三頭犬？」
 #
 我這才想起，那天晚上妙麗和奈威早就跑走了。
 我和榮恩只好把四樓走廊的事，從頭到尾說了一遍。
 @face hermione angry
 #妙麗
+@voice hermione_ch1_07_009
 「你們半夜被三頭犬追殺，居然到現在才告訴我？」
+@voice hermione_ch1_07_010
 「怪不得迷路一整晚！」
 #榮恩
 「妳那時候又不跟我們說話。」
 #妙麗
+@voice hermione_ch1_07_011
 「你……！」
 @endif
 #哈利
@@ -200,7 +211,9 @@
 「……說不定，那隻山怪就是他放進來的！」
 @face hermione angry
 #妙麗
+@voice hermione_ch1_07_012
 「不可能。他是很討人厭，可是他是老師。」
+@voice hermione_ch1_07_013
 「鄧不利多教授那麼信任他，他怎麼可能去偷學校嚴加看守的東西？」
 @face ron disdain
 #榮恩
@@ -372,6 +385,7 @@
 #哈利
 「吃不下。」
 #妙麗
+@voice hermione_ch1_07_014
 「哈利，你需要體力。搜捕手可是對方最常盯上衝撞的位置。」
 #哈利
 「……妳這樣說，我更吃不下了。」
@@ -465,6 +479,7 @@
 「那我現在把果醬抹成三倍厚，你吃不吃？」
 @face hermione normal
 #妙麗
+@voice hermione_ch1_07_015
 「榮恩，重點好像不是甜不甜……」
 #
 ……不過，確實是挺甜。
@@ -872,7 +887,9 @@
 「是石內卜。我們都看到了，他一直盯著你，嘴巴不停地唸咒語。」
 @show hermione angry
 #妙麗
+@voice hermione_ch1_07_016
 「所以我就跑過去，把他的袍子點著了。」
+@voice hermione_ch1_07_017
 「只燒了一點點！而且他一分心，咒語就斷了。」
 @show hagrid normal
 #海格
@@ -898,6 +915,7 @@
 #海格
 「不准再問了！那是最高機密，懂嗎？」
 #妙麗
+@voice hermione_ch1_07_018
 「可是海格，有人想偷那個東西！」
 #海格
 「聽我說，你們三個小鬼。這兒的事你們別亂管，太危險了。」

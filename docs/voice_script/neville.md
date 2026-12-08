@@ -22,39 +22,39 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 85 |  | normal | 「……哈利？」 | [sleepy] ...Harry? |  |
-| 90 |  | panic | 「別、別丟下我一個人。這裡好暗……」 | [scared] D-don't leave me here on my own. It's so dark... |  |
-| 435 | *c5_hide_end | panic | 「哇啊！」 | [screaming] Aaaah! |  |
+| 88 |  | normal | 「……哈利？」 | [sleepy] ...Harry? |  |
+| 93 |  | panic | 「別、別丟下我一個人。這裡好暗……」 | [scared] D-don't leave me here on my own. It's so dark... |  |
+| 441 | *c5_hide_end | panic | 「哇啊！」 | [screaming] Aaaah! |  |
 
 ## ch1_09　第九章　挪威脊背龍
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 119 |  | sad | 「……潘西。」 | [quietly] ...Pansy. |  |
-| 121 |  | cry | 「我在圖書館外面遇到她和馬份。潘西說，她想找個人練習這個咒語……就拿我來試。」 | I ran into her and Malfoy outside the library. Pansy said she wanted someone to practise the curse on... so she tried it on me. |  |
-| 122 |  | cry | 「她還笑我，說我連個破解咒都不會，難怪分類帽想了那麼久……」 | [sad] She laughed at me, too. Said I couldn't even do a counter-curse, no wonder the Sorting Hat took so long... |  |
-| 123 |  | cry | 「還說葛來分多真是什麼人都收。」 | And that Gryffindor will take just anyone. |  |
-| 127 |  | cry | 「我不想再惹麻煩了……」 | [weakly] I don't want any more trouble... |  |
-| 134 |  | cry | 「你們不用一直提醒我……」 | [trembling] You don't have to keep reminding me... |  |
-| 135 |  | cry | 「我知道我不夠勇敢，配不上葛來分多。」 | [crying] I know I'm not brave enough to be in Gryffindor. |  |
-| 142 |  | cry | 「馬份……」 | [hesitant] Malfoy... |  |
-| 143 |  | cry | 「她站在旁邊笑著，什麼都沒說。」 | She just stood there smiling. She didn't say anything. |  |
-| 182 | *c9_neville_end | normal | 「……謝謝你，哈利。」 | [sniffs] ...Thanks, Harry. |  |
-| 186 | *c9_neville_end | normal | 「卡片給你吧。你不是在收集嗎？」 | You can have the card. You collect them, don't you? |  |
-| 187 | *c9_neville_end | normal | 「我已經有好幾張鄧不利多了。」 | I've already got loads of Dumbledores. |  |
-| 665 | *c9_box_end | panic | 「哈利！我、我想去警告你們，潘西說要去抓你們，說你們有一條龍——」 | [panicked] Harry! I-I was trying to warn you — Pansy said she was going to catch you, she said you had a dragon— |  |
+| 120 |  | sad | 「……潘西。」 | [quietly] ...Pansy. |  |
+| 122 |  | cry | 「我在圖書館外面遇到她和馬份。潘西說，她想找個人練習這個咒語……就拿我來試。」 | I ran into her and Malfoy outside the library. Pansy said she wanted someone to practise the curse on... so she tried it on me. |  |
+| 123 |  | cry | 「她還笑我，說我連個破解咒都不會，難怪分類帽想了那麼久……」 | [sad] She laughed at me, too. Said I couldn't even do a counter-curse, no wonder the Sorting Hat took so long... |  |
+| 124 |  | cry | 「還說葛來分多真是什麼人都收。」 | And that Gryffindor will take just anyone. |  |
+| 129 |  | cry | 「我不想再惹麻煩了……」 | [weakly] I don't want any more trouble... |  |
+| 136 |  | cry | 「你們不用一直提醒我……」 | [trembling] You don't have to keep reminding me... |  |
+| 137 |  | cry | 「我知道我不夠勇敢，配不上葛來分多。」 | [crying] I know I'm not brave enough to be in Gryffindor. |  |
+| 144 |  | cry | 「馬份……」 | [hesitant] Malfoy... |  |
+| 145 |  | cry | 「她站在旁邊笑著，什麼都沒說。」 | She just stood there smiling. She didn't say anything. |  |
+| 184 | *c9_neville_end | normal | 「……謝謝你，哈利。」 | [sniffs] ...Thanks, Harry. |  |
+| 188 | *c9_neville_end | normal | 「卡片給你吧。你不是在收集嗎？」 | You can have the card. You collect them, don't you? |  |
+| 189 | *c9_neville_end | normal | 「我已經有好幾張鄧不利多了。」 | I've already got loads of Dumbledores. |  |
+| 687 | *c9_box_end | panic | 「哈利！我、我想去警告你們，潘西說要去抓你們，說你們有一條龍——」 | [panicked] Harry! I-I was trying to warn you — Pansy said she was going to catch you, she said you had a dragon— |  |
 
 ## ch1_10　第十章　禁忌森林
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 377 | *c10_team_c | sad | 「哈利……那天晚上的事，對不起。」 | [quietly] Harry... I'm sorry about that night. |  |
-| 378 | *c10_team_c | sad | 「要是我沒有跑出去，你們也許就不會被扣那麼多分了。」 | If I hadn't gone out, maybe you wouldn't have lost so many points. |  |
-| 382 | *c10_team_c | sad | 「可是……我連一個鎖腿咒都解不開……」 | [sad] But... I can't even undo a Leg-Locker Curse... |  |
-| 383 | *c10_team_c | sad | 「大家一定覺得，我根本不該進葛來分多。」 | Everyone must think I should never have been put in Gryffindor. |  |
-| 504 | *c10_shadow_b |  | 「哈、哈利！」 | [panicked] H-Harry! |  |
-| 535 | *c10_shadow_c |  | 「我、我不走！我……我也是葛來分多！」 | [trembling][determined] I-I'm not leaving! I... I'm a Gryffindor too! |  |
-| 555 | *c10_shadow_d |  | 「哈、哈利！」 | [panicked] H-Harry! | 同 L504 |
+| 382 | *c10_team_c | sad | 「哈利……那天晚上的事，對不起。」 | [quietly] Harry... I'm sorry about that night. |  |
+| 383 | *c10_team_c | sad | 「要是我沒有跑出去，你們也許就不會被扣那麼多分了。」 | If I hadn't gone out, maybe you wouldn't have lost so many points. |  |
+| 387 | *c10_team_c | sad | 「可是……我連一個鎖腿咒都解不開……」 | [sad] But... I can't even undo a Leg-Locker Curse... |  |
+| 388 | *c10_team_c | sad | 「大家一定覺得，我根本不該進葛來分多。」 | Everyone must think I should never have been put in Gryffindor. |  |
+| 510 | *c10_shadow_b |  | 「哈、哈利！」 | [panicked] H-Harry! |  |
+| 542 | *c10_shadow_c |  | 「我、我不走！我……我也是葛來分多！」 | [trembling][determined] I-I'm not leaving! I... I'm a Gryffindor too! |  |
+| 563 | *c10_shadow_d |  | 「哈、哈利！」 | [panicked] H-Harry! | 同 L510 |
 
 ## ch1_11　第十一章　活板門之下
 

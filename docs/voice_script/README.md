@@ -6,7 +6,7 @@
 |---|---|---|---|
 | [`draconia.md`](draconia.md) | 馬份（跩珂妮雅） | Elowen（`3bMMFnv44fDwVPsFtKwZ`） | 第一至十二章已生成 |
 | [`ron.md`](ron.md) | 榮恩 | 待定（候選見聲音試聽頁） | 已翻譯，未生成 |
-| [`hermione.md`](hermione.md) | 妙麗 | Emmaline（`nDJIICjR9zfJExIFeSCN`） | 已翻譯，未生成 |
+| [`hermione.md`](hermione.md) | 妙麗 | Emmaline（`nDJIICjR9zfJExIFeSCN`） | 第一至十二章已生成 |
 | [`pansy.md`](pansy.md) | 潘西 | 待定 | 已翻譯，未生成 |
 | [`hagrid.md`](hagrid.md) | 海格 | 待定 | 已翻譯，未生成 |
 | [`dumbledore.md`](dumbledore.md) | 鄧不利多 | 待定 | 已翻譯，未生成 |
@@ -28,7 +28,7 @@
    - **句中轉折**：情緒在句中改變時，在轉折處再放一個，例如 `[crying] Yes, you're a Gryffindor. [whispers] But to me, you're Potter.`、`[smug] I'll be in Slytherin. [embarrassed] ...Hmph.`。一句最多兩段。
    - **描述式與聲音動作**：可用短語或動作，例如 `[trying not to cry]` `[hurt]` `[relieved]` `[determined]` `[quietly]` `[softly]` `[panicked]` `[terrified]` `[screaming]` `[hopeful]` `[sniffs]`。
    - **害羞**：一般的害羞照用 `[embarrassed]`（難為情）、`[flustered]`（慌張、結巴嘴硬）、`[hesitant]`（說不出口）；含蓄、內斂的害羞用 `[bashful]`（例：小聲承認心意、被稱讚時不吭聲）。
-   - 原則（馬份）：「嘴硬心軟」的句子（逞強後轉害羞、生氣裡帶受傷、哭著罵人）優先用複合標籤；平鋪直敘的句子維持單一標籤或不加。標籤一律放在完整句子或子句之前，不放在單字中間。
+   - 原則（所有角色）：同時有兩種情緒（逞強後轉害羞、生氣裡帶受傷、哭著罵人、鬆一口氣又哭）用疊加；句中情緒轉變（前半說明、後半難過；嘴上得意、心裡不安）用句中轉折；平鋪直敘的句子維持單一標籤或不加。標籤一律放在完整句子或子句之前，不放在單字中間。
 2. **不用星號、波浪號**：星號強調、`~` 拉長音 v4 可能唸出來或停頓異常，拉長改用 `Oooh`、`...`；要加重語氣用全大寫單字（例：`NOT`、`THE Potter`），少用。
 3. **英式用詞**：Mother／Father、first-years、trunk、jumper、apologise、term、told off。
 4. **口吻**：各角色的口吻寫在各自的檔案開頭。共通：結巴寫成 `Wh-what`、`I-I`，中文「你、你」→ 英文 `Y-you`。

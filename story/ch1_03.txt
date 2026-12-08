@@ -149,16 +149,20 @@
 @hide pansy
 @show hermione normal
 #妙麗
+@voice hermione_ch1_03_001
 「你們兩個，課表拿了嗎？」
 #
 妙麗不知道什麼時候出現在我們身後，手裡拿著兩張羊皮紙。
 #妙麗
+@voice hermione_ch1_03_002
 「我幫你們拿了。星期五早上，兩堂連上的魔藥學。」
+@voice hermione_ch1_03_003
 「和史萊哲林一起上。」
 @show ron angry
 #榮恩
 「什麼？跟史萊哲林？還是兩堂？」
 #妙麗
+@voice hermione_ch1_03_004
 「而且是石內卜教授教的。他是史萊哲林的院長。」
 @face ron sad
 #榮恩
@@ -272,7 +276,9 @@
 他頭上那條紫色頭巾從沒摘下來過，據說是某位非洲王子為了答謝他趕走殭屍送的禮物。
 @show hermione happy
 #妙麗
+@voice hermione_ch1_03_005
 「哈利，宴會那天說好的，記得嗎？」
+@voice hermione_ch1_03_006
 「今天下午沒課，我們去圖書館預習魔藥學。星期五就要上課了。」
 @show ron happy
 #榮恩
@@ -287,6 +293,7 @@
 「我跟妙麗去圖書館。」
 @face hermione happy
 #妙麗
+@voice hermione_ch1_03_007
 「太好了！走吧，去晚了好位子就沒了。」
 @face ron sad
 #榮恩
@@ -300,6 +307,7 @@
 「我就知道！」
 @face hermione angry
 #妙麗
+@voice hermione_ch1_03_008
 「隨便你們。星期五上課的時候，別說我沒提醒過。」
 *c3_lib_end
 @hideall
@@ -310,6 +318,7 @@
 #
 圖書館大得不像話，高聳的書架一排接一排，深得彷彿看不見盡頭。
 #妙麗
+@voice hermione_ch1_03_009
 「我去找《一千種神奇藥草與蕈類》。你在這附近等我，別亂跑。」
 @hide hermione
 #
@@ -400,11 +409,13 @@
 @face draconia normal
 @show hermione happy
 #妙麗
+@voice hermione_ch1_03_010
 「哈利，我找到了——」
 #
 妙麗抱著一疊書走過來，看見馬份，腳步停了一下。
 @face hermione normal
 #妙麗
+@voice hermione_ch1_03_011
 「妳好。我是妙麗‧格蘭傑，葛來分多一年級。」
 #
 馬份上下打量了她一眼。
@@ -418,7 +429,9 @@
 #
 妙麗的臉一下子漲紅了，把懷裡的書抱得更緊。
 #妙麗
+@voice hermione_ch1_03_012
 「就算沒聽過，也不勞妳費心記住。」
+@voice hermione_ch1_03_013
 「要是沒事的話，請保持安靜，我們要準備魔藥課了。」
 #
 兩個女孩對看了一會兒。空氣好像比剛才冷了一點。

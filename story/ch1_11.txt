@@ -67,10 +67,12 @@
 #
 妙麗嘆了一口氣，往前走了一步。
 #妙麗
+@voice hermione_ch1_11_001
 「奈威，對不起。真的很對不起。」
 #
 妙麗舉起了魔杖。
 #妙麗
+@voice hermione_ch1_11_002
 「整整石化！」
 #
 奈威的雙臂登時貼緊身體兩側，雙腳併攏，整個人像塊木板似地直挺挺往後倒下。
@@ -80,6 +82,7 @@
 #榮恩
 「妳……妳對他做了什麼？」
 #妙麗
+@voice hermione_ch1_11_003
 「全身束縛咒。他不會有事的。」
 #
 我們小心翼翼地從奈威身上跨過去，披上了隱形斗篷。
@@ -133,6 +136,7 @@
 「我知道你想說什麼……獎盃室和天文塔那兩晚的告密者都不是她，而是潘西。」
 「我認為馬份值得信賴。」
 #妙麗
+@voice hermione_ch1_11_004
 「多一個人，總比少一個人好。」
 @face ron sad
 #榮恩
@@ -335,6 +339,7 @@
 @elif c11_path == 4
 @show hermione normal
 #妙麗
+@voice hermione_ch1_11_005
 「哈利，給我木笛。你們先下去。」
 #
 妙麗接過木笛，繼續吹著。
@@ -369,15 +374,18 @@
 「不要掙扎！這是魔鬼網！越動，它纏得越緊！」
 @show hermione panic
 #妙麗
+@voice hermione_ch1_11_006
 「它怕光和熱！」
 @elif c11_path == 2 or c11_path == 3 or c11_path == 4
 @show hermione panic
 #妙麗
+@voice hermione_ch1_11_007
 「這是魔鬼網！芽菜教授說過，它怕光和熱！」
 @endif
 #榮恩
 「那就生火啊！」
 #妙麗
+@voice hermione_ch1_11_008
 「可是這裡沒有木柴——」
 #榮恩
 「妳是女巫耶！」
@@ -391,6 +399,7 @@
 「……還好有人藥草學有在聽課。」
 @face hermione happy
 #妙麗
+@voice hermione_ch1_11_009
 「妳是在誇我嗎？」
 @face draconia angry
 #馬份
@@ -459,6 +468,7 @@
 「交給我吧！」
 @show hermione panic
 #妙麗
+@voice hermione_ch1_11_010
 「我、我盡量！」
 #
 三把掃帚從三個方向圍了上去。那把鑰匙被逼到了角落，我伸手一抓——抓到了。
@@ -468,6 +478,7 @@
 「妳剛剛根本沒看路吧？」
 @face hermione shy
 #妙麗
+@voice hermione_ch1_11_011
 「我、我有看！大概……有看一點！」
 @jump *c11_key_end
 *c11_key_d
@@ -591,6 +602,7 @@
 「……我得被吃掉。」
 @face hermione panic
 #妙麗
+@voice hermione_ch1_11_012
 「不行！」
 @face ron normal
 #榮恩
@@ -634,10 +646,12 @@
 #
 妙麗衝到榮恩身邊，跪下來搖了搖他的肩膀。
 #妙麗
+@voice hermione_ch1_11_013
 「榮恩！榮恩！」
 #
 榮恩的額頭腫了一大塊，不過胸口還在一起一伏。
 #妙麗
+@voice hermione_ch1_11_014
 「……他只是昏過去了。」
 #哈利
 「等他醒過來，一定會到處說，自己下了一盤史上最精采的棋。」
@@ -645,6 +659,7 @@
 妙麗擦了擦眼角，忍不住笑了一下。
 @face hermione normal
 #妙麗
+@voice hermione_ch1_11_015
 「……嗯。我們走吧。」
 @endif
 @hideall
@@ -669,23 +684,32 @@
 妙麗把羊皮紙攤開。上面寫著一首短詩。
 @show hermione happy
 #妙麗
+@voice hermione_ch1_11_016
 「這是邏輯謎題！不用魔法也解得開。」
+@voice hermione_ch1_11_017
 「很多了不起的巫師，其實一點邏輯都沒有。換成他們，大概會被困在這裡一輩子。」
 @face hermione normal
 #
 她一邊唸，一邊用手指點著桌上的瓶子。
 #妙麗
+@voice hermione_ch1_11_018
 「七個瓶子裡，三瓶是毒藥，兩瓶是蕁麻酒。」
+@voice hermione_ch1_11_019
 「一瓶能讓人穿過黑色的火焰往前走，一瓶能讓人穿過紫色的火焰回頭。」
+@voice hermione_ch1_11_020
 「第一條線索：每一瓶酒的左邊，一定緊挨著一瓶毒藥。」
+@voice hermione_ch1_11_021
 「第二條：最左邊和最右邊的兩瓶裝的東西不一樣，可是都不能讓我們往前走。」
+@voice hermione_ch1_11_022
 「第三條：最大和最小的那兩瓶，都不是毒藥。」
+@voice hermione_ch1_11_023
 「第四條：左邊數來第二瓶，和右邊數來第二瓶，裝的東西一模一樣。」
 #
 身後的紫色火焰劈啪作響，熱氣一陣一陣撲在我的後頸上。
 #哈利
 「妙麗……」
 #妙麗
+@voice hermione_ch1_11_024
 「別吵，讓我想！」
 @if c11_path == 1
 @show draconia smug
@@ -696,8 +720,10 @@
 「所以那兩瓶，不是毒藥，就是酒。」
 @face hermione surprised
 #妙麗
+@voice hermione_ch1_11_025
 「……沒錯！」
 @face hermione happy
+@voice hermione_ch1_11_026
 「妳的魔藥學真的很好耶。」
 #馬份
 @voice draconia_ch1_11_048
@@ -710,7 +736,9 @@
 過了好一會兒，她的手指停在其中一個瓶子上，眼睛一亮。
 @face hermione sad
 #妙麗
+@voice hermione_ch1_11_027
 「就是這一瓶。它能讓人穿過黑色的火焰，往前走。可是……只夠一個人喝。」
+@voice hermione_ch1_11_028
 「最右邊那個圓瓶子，能讓人穿過紫色的火焰，回頭。」
 #哈利
 「妳喝回頭的藥，回去找榮恩，然後去貓頭鷹屋，寫信給鄧不利多。」
@@ -725,11 +753,14 @@
 #
 妙麗突然撲過來，緊緊地抱住了我。
 #妙麗
+@voice hermione_ch1_11_029
 「哈利……你是很了不起的巫師。」
 #哈利
 「沒有妳厲害。」
 #妙麗
+@voice hermione_ch1_11_030
 「我只會讀書而已。可是你有我沒有的東西——你從來不會丟下朋友。」
+@voice hermione_ch1_11_031
 「哈利，你要小心。」
 @if c11_path == 1
 #
@@ -767,6 +798,7 @@
 ……甜的？而且有點辣，一股熱氣從喉嚨一路燒到肚子裡。
 @face hermione panic
 #妙麗
+@voice hermione_ch1_11_032
 「哈利！那瓶是——」
 #
 地板忽然往旁邊一歪。不對，是我往旁邊一歪。
@@ -781,9 +813,12 @@
 乒、乒、乓、乓、乒、乓、乓。
 七個瓶子，一個不剩，全在地上摔得粉碎。
 #妙麗
+@voice hermione_ch1_11_033
 「…………」
+@voice hermione_ch1_11_034
 「回、回頭的藥……往前的藥……」
 @face hermione cry
+@voice hermione_ch1_11_035
 「哈利！！那是我們唯一的出路啊！！」
 #哈利
 「沒關係……我再幫妳倒一杯……」
@@ -829,6 +864,7 @@
 藥水滑進喉嚨的瞬間，像吞下了一團火。
 @face hermione panic
 #妙麗
+@voice hermione_ch1_11_036
 「哈利，不是那瓶——！」
 #
 火從喉嚨一路燒進胸口，再往四肢爬開。

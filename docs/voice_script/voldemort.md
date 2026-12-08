@@ -10,18 +10,18 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 956 |  | （借奎若） | 「用那孩子……讓那孩子來看……」 | [hissing][whispers] Use the boy... let the boy look... | 說話者標示「？？？」 |
-| 1001 | *c11_lie_end | （借奎若） | 「他在說謊……」 | [hissing][whispers] He lies... | 說話者標示「？？？」 |
-| 1002 | *c11_lie_end | （借奎若） | 「讓我跟他說話……面對面地說……」 | [hissing][whispers] Let me speak to him... face to face... | 說話者標示「？？？」 |
-| 1007 | *c11_lie_end | （借奎若） | 「我還有這點力氣……」 | [hissing] I have strength enough for this... | 說話者標示「？？？」 |
-| 1016 | *c11_lie_end | （借奎若） | 「哈利‧波特……」 | [hissing] Harry Potter... |  |
-| 1020 | *c11_lie_end | （借奎若） | 「看看我現在的樣子……沒有身體，只能借別人的血肉苟延殘喘……」 | [hissing] See what I have become... no body of my own, forced to share another's flesh just to cling on... |  |
-| 1021 | *c11_lie_end | （借奎若） | 「獨角獸的血讓我撐到了今天，可是，我需要的是——魔法石。」 | [hissing] Unicorn blood has kept me alive until now, but what I need is — the Philosopher's Stone. |  |
-| 1022 | *c11_lie_end | （借奎若） | 「交出來吧，哈利。何必白白送命？這世上本來就沒有善與惡，只有力量。」 | [persuasive] Give it to me, Harry. Why die for nothing? There is no good and evil, only power. |  |
-| 1023 | *c11_lie_end | （借奎若） | 「你父親當初也試著反抗，結果無能為力，你母親死前還曾苦苦求我饒命。」 | [cruel] Your father tried to fight me, and failed. Your mother begged me for mercy before she died. |  |
-| 1024 | *c11_lie_end | （借奎若） | 「只要你把石頭給我，說不定我還能把他們帶回來。」 | [coaxing] Give me the Stone, and perhaps I could even bring them back. |  |
-| 1032 | *c11_lie_end | （借奎若） | 「真是可惜……奎若！抓住他！」 | [cold] What a pity... [angry] Quirrell! Seize him! |  |
-| 1041 | *c11_lie_end | （借奎若） | 「那就殺了他，蠢貨！」 | [shrieking] Then kill him, fool! |  |
-| 1065 | *c11_fight_c | （借奎若） | 「做得好，孩子。你替我省了不少力氣。」 | [mocking] Well done, child. You've saved me a great deal of effort. |  |
-| 1071 | *c11_fight_c | （借奎若） | 「現在，殺了他。」 | [cold] Now, kill him. |  |
-| 1125 | *c11_fight_end | （借奎若） | 「殺了他！快殺了他！」 | [shrieking] Kill him! KILL HIM! |  |
+| 992 |  | （借奎若） | 「用那孩子……讓那孩子來看……」 | [hissing][whispers] Use the boy... let the boy look... | 說話者標示「？？？」 |
+| 1037 | *c11_lie_end | （借奎若） | 「他在說謊……」 | [hissing][whispers] He lies... | 說話者標示「？？？」 |
+| 1038 | *c11_lie_end | （借奎若） | 「讓我跟他說話……面對面地說……」 | [hissing][whispers] Let me speak to him... face to face... | 說話者標示「？？？」 |
+| 1043 | *c11_lie_end | （借奎若） | 「我還有這點力氣……」 | [hissing] I have strength enough for this... | 說話者標示「？？？」 |
+| 1052 | *c11_lie_end | （借奎若） | 「哈利‧波特……」 | [hissing] Harry Potter... |  |
+| 1056 | *c11_lie_end | （借奎若） | 「看看我現在的樣子……沒有身體，只能借別人的血肉苟延殘喘……」 | [hissing] See what I have become... no body of my own, forced to share another's flesh just to cling on... |  |
+| 1057 | *c11_lie_end | （借奎若） | 「獨角獸的血讓我撐到了今天，可是，我需要的是——魔法石。」 | [hissing] Unicorn blood has kept me alive until now, but what I need is — the Philosopher's Stone. |  |
+| 1058 | *c11_lie_end | （借奎若） | 「交出來吧，哈利。何必白白送命？這世上本來就沒有善與惡，只有力量。」 | [persuasive] Give it to me, Harry. Why die for nothing? There is no good and evil, only power. |  |
+| 1059 | *c11_lie_end | （借奎若） | 「你父親當初也試著反抗，結果無能為力，你母親死前還曾苦苦求我饒命。」 | [cruel] Your father tried to fight me, and failed. Your mother begged me for mercy before she died. |  |
+| 1060 | *c11_lie_end | （借奎若） | 「只要你把石頭給我，說不定我還能把他們帶回來。」 | [coaxing] Give me the Stone, and perhaps I could even bring them back. |  |
+| 1068 | *c11_lie_end | （借奎若） | 「真是可惜……奎若！抓住他！」 | [cold] What a pity... [angry] Quirrell! Seize him! |  |
+| 1077 | *c11_lie_end | （借奎若） | 「那就殺了他，蠢貨！」 | [shrieking] Then kill him, fool! |  |
+| 1101 | *c11_fight_c | （借奎若） | 「做得好，孩子。你替我省了不少力氣。」 | [mocking] Well done, child. You've saved me a great deal of effort. |  |
+| 1107 | *c11_fight_c | （借奎若） | 「現在，殺了他。」 | [cold] Now, kill him. |  |
+| 1161 | *c11_fight_end | （借奎若） | 「殺了他！快殺了他！」 | [shrieking] Kill him! KILL HIM! |  |

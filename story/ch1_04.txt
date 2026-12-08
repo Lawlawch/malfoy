@@ -228,6 +228,7 @@
 她掉轉掃帚，往遠處飛去。我想都沒想，抓起地上的掃帚，跨了上去。
 @show hermione angry
 #妙麗
+@voice hermione_ch1_04_001
 「哈利！不行！胡奇夫人說了不准飛——」
 @hide hermione
 #
@@ -652,14 +653,17 @@
 她轉身就走，克拉和高爾跟在後面。高爾離開前，還順手拿走了我們桌上的一個派。
 @show hermione angry
 #妙麗
+@voice hermione_ch1_04_002
 「你們不准去。」
 #
 妙麗不知道什麼時候坐到了我們旁邊。她剛才好像全都聽見了。
 #妙麗
+@voice hermione_ch1_04_003
 「半夜在城堡裡亂跑，是違反校規的。被抓到的話，葛來分多要被扣多少分，你們想過嗎？」
 #榮恩
 「這是我們的事。」
 #妙麗
+@voice hermione_ch1_04_004
 「哼！」
 @hide hermione
 @hide ron

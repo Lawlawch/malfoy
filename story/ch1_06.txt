@@ -234,6 +234,7 @@
 榮恩像風車一樣揮著長長的手臂。羽毛動都沒動。
 @show hermione normal
 #妙麗
+@voice hermione_ch1_06_001
 「你唸錯了。是溫咖癲啦唯啊薩，『啊』那個音要拉長。」
 @face ron disdain
 #榮恩
@@ -241,6 +242,7 @@
 #
 妙麗捲起袖子，輕輕一揮魔杖。
 #妙麗
+@voice hermione_ch1_06_002
 「溫咖癲啦唯啊薩。」
 #
 桌上的羽毛飄了起來，一直飄到大家頭頂上四呎高的地方。
@@ -264,6 +266,7 @@
 是妙麗。她把頭壓得很低，但我還是看見她臉上的淚水。
 @show hermione cry
 #妙麗
+@voice hermione_ch1_06_003
 「對、對不起，我不是故意偷聽……」
 @hide hermione
 @face ron surprised
@@ -634,6 +637,7 @@
 #
 我們剛鬆一口氣，轉身要跑時，身後剛剛鎖上的房間裡，卻突然炸出一聲淒厲的尖叫。
 #妙麗
+@voice hermione_ch1_06_004
 「呀啊啊啊啊啊——！」
 @face ron panic
 #榮恩
@@ -786,13 +790,17 @@
 「沒被殺死，算你們運氣好。為什麼不待在宿舍裡？」
 @show hermione sad
 #妙麗
+@voice hermione_ch1_06_005
 「麥教授，是我的錯。」
+@voice hermione_ch1_06_006
 「我讀過很多關於山怪的書，以為自己能對付牠。」
 @if c6_tell == 1
 #妙麗
+@voice hermione_ch1_06_007
 「要不是哈利、榮恩和馬份來找我，我現在已經死了。」
 @elif c6_tell == 2
 #妙麗
+@voice hermione_ch1_06_008
 「要不是哈利和榮恩來找我，我現在已經死了。」
 @endif
 #
@@ -871,6 +879,7 @@
 榮恩盯著自己的鞋子，妙麗盯著壁爐，我盯著他們兩個。
 沉默了好一會兒，我們三個幾乎同時開了口。
 #妙麗
+@voice hermione_ch1_06_009
 「謝謝。」
 #榮恩
 「謝……謝謝。」
@@ -883,7 +892,9 @@
 「……我、我去拿點吃的。」
 @face hermione happy
 #妙麗
+@voice hermione_ch1_06_010
 「榮恩。」
+@voice hermione_ch1_06_011
 「你剛才那個漂浮咒，『啊』的音唸得很標準。」
 #榮恩
 「……那還用說。」
@@ -911,6 +922,7 @@
 #
 妙麗深吸了一口氣，走到她面前。
 #妙麗
+@voice hermione_ch1_06_012
 「馬份，昨晚的事……」
 @face draconia disdain
 #
@@ -919,9 +931,12 @@
 @voice draconia_ch1_06_064
 「……我沒打算跟麻瓜家庭出身的傢伙打好關係。昨晚，只是路過。」
 #妙麗
+@voice hermione_ch1_06_013
 「我也還是不認同妳那套純血的想法。」
+@voice hermione_ch1_06_014
 「一個人會不會魔法、有沒有成就，跟家裡是不是麻瓜，一點關係都沒有。」
 @face hermione happy
+@voice hermione_ch1_06_015
 「不過，還是謝謝妳昨天保護了我。」
 @face draconia angry
 @if c6_snape == 1
@@ -934,6 +949,7 @@
 「我、我只是剛好去洗手而已！」
 @endif
 #妙麗
+@voice hermione_ch1_06_016
 「是嗎？那我就當是這樣吧。」
 #馬份
 @voice draconia_ch1_06_067

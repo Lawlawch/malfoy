@@ -759,14 +759,17 @@
 就在這時，車廂門又被拉開了。
 @show hermione normal
 #妙麗
+@voice hermione_ch1_01_001
 「你們有沒有看見一隻蟾蜍？奈威的蟾蜍不見了。」
 #
 一個蓬鬆棕髮的女孩，一手叉腰，神情就像個認真的小大人。
 #妙麗
+@voice hermione_ch1_01_002
 「我已經找遍前面的車廂了。我叫妙麗‧格蘭傑。」
 #
 她的視線落在榮恩手上。榮恩正拿著魔杖，對準膝蓋上那隻灰老鼠。
 #妙麗
+@voice hermione_ch1_01_003
 「你要施咒嗎？那就施給我看看。」
 @face ron shy
 #榮恩
@@ -775,7 +778,9 @@
 老鼠打了個呵欠。什麼都沒有發生。
 @face hermione normal
 #妙麗
+@voice hermione_ch1_01_004
 「你確定那是真的咒語嗎？聽起來不太像。」
+@voice hermione_ch1_01_005
 「對了，你鼻子旁邊沾到東西了。」
 @face ron angry
 #
@@ -783,7 +788,9 @@
 她的目光落在我的額頭上，眼睛一下子亮了。
 @face hermione surprised
 #妙麗
+@voice hermione_ch1_01_006
 「你是哈利‧波特！我讀過你的事，好幾本書裡都有寫。」
+@voice hermione_ch1_01_007
 「對了，你們真的沒看見那隻蟾蜍嗎？」
 @choice 要幫妙麗一起找蟾蜍嗎？
 - 「我跟妳一起去找。」 -> *c1_toad_a | c1_toad=1
@@ -793,10 +800,12 @@
 「我跟妳一起去找。」
 @face hermione happy
 #妙麗
+@voice hermione_ch1_01_008
 「真的？太好了，分頭找會快很多。」
 #
 我們跑了好幾節車廂，最後在行李架上找到一隻縮成一團的蟾蜍。
 #妙麗
+@voice hermione_ch1_01_009
 「找到了！謝謝你，哈利。」
 #
 她笑得很開心，我心裡也跟著暖了起來。
@@ -808,6 +817,7 @@
 「我們沒看見，抱歉。」
 @face hermione sad
 #妙麗
+@voice hermione_ch1_01_010
 「那好吧，我再去別的車廂問問。」
 @hide hermione
 #
@@ -988,7 +998,9 @@
 我在船尾坐下，小船緩緩滑離岸邊。
 @show hermione happy
 #妙麗
+@voice hermione_ch1_01_011
 「你們知道嗎？霍格華茲是一千多年前，由四位最偉大的巫師一起創立的。」
+@voice hermione_ch1_01_012
 「四個學院，就是用他們的名字命名的。葛來分多、赫夫帕夫、雷文克勞，還有——」
 @face ron sad
 #
