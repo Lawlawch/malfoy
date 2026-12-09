@@ -2,7 +2,7 @@
 
 只翻鄧不利多的台詞（Albus Dumbledore）。翻譯規則與專有名詞見 [`README.md`](README.md)。
 
-- 聲音：待定
+- 聲音：Eldrin（`LvmvHEBEmMJBJw9UuhwO`）
 - 口吻：校長。溫和、慢條斯理、帶著幽默與眼中閃光（`[twinkling]`），說到沉重真相時放輕放慢。
 - 台詞數：71
 
@@ -32,7 +32,7 @@
 | 1131 | *c8_night3_a | normal | 「沉溺在夢想裡，而忘了好好活著，那可不行。」 | [kindly] It does not do to dwell on dreams and forget to live. |  |
 | 1138 | *c8_night3_a | happy | 「我？我看見自己拿著一雙厚厚的羊毛襪。」 | [twinkling] Me? I see myself holding a pair of thick, woollen socks. |  |
 | 1139 | *c8_night3_a | happy | 「襪子永遠不嫌多。這個聖誕節，還是沒有人送我襪子，大家都堅持送我書。」 | One can never have enough socks. Another Christmas has come and gone without a single pair. People will insist on giving me books. |  |
-| 1186 | *c8_night3_b | normal | 「哈利。前兩晚你在那面鏡子前待得太久了，晚上睡得還好嗎？」 | [kindly] Harry. You spent rather too long in front of that mirror these past nights. Have you been sleeping well? |  |
+| 1186 | *c8_night3_b | normal | 「哈利。前兩晚你在那面鏡子前待得太久了，晚上睡得還好嗎？」 | [kindly] Harry. You spent rather too long in front of that mirror these past nights. [concerned] Have you been sleeping well? |  |
 | 1190 | *c8_night3_b | normal | 「那面鏡子已經搬走了。」 | The mirror has been moved. |  |
 | 1191 | *c8_night3_b | normal | 「它只會映出我們內心最深的渴望，卻不能給我們知識，也不能給我們真相。」 | It shows only the deepest desire of our hearts. It cannot give us knowledge, nor truth. |  |
 | 1192 | *c8_night3_b | normal | 「沉溺在夢想裡，而忘了好好活著，那可不行。」 | [kindly] It does not do to dwell on dreams and forget to live. | 同 L1131 |
@@ -50,7 +50,7 @@
 | 38 |  | normal | 「我趕到的時候，奎若的魔杖已經被打飛了。」 | By the time I arrived, Quirrell's wand had already been knocked from his hand. |  |
 | 39 |  | normal | 「而你身邊，跪著一位史萊哲林的小姐。」 | [softly] And kneeling beside you was a young lady from Slytherin. |  |
 | 40 |  | normal | 「她的手臂燒傷了，卻一直抓著你的手，怎麼樣也不肯放開。」 | Her arms were burnt, and yet she held on to your hand and would not let go. |  |
-| 46 |  | normal | 「龐芮夫人說，只是一些皮外傷。她恢復得比你快多了。」 | Madam Pomfrey says it's nothing more than a few burns. She has recovered rather faster than you. |  |
+| 46 |  | normal | 「龐芮夫人說，只是一些皮外傷。她恢復得比你快多了。」 | [reassuring] Madam Pomfrey says it's nothing more than a few burns. She has recovered rather faster than you. |  |
 | 51 |  | normal | 「我在前往魔法部的半路上，才發現那封信是個騙局。」 | I was halfway to the Ministry when I realised the letter was a trick. |  |
 | 52 |  | normal | 「趕回城堡的時候，麥教授已經在門口等我了。」 | When I returned to the castle, Professor McGonagall was already waiting at the door. |  |
 | 53 |  | normal | 「是一位史萊哲林的小姐去找她的。」 | A young lady from Slytherin had gone to fetch her. |  |
@@ -64,7 +64,7 @@
 | 75 |  | normal | 「那樣深的愛，會在一個人身上留下印記。」 | Love as deep as that leaves its own mark. |  |
 | 76 |  | normal | 「不是看得見的疤，而是深深烙在皮膚底下的東西。」 | Not a scar, nor any visible sign — but something buried deep beneath the skin. |  |
 | 77 |  | normal | 「心裡裝滿仇恨與貪婪的人，碰不了被這種愛保護著的人。」 | Those whose hearts are full of hatred and greed cannot touch someone protected by such love. |  |
-| 83 |  | normal | 「哈利，有些真相太過沉重。我今天還不能告訴你。」 | [sighs] Harry, some truths are very heavy. I cannot tell you today. |  |
+| 83 |  | normal | 「哈利，有些真相太過沉重。我今天還不能告訴你。」 | [sighs][gently] Harry, some truths are very heavy. I cannot tell you today. |  |
 | 84 |  | normal | 「等時機到了，你再長大一點的時候，你自然會知道的。」 | When the time is right, when you are a little older, you will know. |  |
 | 90 |  | normal | 「你的父親把它留在我這裡。我想，你可能會喜歡。」 | [warmly] Your father left it in my keeping. I thought you might like it. |  |
 | 94 |  | normal | 「你的父親曾經救過他一命。石內卜教授一直不喜歡欠別人人情。」 | Your father once saved his life. Professor Snape has never liked being in anyone's debt. |  |
@@ -72,7 +72,7 @@
 | 100 |  | happy | 「那是我最得意的點子之一。」 | [pleased] Ah, that was one of my more brilliant ideas. |  |
 | 101 |  | happy | 「只有想找到石頭、卻不想使用它的人，才能把它拿出來。」 | Only someone who wanted to find the Stone, but not use it, would be able to get it. |  |
 | 105 |  | normal | 「說起來……那個時候，你在鏡子裡看見了什麼？」 | [curious] Which reminds me... what did you see in the mirror, at the end? |  |
-| 116 |  | normal | 「好了。龐芮夫人要是發現我在這裡待這麼久，一定會把我趕出去的。」 | Well. If Madam Pomfrey finds me here this long, she'll throw me out. |  |
+| 116 |  | normal | 「好了。龐芮夫人要是發現我在這裡待這麼久，一定會把我趕出去的。」 | [amused] Well. If Madam Pomfrey finds me here this long, she'll throw me out. |  |
 | 121 |  | happy | 「……啊，運氣不好。是耳屎口味。」 | [wry] ...Ah. Bad luck. Earwax. |  |
 | 621 |  | normal | 「又是一年過去了！在大家把肚子填飽之前，先來宣布今年的學院盃。」 | [cheerful] Another year gone! Before we all tuck in, the House Cup needs awarding. |  |
 | 622 |  | normal | 「第四名，葛來分多，三百一十二分。第三名，赫夫帕夫，三百五十二分。第二名，雷文克勞，四百二十六分。」 | In fourth place, Gryffindor, with three hundred and twelve points. Third, Hufflepuff, with three hundred and fifty-two. In second place, Ravenclaw, with four hundred and twenty-six. |  |

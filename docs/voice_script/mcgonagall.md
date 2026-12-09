@@ -2,7 +2,7 @@
 
 只翻麥教授的台詞（Professor Minerva McGonagall）。翻譯規則與專有名詞見 [`README.md`](README.md)。
 
-- 聲音：待定
+- 聲音：Asha（`UjprAOteKt2kCnWActec`）
 - 口吻：變形學教授、葛來分多導師。俐落、嚴厲、蘇格蘭腔的簡潔；扣分時冷靜而不留情。
 - 台詞數：58
 
@@ -57,9 +57,9 @@
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
 | 789 |  | angry | 「你們到底在想什麼？」 | [furious] What on earth were you thinking? |  |
-| 790 |  | angry | 「沒被殺死，算你們運氣好。為什麼不待在宿舍裡？」 | You're lucky you weren't killed. Why weren't you in your dormitories? |  |
+| 790 |  | angry | 「沒被殺死，算你們運氣好。為什麼不待在宿舍裡？」 | [stern] You're lucky you weren't killed. Why weren't you in your dormitories? |  |
 | 809 |  | angry | 「格蘭傑小姐，妳太讓我失望了。葛來分多扣五分。」 | [disappointed] Miss Granger, I am very disappointed in you. Five points from Gryffindor. |  |
-| 812 |  | normal | 「至於你們兩個。兩個一年級生，打倒了一頭成年的山怪。」 | As for you two. Two first-years, taking down a full-grown mountain troll. |  |
+| 812 |  | normal | 「至於你們兩個。兩個一年級生，打倒了一頭成年的山怪。」 | [stern] As for you two. [impressed] Two first-years, taking down a full-grown mountain troll. |  |
 | 813 |  | normal | 「葛來分多，各加五分。」 | [proud] Five points to Gryffindor. Each. |  |
 
 ## ch1_07　第七章　魁地奇首戰
@@ -82,7 +82,7 @@
 | 590 |  |  | 「……半夜不睡覺，在這裡做什麼！」 | [shouting] ...Out of bed in the middle of the night! What are you doing here? |  |
 | 700 | *c9_box_end | angry | 「我從來沒想過，你們會做出這種事。」 | [cold] I would never have believed any of you capable of this. |  |
 | 701 | *c9_box_end | angry | 「半夜三更，跑到天文塔上去。」 | Out of bed at this hour, all the way up the Astronomy Tower. |  |
-| 704 | *c9_box_end | angry | 「隆巴頓先生也一樣，在這種時候偷跑出寢室。」 | And Mr Longbottom, sneaking out of his dormitory at this hour as well. |  |
+| 704 | *c9_box_end | angry | 「隆巴頓先生也一樣，在這種時候偷跑出寢室。」 | [stern] And Mr Longbottom, sneaking out of his dormitory at this hour as well. |  |
 | 705 | *c9_box_end | angry | 「葛來分多扣一百五十分。你們三個，每人五十分。」 | [stern] One hundred and fifty points from Gryffindor. Fifty each. |  |
 | 709 | *c9_box_end | angry | 「三個人都要罰勞動服務。」 | All three of you will receive detention. |  |
 | 710 | *c9_box_end | angry | 「至於妳，馬份小姐。」 | As for you, Miss Malfoy. |  |
@@ -92,8 +92,8 @@
 | 725 | *c9_box_end | angry | 「帕金森小姐已經被扣了二十分，也要罰勞動服務。」 | Miss Parkinson has already lost twenty points and will also serve detention. |  |
 | 726 | *c9_box_end | angry | 「你們以為編個故事，說有一條龍，騙她半夜跑出來很好玩嗎？」 | [angry] Did you think it was funny to make up a story about a dragon and lure her out of bed at night? |  |
 | 727 | *c9_box_end | angry | 「隆巴頓先生就是聽了這個故事，才跟著跑出來的。」 | Mr Longbottom heard that same story and followed her out. |  |
-| 705 | *c9_box_end | angry | 「葛來分多扣一百五十分。你們三個，每人五十分。」 | [stern] One hundred and fifty points from Gryffindor. Fifty each. | 同 L705 |
-| 709 | *c9_box_end | angry | 「三個人都要罰勞動服務。」 | All three of you will receive detention. | 同 L709 |
+| 728 | *c9_box_end | angry | 「葛來分多扣一百五十分。你們三個，每人五十分。」 | [stern] One hundred and fifty points from Gryffindor. Fifty each. | 同 L705 |
+| 732 | *c9_box_end | angry | 「三個人都要罰勞動服務。」 | All three of you will receive detention. | 同 L709 |
 | 735 | *c9_box_end | angry | 「全部回去睡覺。」 | All of you — back to bed. |  |
 
 ## ch1_10　第十章　禁忌森林

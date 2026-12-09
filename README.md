@@ -1,4 +1,4 @@
-# Draconia's Story｜鉑金色的馬份　v1.5.2
+# Draconia's Story｜鉑金色的馬份　v1.5.3
 
 哈利波特同人視覺小說。網頁版，手機、電腦都能玩，直向／橫向自動切換。
 
@@ -12,7 +12,7 @@
 | `index.html`、`engine/` | 入口與引擎程式 |
 | `story/` | 劇本（`*.txt`，寫法見 `story/README.md`）與設定 `story.js` |
 | `assets/` | 背景、立繪、CG、頭像、音樂、效果音、字型、介面圖 |
-| `docs/` | `characters.md` 角色設定、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格、`voice_script/` 語音英文譯稿（依角色分檔） |
+| `docs/` | `characters.md` 角色設定、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（依角色分檔） |
 | `tools/` | 劇本檢查、資產產生器、自動化測試（`tools/test/`） |
 
 ## 功能
@@ -29,7 +29,8 @@
 - 設定（同一頁）：文字速度、自動速度、只略過已讀、三種音量（每 1 點調整）
 
 ## 版本
-- **v1.5.2**：妙麗英文語音（一年級第一至十二章，181 句、180 個音檔，ElevenLabs Emmaline、eleven_v4），劇本以 `@voice` 定位。譯稿依試聽調整：雙標籤與句中轉折規則開放給所有角色，妙麗共 24 句改用複合標籤或重生成。
+- **v1.5.3**：文件校對：各文件標題統一為《Draconia's Story｜鉑金色的馬份》；`characters.md` 外型對照定案立繪修正（喬治、克拉、高爾、胡奇夫人、派西、孚立維、皮皮鬼），新增差點沒頭的尼克、佛地魔，補上一年級的關係發展與潘西暗線；`writing_rules.md` 服裝只在第一次登場或換裝時標、多表情角色登場一律寫表情；`engine_notes.md`、`CLAUDE.md` 語音段落更新。語音譯稿全部套用雙標籤與句中轉折原則（65 句），各角色聲音選定（榮恩 Leo、奈威 Peter、潘西 Cass、海格 Matthew Schmitz、鄧不利多 Eldrin、石內卜 Lance Blackwood、麥教授 Asha、奎若 Derek、佛地魔 Victor）。
+- **v1.5.2**：妙麗英文語音（一年級第一至十二章，181 句、180 個音檔，ElevenLabs Emmaline、eleven_v4），劇本以 `@voice` 定位。譯稿依試聽調整：雙標籤與句中轉折規則開放給所有角色，妙麗共 23 句改用複合標籤或重生成。
 - **v1.5.1**：12/9 同步清單：多表情角色（含之後會補表情的茉莉、弗雷、喬治，以及飛七）登場一律寫表情，第一至五、八至十二章共補 27 處 `normal`（第二章麥教授刪去位置參數）；第八章平斯夫人改為旁白，刪除角色 pince（story.js、立繪、頭像、文件、產生器）。語音英文譯稿依角色分檔（`docs/voice_script/`），新增榮恩、妙麗、潘西、海格、鄧不利多、石內卜、麥教授、奈威、奎若、佛地魔譯稿，並依校對報告修正；譯稿行號、表情欄同步現行劇本。
 - **v1.5.0**：馬份英文語音補齊一年級第二至十二章（共 794 句、752 個音檔，ElevenLabs Elowen、eleven_v4），劇本以 `@voice` 定位；語音譯稿改用複合語氣標籤（疊加、句中轉折、描述式，規則見 `docs/voice_script.md`）並全面調整。語音改用 Web Audio 播放，播到某句時預先下載、解碼後面 3 句，iPhone 上與文字同時出聲（原本約慢 0.45 秒）。新增劇情效果音 spell_cast（施法，5 處）、unlock（開鎖，2 處；CREDITS 補 digifishmusic CC BY 4.0）。弗雷、喬治新增便服立繪（茉莉手織毛衣 F／G），校服移到 `gryffindor/`，第一章車站穿便服、第二章分院後換校服；立繪路徑支援 `outfitFallback`（服裝圖還沒做好時暫用另一套）。12/7 同步清單：第一、二、八章雙胞胎登場改為 `@show`，第一、十、十一章施法加效果音。
 - **v1.4.4**：第一章（長袍店裡的陌生人）加入馬份英文語音 94 句（ElevenLabs Elowen、eleven_v4；90 個音檔，分支中相同台詞共用），放在 `assets/voice/`，劇本以 `@voice` 定位。語音檔改為編號制 `draconia_<章>_<編號>.mp3`，編號與 `docs/voice_script.md` 對應。

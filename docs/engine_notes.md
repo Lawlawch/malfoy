@@ -3,7 +3,7 @@
 改引擎前先讀相關段落。
 
 ### 劇本指令
-- 指令：`@scene @bg @show @face @outfit @hide @choice @if/@elif/@else/@endif @jump @set @showcg @hidecg @ending @tag @se` 等，完整語法見 `story/README.md`。
+- 指令：`@scene @bg @show @face @outfit @hide @hideall @wait @bgm @se @voice @choice @if/@elif/@else/@endif @jump @set @bond @showcg @hidecg @cg @ending @tag @hint @end` 等，完整語法見 `story/README.md`。
 - parser 產生的 ops：`text`、`choice`（opts 有 text、fx、target）、`jf`（條件不成立就跳）、`j`、`jump`、`unlock`（`kind` 是 `cg` 或 `ending`）、`end`、`scene`，舞台指令另有對應的 op。
 - 選項的旗標效果（fx）在**選下去時**才寫入。
 
@@ -65,18 +65,23 @@
 - **注意**：不要在 `onResize` 的處理函式裡同步刪除陣列元素，要延後到 `setTimeout` 再刪。同步刪除會讓下一個處理函式被跳過。
 
 ### 介面音效
-- 檔案：`assets/sound/ui_*.wav`，共 8 個（另有 `ui_slide` 拉條、`ui_chapter` 章名，不在下列優先順序內）。介面音效、劇本 `@se`、背景音樂都用 Web Audio；語音維持 `new Audio()`。背景音樂改用 Web Audio 是為了不出現在 iOS 控制中心，且淡入淡出在 iPhone 上也有效；只快取最近 3 首。
+- 檔案：`assets/sound/ui_*.wav`，共 8 個（另有 `ui_slide` 拉條、`ui_chapter` 章名，不在下列優先順序內）。介面音效、劇本 `@se`、背景音樂、語音都用 Web Audio（不支援時退回 `new Audio()`）。背景音樂改用 Web Audio 是為了不出現在 iOS 控制中心，且淡入淡出在 iPhone 上也有效；只快取最近 3 首。
 - 一次點擊只播一個聲音，先收集再播。優先順序：
   `ui_choice` ＞ `ui_save` ＞ `ui_open`／`ui_close`／`ui_page` ＞ `ui_click`
 - 一般按鈕的點擊聲，在 `document` 的捕獲階段統一處理（`CLICKABLE` 選擇器）。
 - `uiCancel()`：存檔要等寫入成功才出聲，用它取消點擊當下的聲音。
 - 不出聲的情況：推進劇情、停用的按鈕、點目前所在的分頁。
 
+### 語音
+- `@voice 檔名` 放在台詞前一行，檔案 `assets/voice/<角色>_<章>_<編號>.mp3`（編號對應 `docs/voice_script/` 的譯稿）。
+- 用 Web Audio 播放，解碼後的語音快取最近 8 句；播到某句時預先下載、解碼後面 3 句（`prefetchNextVoice`）。
+- 換到下一句就停掉上一句的語音；略過模式不播語音；自動模式會等語音播完才前進。
+
 ### 圖鑑 CG 檢視
 - 預設是「遊戲畫面」：橫向 16:9、直向 9:16，依 `pos` 焦點裁切。可切換成「原圖」方框，每次打開都從遊戲畫面開始。
 
 ### 標題與圖示
-- 主標「鉑金色的馬份」用鉑金漸層；副標是花體字 Pinyon Script（`assets/font/pinyon-script.woff2`，授權 SIL OFL）。
+- 遊戲名稱《Draconia's Story｜鉑金色的馬份》。首頁主標「鉑金色的馬份」用鉑金漸層；副標「DRACONIA'S STORY」用花體字 Pinyon Script（`assets/font/pinyon-script.woff2`，授權 SIL OFL）。
 - 圖示放在 `assets/icon/`，有 favicon、apple-touch-icon、192／512 尺寸、SVG。
 
 ### 已知的 iOS 注意事項

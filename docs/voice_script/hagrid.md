@@ -2,7 +2,7 @@
 
 只翻海格的台詞（Rubeus Hagrid）。翻譯規則與專有名詞見 [`README.md`](README.md)。
 
-- 聲音：待定
+- 聲音：Matthew Schmitz（老船長，`4Vl3K2x290GidNvuaLm7`）
 - 口吻：獵場看守。溫暖、大嗓門、容易激動落淚、說溜嘴。口吻：英格蘭西部鄉音（`yeh`、`fer`、`ter`、`an'`、`righ'`、`didn'`），請保留這些拼法。
 - 台詞數：80
 
@@ -22,7 +22,7 @@
 | 595 |  | happy | 「哈利！買完啦？冰淇淋化了，我只好替你吃掉。」 | [laughs] Harry! All done? Ice cream melted, so I ate it fer yeh. |  |
 | 596 |  | happy | 「走，帶你去買魔杖。這兒就屬奧利凡德那家店最棒，包準你喜歡。」 | Come on, let's get yer wand. Ollivander's is the best there is — yeh'll love it. |  |
 | 648 |  | happy | 「還差一樣。生日快樂，哈利。」 | [warmly] One more thing. Happy birthday, Harry. |  |
-| 654 |  | happy | 「廢話！德思禮一家肯定沒送過你什麼好東西。拿去吧，別跟我客氣！」 | [gruffly] Course it's fer you! Bet them Dursleys never gave yeh anythin' decent. Go on, take it — no arguin'! |  |
+| 654 |  | happy | 「廢話！德思禮一家肯定沒送過你什麼好東西。拿去吧，別跟我客氣！」 | [gruffly][warmly] Course it's fer you! Bet them Dursleys never gave yeh anythin' decent. Go on, take it — no arguin'! |  |
 | 978 |  | happy | 「一年級！一年級新生往這邊走！」 | [cheerful][shouting] Firs' years! Firs' years over here! |  |
 | 982 |  | happy | 「來，這兒一條船最多坐四個。當心腳下，可別撲通掉進湖裡啦！」 | Righ', no more'n four to a boat. Mind yer step — don' go fallin' in the lake! |  |
 | 1106 | *c1_boat_end | happy | 「前面，抬頭看。那就是霍格華茲。」 | [softly] Up ahead. Look up. That's Hogwarts. |  |
@@ -59,7 +59,7 @@
 | 909 |  | normal | 「你們別看牠個頭大，其實乖巧得很，可愛極了！」 | [fond] Don' let the size fool yeh — he's a right softie. Lovely, he is! |  |
 | 910 |  | normal | 「我把牠借給鄧不利多，看守那個……」 | I lent him ter Dumbledore ter guard the— |  |
 | 916 |  | normal | 「不准再問了！那是最高機密，懂嗎？」 | [flustered] No more questions! That's top secret, that is! |  |
-| 921 |  | normal | 「聽我說，你們三個小鬼。這兒的事你們別亂管，太危險了。」 | Now listen here, you three. Don' go meddlin' in things that aren't yer business. It's dangerous. |  |
+| 921 |  | normal | 「聽我說，你們三個小鬼。這兒的事你們別亂管，太危險了。」 | [serious] Now listen here, you three. Don' go meddlin' in things that aren't yer business. It's dangerous. |  |
 | 922 |  | normal | 「毛毛在看守的東西，是鄧不利多跟尼樂‧勒梅之間的事——」 | What Fluffy's guardin' is between Dumbledore an' Nicolas Flamel— |  |
 | 927 |  | sad | 「……我不該說的。我不該說的。」 | [groans] ...Shouldn'ta said that. Shouldn'ta said that. |  |
 
@@ -74,7 +74,7 @@
 | 484 |  | happy | 「看哪！牠認得媽咪！」 | [delighted] Look at that! He knows his mummy! |  |
 | 491 |  | normal | 「有人！」 | [alarmed] Someone's there! |  |
 | 503 | *c9_chase_a |  | 「跑掉了，看那身袍子是個學生。」 | [panting] Gone. Saw the robes — it was a student. |  |
-| 503 | *c9_chase_b |  | 「跑掉了，看那身袍子是個學生。」 | [panting] Gone. Saw the robes — it was a student. | 同 L503 |
+| 510 | *c9_chase_b |  | 「跑掉了，看那身袍子是個學生。」 | [panting] Gone. Saw the robes — it was a student. | 同 L503 |
 | 527 | *c9_chase_end |  | 「可是牠還這麼小……」 | [pleading] But he's so little... |  |
 | 574 |  | sad | 「我給牠裝了一袋老鼠，還有一瓶白蘭地，路上餓了可以吃……」 | [sniffles] I've packed him some rats, an' some brandy fer the journey, in case he gets peckish... |  |
 | 575 |  | sad | 「再見了，蘿蔔……媽咪不會忘記你的……」 | [crying] Bye-bye, Norbert... Mummy'll never forget yeh... |  |
@@ -94,7 +94,7 @@
 | 704 | *c10_shadow_end | sad | 「你們沒事吧？我聽見森林裡有動靜，還以為出了什麼大事！」 | [worried] Yeh all righ'? I heard somethin' in the forest — thought somethin' terrible had happened! |  |
 | 711 | *c10_shadow_end | normal | 「馬份家的小姑娘，這兒沒嚇著妳吧？」 | [gently] Malfoy lass, the forest didn' give yeh too much of a fright, did it? |  |
 | 728 | *c10_shadow_end |  | 「你們沒事吧？我聽見森林裡有動靜，還以為出了什麼大事！」 | [worried] Yeh all righ'? I heard somethin' in the forest — thought somethin' terrible had happened! | 同 L704 |
-| 753 | *c10_shadow_end | normal | 「謝天謝地……今晚這兒太危險了，勞動服務到此為止，快回城堡去吧。」 | [relieved] Thank goodness... it's too dangerous out here tonight. Detention's over — back ter the castle with yeh. |  |
+| 753 | *c10_shadow_end | normal | 「謝天謝地……今晚這兒太危險了，勞動服務到此為止，快回城堡去吧。」 | [relieved] Thank goodness... [stern] it's too dangerous out here tonight. Detention's over — back ter the castle with yeh. |  |
 | 756 | *c10_shadow_end | normal | 「你沒事吧？我聽見森林裡有動靜，還以為出了什麼大事！」 | [worried] Yeh all righ'? I heard somethin' in the forest — thought somethin' terrible had happened! |  |
 | 777 | *c10_shadow_end | normal | 「好了，別吵了。今晚這兒實在不安全，你們快回城堡去吧。」 | All righ', that's enough. It's not safe out here tonight — off back ter the castle, the lot of yeh. |  |
 | 1006 |  | normal | 「不知道啊。他一直戴著兜帽，沒脫下來過。」 | [shrugs] Dunno. Kept his hood up the whole time. |  |
@@ -108,10 +108,10 @@
 |---|---|---|---|---|---|
 | 553 |  | sad | 「都是我的錯！是我把怎麼通過毛毛的方法，告訴了那個陌生人！」 | [sobbing] It's all my fault! I told that stranger how ter get past Fluffy! |  |
 | 554 |  | sad | 「你差點就沒命了，哈利……全都是因為我……」 | [sobbing] Yeh nearly died, Harry... an' all 'cause o' me... |  |
-| 559 |  | happy | 「……我、我差點忘了。我有東西要給你。」 | [sniffs] ...I-I nearly forgot. I've got somethin' fer yeh. |  |
+| 559 |  | happy | 「……我、我差點忘了。我有東西要給你。」 | [sniffs] ...I-I nearly forgot. [warmly] I've got somethin' fer yeh. |  |
 | 566 |  | happy | 「我寫信給你爸媽以前的老同學，跟他們討來的。我知道你這兒一張都沒有……」 | [gently] I wrote ter all yer mum an' dad's old school friends, askin' fer photos. Knew yeh didn' have any... |  |
 | 578 |  | normal | 「馬份家的小姑娘……我聽鄧不利多說了。」 | [awkward] Malfoy lass... Dumbledore told me. |  |
-| 579 |  | normal | 「謝謝妳衝過那道黑火，救了哈利一命。」 | Thank yeh fer goin' through that black fire an' savin' Harry's life. |  |
+| 579 |  | normal | 「謝謝妳衝過那道黑火，救了哈利一命。」 | [sincere] Thank yeh fer goin' through that black fire an' savin' Harry's life. |  |
 | 591 |  | happy | 「以前我總說史萊哲林沒好人……」 | [warmly] I always used ter say there's no good in Slytherin... |  |
 | 592 |  | happy | 「看來這回是我看走眼了。妳是個好孩子。」 | Looks like I got it wrong this time. Yer a good lass. |  |
 | 593 |  | happy | 「多謝妳成為哈利的朋友。」 | Thank yeh fer bein' Harry's friend. |  |

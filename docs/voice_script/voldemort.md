@@ -2,7 +2,7 @@
 
 只翻佛地魔的台詞（Lord Voldemort）。翻譯規則與專有名詞見 [`README.md`](README.md)。
 
-- 聲音：待定
+- 聲音：Victor（`ttNi9wVM8M97tsxE7PFZ`）
 - 口吻：寄生在奎若後腦。嘶啞、冷、氣聲（`[hissing]`、`[whispers]`）；誘惑時柔聲，暴怒時尖叫。劇本中「？？？」的台詞同屬此角色。
 - 台詞數：15
 

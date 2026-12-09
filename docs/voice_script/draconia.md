@@ -26,10 +26,10 @@
 | 143 | c1_open_b | disdain | 「哼。不敢說就是不知道吧。」 | [scoffs] Hmph. If you won't say, then you don't know. | ✅ `015` |
 | 145 | c1_open_b | disdain | 「看你這樣子，大概連掃帚都沒見過吧。」 | [cold] Looking at you, I doubt you've ever even seen a broomstick. | ✅ `016` |
 | 157 | c1_open_c | smug | 「哼。看你那一臉什麼都不知道的樣子。」 | [scoffs] Hmph. You've got 'no idea' written all over your face. | ✅ `017` |
-| 128 | c1_open_c | smug | 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」 | [excited] It's a game played on broomsticks, up in the air. The best sport in the whole wizarding world. [smug] Nothing else comes close. | ✅ 共用 `011` |
-| 131 | c1_open_c | smug | 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」 | [smug] I've been flying at home since I was little. I'm steadier on a broom than anyone. | ✅ 共用 `012` |
-| 133 | c1_open_c | smug | 「明年要是還進不了學院代表隊，我可丟不起這個臉。」 | If I don't make my house team next year, I'll never live it down. | ✅ 共用 `013` |
-| 135 | c1_open_c | smug | 「算了，以後再慢慢教你。」 | [sighs] Oh, never mind. I'll teach you properly some other time. | ✅ 共用 `014` |
+| 159 | c1_open_c | smug | 「騎著掃帚在天上打的球賽。全巫師界最棒的運動，沒有任何比賽比得上。」 | [excited] It's a game played on broomsticks, up in the air. The best sport in the whole wizarding world. [smug] Nothing else comes close. | ✅ 共用 `011` |
+| 161 | c1_open_c | smug | 「我從小就在家裡騎掃帚，早就飛得比誰都穩了。」 | [smug] I've been flying at home since I was little. I'm steadier on a broom than anyone. | ✅ 共用 `012` |
+| 163 | c1_open_c | smug | 「明年要是還進不了學院代表隊，我可丟不起這個臉。」 | If I don't make my house team next year, I'll never live it down. | ✅ 共用 `013` |
+| 165 | c1_open_c | smug | 「算了，以後再慢慢教你。」 | [sighs] Oh, never mind. I'll teach you properly some other time. | ✅ 共用 `014` |
 | 170 |  | normal | 「你知道自己會分到哪個學院嗎？」 | [curious] Do you know which house you'll be in? | ✅ `022` |
 | 175 |  | normal | 「也是，沒有人真的知道。不過我一定是史萊哲林，我們家的人全都是。」 | No, nobody really knows, I suppose. [smug] But I'll be in Slytherin. My whole family has been. | ✅ `023` |
 | 177 |  | normal | 「你父母也是巫師吧？」 | Your parents are wizards too, aren't they? | ✅ `024` |
@@ -211,7 +211,7 @@
 | 195 | c4_chase_a | smug | 「你還記得在斜角巷的時候，我跟你說過的話嗎？」 | [smug] Do you remember what I told you in Diagon Alley? | ✅ `007` |
 | 199 | c4_chase_a | smug | 「我可是從小就在騎掃帚的。」 | [smug] I've been flying since I was little. | ✅ `008` |
 | 203 | c4_chase_a | smug | 「現在就讓你見識一下。」 | [teasing] Now let me show you. | ✅ `009` |
-| 191 | c4_chase_b | disdain | 「我才不要。」 | [cold] I don't think so. | ✅ `010` |
+| 211 | c4_chase_b | disdain | 「我才不要。」 | [cold] I don't think so. | ✅ `010` |
 | 214 | c4_chase_b | smug | 「有種就上來拿啊，波特！」 | [teasing] Come and get it, if you dare, Potter! | ✅ `011` |
 | 222 | c4_chase_c | happy | 「好啊！誰怕誰！」 | [excited] You're on! As if I'm scared of you! | ✅ `012` |
 | 225 | c4_chase_c | smug | 「到時候輸了，可別哭著找教授告狀！」 | [smug] And when you lose, don't go running to a professor in tears! | ✅ `013` |
@@ -229,7 +229,7 @@
 | 439 | c4_ask_b | angry | 「沒事？麥教授把你抓走，會是沒事？」 | [angry] Nothing? Professor McGonagall drags you off, and it's nothing? | ✅ `025` |
 | 441 | c4_ask_b | angry | 「波特，你說謊的技術爛透了。」 | [scoffs] Potter, you are a terrible liar. | ✅ `026` |
 | 449 | c4_ask_b | surprised | 「……一年級？進代表隊？」 | [surprised] ...A first-year? On the house team? | ✅ `027` |
-| 429 | c4_ask_b | surprised | 「……這怎麼可能？」 | [surprised][whispers] ...How is that even possible? | ✅ 共用 `024` |
+| 451 | c4_ask_b | surprised | 「……這怎麼可能？」 | [surprised][whispers] ...How is that even possible? | ✅ 共用 `024` |
 | 461 | c4_ask_c | cry | 「……真的？」 | [trying not to cry] ...Really? | ✅ `029` |
 | 466 | c4_ask_c | cry | 「不行！我現在就去寫信，父親一定有辦法——」 | [trying not to cry] No! I'm going to write to Father right now. He'll know what to do— | ✅ `030` |
 | 472 | c4_ask_c | angry | 「……你在笑什麼？」 | [trying not to cry][angry] ...What are you smiling about? | ✅ `031` |
@@ -326,7 +326,7 @@
 | 1061 | *c5_broom_d | angry | 「……私人東西？」 | [hurt][cold] ...Private property? | ✅ `064` |
 | 1067 | *c5_broom_d | smug | 「哼，不過是一把爛掃帚。」 | [scoffs] Hmph. It's only a rubbish old broom. | ✅ `065` |
 | 1069 | *c5_broom_d | smug | 「這種東西，我寫信給父親，十把都有！」 | [angry] I could write to Father and get ten of them! | ✅ `066` |
-| 1030 | *c5_broom_d | angry | 「閉嘴，衛斯理！」 | [angry] Shut up, Weasley! | ✅ 共用 `060` |
+| 1078 | *c5_broom_d | angry | 「閉嘴，衛斯理！」 | [angry] Shut up, Weasley! | ✅ 共用 `060` |
 | 1086 | *c5_broom_end | normal | 「……好好練習。別摔下來了，波特。」 | [hesitant] ...Practise properly. [teasing] And don't fall off, Potter. | ✅ `068` |
 
 ## ch1_06　第六章　萬聖節的山怪
@@ -365,8 +365,8 @@
 | 375 | *c6_lesson_a | happy | 「……還勉強算可以吧。是我教得好。」 | [happy][smug] ...I suppose that'll do. It's because I'm a good teacher. | ✅ `030` |
 | 383 | *c6_lesson_b | shy | 「……！誰、誰叫你注意這種事的！」 | [flustered] ...Wh-who told you to notice things like that?! | ✅ `031` |
 | 388 | *c6_lesson_b | shy | 「少廢話，快唸！」 | [flustered] Stop talking and say it! | ✅ `032` |
-| 369 | *c6_lesson_b | surprised | 「哇——！」 | [gasps] Whoa—! | ✅ 共用 `029` |
-| 375 | *c6_lesson_b | happy | 「……還勉強算可以吧。是我教得好。」 | [happy][smug] ...I suppose that'll do. It's because I'm a good teacher. | ✅ 共用 `030` |
+| 396 | *c6_lesson_b | surprised | 「哇——！」 | [gasps] Whoa—! | ✅ 共用 `029` |
+| 402 | *c6_lesson_b | happy | 「……還勉強算可以吧。是我教得好。」 | [happy][smug] ...I suppose that'll do. It's because I'm a good teacher. | ✅ 共用 `030` |
 | 412 | *c6_lesson_c | angry | 「……哼。隨便你。」 | [hurt][cold] ...Hmph. Suit yourself. | ✅ `035` |
 | 422 | *c6_lesson_c | smug | 「……噗。」 | [chuckles] Heh. | ✅ `036` |
 | 424 | *c6_lesson_c | smug | 「看吧。不聽本小姐的，就是這種下場。」 | [smug] See? That's what happens when you don't listen to me. | ✅ `037` |
@@ -382,20 +382,20 @@
 | 497 | *c6_shut_a | sad | 「……這算什麼。」 | [hurt][whispers] ...What's that supposed to mean? | ✅ `047` |
 | 499 | *c6_shut_a | sad | 「……我只是實話實說而已。」 | [sad] ...I was only telling the truth. | ✅ `048` |
 | 507 | *c6_shut_b | surprised | 「……幹嘛這樣看我？我又沒說錯。」 | [nervous] ...Why are you looking at me like that? I'm not wrong. | ✅ `049` |
-| 497 | *c6_shut_b | sad | 「……這算什麼。」 | [hurt][whispers] ...What's that supposed to mean? | ✅ 共用 `047` |
-| 499 | *c6_shut_b | sad | 「……我只是實話實說而已。」 | [sad] ...I was only telling the truth. | ✅ 共用 `048` |
+| 516 | *c6_shut_b | sad | 「……這算什麼。」 | [hurt][whispers] ...What's that supposed to mean? | ✅ 共用 `047` |
+| 518 | *c6_shut_b | sad | 「……我只是實話實說而已。」 | [sad] ...I was only telling the truth. | ✅ 共用 `048` |
 | 526 | *c6_shut_c | surprised | 「……你在替那個萬事通說話？」 | [surprised] ...You're sticking up for that know-it-all? | ✅ `052` |
 | 529 | *c6_shut_c | angry | 「哼。你該不會以為只有她才用功吧？」 | [angry] Hmph. You don't think she's the only one who works hard, do you? | ✅ `053` |
 | 531 | *c6_shut_c | angry | 「我只是不屑像她那樣在課堂上出風頭罷了！」 | [angry] I just can't be bothered to show off in class like she does! | ✅ `054` |
 | 539 | *c6_shut_c | disdain | 「……無聊，我懶得跟你爭這個。」 | [scoffs] ...How boring. I'm not arguing with you about this. | ✅ `055` |
 | 548 | *c6_tell_b | disdain | 「波特，你說謊的技術還是一樣爛。」 | [scoffs] Potter, you're still a terrible liar. | ✅ `056` |
 | 550 | *c6_tell_b | disdain | 「算了……你不想說就算了。」 | [sad][sighs] Oh, fine... if you don't want to tell me, don't. | ✅ `057` |
-| 686 | *c6_troll_end | angry | 「溫咖癲啦唯啊薩！」 | [shouting] Wingardium Leviosa! | ✅ `058` |
+| 740 | *c6_troll_end | angry | 「溫咖癲啦唯啊薩！」 | [shouting] Wingardium Leviosa! | ✅ `058` |
 | 748 | *c6_troll_end | panic | 「格、格蘭傑！妳沒事吧！」 | [panicked][shouting] G-Granger! Are you all right?! | ✅ `059` |
 | 755 | *c6_troll_end | angry | 「衛斯理！漂浮咒！快！」 | [shouting] Weasley! The Levitation Charm! Now! | ✅ `060` |
 | 840 | *c6_snape_b | shy | 「我……我只是剛好來洗手。」 | [nervous] I... I just happened to come in to wash my hands. | ✅ `061` |
 | 852 | *c6_snape_c | angry | 「誰、誰是來找她的！」 | [flustered] Wh-who came looking for her?! | ✅ `062` |
-| 840 | *c6_snape_c | shy | 「我……我只是剛好來洗手。」 | [nervous] I... I just happened to come in to wash my hands. | ✅ 共用 `061` |
+| 858 | *c6_snape_c | shy | 「我……我只是剛好來洗手。」 | [nervous] I... I just happened to come in to wash my hands. | ✅ 共用 `061` |
 | 932 |  | disdain | 「……我沒打算跟麻瓜家庭出身的傢伙打好關係。昨晚，只是路過。」 | [cold] ...I've no intention of making friends with a Muggle-born. Last night, I was only passing. | ✅ `064` |
 | 945 |  | angry | 「我、我都說了，是路過！」 | [flustered][angry] I-I told you, I was passing! | ✅ `065` |
 | 949 |  | angry | 「我、我只是剛好去洗手而已！」 | [flustered][angry] I-I just happened to be going to wash my hands! | ✅ `066` |
@@ -473,7 +473,7 @@
 | 752 | *c7_end_c | angry | 「你就是一定要認定是他，對不對？」 | [hurt][angry] You've already decided it's him, haven't you? | ✅ `060` |
 | 758 | *c7_end_c | sad | 「……算了。你沒事就好。」 | [sad] ...Never mind. As long as you're all right. | ✅ `061` |
 | 769 | *c7_end_d | angry | 「……對，你沒有。是我自己多管閒事。」 | [hurt][angry] ...Right, you didn't. I was just sticking my nose in. | ✅ `062` |
-| 758 | *c7_end_d | sad | 「……算了。你沒事就好。」 | [sad] ...Never mind. As long as you're all right. | ✅ 共用 `061` |
+| 775 | *c7_end_d | sad | 「……算了。你沒事就好。」 | [sad] ...Never mind. As long as you're all right. | ✅ 共用 `061` |
 | 782 | *c7_end_end | normal | 「……你的臉。」 | [hesitant] ...Your face. | ✅ `064` |
 | 787 | *c7_end_end | normal | 「髒死了。全是泥巴。」 | [scoffs] It's filthy. Covered in mud. | ✅ `065` |
 | 796 | *c7_end_end | normal | 「……別動。還有一點。」 | [whispers] ...Hold still. There's a bit more. | ✅ `066` |
@@ -489,9 +489,9 @@
 | 839 | *c7_end_end | normal | 「……那天晚上，你問我，我自己想不想進代表隊。」 | [quietly] ...That night, you asked me whether I wanted to make the team for myself. | ✅ `076` |
 | 841 | *c7_end_end | normal | 「我後來一直在想。」 | [hesitant] I've been thinking about it ever since. | ✅ `077` |
 | 843 | *c7_end_end | normal | 「今天，看你在天上追金探子的時候……我就知道答案了。」 | [softly] Today, watching you chase the Snitch... I knew the answer. | ✅ `078` |
-| 824 | *c7_end_end | smug | 「……明年，我一定會進代表隊。」 | [smug] ...Next year, I'm making the team. | ✅ 共用 `073` |
-| 826 | *c7_end_end | smug | 「到時候，換我來抓金探子！你給我等著！」 | [excited] And then it'll be my turn to catch the Snitch! Just you wait! | ✅ 共用 `074` |
-| 832 | *c7_end_end | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ 共用 `075` |
+| 846 | *c7_end_end | smug | 「……明年，我一定會進代表隊。」 | [smug] ...Next year, I'm making the team. | ✅ 共用 `073` |
+| 848 | *c7_end_end | smug | 「到時候，換我來抓金探子！你給我等著！」 | [excited] And then it'll be my turn to catch the Snitch! Just you wait! | ✅ 共用 `074` |
+| 854 | *c7_end_end | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ 共用 `075` |
 | 864 | *c7_end_end | surprised | 「潘、潘西……」 | P-Pansy... | ✅ `082` |
 
 ## ch1_08　第八章　聖誕節與意若思鏡
@@ -533,7 +533,7 @@
 | 363 |  | normal | 「書的事……我寫信叫母親幫忙找了。」 | [whispers] About the book... I've written to Mother to ask her to look. | ✅ `033` |
 | 365 |  | normal | 「有消息的話，再、再告訴你。」 | [embarrassed] If I hear anything, I-I'll let you know. | ✅ `034` |
 | 372 |  | shy | 「……我才不是因為你才留下來的。」 | [embarrassed][whispers] ...I'm not staying behind because of you. | ✅ `035` |
-| 355 | *c8_bye_a | happy | 「聖誕快樂。」 | [happy] Merry Christmas. | ✅ `036` |
+| 395 | *c8_bye_a | happy | 「聖誕快樂。」 | [happy] Merry Christmas. | ✅ `036` |
 | 407 | *c8_bye_b | happy | 「……回來見。」 | [happy] ...See you when I'm back. | ✅ `037` |
 | 472 |  | normal | 「我、我剛好經過而已！」 | [flustered] I-I just happened to be passing! | ✅ `038` |
 | 478 |  | shy | 「給、給你。」 | [embarrassed] H-here. | ✅ `039` |
@@ -641,10 +641,10 @@
 | 275 | *c10_ask_a | disdain | 「我是馬份家的人，是史萊哲林。」 | I'm a Malfoy. I'm a Slytherin. | ✅ `016` |
 | 277 | *c10_ask_a | disdain | 「他是個巫師。要是有本事，就自己去反抗。」 | [cold] He's a wizard. If he's got any backbone, he can stand up for himself. | ✅ `017` |
 | 284 | *c10_ask_a | disdain | 「反正我又沒做錯。」 | [hesitant][cold] Well, I didn't do anything wrong. | ✅ `018` |
-| 273 | *c10_ask_b | disdain | 「隆巴頓的事、葛來分多的事，我根本就不在乎。」 | [cold] Longbottom, Gryffindor — I couldn't care less about any of it. | ✅ 共用 `015` |
-| 275 | *c10_ask_b | disdain | 「我是馬份家的人，是史萊哲林。」 | I'm a Malfoy. I'm a Slytherin. | ✅ 共用 `016` |
-| 277 | *c10_ask_b | disdain | 「他是個巫師。要是有本事，就自己去反抗。」 | [cold] He's a wizard. If he's got any backbone, he can stand up for himself. | ✅ 共用 `017` |
-| 284 | *c10_ask_b | disdain | 「反正我又沒做錯。」 | [hesitant][cold] Well, I didn't do anything wrong. | ✅ 共用 `018` |
+| 298 | *c10_ask_b | disdain | 「隆巴頓的事、葛來分多的事，我根本就不在乎。」 | [cold] Longbottom, Gryffindor — I couldn't care less about any of it. | ✅ 共用 `015` |
+| 300 | *c10_ask_b | disdain | 「我是馬份家的人，是史萊哲林。」 | I'm a Malfoy. I'm a Slytherin. | ✅ 共用 `016` |
+| 302 | *c10_ask_b | disdain | 「他是個巫師。要是有本事，就自己去反抗。」 | [cold] He's a wizard. If he's got any backbone, he can stand up for himself. | ✅ 共用 `017` |
+| 309 | *c10_ask_b | disdain | 「反正我又沒做錯。」 | [hesitant][cold] Well, I didn't do anything wrong. | ✅ 共用 `018` |
 | 317 | *c10_ask_b | normal | 「……潘西說，你們半夜要去塔頂做見不得人的事。」 | [quietly] ...Pansy said you lot were sneaking up to the tower at midnight to get up to something. | ✅ 共用 `009` |
 | 319 | *c10_ask_b | normal | 「她說要去抓你們，讓你們被開除。」 | She said she'd catch you and get you expelled. | ✅ 共用 `010` |
 | 321 | *c10_ask_b | normal | 「我本來只是想攔住她……順便溜出來提醒你一聲。」 | [hesitant] I only meant to stop her... [embarrassed] and slip out to warn you while I was at it. | ✅ 共用 `011` |
@@ -798,7 +798,7 @@
 | 389 |  | smug | 「馬份說話算話。」 | [smug] A Malfoy keeps her word. | ✅ `035` |
 | 394 |  | shy | 「還不是因為你一個人跑進去，讓人放心不下。」 | [bashful] Only because you went in there on your own, and someone had to worry about you. | ✅ `036` |
 | 397 |  | smug | 「你看，最後還不是我救了你。」 | [smug] See? In the end, I'm the one who saved you. | ✅ `037` |
-| 339 |  | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ 共用 `027` |
+| 400 |  | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ 共用 `027` |
 | 402 |  | cute | 「我、我要回去躺著了。龐芮夫人說我不能一直坐著。」 | [flustered] I-I'm going back to lie down. Madam Pomfrey says I can't sit up for too long. | ✅ `039` |
 | 450 |  | sad | 「……我才沒有擔心你。」 | [hesitant][embarrassed] ...I wasn't worried about you. | ✅ `040` |
 | 453 |  | normal | 「看你這副樣子，應該是死不了。」 | [scoffs] Looking at you, you're clearly not going to die. | ✅ `041` |
@@ -828,11 +828,11 @@
 | 760 | *c12_feast_end | normal | 「這才像樣。」 | [smug] That's more like it. | ✅ `065` |
 | 763 | *c12_feast_end | cute | 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」 | [teasing] If you dare not write back, I'll fly my broom to your house and rip the roof off. | ✅ `066` |
 | 858 | *c12_feast2_end | smug | 「要不是我在上面守著，你們連活板門都爬不出來，衛斯理。」 | [smug] If I hadn't been keeping watch up there, you'd never have made it back through the trapdoor, Weasley. | ✅ `067` |
-| 748 | *c12_feast2_end | normal | 「波特。暑假的時候……我會寫信給你。」 | [hesitant] Potter. Over the summer... I'll write to you. | ✅ 共用 `062` |
-| 750 | *c12_feast2_end | normal | 「你一定要回信。聽到沒有？」 | [embarrassed] You'd better write back. Do you hear me? | ✅ 共用 `063` |
-| 755 | *c12_feast2_end | normal | 「真的？」 | [hopeful] Really? | ✅ 共用 `064` |
-| 760 | *c12_feast2_end | normal | 「這才像樣。」 | [smug] That's more like it. | ✅ 共用 `065` |
-| 763 | *c12_feast2_end | cute | 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」 | [teasing] If you dare not write back, I'll fly my broom to your house and rip the roof off. | ✅ 共用 `066` |
+| 869 | *c12_feast2_end | normal | 「波特。暑假的時候……我會寫信給你。」 | [hesitant] Potter. Over the summer... I'll write to you. | ✅ 共用 `062` |
+| 871 | *c12_feast2_end | normal | 「你一定要回信。聽到沒有？」 | [embarrassed] You'd better write back. Do you hear me? | ✅ 共用 `063` |
+| 876 | *c12_feast2_end | normal | 「真的？」 | [hopeful] Really? | ✅ 共用 `064` |
+| 881 | *c12_feast2_end | normal | 「這才像樣。」 | [smug] That's more like it. | ✅ 共用 `065` |
+| 884 | *c12_feast2_end | cute | 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」 | [teasing] If you dare not write back, I'll fly my broom to your house and rip the roof off. | ✅ 共用 `066` |
 | 889 | *c12_feast2_end | normal | 「波特。暑假別太鬆懈了，二年級開學後可不會再讓你那麼好過。」 | [smug] Potter. Don't get too lazy over the summer. Second year won't be so easy on you. | ✅ `073` |
 | 892 | *c12_feast2_end | sad | 「還有，那個……暑假的時候……」 | [hesitant] And, um... over the summer... | ✅ `074` |
 | 897 | *c12_feast2_end | sad | 「……算了。沒什麼。」 | [sighs][sad] ...Never mind. It's nothing. | ✅ `075` |
@@ -857,4 +857,4 @@
 | 1092 |  | cute | 「……只是個笨蛋而已。」 | [bashful][happy] ...He's just an idiot. | ✅ `094` |
 | 1094 |  | cute | 「再見，波特。」 | [happy][embarrassed] Goodbye, Potter. | ✅ `095` |
 | 1100 |  | cute | 「記得那隻貓頭鷹是我挑的。暑假別讓牠閒著。」 | [happy] Remember, I chose that owl. Don't let her sit idle over the summer. | ✅ `096` |
-| 1076 |  | happy | 「……我的朋友。」 | [bashful] ...My friend. | ✅ 共用 `092` |
+| 1131 |  | happy | 「……我的朋友。」 | [bashful] ...My friend. | ✅ 共用 `092` |

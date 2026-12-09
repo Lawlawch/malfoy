@@ -91,11 +91,11 @@
 - 劇情效果音 `assets/sound/<名稱>.mp3`；背景音樂 `assets/bgm/<名稱>.mp3`（整首循環）；介面音效 `assets/sound/ui_*.wav`。
 
 **語音（ElevenLabs）**
-- 用 ElevenLabs 連接器生成（目前是第二個帳號；馬份的聲音：`Draconia EN`），模型 `eleven_v4`。
-- 英文台詞由 Claude Code 暫譯、Lawch 確認後才生成；語氣標記（如 `[smug]`、`[angry]`）寫在台詞前。
-- 生成前先估價（`estimate_only`），回報扣了多少點。
-- 下載後：裁頭尾空白、`loudnorm` -16 LUFS、單聲道 96kbps → `assets/voice/<角色>_<章節>_<短名>.mp3`（例：`draconia_ch1_01_fun`）。下載音檔要連 `elevenlabsusercontent.com`（已加進雲端環境的允許清單）。
-- 劇本：在台詞前一行加 `@voice 檔名`，不改台詞文字。
+- 用 ElevenLabs API 生成（`api.elevenlabs.io` 由雲端環境代為驗證），模型 `eleven_v4`。各角色的聲音與 ID 見 `docs/voice_script/README.md`。
+- 譯稿：英文台詞由 Claude Code 翻譯，寫在 `docs/voice_script/<角色>.md`（規則見該資料夾的 `README.md`：語氣標籤可疊加兩個或句中轉折一次、不用星號與波浪號；台詞本身不是叫聲時不用 `[screaming]`，改用 `[panicked][shouting]`，否則開頭可能多一聲尖叫）。外部校對（Antigravity 或 Gemini）、Lawch 確認後才生成。
+- 生成：一次一個角色（或先試幾章），做試聽 Artifact 給 Lawch 聽；要重生成的句子逐句調整，定案後才放進遊戲。生成前後查 `/v1/user/subscription`，回報扣了多少點。
+- 下載後：裁頭尾空白、`loudnorm` -16 LUFS、單聲道 96kbps → `assets/voice/<角色>_<章>_<編號>.mp3`（例：`draconia_ch1_01_016`），編號對應譯稿；中英文與標籤都相同的句子共用同一個音檔。
+- 劇本：在台詞前一行加 `@voice 檔名`，不改台詞文字；插入後用程式確認每個 `@voice` 都在正確說話者的台詞前、檔案都存在。
 
 **資產規格**
 - 立繪：`assets/chara/<角色>/[<服裝>/]<表情>.webp`，規格見 `docs/sprite_spec.md`。服裝資料夾名要和 `story.js` 的 `outfits` 一致（曾有 `slytherin_winter` 對 `winter` 的錯）。缺圖用 `tools/make_placeholders.py` 補佔位圖。
@@ -113,3 +113,4 @@
 - 已知誤報（都人工確認過）：
   - `chain.js`「選項與台詞不一致」：ch1_05、ch1_09、ch1_10 各一處是刻意改寫。
   - `analyze.mjs`「合流時舞台不一致」「說話者不在場」是刻意安排。
+  - `analyze.mjs`「換表情但角色不在場」：ch1_10 的 8 處（`*c10_team_a`、`c10_ask_a|b`）是分析工具沒有把兩處 `@if c9_route == 1` 連起來看，實際遊玩時馬份一定在場。

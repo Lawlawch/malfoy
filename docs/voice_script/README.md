@@ -5,18 +5,18 @@
 | 檔案 | 角色 | 聲音（ElevenLabs，模型 `eleven_v4`） | 狀態 |
 |---|---|---|---|
 | [`draconia.md`](draconia.md) | 馬份（跩珂妮雅） | Elowen（`3bMMFnv44fDwVPsFtKwZ`） | 第一至十二章已生成 |
-| [`ron.md`](ron.md) | 榮恩 | 待定（候選見聲音試聽頁） | 已翻譯，未生成 |
+| [`ron.md`](ron.md) | 榮恩 | Leo（`e9aG5hBFsYhmXeNr5KaG`） | 第一、二章試生成中 |
 | [`hermione.md`](hermione.md) | 妙麗 | Emmaline（`nDJIICjR9zfJExIFeSCN`） | 第一至十二章已生成 |
-| [`pansy.md`](pansy.md) | 潘西 | 待定 | 已翻譯，未生成 |
-| [`hagrid.md`](hagrid.md) | 海格 | 待定 | 已翻譯，未生成 |
-| [`dumbledore.md`](dumbledore.md) | 鄧不利多 | 待定 | 已翻譯，未生成 |
-| [`snape.md`](snape.md) | 石內卜 | 待定 | 已翻譯，未生成 |
-| [`mcgonagall.md`](mcgonagall.md) | 麥教授 | 待定 | 已翻譯，未生成 |
-| [`neville.md`](neville.md) | 奈威 | 待定 | 已翻譯，未生成 |
-| [`quirrell.md`](quirrell.md) | 奎若 | 待定 | 已翻譯，未生成 |
-| [`voldemort.md`](voldemort.md) | 佛地魔（含 ？？？） | 待定 | 已翻譯，未生成 |
+| [`pansy.md`](pansy.md) | 潘西 | Cass（`WbwwsO6cCyUItWWlHOKN`） | 已翻譯，未生成 |
+| [`hagrid.md`](hagrid.md) | 海格 | Matthew Schmitz（`4Vl3K2x290GidNvuaLm7`） | 已翻譯，未生成 |
+| [`dumbledore.md`](dumbledore.md) | 鄧不利多 | Eldrin（`LvmvHEBEmMJBJw9UuhwO`） | 已翻譯，未生成 |
+| [`snape.md`](snape.md) | 石內卜 | Lance Blackwood（`agL69Vji082CshT65Tcy`） | 已翻譯，未生成 |
+| [`mcgonagall.md`](mcgonagall.md) | 麥教授 | Asha（`UjprAOteKt2kCnWActec`） | 已翻譯，未生成 |
+| [`neville.md`](neville.md) | 奈威 | Peter（`bTrXJpbeuC5KgriLhQeC`） | 已翻譯，未生成 |
+| [`quirrell.md`](quirrell.md) | 奎若 | Derek（`WAixHs5LYSwPVDJxQgN7`） | 已翻譯，未生成 |
+| [`voldemort.md`](voldemort.md) | 佛地魔（含 ？？？） | Victor（`ttNi9wVM8M97tsxE7PFZ`） | 已翻譯，未生成 |
 
-- 流程：Claude Code 翻譯 → Antigravity 校對 → Lawch 確認 → Claude Code 生成
+- 流程：Claude Code 翻譯 → 外部校對（Antigravity 或 Gemini）→ Lawch 確認 → Claude Code 生成，做試聽頁給 Lawch 聽，定案後才放進遊戲並插入 `@voice`
 - 狀態：`✅ 已生成`，備註的編號即檔名 `<角色>_<章>_<編號>.mp3`（例：`draconia_ch1_01_016.mp3`、之後的 `ron_ch1_01_001.mp3`）；空白＝未生成
 - 編號規則：依章內該角色台詞的順序分配，一旦分配就固定；新增台詞接續最大號，刪除的號碼不重用；共用音檔的句子沿用第一次出現的編號
 
