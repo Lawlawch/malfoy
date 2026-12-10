@@ -10,24 +10,24 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 229 | *c2_wait_end | normal | 「別看我破舊又寒酸，我能看穿你腦袋裡的一切。」 | [singing] Oh, you may not think I'm pretty, but I can see inside your head. |  |
-| 230 | *c2_wait_end | normal | 「勇敢的去葛來分多，忠誠的去赫夫帕夫。」 | [singing] The brave go to Gryffindor, the loyal to Hufflepuff. |  |
-| 231 | *c2_wait_end | normal | 「聰明的去雷文克勞，有野心的就去史萊哲林。」 | [singing] The clever to Ravenclaw, and the ambitious to Slytherin. |  |
-| 232 | *c2_wait_end | normal | 「戴上我吧，別害怕。我是一頂會思考的帽子，從來沒有看錯過。」 | [singing] So put me on! Don't be afraid! I'm a Thinking Cap, and I've never got it wrong. |  |
-| 248 | *c2_wait_end | normal | 「葛來分多！」 | [booming] GRYFFINDOR! |  |
-| 264 | *c2_wait_end | normal | 「葛來分多！」 | [booming] GRYFFINDOR! | 同 L248 |
-| 280 | *c2_wait_end | normal | 「史萊哲林！」 | [booming] SLYTHERIN! |  |
-| 300 | *c2_wait_end | normal | 「嗯……困難。非常困難。」 | [thoughtful] Hmm... difficult. Very difficult. |  |
-| 301 | *c2_wait_end | normal | 「勇氣不少，頭腦也不差。天分也有……更有一股想證明自己的渴望。真有意思。」 | [whispers] Plenty of courage, I see. Not a bad mind, either. There's talent... and a thirst to prove yourself. Now that's interesting. |  |
-| 302 | *c2_wait_end | normal | 「史萊哲林能幫你成就偉大，這點絕對錯不了……」 | [whispers] Slytherin could help you on the way to greatness, there's no doubt about that... |  |
-| 303 | *c2_wait_end | normal | 「可是你的心裡，也有別的東西。很頑固的東西。」 | [whispers] But there's something else in your heart, too. Something stubborn. |  |
-| 304 | *c2_wait_end | normal | 「一個在黑暗的櫃子裡長大，卻從來沒學會怨恨的孩子……有意思，真有意思。」 | [thoughtful] A child who grew up in a dark cupboard, and never learned to hate... interesting. Very interesting. |  |
-| 309 | *c2_wait_end | normal | 「怎麼樣？說說你的想法吧。」 | [curious] Well? What do you think? |  |
-| 318 | *c2_hat_a |  | 「不要史萊哲林？你確定？」 | [surprised] Not Slytherin, eh? Are you sure? |  |
-| 319 | *c2_hat_a |  | 「好吧，既然你這麼確定……」 | [amused] Well, if you're sure... |  |
-| 326 | *c2_hat_b |  | 「『也不是不行』……這可算不上什麼確定的答案。」 | [amused] 'It wouldn't be so bad'... that's hardly a firm answer. |  |
-| 327 | *c2_hat_b |  | 「你真正想要的，似乎是別的東西。」 | [thoughtful] What you really want seems to be something else. |  |
-| 334 | *c2_hat_c |  | 「你會有很多朋友的，孩子。比你想的還要多。」 | [gently] You'll have plenty of friends, child. More than you think. |  |
-| 335 | *c2_hat_c |  | 「而要交到朋友，你需要的是踏出第一步的勇氣。」 | [gently] And to make them, what you need is the courage to take the first step. |  |
-| 339 | *c2_hat_end |  | 「——葛來分多！」 | [booming] — GRYFFINDOR! |  |
-| 371 | *c2_hat_end |  | 「葛來分多！」 | [booming] GRYFFINDOR! | 同 L248 |
+| 231 | *c2_wait_end | normal | 「別看我破舊又寒酸，我能看穿你腦袋裡的一切。」 | [singing] Oh, you may not think I'm pretty, but I can see inside your head. | ✅ `001` |
+| 233 | *c2_wait_end | normal | 「勇敢的去葛來分多，忠誠的去赫夫帕夫。」 | [singing] The brave go to Gryffindor, the loyal to Hufflepuff. | ✅ `002` |
+| 235 | *c2_wait_end | normal | 「聰明的去雷文克勞，有野心的就去史萊哲林。」 | [singing] The clever to Ravenclaw, and the ambitious to Slytherin. | ✅ `003` |
+| 237 | *c2_wait_end | normal | 「戴上我吧，別害怕。我是一頂會思考的帽子，從來沒有看錯過。」 | [singing] So put me on! Don't be afraid! [proud][singing] I'm a Thinking Cap, and I've never got it wrong. | ✅ `004` |
+| 254 | *c2_wait_end | normal | 「葛來分多！」 | [booming] GRYFFINDOR! | ✅ `005` |
+| 271 | *c2_wait_end | normal | 「葛來分多！」 | [booming] GRYFFINDOR! | ✅ `005`（同 L254） |
+| 288 | *c2_wait_end | normal | 「史萊哲林！」 | [booming] SLYTHERIN! | ✅ `006` |
+| 309 | *c2_wait_end | normal | 「嗯……困難。非常困難。」 | [whispers][thoughtful] Hmm... difficult. Very difficult. | ✅ `007` |
+| 311 | *c2_wait_end | normal | 「勇氣不少，頭腦也不差。天分也有……更有一股想證明自己的渴望。真有意思。」 | [whispers] Plenty of courage, I see. Not a bad mind, either. There's talent... and a thirst to prove yourself. [amused] Now that's interesting. | ✅ `008` |
+| 313 | *c2_wait_end | normal | 「史萊哲林能幫你成就偉大，這點絕對錯不了……」 | [whispers][persuasive] Slytherin could help you on the way to greatness, there's no doubt about that... | ✅ `009` |
+| 315 | *c2_wait_end | normal | 「可是你的心裡，也有別的東西。很頑固的東西。」 | [whispers] But there's something else in your heart, too. Something stubborn. | ✅ `010` |
+| 317 | *c2_wait_end | normal | 「一個在黑暗的櫃子裡長大，卻從來沒學會怨恨的孩子……有意思，真有意思。」 | [softly][thoughtful] A child who grew up in a dark cupboard, and never learnt to hate... [amused] interesting. Very interesting. | ✅ `011` |
+| 323 | *c2_wait_end | normal | 「怎麼樣？說說你的想法吧。」 | [curious] Well? What do you think? | ✅ `012` |
+| 333 | *c2_hat_a |  | 「不要史萊哲林？你確定？」 | [whispers][surprised] Not Slytherin, eh? Are you sure? | ✅ `013` |
+| 335 | *c2_hat_a |  | 「好吧，既然你這麼確定……」 | [whispers][amused] Well, if you're sure... | ✅ `014` |
+| 343 | *c2_hat_b |  | 「『也不是不行』……這可算不上什麼確定的答案。」 | [amused] 'It wouldn't be so bad'... [thoughtful] that's hardly a firm answer. | ✅ `015` |
+| 345 | *c2_hat_b |  | 「你真正想要的，似乎是別的東西。」 | [thoughtful] What you really want seems to be something else. | ✅ `016` |
+| 353 | *c2_hat_c |  | 「你會有很多朋友的，孩子。比你想的還要多。」 | [gently] You'll have plenty of friends, child. More than you think. | ✅ `017` |
+| 355 | *c2_hat_c |  | 「而要交到朋友，你需要的是踏出第一步的勇氣。」 | [gently] And to make them, what you need is the courage to take the first step. | ✅ `018` |
+| 360 | *c2_hat_end |  | 「——葛來分多！」 | [triumphant][booming] GRYFFINDOR! | ✅ `019` |
+| 395 | *c2_hat_end |  | 「葛來分多！」 | [booming] GRYFFINDOR! | ✅ `005`（同 L254） |

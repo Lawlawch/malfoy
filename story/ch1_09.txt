@@ -719,7 +719,9 @@
 @bg entrance_hall_night
 @show filch normal
 #飛七
+@voice filch_ch1_09_001
 「哎呀呀……」
+@voice filch_ch1_09_002
 「這下，你們可有大麻煩了。」
 @hide filch
 @bg staff_room

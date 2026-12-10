@@ -10,6 +10,6 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 62 |  | normal | 「你好，親愛的。霍格華茲的新生？來，站到這張凳子上。」 | [warmly] Hello, dear. Hogwarts, is it? Come on, up you get onto this stool. |  |
-| 200 | *c1_open_end | normal | 「好了，站直，親愛的。」 | [cheerful] There we are — stand up straight, dear. |  |
-| 299 | *c1_hagrid_end | normal | 「好了，兩位的袍子都做好了。」 | [cheerful] Right, both your robes are ready. |  |
+| 63 |  | normal | 「你好，親愛的。霍格華茲的新生？來，站到這張凳子上。」 | [warmly] Hello, dear. Hogwarts, is it? [cheerful] Come on, up you get onto this stool. | ✅ `001` |
+| 202 | *c1_open_end | normal | 「好了，站直，親愛的。」 | [cheerful] There we are — stand up straight, dear. | ✅ `002` |
+| 302 | *c1_hagrid_end | normal | 「好了，兩位的袍子都做好了。」 | [cheerful] Right, both your robes are ready. | ✅ `003` |

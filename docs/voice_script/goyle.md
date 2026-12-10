@@ -10,10 +10,10 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 1109 | *c1_boat_b | normal | 「嗯。」 | [flatly] Mm. |  |
+| 1144 | *c1_boat_b | normal | 「嗯。」 | [muttering] Mm. | ✅ `001` |
 
 ## ch1_02　第二章　分院儀式
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 172 | *c2_wait_b | normal | 「……她剛才抓得很緊。」 | [flatly] ...She was holding on pretty tight just now. |  |
+| 173 | *c2_wait_b | normal | 「……她剛才抓得很緊。」 | [deadpan][flatly] ...She was holding on pretty tight just now. | ✅ `001` |

@@ -169,6 +169,7 @@
 是馬份。她的眼睛紅紅的，好像剛哭過。
 @show pomfrey
 #龐芮夫人
+@voice pomfrey_ch1_12_001
 「馬份小姐！還要等一下——」
 #馬份
 @voice draconia_ch1_12_001
@@ -246,6 +247,7 @@
 @bgm daily
 @show pomfrey
 #龐芮夫人
+@voice pomfrey_ch1_12_002
 「五分鐘。不能再多。」
 @hide pomfrey
 @show ron normal
@@ -389,9 +391,11 @@
 @hide draconia
 @show pomfrey
 #龐芮夫人
+@voice pomfrey_ch1_12_003
 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」
 @hide ron
 @hide hermione
+@voice pomfrey_ch1_12_004
 「馬份小姐，妳的繃帶明天就能拆了。在那之前，不准亂動。」
 @show draconia disdain
 #馬份
@@ -478,6 +482,7 @@
 「我也覺得，馬份不是壞人。」
 @show pomfrey
 #龐芮夫人
+@voice pomfrey_ch1_12_003
 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」
 @hideall
 #
@@ -571,6 +576,7 @@
 「馬份家的人向來光明磊落，才不屑用那種手段。」
 @show pomfrey
 #龐芮夫人
+@voice pomfrey_ch1_12_005
 「五分鐘到了。馬份小姐，出去。」
 @hideall
 #
@@ -591,6 +597,7 @@
 我沒有說話。
 @show pomfrey
 #龐芮夫人
+@voice pomfrey_ch1_12_003
 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」
 @hideall
 #
@@ -1142,6 +1149,7 @@
 馬份拖著行李箱，朝那位女士跑了過去。
 @show narcissa
 #水仙
+@voice narcissa_ch1_12_001
 「小水仙。」
 #
 ……小水仙？
@@ -1157,12 +1165,14 @@
 @voice draconia_ch1_12_091
 「波特。九月一日，不准遲到。」
 #水仙
+@voice narcissa_ch1_12_002
 「小水仙，那位是……？」
 @face draconia happy
 #馬份
 @voice draconia_ch1_12_092
 「……我的朋友。」
 #水仙
+@voice narcissa_ch1_12_003
 「喔。你就是小水仙在信裡常常提到的波特。」
 @face draconia panic
 #馬份
@@ -1171,6 +1181,7 @@
 #
 信裡常常提到的……波特？
 #水仙
+@voice narcissa_ch1_12_004
 「小水仙在學校交到了新朋友，我很高興。」
 #
 她的母親若有所思地看著我。然後，微微地笑了一下。
@@ -1212,6 +1223,7 @@
 她只壓低聲音說了一句回家才能拆，隨即轉身跑走了。
 現在，她站在母親身邊，回頭看了我一眼。
 #水仙
+@voice narcissa_ch1_12_002
 「小水仙，那位是……？」
 @face draconia happy
 #馬份

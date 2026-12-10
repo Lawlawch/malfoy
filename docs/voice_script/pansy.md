@@ -38,25 +38,25 @@
 | 62 |  | smug | 「哎？妮雅剛才又跟波特乾杯嗎？」 | [teasing] Oh? Did you just toast Potter again, Nia? | ✅ `002` |
 | 68 |  | smug | 「喔～每次都剛好在喝南瓜汁呀～」 | [teasing] Oooh, you always just happen to be drinking pumpkin juice... | ✅ `003` |
 | 79 |  | smug | 「波特剛才在看妳呢，妳不繼續看他嗎？」 | [teasing] Potter's looking at you. Aren't you going to look back? | ✅ `004` |
-| 190 |  | happy | 「妮雅，飛高一點！」 | [cheering] Higher, Nia! | ✅ `005` |
-| 331 | *c4_save_end | smug | 「這下子，救世主要被退學了喔～」 | [gleeful] That's it for the Saviour, then — he's getting expelled! | ✅ `006` |
-| 334 | *c4_save_end | surprised | 「……妮雅？妳不是應該很開心嗎？」 | [puzzled] ...Nia? Shouldn't you be happy? | ✅ `007` |
-| 737 |  | smug | 「呵……半夜決鬥啊。」 | [softly] Heh... a midnight duel. | ✅ `008` |
-| 739 |  | smug | 「妮雅最近，好像跟波特走得太近了呢。得有人幫她清醒清醒才行。」 | [sly] Nia's been getting far too close to Potter lately. Someone needs to bring her to her senses. | ✅ `009` |
+| 196 |  | happy | 「妮雅，飛高一點！」 | [cheering] Higher, Nia! | ✅ `005` |
+| 337 | *c4_save_end | smug | 「這下子，救世主要被退學了喔～」 | [gleeful] That's it for the Saviour, then — he's getting expelled! | ✅ `006` |
+| 340 | *c4_save_end | surprised | 「……妮雅？妳不是應該很開心嗎？」 | [puzzled] ...Nia? Shouldn't you be happy? | ✅ `007` |
+| 752 |  | smug | 「呵……半夜決鬥啊。」 | [softly] Heh... a midnight duel. | ✅ `008` |
+| 754 |  | smug | 「妮雅最近，好像跟波特走得太近了呢。得有人幫她清醒清醒才行。」 | [sly] Nia's been getting far too close to Potter lately. Someone needs to bring her to her senses. | ✅ `009` |
 
 ## ch1_06　第六章　萬聖節的山怪
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 1037 |  | disdain | 「……妮雅，居然會跟那個麻種站在那裡說話？」 | [stunned] ...Nia, chatting with that Mudblood? | ✅ `001` |
-| 1041 |  | disdain | 「……又是波特。」 | [bitter] ...Potter again. | ✅ `002` |
+| 1050 |  | disdain | 「……妮雅，居然會跟那個麻種站在那裡說話？」 | [stunned] ...Nia, chatting with that Mudblood? | ✅ `001` |
+| 1054 |  | disdain | 「……又是波特。」 | [bitter] ...Potter again. | ✅ `002` |
 
 ## ch1_07　第七章　魁地奇首戰
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 883 | *c7_end_end | angry | 「妮雅。」 | [cold] Nia. | ✅ `001` |
-| 892 | *c7_end_end | angry | 「走了。大家都在交誼廳等妳。」 | Come on. Everyone's waiting for you in the common room. | ✅ `002` |
+| 895 | *c7_end_end | angry | 「妮雅。」 | [cold] Nia. | ✅ `001` |
+| 904 | *c7_end_end | angry | 「走了。大家都在交誼廳等妳。」 | Come on. Everyone's waiting for you in the common room. | ✅ `002` |
 
 ## ch1_08　第八章　聖誕節與意若思鏡
 
@@ -90,36 +90,36 @@
 | 104 | *c10_trust_c | angry | 「你在說什麼夢話？證據呢，波特？」 | [scoffs] What are you dreaming about? Where's your proof, Potter? | ✅ `006` |
 | 114 | *c10_trust_c | angry | 「你說什麼！」 | [furious] What did you say?! | ✅ `007` |
 | 124 | *c10_trust_end | smug | 「謝謝你啊，波特！今年的學院盃，史萊哲林就收下了！」 | [mocking] Thanks, Potter! Slytherin will be taking the House Cup this year! | ✅ `008` |
-| 183 |  | disdain | 「我居然要跟葛來分多的人一起，在這種地方找一匹死馬？」 | [disgusted] I've got to go traipsing round a place like this with Gryffindors, looking for a dead horse? | ✅ `009` |
-| 421 | *c10_team_d |  | 「哈？誰要跟你一組！」 | [scoffs] What? Who'd want to be paired with you! | ✅ `010` |
-| 426 | *c10_team_d |  | 「……算了。狗給我牽。有東西衝出來，就讓牠先上。」 | [sulky] ...Fine. Give me the dog. If anything jumps out, he can go first. | ✅ `011` |
-| 436 | *c10_team_d | smug | 「你知道嗎，波特？我真是太開心了。」 | [gleeful] You know what, Potter? I'm having such a wonderful time. | ✅ `012` |
-| 438 | *c10_team_d | smug | 「獎盃室那晚，去跟飛七通風報信的人，是我。」 | The night of the trophy room — I was the one who tipped off Filch. | ✅ `013` |
-| 440 | *c10_team_d | smug | 「天文塔那晚，向麥教授告密的人，當然也是我。」 | And the night of the Astronomy Tower — obviously, I was the one who told McGonagall. | ✅ `014` |
-| 444 | *c10_team_d | smug | 「喔，對了。那天在海格窗外的也是我。你跑得還真慢。」 | [smug] Oh, and that was me outside Hagrid's window, too. You weren't very quick, were you? | ✅ `015` |
-| 453 | *c10_team_d | angry | 「為什麼？」 | [bitter] Why? | ✅ `016` |
-| 455 | *c10_team_d | angry | 「因為妮雅變了！」 | [shouting] Because Nia's changed! | ✅ `017` |
-| 457 | *c10_team_d | angry | 「以前，她最喜歡跟我在一起。現在呢？開口閉口都是波特、波特、波特！」 | [hurt] She used to love being with me. [angry] And now? It's Potter, Potter, Potter, every time she opens her mouth! | ✅ `018` |
-| 459 | *c10_team_d | angry | 「我只是想讓妮雅別再理你！我做的一切，都是為了讓她清醒過來！」 | [sad][shouting] I just wanted her to stop bothering with you! Everything I did was to bring her to her senses! | ✅ `019` |
-| 499 | *c10_team_end | panic | 「呀啊啊啊——！」 | [screaming] Aaaaah—! | ✅ `020` |
-| 645 | *c10_shadow_d | panic | 「不關我的事……不是我的錯……」 | [trembling][whispers] Nothing to do with me... it's not my fault... | ✅ `021` |
-| 818 | *c10_shadow_end | angry | 「我、我才沒有逃！我是去找海格來救他的！」 | [flustered] I-I didn't run away! I went to get Hagrid to save him! | ✅ `022` |
-| 820 | *c10_shadow_end | angry | 「而且，誰叫他要那麼慢！」 | [defensive] And it's his own fault for being so slow! | ✅ `023` |
-| 905 |  | surprised | 「妮雅？妳怎麼會跟波特……」 | [surprised] Nia? What are you doing with Potter... | ✅ `024` |
-| 921 |  | angry | 「……是我又怎樣？」 | [defiant] ...So what if it was? | ✅ `025` |
-| 923 |  | angry | 「妮雅，妳變了。」 | [hurt] Nia, you've changed. | ✅ `026` |
-| 925 |  | angry | 「以前，妳最喜歡跟我在一起。現在呢？開口閉口都是波特、波特、波特！」 | [hurt] You used to love being with me. [angry] And now? It's Potter, Potter, Potter, every time you open your mouth! | ✅ `027` |
-| 927 |  | angry | 「我只是想讓妳別再跟波特混在一起！我做的一切，都是為了讓妳清醒過來！」 | [sad][shouting] I just wanted you to stop hanging round with Potter! Everything I did was to bring you to your senses! | ✅ `028` |
-| 931 |  | angry | 「妳以為我不知道妳為了他留校？那封信，我全看見了。」 | [sad][bitter] Did you think I didn't know you stayed at school for him? I saw that letter. All of it. | ✅ `029` |
-| 952 |  | cry | 「……妮雅，妳以前從來不會用這種語氣跟我說話。」 | [crying] ...Nia, you never used to talk to me like that. | ✅ `030` |
-| 954 |  | cry | 「我們從小就認識了……結果妳寧可要他，也不要我嗎？」 | [crying] We've known each other since we were little... and you'd rather have him than me? | ✅ `031` |
+| 185 |  | disdain | 「我居然要跟葛來分多的人一起，在這種地方找一匹死馬？」 | [disgusted] I've got to go traipsing round a place like this with Gryffindors, looking for a dead horse? | ✅ `009` |
+| 423 | *c10_team_d |  | 「哈？誰要跟你一組！」 | [scoffs] What? Who'd want to be paired with you! | ✅ `010` |
+| 428 | *c10_team_d |  | 「……算了。狗給我牽。有東西衝出來，就讓牠先上。」 | [sulky] ...Fine. Give me the dog. If anything jumps out, he can go first. | ✅ `011` |
+| 438 | *c10_team_d | smug | 「你知道嗎，波特？我真是太開心了。」 | [gleeful] You know what, Potter? I'm having such a wonderful time. | ✅ `012` |
+| 440 | *c10_team_d | smug | 「獎盃室那晚，去跟飛七通風報信的人，是我。」 | The night of the trophy room — I was the one who tipped off Filch. | ✅ `013` |
+| 442 | *c10_team_d | smug | 「天文塔那晚，向麥教授告密的人，當然也是我。」 | And the night of the Astronomy Tower — obviously, I was the one who told McGonagall. | ✅ `014` |
+| 446 | *c10_team_d | smug | 「喔，對了。那天在海格窗外的也是我。你跑得還真慢。」 | [smug] Oh, and that was me outside Hagrid's window, too. You weren't very quick, were you? | ✅ `015` |
+| 455 | *c10_team_d | angry | 「為什麼？」 | [bitter] Why? | ✅ `016` |
+| 457 | *c10_team_d | angry | 「因為妮雅變了！」 | [shouting] Because Nia's changed! | ✅ `017` |
+| 459 | *c10_team_d | angry | 「以前，她最喜歡跟我在一起。現在呢？開口閉口都是波特、波特、波特！」 | [hurt] She used to love being with me. [angry] And now? It's Potter, Potter, Potter, every time she opens her mouth! | ✅ `018` |
+| 461 | *c10_team_d | angry | 「我只是想讓妮雅別再理你！我做的一切，都是為了讓她清醒過來！」 | [sad][shouting] I just wanted her to stop bothering with you! Everything I did was to bring her to her senses! | ✅ `019` |
+| 501 | *c10_team_end | panic | 「呀啊啊啊——！」 | [screaming] Aaaaah—! | ✅ `020` |
+| 647 | *c10_shadow_d | panic | 「不關我的事……不是我的錯……」 | [trembling][whispers] Nothing to do with me... it's not my fault... | ✅ `021` |
+| 829 | *c10_shadow_end | angry | 「我、我才沒有逃！我是去找海格來救他的！」 | [flustered] I-I didn't run away! I went to get Hagrid to save him! | ✅ `022` |
+| 831 | *c10_shadow_end | angry | 「而且，誰叫他要那麼慢！」 | [defensive] And it's his own fault for being so slow! | ✅ `023` |
+| 916 |  | surprised | 「妮雅？妳怎麼會跟波特……」 | [surprised] Nia? What are you doing with Potter... | ✅ `024` |
+| 932 |  | angry | 「……是我又怎樣？」 | [defiant] ...So what if it was? | ✅ `025` |
+| 934 |  | angry | 「妮雅，妳變了。」 | [hurt] Nia, you've changed. | ✅ `026` |
+| 936 |  | angry | 「以前，妳最喜歡跟我在一起。現在呢？開口閉口都是波特、波特、波特！」 | [hurt] You used to love being with me. [angry] And now? It's Potter, Potter, Potter, every time you open your mouth! | ✅ `027` |
+| 938 |  | angry | 「我只是想讓妳別再跟波特混在一起！我做的一切，都是為了讓妳清醒過來！」 | [sad][shouting] I just wanted you to stop hanging round with Potter! Everything I did was to bring you to your senses! | ✅ `028` |
+| 942 |  | angry | 「妳以為我不知道妳為了他留校？那封信，我全看見了。」 | [sad][bitter] Did you think I didn't know you stayed at school for him? I saw that letter. All of it. | ✅ `029` |
+| 963 |  | cry | 「……妮雅，妳以前從來不會用這種語氣跟我說話。」 | [crying] ...Nia, you never used to talk to me like that. | ✅ `030` |
+| 965 |  | cry | 「我們從小就認識了……結果妳寧可要他，也不要我嗎？」 | [crying] We've known each other since we were little... and you'd rather have him than me? | ✅ `031` |
 
 ## ch1_12　第十二章　學年末宴會
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 799 | *c12_feast_end | sad | 「妮雅……妳、妳的手，沒事吧？」 | [hesitant][worried] Nia... y-your arms, are they all right? | ✅ `001` |
-| 814 | *c12_feast_end | happy | 「真的嗎？太好了！我們還要一起去斜角巷，嚐嚐冰淇淋店新出的口味！」 | [excited] Really? Brilliant! We'll go to Diagon Alley together and try all the new ice-cream flavours! | ✅ `002` |
-| 820 | *c12_feast_end | smug | 「波特！看到了沒？史萊哲林，第一名！」 | [smug] Potter! See that? Slytherin, first place! | ✅ `003` |
-| 822 | *c12_feast_end | smug | 「不管是學院盃還是妮雅，都是我的！」 | [smug] The House Cup and Nia — they're both mine! | ✅ `004` |
-| 882 | *c12_feast_end | disdain | 「哼。為什麼史萊哲林非得跟葛來分多共享學院盃不可啊……」 | [sulky] Hmph. Why on earth does Slytherin have to share the House Cup with Gryffindor... | ✅ `005` |
+| 806 | *c12_feast_end | sad | 「妮雅……妳、妳的手，沒事吧？」 | [hesitant][worried] Nia... y-your arms, are they all right? | ✅ `001` |
+| 821 | *c12_feast_end | happy | 「真的嗎？太好了！我們還要一起去斜角巷，嚐嚐冰淇淋店新出的口味！」 | [excited] Really? Brilliant! We'll go to Diagon Alley together and try all the new ice-cream flavours! | ✅ `002` |
+| 827 | *c12_feast_end | smug | 「波特！看到了沒？史萊哲林，第一名！」 | [smug] Potter! See that? Slytherin, first place! | ✅ `003` |
+| 829 | *c12_feast_end | smug | 「不管是學院盃還是妮雅，都是我的！」 | [smug] The House Cup and Nia — they're both mine! | ✅ `004` |
+| 889 | *c12_feast_end | disdain | 「哼。為什麼史萊哲林非得跟葛來分多共享學院盃不可啊……」 | [sulky] Hmph. Why on earth does Slytherin have to share the House Cup with Gryffindor... | ✅ `005` |

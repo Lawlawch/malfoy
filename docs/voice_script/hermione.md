@@ -9,28 +9,28 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 782 |  | normal | 「你們有沒有看見一隻蟾蜍？奈威的蟾蜍不見了。」 | Has anyone seen a toad? Neville's lost one. | ✅ `001` |
-| 787 |  | normal | 「我已經找遍前面的車廂了。我叫妙麗‧格蘭傑。」 | I've already searched the carriages up front. I'm Hermione Granger. | ✅ `002` |
-| 792 |  | normal | 「你要施咒嗎？那就施給我看看。」 | [curious] Oh, are you doing magic? Let's see it, then. | ✅ `003` |
-| 802 |  | normal | 「你確定那是真的咒語嗎？聽起來不太像。」 | [hesitant] Are you sure that's a real spell? It doesn't sound much like one. | ✅ `004` |
-| 804 |  | normal | 「對了，你鼻子旁邊沾到東西了。」 | Oh, and you've got dirt on your nose, by the way. | ✅ `005` |
-| 812 |  | surprised | 「你是哈利‧波特！我讀過你的事，好幾本書裡都有寫。」 | [excited] You're Harry Potter! I've read all about you, you're in several books. | ✅ `006` |
-| 814 |  | surprised | 「對了，你們真的沒看見那隻蟾蜍嗎？」 | Anyway, are you sure you haven't seen that toad? | ✅ `007` |
-| 824 | *c1_toad_a | happy | 「真的？太好了，分頭找會快很多。」 | [happy] Really? Brilliant — we'll be much quicker if we split up. | ✅ `008` |
-| 829 | *c1_toad_a | happy | 「找到了！謝謝你，哈利。」 | [happy] Found him! Thank you, Harry. | ✅ `009` |
-| 841 | *c1_toad_b | sad | 「那好吧，我再去別的車廂問問。」 | [sad] Oh, all right. I'll go and ask in the other carriages. | ✅ `010` |
-| 1030 | *c1_boat_a | happy | 「你們知道嗎？霍格華茲是一千多年前，由四位最偉大的巫師一起創立的。」 | [excited] Did you know Hogwarts was founded over a thousand years ago by the four greatest witches and wizards of the age? | ✅ `011` |
-| 1032 | *c1_boat_a | happy | 「四個學院，就是用他們的名字命名的。葛來分多、赫夫帕夫、雷文克勞，還有——」 | The four houses are named after them. Gryffindor, Hufflepuff, Ravenclaw, and— | ✅ `012` |
+| 815 |  | normal | 「你們有沒有看見一隻蟾蜍？奈威的蟾蜍不見了。」 | Has anyone seen a toad? Neville's lost one. | ✅ `001` |
+| 820 |  | normal | 「我已經找遍前面的車廂了。我叫妙麗‧格蘭傑。」 | I've already searched the carriages up front. I'm Hermione Granger. | ✅ `002` |
+| 825 |  | normal | 「你要施咒嗎？那就施給我看看。」 | [curious] Oh, are you doing magic? Let's see it, then. | ✅ `003` |
+| 835 |  | normal | 「你確定那是真的咒語嗎？聽起來不太像。」 | [hesitant] Are you sure that's a real spell? It doesn't sound much like one. | ✅ `004` |
+| 837 |  | normal | 「對了，你鼻子旁邊沾到東西了。」 | Oh, and you've got dirt on your nose, by the way. | ✅ `005` |
+| 845 |  | surprised | 「你是哈利‧波特！我讀過你的事，好幾本書裡都有寫。」 | [excited] You're Harry Potter! I've read all about you, you're in several books. | ✅ `006` |
+| 847 |  | surprised | 「對了，你們真的沒看見那隻蟾蜍嗎？」 | Anyway, are you sure you haven't seen that toad? | ✅ `007` |
+| 857 | *c1_toad_a | happy | 「真的？太好了，分頭找會快很多。」 | [happy] Really? Brilliant — we'll be much quicker if we split up. | ✅ `008` |
+| 862 | *c1_toad_a | happy | 「找到了！謝謝你，哈利。」 | [happy] Found him! Thank you, Harry. | ✅ `009` |
+| 874 | *c1_toad_b | sad | 「那好吧，我再去別的車廂問問。」 | [sad] Oh, all right. I'll go and ask in the other carriages. | ✅ `010` |
+| 1063 | *c1_boat_a | happy | 「你們知道嗎？霍格華茲是一千多年前，由四位最偉大的巫師一起創立的。」 | [excited] Did you know Hogwarts was founded over a thousand years ago by the four greatest witches and wizards of the age? | ✅ `011` |
+| 1065 | *c1_boat_a | happy | 「四個學院，就是用他們的名字命名的。葛來分多、赫夫帕夫、雷文克勞，還有——」 | The four houses are named after them. Gryffindor, Hufflepuff, Ravenclaw, and— | ✅ `012` |
 
 ## ch1_02　第二章　分院儀式
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 221 |  | happy | 「那是施了魔法的天花板，看起來和外面的天空一樣。我在《霍格華茲：一段歷史》裡讀過。」 | [smug] It's bewitched to look like the sky outside. I read about it in Hogwarts: A History. | ✅ `001` |
-| 445 |  | normal | 「我已經把所有課本背熟了，當然，只希望這樣就夠應付了。你覺得變形學會很難嗎？」 | [smug] I've learned all our set books off by heart, of course. [nervous] I just hope it'll be enough. Do you think Transfiguration will be hard? | ✅ `002` |
-| 451 |  | surprised | 「什麼？」 | [surprised] What? | ✅ `003` |
-| 454 |  | normal | 「這樣可不行，開學前一定要先預習，不然會跟不上進度的。」 | That won't do at all. You've got to read ahead, or you'll fall behind. | ✅ `004` |
-| 457 |  | happy | 「有空的時候，你跟我一起去圖書館看書吧，有不懂的地方可以問我。」 | [happy] Come to the library with me when you're free. You can ask me anything you don't understand. | ✅ `005` |
+| 222 |  | happy | 「那是施了魔法的天花板，看起來和外面的天空一樣。我在《霍格華茲：一段歷史》裡讀過。」 | [smug] It's bewitched to look like the sky outside. I read about it in Hogwarts: A History. | ✅ `001` |
+| 474 |  | normal | 「我已經把所有課本背熟了，當然，只希望這樣就夠應付了。你覺得變形學會很難嗎？」 | [smug] I've learned all our set books off by heart, of course. [nervous] I just hope it'll be enough. Do you think Transfiguration will be hard? | ✅ `002` |
+| 480 |  | surprised | 「什麼？」 | [surprised] What? | ✅ `003` |
+| 483 |  | normal | 「這樣可不行，開學前一定要先預習，不然會跟不上進度的。」 | That won't do at all. You've got to read ahead, or you'll fall behind. | ✅ `004` |
+| 486 |  | happy | 「有空的時候，你跟我一起去圖書館看書吧，有不懂的地方可以問我。」 | [happy] Come to the library with me when you're free. You can ask me anything you don't understand. | ✅ `005` |
 
 ## ch1_03　第三章　地窖裡的魔藥課
 
@@ -54,10 +54,10 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 248 | *c4_chase_end | angry | 「哈利！不行！胡奇夫人說了不准飛——」 | [panicked] Harry! No! Madam Hooch said not to fly— | ✅ `001` |
-| 697 | *c4_go_end | angry | 「你們不准去。」 | [angry] You're not going. | ✅ `002` |
-| 702 | *c4_go_end | angry | 「半夜在城堡裡亂跑，是違反校規的。被抓到的話，葛來分多要被扣多少分，你們想過嗎？」 | Wandering around the castle at night is against the rules. Have you thought about how many points Gryffindor will lose if you're caught? | ✅ `003` |
-| 708 | *c4_go_end | angry | 「哼！」 | [annoyed] Hmph! | ✅ `004` |
+| 254 | *c4_chase_end | angry | 「哈利！不行！胡奇夫人說了不准飛——」 | [panicked] Harry! No! Madam Hooch said not to fly— | ✅ `001` |
+| 712 | *c4_go_end | angry | 「你們不准去。」 | [angry] You're not going. | ✅ `002` |
+| 717 | *c4_go_end | angry | 「半夜在城堡裡亂跑，是違反校規的。被抓到的話，葛來分多要被扣多少分，你們想過嗎？」 | Wandering around the castle at night is against the rules. Have you thought about how many points Gryffindor will lose if you're caught? | ✅ `003` |
+| 723 | *c4_go_end | angry | 「哼！」 | [annoyed] Hmph! | ✅ `004` |
 
 ## ch1_05　第五章　午夜決鬥
 
@@ -68,44 +68,44 @@
 | 89 |  | sad | 「……現在怎麼辦？」 | [nervous] ...What do we do now? | ✅ `003` |
 | 119 |  | angry | 「我跟奈威在外面等。你們最好快一點，被抓到我可不管。」 | [whispers] Neville and I will wait out here. Be quick — if you get caught, I'm not covering for you. | ✅ `004` |
 | 288 | *c5_talk_end |  | 「哈利！有人來了！」 | [panicked] Harry! Someone's coming! | ✅ `005` |
-| 428 | *c5_hide_end | angry | 「既然沒有人，我們就該馬上回去。」 | [annoyed] If nobody's here, we should go back right now. | ✅ `006` |
-| 476 | *c5_hide_end | panic | 「快跑！大家一起走，別落單！」 | [panicked] Run! All together — don't get separated! | ✅ `007` |
-| 486 | *c5_hide_end | panic | 「皮皮鬼，拜託你——」 | [panicked] Peeves, please— | ✅ `008` |
-| 700 | *c5_fluffy_end | angry | 「讓開！」 | [determined] Move! | ✅ `009` |
-| 705 | *c5_fluffy_end | angry | 「阿咯哈呣啦。」 | Alohomora. | ✅ `010` |
-| 737 | *c5_fluffy2_a |  | 「哈利！快走！」 | [panicked] Harry! Come on! | ✅ `011` |
-| 790 | *c5_fluffy2_end | angry | 「你們兩個，滿意了吧？」 | [shaky][angry] Well? Are you two happy now? | ✅ `012` |
-| 792 | *c5_fluffy2_end | angry | 「我們差點被退學。更糟的是，差點被殺死。」 | We could have been expelled. Worse, we could have been killed. | ✅ `013` |
-| 798 | *c5_fluffy2_end | normal | 「……算了。」 | [sighs] ...Never mind. | ✅ `014` |
-| 800 | *c5_fluffy2_end | normal | 「不過，你們難道都沒注意到嗎？那隻狗腳底下踩著什麼？」 | [exasperated] But didn't either of you notice what that dog was standing on? | ✅ `015` |
-| 805 | *c5_fluffy2_end | normal | 「是一扇活板門。牠在看守什麼東西。」 | It was a trapdoor. It's guarding something. | ✅ `016` |
-| 962 | *c5_reply_end | angry | 「你們昨晚跑去哪裡了？我和奈威一路跑回塔樓，才甩掉飛七。」 | [angry] Where did you two go last night? Neville and I ran all the way back to the tower to shake off Filch. | ✅ `017` |
-| 964 | *c5_reply_end | angry | 「我還以為你們被抓了！」 | [worried][angry] I thought you'd been caught! | ✅ `018` |
-| 971 | *c5_reply_end | angry | 「迷路了一整晚？」 | [suspicious] Lost? All night? | ✅ `019` |
-| 975 | *c5_reply_end | angry | 「希望你們兩個昨晚過得很開心。」 | [cold] I hope you both had a lovely time last night. | ✅ `020` |
-| 977 | *c5_reply_end | angry | 「三頭犬、活板門、差點被退學。下次你們自己去送死，可別再把我捲進去。」 | A three-headed dog, a trapdoor, nearly getting expelled. Next time you want to get yourselves killed, leave me out of it. | ✅ `021` |
-| 981 | *c5_reply_end | angry | 「總之，以後別再做這種事了。違反校規、扣學院分數，這些對你們來說，都無所謂嗎？」 | [exasperated] Anyway, don't do anything like that again. Breaking rules, losing house points — doesn't any of that matter to you? | ✅ `022` |
+| 437 | *c5_hide_end | angry | 「既然沒有人，我們就該馬上回去。」 | [annoyed] If nobody's here, we should go back right now. | ✅ `006` |
+| 488 | *c5_hide_end | panic | 「快跑！大家一起走，別落單！」 | [panicked] Run! All together — don't get separated! | ✅ `007` |
+| 500 | *c5_hide_end | panic | 「皮皮鬼，拜託你——」 | [panicked] Peeves, please— | ✅ `008` |
+| 716 | *c5_fluffy_end | angry | 「讓開！」 | [determined] Move! | ✅ `009` |
+| 721 | *c5_fluffy_end | angry | 「阿咯哈呣啦。」 | Alohomora. | ✅ `010` |
+| 753 | *c5_fluffy2_a |  | 「哈利！快走！」 | [panicked] Harry! Come on! | ✅ `011` |
+| 806 | *c5_fluffy2_end | angry | 「你們兩個，滿意了吧？」 | [shaky][angry] Well? Are you two happy now? | ✅ `012` |
+| 808 | *c5_fluffy2_end | angry | 「我們差點被退學。更糟的是，差點被殺死。」 | We could have been expelled. Worse, we could have been killed. | ✅ `013` |
+| 814 | *c5_fluffy2_end | normal | 「……算了。」 | [sighs] ...Never mind. | ✅ `014` |
+| 816 | *c5_fluffy2_end | normal | 「不過，你們難道都沒注意到嗎？那隻狗腳底下踩著什麼？」 | [exasperated] But didn't either of you notice what that dog was standing on? | ✅ `015` |
+| 821 | *c5_fluffy2_end | normal | 「是一扇活板門。牠在看守什麼東西。」 | It was a trapdoor. It's guarding something. | ✅ `016` |
+| 978 | *c5_reply_end | angry | 「你們昨晚跑去哪裡了？我和奈威一路跑回塔樓，才甩掉飛七。」 | [angry] Where did you two go last night? Neville and I ran all the way back to the tower to shake off Filch. | ✅ `017` |
+| 980 | *c5_reply_end | angry | 「我還以為你們被抓了！」 | [worried][angry] I thought you'd been caught! | ✅ `018` |
+| 987 | *c5_reply_end | angry | 「迷路了一整晚？」 | [suspicious] Lost? All night? | ✅ `019` |
+| 991 | *c5_reply_end | angry | 「希望你們兩個昨晚過得很開心。」 | [cold] I hope you both had a lovely time last night. | ✅ `020` |
+| 993 | *c5_reply_end | angry | 「三頭犬、活板門、差點被退學。下次你們自己去送死，可別再把我捲進去。」 | A three-headed dog, a trapdoor, nearly getting expelled. Next time you want to get yourselves killed, leave me out of it. | ✅ `021` |
+| 997 | *c5_reply_end | angry | 「總之，以後別再做這種事了。違反校規、扣學院分數，這些對你們來說，都無所謂嗎？」 | [exasperated] Anyway, don't do anything like that again. Breaking rules, losing house points — doesn't any of that matter to you? | ✅ `022` |
 
 ## ch1_06　第六章　萬聖節的山怪
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 239 |  | normal | 「你唸錯了。是溫咖癲啦唯啊薩，『啊』那個音要拉長。」 | You're saying it wrong. It's Wing-gar-dium Levi-o-sa — make the 'gar' nice and long. | ✅ `001` |
-| 248 |  | normal | 「溫咖癲啦唯啊薩。」 | Wingardium Leviosa. | ✅ `002` |
-| 275 |  | cry | 「對、對不起，我不是故意偷聽……」 | [crying][quietly] S-sorry, I didn't mean to overhear... | ✅ `003` |
-| 655 |  |  | 「呀啊啊啊啊啊——！」 | [screaming] Aaaaaargh—! | ✅ `004` |
-| 813 |  | sad | 「麥教授，是我的錯。」 | [nervous][determined] Professor McGonagall, it was my fault. | ✅ `005` |
-| 815 |  | sad | 「我讀過很多關於山怪的書，以為自己能對付牠。」 | I've read all about trolls. I thought I could handle it on my own. | ✅ `006` |
-| 819 |  | sad | 「要不是哈利、榮恩和馬份來找我，我現在已經死了。」 | If Harry, Ron and Malfoy hadn't come to find me, I'd be dead now. | ✅ `007` |
-| 823 |  | sad | 「要不是哈利和榮恩來找我，我現在已經死了。」 | If Harry and Ron hadn't come to find me, I'd be dead now. | ✅ `008` |
-| 910 | *c6_snape_end | normal | 「謝謝。」 | [bashful] Thanks. | ✅ `009` |
-| 925 | *c6_snape_end | happy | 「榮恩。」 | [softly] Ron. | ✅ `010` |
-| 927 | *c6_snape_end | happy | 「你剛才那個漂浮咒，『啊』的音唸得很標準。」 | [happy] That Levitation Charm just now — you said it perfectly. | ✅ `011` |
-| 956 |  | normal | 「馬份，昨晚的事……」 | [hesitant] Malfoy, about last night... | ✅ `012` |
-| 965 |  | normal | 「我也還是不認同妳那套純血的想法。」 | I still don't agree with all your pure-blood ideas. | ✅ `013` |
-| 967 |  | normal | 「一個人會不會魔法、有沒有成就，跟家裡是不是麻瓜，一點關係都沒有。」 | Whether someone can do magic, or make something of themselves, has nothing to do with whether their family are Muggles. | ✅ `014` |
-| 970 |  | happy | 「不過，還是謝謝妳昨天保護了我。」 | [hesitant][softly] But thank you anyway, for protecting me yesterday. | ✅ `015` |
-| 983 |  | happy | 「是嗎？那我就當是這樣吧。」 | [teasing] Is that so? Then I'll take your word for it. | ✅ `016` |
+| 251 |  | normal | 「你唸錯了。是溫咖癲啦唯啊薩，『啊』那個音要拉長。」 | You're saying it wrong. It's Wing-gar-dium Levi-o-sa — make the 'gar' nice and long. | ✅ `001` |
+| 260 |  | normal | 「溫咖癲啦唯啊薩。」 | Wingardium Leviosa. | ✅ `002` |
+| 288 |  | cry | 「對、對不起，我不是故意偷聽……」 | [crying][quietly] S-sorry, I didn't mean to overhear... | ✅ `003` |
+| 668 |  |  | 「呀啊啊啊啊啊——！」 | [screaming] Aaaaaargh—! | ✅ `004` |
+| 826 |  | sad | 「麥教授，是我的錯。」 | [nervous][determined] Professor McGonagall, it was my fault. | ✅ `005` |
+| 828 |  | sad | 「我讀過很多關於山怪的書，以為自己能對付牠。」 | I've read all about trolls. I thought I could handle it on my own. | ✅ `006` |
+| 832 |  | sad | 「要不是哈利、榮恩和馬份來找我，我現在已經死了。」 | If Harry, Ron and Malfoy hadn't come to find me, I'd be dead now. | ✅ `007` |
+| 836 |  | sad | 「要不是哈利和榮恩來找我，我現在已經死了。」 | If Harry and Ron hadn't come to find me, I'd be dead now. | ✅ `008` |
+| 923 | *c6_snape_end | normal | 「謝謝。」 | [bashful] Thanks. | ✅ `009` |
+| 938 | *c6_snape_end | happy | 「榮恩。」 | [softly] Ron. | ✅ `010` |
+| 940 | *c6_snape_end | happy | 「你剛才那個漂浮咒，『啊』的音唸得很標準。」 | [happy] That Levitation Charm just now — you said it perfectly. | ✅ `011` |
+| 969 |  | normal | 「馬份，昨晚的事……」 | [hesitant] Malfoy, about last night... | ✅ `012` |
+| 978 |  | normal | 「我也還是不認同妳那套純血的想法。」 | I still don't agree with all your pure-blood ideas. | ✅ `013` |
+| 980 |  | normal | 「一個人會不會魔法、有沒有成就，跟家裡是不是麻瓜，一點關係都沒有。」 | Whether someone can do magic, or make something of themselves, has nothing to do with whether their family are Muggles. | ✅ `014` |
+| 983 |  | happy | 「不過，還是謝謝妳昨天保護了我。」 | [hesitant][softly] But thank you anyway, for protecting me yesterday. | ✅ `015` |
+| 996 |  | happy | 「是嗎？那我就當是這樣吧。」 | [teasing] Is that so? Then I'll take your word for it. | ✅ `016` |
 
 ## ch1_07　第七章　魁地奇首戰
 
@@ -126,9 +126,9 @@
 | 235 | *c7_door_end | angry | 「鄧不利多教授那麼信任他，他怎麼可能去偷學校嚴加看守的東西？」 | Professor Dumbledore trusts him. Why would he try to steal something the school's guarding so carefully? | ✅ `013` |
 | 409 |  | normal | 「哈利，你需要體力。搜捕手可是對方最常盯上衝撞的位置。」 | [worried] Harry, you need your strength. Seekers are always the ones who get fouled. | ✅ `014` |
 | 505 | *c7_bf_end | normal | 「榮恩，重點好像不是甜不甜……」 | [sighs] Ron, I don't think sweetness is the point... | ✅ `015` |
-| 918 |  | angry | 「所以我就跑過去，把他的袍子點著了。」 | [defiant] So I ran over and set his robes on fire. | ✅ `016` |
-| 920 |  | angry | 「只燒了一點點！而且他一分心，咒語就斷了。」 | [flustered] Only a tiny bit! [proud] And once he got distracted, the curse broke. | ✅ `017` |
-| 953 |  | angry | 「可是海格，有人想偷那個東西！」 | [urgent] But Hagrid, someone's trying to steal it! | ✅ `018` |
+| 930 |  | angry | 「所以我就跑過去，把他的袍子點著了。」 | [defiant] So I ran over and set his robes on fire. | ✅ `016` |
+| 932 |  | angry | 「只燒了一點點！而且他一分心，咒語就斷了。」 | [flustered] Only a tiny bit! [proud] And once he got distracted, the curse broke. | ✅ `017` |
+| 965 |  | angry | 「可是海格，有人想偷那個東西！」 | [urgent] But Hagrid, someone's trying to steal it! | ✅ `018` |
 
 ## ch1_08　第八章　聖誕節與意若思鏡
 
@@ -168,19 +168,19 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 371 | *c10_team_b | sad | 「下星期就要期末考了，我們卻在這裡……」 | [nervous][quietly] Exams are next week, and we're out here... | ✅ `001` |
-| 373 | *c10_team_b | sad | 「我從來沒有這麼晚還在外面，而且這裡可是鄧不利多明令禁止的地方。」 | I've never been out this late, and this is somewhere Dumbledore's strictly forbidden. | ✅ `002` |
-| 378 | *c10_team_b | sad | 「話是這麼說……可是一百五十分啊，哈利。葛來分多這輩子沒被扣過那麼多分。」 | [sighs][worried] I know... but a hundred and fifty points, Harry. Gryffindor's never lost that many in its life. | ✅ `003` |
-| 380 | *c10_team_b | sad | 「而且，要是海格養龍的事曝光了，該怎麼辦？」 | [worried] And what if someone finds out about Hagrid's dragon? | ✅ `004` |
-| 388 | *c10_team_b | normal | 「……你說得對。」 | [determined] ...You're right. | ✅ `005` |
-| 538 | *c10_shadow_b |  | 「哈利！你怎麼了？」 | [panicked] Harry! What's wrong? | ✅ `006` |
-| 571 | *c10_shadow_c |  | 「別傻了！我怎麼可能丟下你！」 | [panicked][determined] Don't be stupid! As if I'd leave you behind! | ✅ `007` |
-| 598 | *c10_shadow_d |  | 「哈利，不要過去！」 | [panicked][screaming] Harry, don't go near it! | ✅ `008` |
-| 811 | *c10_shadow_end | angry | 「妳居然丟下哈利，自己一個人跑了！」 | [angry] You left Harry and ran off on your own! | ✅ `009` |
-| 874 |  | sad | 「只要鄧不利多還在霍格華茲，他就絕對不敢動你一根寒毛。」 | [determined] As long as Dumbledore's at Hogwarts, he won't dare lay a finger on you. | ✅ `010` |
-| 1098 |  | panic | 「……石內卜。」 | [gasps] ...Snape. | ✅ `011` |
-| 1100 |  | panic | 「他已經知道怎麼讓毛毛睡著了！我們得去告訴鄧不利多！」 | [panicked] He already knows how to get Fluffy to sleep! We have to tell Dumbledore! | ✅ `012` |
-| 1143 |  | normal | 「……那我們也一起去。」 | [determined] ...Then we're coming too. | ✅ `013` |
+| 373 | *c10_team_b | sad | 「下星期就要期末考了，我們卻在這裡……」 | [nervous][quietly] Exams are next week, and we're out here... | ✅ `001` |
+| 375 | *c10_team_b | sad | 「我從來沒有這麼晚還在外面，而且這裡可是鄧不利多明令禁止的地方。」 | I've never been out this late, and this is somewhere Dumbledore's strictly forbidden. | ✅ `002` |
+| 380 | *c10_team_b | sad | 「話是這麼說……可是一百五十分啊，哈利。葛來分多這輩子沒被扣過那麼多分。」 | [sighs][worried] I know... but a hundred and fifty points, Harry. Gryffindor's never lost that many in its life. | ✅ `003` |
+| 382 | *c10_team_b | sad | 「而且，要是海格養龍的事曝光了，該怎麼辦？」 | [worried] And what if someone finds out about Hagrid's dragon? | ✅ `004` |
+| 390 | *c10_team_b | normal | 「……你說得對。」 | [determined] ...You're right. | ✅ `005` |
+| 540 | *c10_shadow_b |  | 「哈利！你怎麼了？」 | [panicked] Harry! What's wrong? | ✅ `006` |
+| 573 | *c10_shadow_c |  | 「別傻了！我怎麼可能丟下你！」 | [panicked][determined] Don't be stupid! As if I'd leave you behind! | ✅ `007` |
+| 600 | *c10_shadow_d |  | 「哈利，不要過去！」 | [panicked][screaming] Harry, don't go near it! | ✅ `008` |
+| 822 | *c10_shadow_end | angry | 「妳居然丟下哈利，自己一個人跑了！」 | [angry] You left Harry and ran off on your own! | ✅ `009` |
+| 885 |  | sad | 「只要鄧不利多還在霍格華茲，他就絕對不敢動你一根寒毛。」 | [determined] As long as Dumbledore's at Hogwarts, he won't dare lay a finger on you. | ✅ `010` |
+| 1109 |  | panic | 「……石內卜。」 | [gasps] ...Snape. | ✅ `011` |
+| 1111 |  | panic | 「他已經知道怎麼讓毛毛睡著了！我們得去告訴鄧不利多！」 | [panicked] He already knows how to get Fluffy to sleep! We have to tell Dumbledore! | ✅ `012` |
+| 1154 |  | normal | 「……那我們也一起去。」 | [determined] ...Then we're coming too. | ✅ `013` |
 
 ## ch1_11　第十一章　活板門之下
 
@@ -189,59 +189,59 @@
 | 79 | *c11_nev_end | sad | 「奈威，對不起。真的很對不起。」 | [sad][guilty] Neville, I'm sorry. I'm really, really sorry. | ✅ `001` |
 | 84 | *c11_nev_end | sad | 「整整石化！」 | Petrificus Totalus! | ✅ `002` |
 | 95 | *c11_nev_end | sad | 「全身束縛咒。他不會有事的。」 | [nervous] It's the full Body-Bind. He'll be fine. | ✅ `003` |
-| 151 |  | normal | 「多一個人，總比少一個人好。」 | An extra pair of hands is better than one less. | ✅ `004` |
-| 356 | *c11_word_end | normal | 「哈利，給我木笛。你們先下去。」 | [determined] Harry, give me the flute. You two go down first. | ✅ `005` |
-| 392 |  | panic | 「它怕光和熱！」 | [panicked] It hates light and heat! | ✅ `006` |
-| 397 |  | panic | 「這是魔鬼網！芽菜教授說過，它怕光和熱！」 | [panicked] It's Devil's Snare! Professor Sprout said it hates light and heat! | ✅ `007` |
-| 404 |  | panic | 「可是這裡沒有木柴——」 | [panicked] But there's no wood— | ✅ `008` |
-| 419 |  | happy | 「妳是在誇我嗎？」 | [surprised][happy] Was that a compliment? | ✅ `009` |
-| 491 | *c11_key_c | panic | 「我、我盡量！」 | [nervous] I-I'll try! | ✅ `010` |
-| 502 | *c11_key_c | shy | 「我、我有看！大概……有看一點！」 | [flustered] I-I was! Probably... a bit! | ✅ `011` |
-| 635 | *c11_chess_end | panic | 「不行！」 | [panicked] No! | ✅ `012` |
-| 681 | *c11_chess_end | cry | 「榮恩！榮恩！」 | [crying] Ron! Ron! | ✅ `013` |
-| 686 | *c11_chess_end | cry | 「……他只是昏過去了。」 | [relieved][crying] ...He's just knocked out. | ✅ `014` |
-| 694 | *c11_chess_end | normal | 「……嗯。我們走吧。」 | [sniffs] ...Yes. Let's go. | ✅ `015` |
-| 719 |  | happy | 「這是邏輯謎題！不用魔法也解得開。」 | [excited] It's logic! A puzzle — no magic needed at all. | ✅ `016` |
-| 721 |  | happy | 「很多了不起的巫師，其實一點邏輯都沒有。換成他們，大概會被困在這裡一輩子。」 | Loads of the greatest wizards haven't got an ounce of logic. They'd be stuck in here forever. | ✅ `017` |
-| 727 |  | normal | 「七個瓶子裡，三瓶是毒藥，兩瓶是蕁麻酒。」 | Of the seven bottles, three are poison, two are nettle wine. | ✅ `018` |
-| 729 |  | normal | 「一瓶能讓人穿過黑色的火焰往前走，一瓶能讓人穿過紫色的火焰回頭。」 | One will take us forward through the black fire, and one will take us back through the purple. | ✅ `019` |
-| 731 |  | normal | 「第一條線索：每一瓶酒的左邊，一定緊挨著一瓶毒藥。」 | First clue: poison always sits on the left of the nettle wine. | ✅ `020` |
-| 733 |  | normal | 「第二條：最左邊和最右邊的兩瓶裝的東西不一樣，可是都不能讓我們往前走。」 | Second: the bottles at each end are different, but neither will help us go forward. | ✅ `021` |
-| 735 |  | normal | 「第三條：最大和最小的那兩瓶，都不是毒藥。」 | Third: neither the biggest nor the smallest holds poison. | ✅ `022` |
-| 737 |  | normal | 「第四條：左邊數來第二瓶，和右邊數來第二瓶，裝的東西一模一樣。」 | Fourth: the second from the left and the second from the right are twins. | ✅ `023` |
-| 744 |  | normal | 「別吵，讓我想！」 | [annoyed] Shh! Let me think! | ✅ `024` |
-| 755 |  | surprised | 「……沒錯！」 | [surprised] ...Exactly! | ✅ `025` |
-| 758 |  | happy | 「妳的魔藥學真的很好耶。」 | [happy] You really are good at Potions. | ✅ `026` |
-| 771 |  | sad | 「就是這一瓶。它能讓人穿過黑色的火焰，往前走。可是……只夠一個人喝。」 | [thoughtful] This is the one. It'll get us through the black fire, forward. [sad] But... there's only enough for one of us. | ✅ `027` |
-| 773 |  | sad | 「最右邊那個圓瓶子，能讓人穿過紫色的火焰，回頭。」 | And the round bottle on the far right will get you back through the purple fire. | ✅ `028` |
-| 788 |  | cry | 「哈利……你是很了不起的巫師。」 | [crying][softly] Harry... you're a great wizard, you know. | ✅ `029` |
-| 793 |  | cry | 「我只會讀書而已。可是你有我沒有的東西——你從來不會丟下朋友。」 | [warmly][softly] I'm just good with books. But you've got something I haven't — you never, ever leave your friends behind. | ✅ `030` |
-| 795 |  | cry | 「哈利，你要小心。」 | [whispers] Harry, be careful. | ✅ `031` |
-| 833 | *c11_potion_b | panic | 「哈利！那瓶是——」 | [panicked] Harry! That one's— | ✅ `032` |
-| 848 | *c11_potion_b | panic | 「…………」 | [stunned] ...Oh no. | ✅ `033` |
-| 850 | *c11_potion_b | panic | 「回、回頭的藥……往前的藥……」 | [stunned] Th-the potion back... the potion forward... | ✅ `034` |
-| 853 | *c11_potion_b | cry | 「哈利！！那是我們唯一的出路啊！！」 | [crying][shouting] Harry!! That was our only way out!! | ✅ `035` |
-| 899 | *c11_potion_c | panic | 「哈利，不是那瓶——！」 | [panicked][screaming] Harry, not that one—! | ✅ `036` |
+| 153 |  | normal | 「多一個人，總比少一個人好。」 | An extra pair of hands is better than one less. | ✅ `004` |
+| 358 | *c11_word_end | normal | 「哈利，給我木笛。你們先下去。」 | [determined] Harry, give me the flute. You two go down first. | ✅ `005` |
+| 394 |  | panic | 「它怕光和熱！」 | [panicked] It hates light and heat! | ✅ `006` |
+| 399 |  | panic | 「這是魔鬼網！芽菜教授說過，它怕光和熱！」 | [panicked] It's Devil's Snare! Professor Sprout said it hates light and heat! | ✅ `007` |
+| 406 |  | panic | 「可是這裡沒有木柴——」 | [panicked] But there's no wood— | ✅ `008` |
+| 421 |  | happy | 「妳是在誇我嗎？」 | [surprised][happy] Was that a compliment? | ✅ `009` |
+| 493 | *c11_key_c | panic | 「我、我盡量！」 | [nervous] I-I'll try! | ✅ `010` |
+| 504 | *c11_key_c | shy | 「我、我有看！大概……有看一點！」 | [flustered] I-I was! Probably... a bit! | ✅ `011` |
+| 637 | *c11_chess_end | panic | 「不行！」 | [panicked] No! | ✅ `012` |
+| 683 | *c11_chess_end | cry | 「榮恩！榮恩！」 | [crying] Ron! Ron! | ✅ `013` |
+| 688 | *c11_chess_end | cry | 「……他只是昏過去了。」 | [relieved][crying] ...He's just knocked out. | ✅ `014` |
+| 696 | *c11_chess_end | normal | 「……嗯。我們走吧。」 | [sniffs] ...Yes. Let's go. | ✅ `015` |
+| 721 |  | happy | 「這是邏輯謎題！不用魔法也解得開。」 | [excited] It's logic! A puzzle — no magic needed at all. | ✅ `016` |
+| 723 |  | happy | 「很多了不起的巫師，其實一點邏輯都沒有。換成他們，大概會被困在這裡一輩子。」 | Loads of the greatest wizards haven't got an ounce of logic. They'd be stuck in here forever. | ✅ `017` |
+| 729 |  | normal | 「七個瓶子裡，三瓶是毒藥，兩瓶是蕁麻酒。」 | Of the seven bottles, three are poison, two are nettle wine. | ✅ `018` |
+| 731 |  | normal | 「一瓶能讓人穿過黑色的火焰往前走，一瓶能讓人穿過紫色的火焰回頭。」 | One will take us forward through the black fire, and one will take us back through the purple. | ✅ `019` |
+| 733 |  | normal | 「第一條線索：每一瓶酒的左邊，一定緊挨著一瓶毒藥。」 | First clue: poison always sits on the left of the nettle wine. | ✅ `020` |
+| 735 |  | normal | 「第二條：最左邊和最右邊的兩瓶裝的東西不一樣，可是都不能讓我們往前走。」 | Second: the bottles at each end are different, but neither will help us go forward. | ✅ `021` |
+| 737 |  | normal | 「第三條：最大和最小的那兩瓶，都不是毒藥。」 | Third: neither the biggest nor the smallest holds poison. | ✅ `022` |
+| 739 |  | normal | 「第四條：左邊數來第二瓶，和右邊數來第二瓶，裝的東西一模一樣。」 | Fourth: the second from the left and the second from the right are twins. | ✅ `023` |
+| 746 |  | normal | 「別吵，讓我想！」 | [annoyed] Shh! Let me think! | ✅ `024` |
+| 757 |  | surprised | 「……沒錯！」 | [surprised] ...Exactly! | ✅ `025` |
+| 760 |  | happy | 「妳的魔藥學真的很好耶。」 | [happy] You really are good at Potions. | ✅ `026` |
+| 773 |  | sad | 「就是這一瓶。它能讓人穿過黑色的火焰，往前走。可是……只夠一個人喝。」 | [thoughtful] This is the one. It'll get us through the black fire, forward. [sad] But... there's only enough for one of us. | ✅ `027` |
+| 775 |  | sad | 「最右邊那個圓瓶子，能讓人穿過紫色的火焰，回頭。」 | And the round bottle on the far right will get you back through the purple fire. | ✅ `028` |
+| 790 |  | cry | 「哈利……你是很了不起的巫師。」 | [crying][softly] Harry... you're a great wizard, you know. | ✅ `029` |
+| 795 |  | cry | 「我只會讀書而已。可是你有我沒有的東西——你從來不會丟下朋友。」 | [warmly][softly] I'm just good with books. But you've got something I haven't — you never, ever leave your friends behind. | ✅ `030` |
+| 797 |  | cry | 「哈利，你要小心。」 | [whispers] Harry, be careful. | ✅ `031` |
+| 835 | *c11_potion_b | panic | 「哈利！那瓶是——」 | [panicked] Harry! That one's— | ✅ `032` |
+| 850 | *c11_potion_b | panic | 「…………」 | [stunned] ...Oh no. | ✅ `033` |
+| 852 | *c11_potion_b | panic | 「回、回頭的藥……往前的藥……」 | [stunned] Th-the potion back... the potion forward... | ✅ `034` |
+| 855 | *c11_potion_b | cry | 「哈利！！那是我們唯一的出路啊！！」 | [crying][shouting] Harry!! That was our only way out!! | ✅ `035` |
+| 901 | *c11_potion_c | panic | 「哈利，不是那瓶——！」 | [panicked][screaming] Harry, not that one—! | ✅ `036` |
 
 ## ch1_12　第十二章　學年末宴會
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 255 |  | cry | 「哈利！」 | [crying][relieved] Harry! | ✅ `001` |
-| 268 |  | normal | 「他被白皇后打昏了。是我把他叫醒的。」 | [teasing] He got knocked out by the white queen. [proud] I'm the one who brought him round. | ✅ `002` |
-| 278 |  | normal | 「榮恩，他才剛醒過來——」 | Ron, he's only just woken up— | ✅ `003` |
-| 301 |  | sad | 「木透說，這是葛來分多三百年來輸得最慘的一次。」 | [sad] Wood says it's the worst defeat Gryffindor's had in three hundred years. | ✅ `004` |
-| 312 |  | angry | 「你先給我躺好！」 | [angry] You stay right there and lie down! | ✅ `005` |
-| 342 |  | angry | 「她是跟著哈利穿過火焰的人，榮恩。」 | She's the one who followed Harry through the fire, Ron. | ✅ `006` |
-| 345 |  | angry | 「說到這個……妳實在太魯莽了！」 | [hesitant] Speaking of which... [angry] that was completely reckless of you! | ✅ `007` |
-| 347 |  | angry | 「凍火咒只能用來對付普通的火焰！那種咒語根本擋不住魔法火焰！」 | The Flame-Freezing Charm only works on ordinary fire! It's no use at all against magical flames! | ✅ `008` |
-| 354 |  | angry | 「妳的手都燒成那樣了！」 | [worried][angry] Look at the state of your arms! | ✅ `009` |
-| 362 |  | normal | 「對了，馬份其實還替你檢查過傷勢喔，榮恩。」 | [teasing] Oh, and Ron, Malfoy actually checked you over for injuries. | ✅ `010` |
-| 462 |  |  | 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」 | It's thanks to Malfoy. She kept playing that flute the whole time, so we could climb out past Fluffy. | ✅ `011` |
-| 478 |  | happy | 「我也覺得，馬份不是壞人。」 | [happy] I don't think Malfoy's a bad person either. | ✅ `012` |
-| 583 |  |  | 「對了，哈利。昨天晚上，我在醫院廂房外面看到馬份。」 | [thoughtful] Oh, Harry. Last night, I saw Malfoy outside the hospital wing. | ✅ `013` |
-| 585 |  |  | 「她在門口站了很久，最後還是走了。」 | She stood at the door for ages, and then she left. | ✅ `014` |
-| 756 |  | happy | 「你看看哈利。輸了還笑得那麼開心。」 | [laughs] Look at Harry. He lost, and he's still grinning. | ✅ `015` |
-| 878 | *c12_feast_end | happy | 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」 | [excited] A draw's still a win, Ron! Half the House Cup is ours! | ✅ `016` |
-| 1262 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017` |
-| 1318 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017`（同 L1262） |
+| 257 |  | cry | 「哈利！」 | [crying][relieved] Harry! | ✅ `001` |
+| 270 |  | normal | 「他被白皇后打昏了。是我把他叫醒的。」 | [teasing] He got knocked out by the white queen. [proud] I'm the one who brought him round. | ✅ `002` |
+| 280 |  | normal | 「榮恩，他才剛醒過來——」 | Ron, he's only just woken up— | ✅ `003` |
+| 303 |  | sad | 「木透說，這是葛來分多三百年來輸得最慘的一次。」 | [sad] Wood says it's the worst defeat Gryffindor's had in three hundred years. | ✅ `004` |
+| 314 |  | angry | 「你先給我躺好！」 | [angry] You stay right there and lie down! | ✅ `005` |
+| 344 |  | angry | 「她是跟著哈利穿過火焰的人，榮恩。」 | She's the one who followed Harry through the fire, Ron. | ✅ `006` |
+| 347 |  | angry | 「說到這個……妳實在太魯莽了！」 | [hesitant] Speaking of which... [angry] that was completely reckless of you! | ✅ `007` |
+| 349 |  | angry | 「凍火咒只能用來對付普通的火焰！那種咒語根本擋不住魔法火焰！」 | The Flame-Freezing Charm only works on ordinary fire! It's no use at all against magical flames! | ✅ `008` |
+| 356 |  | angry | 「妳的手都燒成那樣了！」 | [worried][angry] Look at the state of your arms! | ✅ `009` |
+| 364 |  | normal | 「對了，馬份其實還替你檢查過傷勢喔，榮恩。」 | [teasing] Oh, and Ron, Malfoy actually checked you over for injuries. | ✅ `010` |
+| 466 |  |  | 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」 | It's thanks to Malfoy. She kept playing that flute the whole time, so we could climb out past Fluffy. | ✅ `011` |
+| 482 |  | happy | 「我也覺得，馬份不是壞人。」 | [happy] I don't think Malfoy's a bad person either. | ✅ `012` |
+| 589 |  |  | 「對了，哈利。昨天晚上，我在醫院廂房外面看到馬份。」 | [thoughtful] Oh, Harry. Last night, I saw Malfoy outside the hospital wing. | ✅ `013` |
+| 591 |  |  | 「她在門口站了很久，最後還是走了。」 | She stood at the door for ages, and then she left. | ✅ `014` |
+| 763 |  | happy | 「你看看哈利。輸了還笑得那麼開心。」 | [laughs] Look at Harry. He lost, and he's still grinning. | ✅ `015` |
+| 885 | *c12_feast_end | happy | 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」 | [excited] A draw's still a win, Ron! Half the House Cup is ours! | ✅ `016` |
+| 1274 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017` |
+| 1330 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017`（同 L1274） |

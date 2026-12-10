@@ -10,32 +10,32 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 394 |  | happy | 「歡迎！歡迎來到霍格華茲新的一年！」 | [cheerful] Welcome! Welcome to a new year at Hogwarts! | ✅ `001` |
-| 396 |  | happy | 「在宴會開始之前，我想說幾句話。那就是：蘿蔔！襪子！打嗝！咕嚕！」 | [playful] Before we begin our banquet, I would like to say a few words. And here they are: Turnip! Socks! Hiccup! Gurgle! | ✅ `002` |
-| 398 |  | happy | 「謝謝大家！」 | [cheerful] Thank you! | ✅ `003` |
-| 495 |  | normal | 「再宣布幾件事。學校場地上的禁忌森林，所有學生都不准進入。」 | [calmly] Just a few more notices. The Forbidden Forest in the grounds is out of bounds to all pupils. | ✅ `004` |
-| 497 |  | normal | 「另外，今年四樓右側的走廊禁止進入。」 | And this year, the corridor on the right-hand side of the third floor is out of bounds. | ✅ `005` |
-| 499 |  | normal | 「除非你想以非常痛苦的方式死去。」 | [calmly] To everyone who does not wish to die a very painful death. | ✅ `006` |
-| 513 |  | happy | 「那麼，在上床睡覺之前，我們來唱校歌吧！」 | [cheerful] And now, before we go to bed, let us sing the school song! | ✅ `007` |
+| 418 |  | happy | 「歡迎！歡迎來到霍格華茲新的一年！」 | [cheerful] Welcome! Welcome to a new year at Hogwarts! | ✅ `001` |
+| 420 |  | happy | 「在宴會開始之前，我想說幾句話。那就是：蘿蔔！襪子！打嗝！咕嚕！」 | [playful] Before we begin our banquet, I would like to say a few words. And here they are: Turnip! Socks! Hiccup! Gurgle! | ✅ `002` |
+| 422 |  | happy | 「謝謝大家！」 | [cheerful] Thank you! | ✅ `003` |
+| 527 |  | normal | 「再宣布幾件事。學校場地上的禁忌森林，所有學生都不准進入。」 | [calmly] Just a few more notices. The Forbidden Forest in the grounds is out of bounds to all pupils. | ✅ `004` |
+| 529 |  | normal | 「另外，今年四樓右側的走廊禁止進入。」 | And this year, the corridor on the right-hand side of the third floor is out of bounds. | ✅ `005` |
+| 531 |  | normal | 「除非你想以非常痛苦的方式死去。」 | [calmly] To everyone who does not wish to die a very painful death. | ✅ `006` |
+| 546 |  | happy | 「那麼，在上床睡覺之前，我們來唱校歌吧！」 | [cheerful] And now, before we go to bed, let us sing the school song! | ✅ `007` |
 
 ## ch1_08　第八章　聖誕節與意若思鏡
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 1160 | *c8_night3_a | normal | 「哈利，你又來了。」 | [gently] So — back again, Harry? | ✅ `001` |
-| 1165 | *c8_night3_a | normal | 「看來，你和之前來過的許多人一樣，發現了意若思鏡的樂趣。」 | [gently] I see that you, like many before you, have discovered the delights of the Mirror of Erised. | ✅ `002` |
-| 1170 | *c8_night3_a | normal | 「它會映照出我們內心最深的渴望。」 | [gently] It shows us the deepest desire of our hearts. | ✅ `003` |
-| 1172 | *c8_night3_a | normal | 「你從沒見過家人，所以你看見他們圍在你身邊。」 | [gently] You have never known your family, so you see them standing all around you. | ✅ `004` |
-| 1174 | *c8_night3_a | normal | 「可是，哈利，這面鏡子既不能給我們知識，也不能給我們真相。」 | [gravely] But Harry, this mirror will give us neither knowledge nor truth. | ✅ `005` |
-| 1176 | *c8_night3_a | normal | 「有人在它面前虛度了一生，也有人因為分不清鏡中究竟是真是假，而逐漸瘋狂。」 | [gravely] Some have wasted their lives before it. Others have been driven mad, not knowing whether what it shows is real. | ✅ `006` |
-| 1178 | *c8_night3_a | normal | 「明天，它就要搬到別的地方去了。我請你，不要再去尋找它。」 | [gravely] Tomorrow, it will be moved to a new home. I ask you not to go looking for it again. | ✅ `007` |
-| 1180 | *c8_night3_a | normal | 「沉溺在夢想裡，而忘了好好活著，那可不行。」 | [kindly] It does not do to dwell on dreams and forget to live. | ✅ `008` |
-| 1188 | *c8_night3_a | happy | 「我？我看見自己拿著一雙厚厚的羊毛襪。」 | [happy] Me? I see myself holding a pair of thick, woollen socks. | ✅ `009` |
-| 1190 | *c8_night3_a | happy | 「襪子永遠不嫌多。這個聖誕節，還是沒有人送我襪子，大家都堅持送我書。」 | [amused] One can never have enough socks. Another Christmas has come and gone without a single pair. People will insist on giving me books. | ✅ `010` |
-| 1238 | *c8_night3_b | normal | 「哈利。前兩晚你在那面鏡子前待得太久了，晚上睡得還好嗎？」 | [kindly] Harry. You spent rather too long in front of that mirror these past nights. [concerned] Have you been sleeping well? | ✅ `011` |
-| 1243 | *c8_night3_b | normal | 「那面鏡子已經搬走了。」 | [gravely] The mirror has been moved. | ✅ `012` |
-| 1245 | *c8_night3_b | normal | 「它只會映出我們內心最深的渴望，卻不能給我們知識，也不能給我們真相。」 | [gravely] It shows only the deepest desire of our hearts. It cannot give us knowledge, nor truth. | ✅ `013` |
-| 1247 | *c8_night3_b | normal | 「沉溺在夢想裡，而忘了好好活著，那可不行。」 | [kindly] It does not do to dwell on dreams and forget to live. | ✅ `008`（同 L1180） |
+| 1166 | *c8_night3_a | normal | 「哈利，你又來了。」 | [gently] So — back again, Harry? | ✅ `001` |
+| 1171 | *c8_night3_a | normal | 「看來，你和之前來過的許多人一樣，發現了意若思鏡的樂趣。」 | [gently] I see that you, like many before you, have discovered the delights of the Mirror of Erised. | ✅ `002` |
+| 1176 | *c8_night3_a | normal | 「它會映照出我們內心最深的渴望。」 | [gently] It shows us the deepest desire of our hearts. | ✅ `003` |
+| 1178 | *c8_night3_a | normal | 「你從沒見過家人，所以你看見他們圍在你身邊。」 | [gently] You have never known your family, so you see them standing all around you. | ✅ `004` |
+| 1180 | *c8_night3_a | normal | 「可是，哈利，這面鏡子既不能給我們知識，也不能給我們真相。」 | [gravely] But Harry, this mirror will give us neither knowledge nor truth. | ✅ `005` |
+| 1182 | *c8_night3_a | normal | 「有人在它面前虛度了一生，也有人因為分不清鏡中究竟是真是假，而逐漸瘋狂。」 | [gravely] Some have wasted their lives before it. Others have been driven mad, not knowing whether what it shows is real. | ✅ `006` |
+| 1184 | *c8_night3_a | normal | 「明天，它就要搬到別的地方去了。我請你，不要再去尋找它。」 | [gravely] Tomorrow, it will be moved to a new home. I ask you not to go looking for it again. | ✅ `007` |
+| 1186 | *c8_night3_a | normal | 「沉溺在夢想裡，而忘了好好活著，那可不行。」 | [kindly] It does not do to dwell on dreams and forget to live. | ✅ `008` |
+| 1194 | *c8_night3_a | happy | 「我？我看見自己拿著一雙厚厚的羊毛襪。」 | [happy] Me? I see myself holding a pair of thick, woollen socks. | ✅ `009` |
+| 1196 | *c8_night3_a | happy | 「襪子永遠不嫌多。這個聖誕節，還是沒有人送我襪子，大家都堅持送我書。」 | [amused] One can never have enough socks. Another Christmas has come and gone without a single pair. People will insist on giving me books. | ✅ `010` |
+| 1244 | *c8_night3_b | normal | 「哈利。前兩晚你在那面鏡子前待得太久了，晚上睡得還好嗎？」 | [kindly] Harry. You spent rather too long in front of that mirror these past nights. [concerned] Have you been sleeping well? | ✅ `011` |
+| 1249 | *c8_night3_b | normal | 「那面鏡子已經搬走了。」 | [gravely] The mirror has been moved. | ✅ `012` |
+| 1251 | *c8_night3_b | normal | 「它只會映出我們內心最深的渴望，卻不能給我們知識，也不能給我們真相。」 | [gravely] It shows only the deepest desire of our hearts. It cannot give us knowledge, nor truth. | ✅ `013` |
+| 1253 | *c8_night3_b | normal | 「沉溺在夢想裡，而忘了好好活著，那可不行。」 | [kindly] It does not do to dwell on dreams and forget to live. | ✅ `008`（同 L1186） |
 
 ## ch1_12　第十二章　學年末宴會
 
@@ -74,20 +74,20 @@
 | 136 |  | normal | 「說起來……那個時候，你在鏡子裡看見了什麼？」 | [curious] Which reminds me... what did you see in the mirror, at the end? | ✅ `030` |
 | 148 |  | normal | 「好了。龐芮夫人要是發現我在這裡待這麼久，一定會把我趕出去的。」 | [amused] Well. If Madam Pomfrey finds me here this long, she'll throw me out. | ✅ `031` |
 | 154 |  | happy | 「……啊，運氣不好。是耳屎口味。」 | [wry] ...Ah. Bad luck. Earwax. | ✅ `032` |
-| 683 |  | normal | 「又是一年過去了！在大家把肚子填飽之前，先來宣布今年的學院盃。」 | [cheerful] Another year gone! Before we all tuck in, the House Cup needs awarding. | ✅ `033` |
-| 685 |  | normal | 「第四名，葛來分多，三百一十二分。第三名，赫夫帕夫，三百五十二分。第二名，雷文克勞，四百二十六分。」 | In fourth place, Gryffindor, with three hundred and twelve points. Third, Hufflepuff, with three hundred and fifty-two. In second place, Ravenclaw, with four hundred and twenty-six. | ✅ `034` |
-| 687 |  | normal | 「第一名，史萊哲林，四百七十二分。」 | And in first place, Slytherin, with four hundred and seventy-two. | ✅ `035` |
-| 693 |  | normal | 「不過，最近發生的事，也得算進去。我這裡還有幾個最後的加分。」 | [playful] However, recent events must be taken into account. I have a few last-minute points to award. | ✅ `036` |
-| 695 |  | normal | 「第一，給榮恩‧衛斯理先生。為了這幾年來，霍格華茲最精采的一盤棋。葛來分多，加五十分。」 | [cheerful] First — to Mr Ronald Weasley, for the best-played game of chess Hogwarts has seen in many years. Fifty points to Gryffindor. | ✅ `037` |
-| 700 |  | normal | 「第二，給妙麗‧格蘭傑小姐。為了在火焰面前，仍然冷靜地運用邏輯。葛來分多，加五十分。」 | [cheerful] Second — to Miss Hermione Granger, for the use of cool logic in the face of fire. Fifty points to Gryffindor. | ✅ `038` |
-| 702 |  | normal | 「第三，給哈利‧波特先生。為了他的膽識與勇氣。葛來分多，加六十分。」 | [cheerful] Third — to Mr Harry Potter, for pure nerve and outstanding courage. Sixty points to Gryffindor. | ✅ `039` |
-| 711 |  | normal | 「然後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] And... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `040` |
-| 715 |  | normal | 「最後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] Finally... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `041` |
-| 726 |  | normal | 「不過——」 | [playful] However— | ✅ `042` |
-| 731 |  | normal | 「打破學院之間的隔閡，為了朋友，穿過了那道火焰。」 | [warmly] For crossing the divide between houses, and walking through the fire for a friend. | ✅ `043` |
-| 733 |  | normal | 「給跩珂妮雅‧馬份小姐，史萊哲林，加二十分。」 | [warmly] Twenty points to Miss Draconia Malfoy, of Slytherin. | ✅ `044` |
-| 846 | *c12_feast_end |  | 「不過——」 | [playful] However— | ✅ `042`（同 L726） |
-| 852 | *c12_feast_end |  | 「為了守住朋友回來的路，在活板門前守了一整夜。」 | [warmly] For guarding a friend's way home, keeping watch at the trapdoor all through the night. | ✅ `045` |
-| 856 | *c12_feast_end |  | 「即使有了心結，仍然為朋友守住了那扇門。」 | [warmly] For keeping that door safe for a friend, even when their friendship had been tested. | ✅ `046` |
-| 860 | *c12_feast_end |  | 「給跩珂妮雅‧馬份小姐，史萊哲林，加十分。」 | [warmly] Ten points to Miss Draconia Malfoy, of Slytherin. | ✅ `047` |
-| 865 | *c12_feast_end |  | 「看來今年的學院盃，得由兩個學院共享了。」 | [cheerful] It seems this year's House Cup must be shared between two houses. | ✅ `048` |
+| 690 |  | normal | 「又是一年過去了！在大家把肚子填飽之前，先來宣布今年的學院盃。」 | [cheerful] Another year gone! Before we all tuck in, the House Cup needs awarding. | ✅ `033` |
+| 692 |  | normal | 「第四名，葛來分多，三百一十二分。第三名，赫夫帕夫，三百五十二分。第二名，雷文克勞，四百二十六分。」 | In fourth place, Gryffindor, with three hundred and twelve points. Third, Hufflepuff, with three hundred and fifty-two. In second place, Ravenclaw, with four hundred and twenty-six. | ✅ `034` |
+| 694 |  | normal | 「第一名，史萊哲林，四百七十二分。」 | And in first place, Slytherin, with four hundred and seventy-two. | ✅ `035` |
+| 700 |  | normal | 「不過，最近發生的事，也得算進去。我這裡還有幾個最後的加分。」 | [playful] However, recent events must be taken into account. I have a few last-minute points to award. | ✅ `036` |
+| 702 |  | normal | 「第一，給榮恩‧衛斯理先生。為了這幾年來，霍格華茲最精采的一盤棋。葛來分多，加五十分。」 | [cheerful] First — to Mr Ronald Weasley, for the best-played game of chess Hogwarts has seen in many years. Fifty points to Gryffindor. | ✅ `037` |
+| 707 |  | normal | 「第二，給妙麗‧格蘭傑小姐。為了在火焰面前，仍然冷靜地運用邏輯。葛來分多，加五十分。」 | [cheerful] Second — to Miss Hermione Granger, for the use of cool logic in the face of fire. Fifty points to Gryffindor. | ✅ `038` |
+| 709 |  | normal | 「第三，給哈利‧波特先生。為了他的膽識與勇氣。葛來分多，加六十分。」 | [cheerful] Third — to Mr Harry Potter, for pure nerve and outstanding courage. Sixty points to Gryffindor. | ✅ `039` |
+| 718 |  | normal | 「然後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] And... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `040` |
+| 722 |  | normal | 「最後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] Finally... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `041` |
+| 733 |  | normal | 「不過——」 | [playful] However— | ✅ `042` |
+| 738 |  | normal | 「打破學院之間的隔閡，為了朋友，穿過了那道火焰。」 | [warmly] For crossing the divide between houses, and walking through the fire for a friend. | ✅ `043` |
+| 740 |  | normal | 「給跩珂妮雅‧馬份小姐，史萊哲林，加二十分。」 | [warmly] Twenty points to Miss Draconia Malfoy, of Slytherin. | ✅ `044` |
+| 853 | *c12_feast_end |  | 「不過——」 | [playful] However— | ✅ `042`（同 L733） |
+| 859 | *c12_feast_end |  | 「為了守住朋友回來的路，在活板門前守了一整夜。」 | [warmly] For guarding a friend's way home, keeping watch at the trapdoor all through the night. | ✅ `045` |
+| 863 | *c12_feast_end |  | 「即使有了心結，仍然為朋友守住了那扇門。」 | [warmly] For keeping that door safe for a friend, even when their friendship had been tested. | ✅ `046` |
+| 867 | *c12_feast_end |  | 「給跩珂妮雅‧馬份小姐，史萊哲林，加十分。」 | [warmly] Ten points to Miss Draconia Malfoy, of Slytherin. | ✅ `047` |
+| 872 | *c12_feast_end |  | 「看來今年的學院盃，得由兩個學院共享了。」 | [cheerful] It seems this year's House Cup must be shared between two houses. | ✅ `048` |

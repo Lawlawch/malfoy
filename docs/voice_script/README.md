@@ -15,25 +15,25 @@
 | [`neville.md`](neville.md) | 奈威 | Peter（`bTrXJpbeuC5KgriLhQeC`） | 第一至十二章已生成 |
 | [`quirrell.md`](quirrell.md) | 奎若 | Professor Nathaniel Mandrake（`dUercWozs0yhe4xBCgZ0`） | 第一至十二章已生成 |
 | [`voldemort.md`](voldemort.md) | 佛地魔（含 ？？？） | Victor（`ttNi9wVM8M97tsxE7PFZ`） | 第一至十二章已生成 |
-| [`sorting_hat.md`](sorting_hat.md) | 分類帽 | Elderon（`NwyAvGnfbFoNNEi4UuTq`） | 已翻譯，未生成 |
-| [`ollivander.md`](ollivander.md) | 奧利凡德 | Gerald（`fGIZlgPQ75MMlvQ6WxgY`） | 已翻譯，未生成 |
-| [`wood.md`](wood.md) | 木透 | Ewan（`vMIed7vJke9L7ACW0REf`） | 已翻譯，未生成 |
-| [`filch.md`](filch.md) | 飛七 | Gravel Midnight（`M5E055lOUxMi0kJpGyE9`） | 已翻譯，未生成 |
-| [`peeves.md`](peeves.md) | 皮皮鬼 | Snorre（`JSV4pJFuHRMCWZTxkpoQ`） | 已翻譯，未生成 |
-| [`firenze.md`](firenze.md) | 翡冷翠 | Nathaniel（Meditative）（`pFQStpMdprGFILRDrWR2`） | 已翻譯，未生成 |
-| [`fred.md`](fred.md) | 弗雷 | James（Energetic & Charismatic）（`yBXjgyIwt8fF3slvxWZi`） | 已翻譯，未生成 |
-| [`george.md`](george.md) | 喬治 | James（Energetic & Charismatic）（`yBXjgyIwt8fF3slvxWZi`） | 已翻譯，未生成 |
-| [`hooch.md`](hooch.md) | 胡奇夫人 | Elinor（`gDQfVolj9RbmXgumLcOq`） | 已翻譯，未生成 |
-| [`molly.md`](molly.md) | 茉莉 | Beth（`8N2ng9i2uiUWqstgmWlH`） | 已翻譯，未生成 |
-| [`pomfrey.md`](pomfrey.md) | 龐芮夫人 | Philippa（`IbXTsH7MlHi5GQco8zZH`） | 已翻譯，未生成 |
-| [`lee.md`](lee.md) | 李‧喬丹 | Nathaniel（Live Football）（`9rR45HW0vcBmpCbkc4m9`） | 已翻譯，未生成 |
-| [`percy.md`](percy.md) | 派西 | Well Spoken English Man（`cwo4ramDmreHdb4b1Jxz`） | 已翻譯，未生成 |
-| [`flitwick.md`](flitwick.md) | 孚立維教授 | Timmy（`chcMmmtY1cmQh2ye1oXi`） | 已翻譯，未生成 |
-| [`narcissa.md`](narcissa.md) | 水仙 | Samara X（`19STyYD15bswVz51nqLf`） | 已翻譯，未生成 |
-| [`nick.md`](nick.md) | 差點沒頭的尼克 | Raymond（`b1A9OAVD1Yu0SjoFdv4A`） | 已翻譯，未生成 |
-| [`malkin.md`](malkin.md) | 摩金夫人 | Beatrice（`kkPJzQOWz2Oz9cUaEaQd`） | 已翻譯，未生成 |
-| [`crabbe.md`](crabbe.md) | 克拉 | Tonia（`ui11Rd52NKH2DbWlcbvw`） | 已翻譯，未生成 |
-| [`goyle.md`](goyle.md) | 高爾 | Tonia（`ui11Rd52NKH2DbWlcbvw`） | 已翻譯，未生成 |
+| [`sorting_hat.md`](sorting_hat.md) | 分類帽 | Elderon（`NwyAvGnfbFoNNEi4UuTq`） | 第一至十二章已生成 |
+| [`ollivander.md`](ollivander.md) | 奧利凡德 | Gerald（`fGIZlgPQ75MMlvQ6WxgY`） | 第一至十二章已生成 |
+| [`wood.md`](wood.md) | 木透 | Crofty（`keLVje3aBMuRpxuu0bqO`） | 第一至十二章已生成 |
+| [`filch.md`](filch.md) | 飛七 | Gravel Midnight（`M5E055lOUxMi0kJpGyE9`） | 第一至十二章已生成 |
+| [`peeves.md`](peeves.md) | 皮皮鬼 | Snorre（`JSV4pJFuHRMCWZTxkpoQ`） | 第一至十二章已生成 |
+| [`firenze.md`](firenze.md) | 翡冷翠 | Nathaniel（Meditative）（`pFQStpMdprGFILRDrWR2`） | 第一至十二章已生成 |
+| [`fred.md`](fred.md) | 弗雷 | James（Energetic & Charismatic）（`yBXjgyIwt8fF3slvxWZi`） | 第一至十二章已生成 |
+| [`george.md`](george.md) | 喬治 | James（Energetic & Charismatic）（`yBXjgyIwt8fF3slvxWZi`） | 第一至十二章已生成 |
+| [`hooch.md`](hooch.md) | 胡奇夫人 | Elariel X（`ksryVoNAGZT8GxWCTiVm`） | 第一至十二章已生成 |
+| [`molly.md`](molly.md) | 茉莉 | Beth（`8N2ng9i2uiUWqstgmWlH`） | 第一至十二章已生成 |
+| [`pomfrey.md`](pomfrey.md) | 龐芮夫人 | Philippa（`IbXTsH7MlHi5GQco8zZH`） | 第一至十二章已生成 |
+| [`lee.md`](lee.md) | 李‧喬丹 | Nathaniel（Live Football）（`9rR45HW0vcBmpCbkc4m9`） | 第一至十二章已生成 |
+| [`percy.md`](percy.md) | 派西 | Well Spoken English Man（`cwo4ramDmreHdb4b1Jxz`） | 第一至十二章已生成 |
+| [`flitwick.md`](flitwick.md) | 孚立維教授 | Timmy（`chcMmmtY1cmQh2ye1oXi`） | 第一至十二章已生成 |
+| [`narcissa.md`](narcissa.md) | 水仙 | Samara X（`19STyYD15bswVz51nqLf`） | 第一至十二章已生成 |
+| [`nick.md`](nick.md) | 差點沒頭的尼克 | Richard Basston（`i6icHCFicH3kzHTat04x`） | 第一至十二章已生成 |
+| [`malkin.md`](malkin.md) | 摩金夫人 | Beatrice（`kkPJzQOWz2Oz9cUaEaQd`） | 第一至十二章已生成 |
+| [`crabbe.md`](crabbe.md) | 克拉 | Tonia（`ui11Rd52NKH2DbWlcbvw`） | 第一至十二章已生成 |
+| [`goyle.md`](goyle.md) | 高爾 | Tonia（`ui11Rd52NKH2DbWlcbvw`） | 第一至十二章已生成 |
 
 - 流程：Claude Code 翻譯 → 外部校對（Antigravity 或 Gemini）→ Lawch 確認 → Claude Code 生成，做試聽頁給 Lawch 聽，定案後才放進遊戲並插入 `@voice`
 - 狀態：`✅ 已生成`，備註的編號即檔名 `<角色>_<章>_<編號>.mp3`（例：`draconia_ch1_01_016.mp3`、之後的 `ron_ch1_01_001.mp3`）；空白＝未生成

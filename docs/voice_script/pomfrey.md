@@ -10,10 +10,10 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 172 |  | normal | 「馬份小姐！還要等一下——」 | [sharply] Miss Malfoy! Not yet — |  |
-| 249 |  | normal | 「五分鐘。不能再多。」 | [firmly] Five minutes. No more. |  |
-| 392 |  | normal | 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」 | [firmly] Time's up. Mr Weasley, Miss Granger — out. |  |
-| 395 |  | normal | 「馬份小姐，妳的繃帶明天就能拆了。在那之前，不准亂動。」 | [stern] Miss Malfoy, your bandages can come off tomorrow. Until then, you are not to move. |  |
-| 481 |  | normal | 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」 | [firmly] Time's up. Mr Weasley, Miss Granger — out. | 同 L392 |
-| 574 |  | normal | 「五分鐘到了。馬份小姐，出去。」 | [firmly] Time's up. Miss Malfoy — out. |  |
-| 594 |  | normal | 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」 | [firmly] Time's up. Mr Weasley, Miss Granger — out. | 同 L392 |
+| 173 |  | normal | 「馬份小姐！還要等一下——」 | [alarmed][sharply] Miss Malfoy! Not yet — | ✅ `001` |
+| 251 |  | normal | 「五分鐘。不能再多。」 | [firmly] Five minutes. No more. | ✅ `002` |
+| 395 |  | normal | 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」 | [firmly] Time's up. Mr Weasley, Miss Granger — out. | ✅ `003` |
+| 399 |  | normal | 「馬份小姐，妳的繃帶明天就能拆了。在那之前，不准亂動。」 | [firmly] Miss Malfoy, your bandages can come off tomorrow. [sternly] Until then, you are not to move. | ✅ `004` |
+| 486 |  | normal | 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」 | [firmly] Time's up. Mr Weasley, Miss Granger — out. | ✅ `003`（同 L395） |
+| 580 |  | normal | 「五分鐘到了。馬份小姐，出去。」 | [firmly] Time's up. Miss Malfoy — out. | ✅ `005` |
+| 601 |  | normal | 「五分鐘到了。衛斯理先生、格蘭傑小姐，出去。」 | [firmly] Time's up. Mr Weasley, Miss Granger — out. | ✅ `003`（同 L395） |

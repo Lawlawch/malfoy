@@ -10,10 +10,10 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 1106 | *c1_boat_b | normal | 「嗯。」 | [flatly] Mm. |  |
+| 1140 | *c1_boat_b | normal | 「嗯。」 | [flatly] Mm. | ✅ `001` |
 
 ## ch1_02　第二章　分院儀式
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 662 | *c2_rival_c | normal | 「……我要。」 | [quietly] ...I'll have it. |  |
+| 696 | *c2_rival_c | normal | 「……我要。」 | [quietly][hesitant] ...I'll have it. | ✅ `001` |

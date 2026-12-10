@@ -37,11 +37,11 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 840 |  | normal | 「……馬份小姐。」 | [coldly] ...Miss Malfoy. | ✅ `001` |
-| 843 |  | normal | 「妳又為什麼會在這裡？」 | [suspicious] And why are you here? | ✅ `002` |
-| 867 | *c6_snape_b |  | 「剛好。」 | [flatly] Just happened. | ✅ `003` |
-| 886 | *c6_snape_c |  | 「剛好。」 | [flatly] Just happened. | ✅ `003`（同 L867） |
-| 892 | *c6_snape_end |  | 「……無論如何，面對山怪沒有逃走。史萊哲林，加五分。」 | [grudgingly] ...Whatever the case, you did not run from a troll. Five points to Slytherin. | ✅ `004` |
+| 853 |  | normal | 「……馬份小姐。」 | [coldly] ...Miss Malfoy. | ✅ `001` |
+| 856 |  | normal | 「妳又為什麼會在這裡？」 | [suspicious] And why are you here? | ✅ `002` |
+| 880 | *c6_snape_b |  | 「剛好。」 | [flatly] Just happened. | ✅ `003` |
+| 899 | *c6_snape_c |  | 「剛好。」 | [flatly] Just happened. | ✅ `003`（同 L880） |
+| 905 | *c6_snape_end |  | 「……無論如何，面對山怪沒有逃走。史萊哲林，加五分。」 | [grudgingly] ...Whatever the case, you did not run from a troll. Five points to Slytherin. | ✅ `004` |
 
 ## ch1_07　第七章　魁地奇首戰
 
@@ -66,7 +66,7 @@
 |---|---|---|---|---|---|
 | 41 |  | angry | 「衛斯理！」 | [coldly] Weasley! | ✅ `001` |
 | 46 |  | angry | 「在大廳裡打架。葛來分多扣五分。」 | [coldly] Fighting in the Great Hall. Five points from Gryffindor. | ✅ `002` |
-| 925 |  |  | 「去找。他跑不遠的。」 | [coldly] Search. He can't have gone far. | ✅ `003` |
+| 931 |  |  | 「去找。他跑不遠的。」 | [coldly] Search. He can't have gone far. | ✅ `003` |
 
 ## ch1_09　第九章　挪威脊背龍
 
@@ -82,6 +82,6 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 1123 |  | normal | 「午安。」 | [silky] Good afternoon. | ✅ `001` |
-| 1125 |  | normal | 「這麼好的天氣，你們不待在屋外，卻鬼鬼祟祟地在走廊上閒晃？」 | [silky] On a fine day like this, skulking about the corridors instead of being outside? | ✅ `002` |
-| 1127 |  | normal | 「小心點，波特。要是再被我看到你在半夜到處亂跑，我會親自確保你被開除。」 | [menacing] Be warned, Potter. If I catch you wandering about at night again, I will personally make sure you are expelled. | ✅ `003` |
+| 1134 |  | normal | 「午安。」 | [silky] Good afternoon. | ✅ `001` |
+| 1136 |  | normal | 「這麼好的天氣，你們不待在屋外，卻鬼鬼祟祟地在走廊上閒晃？」 | [silky] On a fine day like this, skulking about the corridors instead of being outside? | ✅ `002` |
+| 1138 |  | normal | 「小心點，波特。要是再被我看到你在半夜到處亂跑，我會親自確保你被開除。」 | [menacing] Be warned, Potter. If I catch you wandering about at night again, I will personally make sure you are expelled. | ✅ `003` |
