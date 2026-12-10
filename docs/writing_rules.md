@@ -158,6 +158,7 @@
 | 巫師棋房 | chess_room |
 | 魔藥謎題房 | potion_room |
 | 鏡前的密室（魔法石） | stone_chamber |
+| 全黑畫面（例：戴上分類帽的黑暗中） | black |
 
 - **新增時段版本**：某個地點需要第二個時段時，原本的代號要改名加上時段（例：library → library_day），Claude Code 會同步改劇本與舊存檔對照；先跟 Lawch 確認。
 - **背景切換的寫法**見第四節第 14 條。

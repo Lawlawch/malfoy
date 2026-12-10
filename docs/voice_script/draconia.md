@@ -123,30 +123,30 @@
 | 176 | c2_wait_b | angry | 「高爾！」 | [shouting] Goyle! | ✅ `013` |
 | 187 | c2_wait_c | angry | 「……你再說一次試試看。」 | [cold] ...Say that again. I dare you. | ✅ `014` |
 | 190 | c2_wait_c | disdain | 「馬份家的人什麼都不怕。今天的事，你最好忘掉。」 | [cold] A Malfoy is afraid of nothing. You'd better forget what happened today. | ✅ `015` |
-| 570 |  | normal | 「葛來分多啊……算了。」 | [sighs] Gryffindor... oh, well. | ✅ `016` |
-| 573 |  | smug | 「你在火車上握過我的手。可別以為分了學院，就能當作沒這回事。」 | [smug] You shook my hand on the train. Don't think being in a different house means you can pretend that never happened. | ✅ `017` |
-| 575 |  | smug | 「跟我做朋友，絕不會讓你吃虧。你想要什麼，馬份家都能幫你弄到。」 | [smug] Being my friend will never do you any harm. Whatever you want, the Malfoys can get it for you. | ✅ `018` |
-| 579 |  | smug | 「葛來分多。哼，我早就猜到了。」 | [scoffs] Gryffindor. Hmph. I knew it. | ✅ `019` |
-| 582 |  | smug | 「分得出誰好誰壞的人，當然要去那種地方。」 | [smug] Someone who can 'tell the right sort from the wrong'. Of course that's where you'd end up. | ✅ `020` |
-| 585 |  | cute | 「不過本小姐心情好，你要是真的想跟我做朋友……也不是不可以。」 | [smug] But I'm in a good mood today, so if you really want to be my friend... [embarrassed] I suppose I wouldn't say no. | ✅ `021` |
-| 589 |  | cute | 「葛來分多……結果你還是去了那種地方啊？」 | [sighs] Gryffindor... so you ended up there after all? | ✅ `022` |
-| 592 |  | smug | 「算了……倒是挺像你會去的地方。」 | [smug] Oh, never mind... it does rather suit you. | ✅ `023` |
-| 595 |  | cute | 「反正你要是想跟我做朋友……也不是不可以的。」 | [hesitant] Anyway, if you want to be my friend... [embarrassed] I suppose I wouldn't say no. | ✅ `024` |
-| 603 |  | normal | 「那隻貓頭鷹，你取名字了嗎？」 | [curious] That owl. Have you named it yet? | ✅ `025` |
-| 609 |  | smug | 「……還算有品味。配得上我挑的貓頭鷹。」 | [smug] ...Not bad taste. Worthy of the owl I chose. | ✅ `026` |
-| 621 |  | disdain | 「我在跟波特說話，衛斯理。輪不到你插嘴。」 | [cold] I'm talking to Potter, Weasley. Nobody asked you. | ✅ `027` |
-| 627 |  | disdain | 「那又怎樣？他在斜角巷就先認識我了。」 | [smug] So what? He met me first, in Diagon Alley. | ✅ `028` |
-| 636 |  | normal | 「不過既然你是葛來分多，那你就要知道……葛來分多和史萊哲林，從來就是死對頭。」 | [hesitant] But since you're in Gryffindor, you ought to know... [cold] Gryffindor and Slytherin have always been bitter rivals. | ✅ `029` |
-| 638 |  | normal | 「從今天起，我們就是敵人了。」 | [cold] From today on, we're enemies. | ✅ `030` |
-| 652 | c2_rival_a | shy | 「我、我哪有說！我說的是『可以』，又沒說『已經是』！」 | [flustered] I-I never said that! I said I wouldn't say no, not that we already were! | ✅ `031` |
-| 654 | c2_rival_a | shy | 「而、而且，兩個學院本來就不合，這又不是你說了算的事！」 | [flustered] A-and anyway, our houses don't get along. That's not up to you! | ✅ `032` |
-| 661 | c2_rival_a | cute | 「……晚安，波特。」 | [whispers] ...Goodnight, Potter. | ✅ `033` |
-| 669 | c2_rival_b | smug | 「……很好。你可別後悔。」 | [smug] ...Very well. You'd better not regret it. | ✅ `034` |
-| 671 | c2_rival_b | smug | 「到時候別指望我會對你手下留情。」 | [smug] And don't expect me to go easy on you. | ✅ `035` |
-| 681 | c2_rival_c | surprised | 「……什麼？」 | [surprised] ...What? | ✅ `036` |
-| 689 | c2_rival_c | shy | 「……誰、誰要你的巧克力蛙。我自己買得起。」 | [flustered] ...Wh-who wants your Chocolate Frogs? [smug] I can buy my own. | ✅ `037` |
-| 692 | c2_rival_c | cute | 「……有鄧不利多以外的卡片嗎？」 | [whispers][curious] ...Have you got any cards that aren't Dumbledore? | ✅ `038` |
-| 700 | c2_rival_c | angry | 「沒人問妳！」 | [angry] Nobody asked you! | ✅ `039` |
+| 578 |  | normal | 「葛來分多啊……算了。」 | [sighs] Gryffindor... oh, well. | ✅ `016` |
+| 581 |  | smug | 「你在火車上握過我的手。可別以為分了學院，就能當作沒這回事。」 | [smug] You shook my hand on the train. Don't think being in a different house means you can pretend that never happened. | ✅ `017` |
+| 583 |  | smug | 「跟我做朋友，絕不會讓你吃虧。你想要什麼，馬份家都能幫你弄到。」 | [smug] Being my friend will never do you any harm. Whatever you want, the Malfoys can get it for you. | ✅ `018` |
+| 587 |  | smug | 「葛來分多。哼，我早就猜到了。」 | [scoffs] Gryffindor. Hmph. I knew it. | ✅ `019` |
+| 590 |  | smug | 「分得出誰好誰壞的人，當然要去那種地方。」 | [smug] Someone who can 'tell the right sort from the wrong'. Of course that's where you'd end up. | ✅ `020` |
+| 593 |  | cute | 「不過本小姐心情好，你要是真的想跟我做朋友……也不是不可以。」 | [smug] But I'm in a good mood today, so if you really want to be my friend... [embarrassed] I suppose I wouldn't say no. | ✅ `021` |
+| 597 |  | cute | 「葛來分多……結果你還是去了那種地方啊？」 | [sighs] Gryffindor... so you ended up there after all? | ✅ `022` |
+| 600 |  | smug | 「算了……倒是挺像你會去的地方。」 | [smug] Oh, never mind... it does rather suit you. | ✅ `023` |
+| 603 |  | cute | 「反正你要是想跟我做朋友……也不是不可以的。」 | [hesitant] Anyway, if you want to be my friend... [embarrassed] I suppose I wouldn't say no. | ✅ `024` |
+| 611 |  | normal | 「那隻貓頭鷹，你取名字了嗎？」 | [curious] That owl. Have you named it yet? | ✅ `025` |
+| 617 |  | smug | 「……還算有品味。配得上我挑的貓頭鷹。」 | [smug] ...Not bad taste. Worthy of the owl I chose. | ✅ `026` |
+| 629 |  | disdain | 「我在跟波特說話，衛斯理。輪不到你插嘴。」 | [cold] I'm talking to Potter, Weasley. Nobody asked you. | ✅ `027` |
+| 635 |  | disdain | 「那又怎樣？他在斜角巷就先認識我了。」 | [smug] So what? He met me first, in Diagon Alley. | ✅ `028` |
+| 644 |  | normal | 「不過既然你是葛來分多，那你就要知道……葛來分多和史萊哲林，從來就是死對頭。」 | [hesitant] But since you're in Gryffindor, you ought to know... [cold] Gryffindor and Slytherin have always been bitter rivals. | ✅ `029` |
+| 646 |  | normal | 「從今天起，我們就是敵人了。」 | [cold] From today on, we're enemies. | ✅ `030` |
+| 660 | c2_rival_a | shy | 「我、我哪有說！我說的是『可以』，又沒說『已經是』！」 | [flustered] I-I never said that! I said I wouldn't say no, not that we already were! | ✅ `031` |
+| 662 | c2_rival_a | shy | 「而、而且，兩個學院本來就不合，這又不是你說了算的事！」 | [flustered] A-and anyway, our houses don't get along. That's not up to you! | ✅ `032` |
+| 669 | c2_rival_a | cute | 「……晚安，波特。」 | [whispers] ...Goodnight, Potter. | ✅ `033` |
+| 677 | c2_rival_b | smug | 「……很好。你可別後悔。」 | [smug] ...Very well. You'd better not regret it. | ✅ `034` |
+| 679 | c2_rival_b | smug | 「到時候別指望我會對你手下留情。」 | [smug] And don't expect me to go easy on you. | ✅ `035` |
+| 689 | c2_rival_c | surprised | 「……什麼？」 | [surprised] ...What? | ✅ `036` |
+| 697 | c2_rival_c | shy | 「……誰、誰要你的巧克力蛙。我自己買得起。」 | [flustered] ...Wh-who wants your Chocolate Frogs? [smug] I can buy my own. | ✅ `037` |
+| 700 | c2_rival_c | cute | 「……有鄧不利多以外的卡片嗎？」 | [whispers][curious] ...Have you got any cards that aren't Dumbledore? | ✅ `038` |
+| 708 | c2_rival_c | angry | 「沒人問妳！」 | [angry] Nobody asked you! | ✅ `039` |
 
 ## ch1_03　第三章　地窖裡的魔藥課
 

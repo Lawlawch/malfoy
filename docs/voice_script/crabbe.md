@@ -16,4 +16,4 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 696 | *c2_rival_c | normal | 「……我要。」 | [quietly][hesitant] ...I'll have it. | ✅ `001` |
+| 704 | *c2_rival_c | normal | 「……我要。」 | [quietly][hesitant] ...I'll have it. | ✅ `001` |

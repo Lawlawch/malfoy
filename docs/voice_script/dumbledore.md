@@ -10,13 +10,13 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 418 |  | happy | 「歡迎！歡迎來到霍格華茲新的一年！」 | [cheerful] Welcome! Welcome to a new year at Hogwarts! | ✅ `001` |
-| 420 |  | happy | 「在宴會開始之前，我想說幾句話。那就是：蘿蔔！襪子！打嗝！咕嚕！」 | [playful] Before we begin our banquet, I would like to say a few words. And here they are: Turnip! Socks! Hiccup! Gurgle! | ✅ `002` |
-| 422 |  | happy | 「謝謝大家！」 | [cheerful] Thank you! | ✅ `003` |
-| 527 |  | normal | 「再宣布幾件事。學校場地上的禁忌森林，所有學生都不准進入。」 | [calmly] Just a few more notices. The Forbidden Forest in the grounds is out of bounds to all pupils. | ✅ `004` |
-| 529 |  | normal | 「另外，今年四樓右側的走廊禁止進入。」 | And this year, the corridor on the right-hand side of the third floor is out of bounds. | ✅ `005` |
-| 531 |  | normal | 「除非你想以非常痛苦的方式死去。」 | [calmly] To everyone who does not wish to die a very painful death. | ✅ `006` |
-| 546 |  | happy | 「那麼，在上床睡覺之前，我們來唱校歌吧！」 | [cheerful] And now, before we go to bed, let us sing the school song! | ✅ `007` |
+| 426 |  | happy | 「歡迎！歡迎來到霍格華茲新的一年！」 | [cheerful] Welcome! Welcome to a new year at Hogwarts! | ✅ `001` |
+| 428 |  | happy | 「在宴會開始之前，我想說幾句話。那就是：蘿蔔！襪子！打嗝！咕嚕！」 | [playful] Before we begin our banquet, I would like to say a few words. And here they are: Turnip! Socks! Hiccup! Gurgle! | ✅ `002` |
+| 430 |  | happy | 「謝謝大家！」 | [cheerful] Thank you! | ✅ `003` |
+| 535 |  | normal | 「再宣布幾件事。學校場地上的禁忌森林，所有學生都不准進入。」 | [calmly] Just a few more notices. The Forbidden Forest in the grounds is out of bounds to all pupils. | ✅ `004` |
+| 537 |  | normal | 「另外，今年四樓右側的走廊禁止進入。」 | And this year, the corridor on the right-hand side of the third floor is out of bounds. | ✅ `005` |
+| 539 |  | normal | 「除非你想以非常痛苦的方式死去。」 | [calmly] To everyone who does not wish to die a very painful death. | ✅ `006` |
+| 554 |  | happy | 「那麼，在上床睡覺之前，我們來唱校歌吧！」 | [cheerful] And now, before we go to bed, let us sing the school song! | ✅ `007` |
 
 ## ch1_08　第八章　聖誕節與意若思鏡
 

@@ -27,10 +27,10 @@
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
 | 222 |  | happy | 「那是施了魔法的天花板，看起來和外面的天空一樣。我在《霍格華茲：一段歷史》裡讀過。」 | [smug] It's bewitched to look like the sky outside. I read about it in Hogwarts: A History. | ✅ `001` |
-| 474 |  | normal | 「我已經把所有課本背熟了，當然，只希望這樣就夠應付了。你覺得變形學會很難嗎？」 | [smug] I've learned all our set books off by heart, of course. [nervous] I just hope it'll be enough. Do you think Transfiguration will be hard? | ✅ `002` |
-| 480 |  | surprised | 「什麼？」 | [surprised] What? | ✅ `003` |
-| 483 |  | normal | 「這樣可不行，開學前一定要先預習，不然會跟不上進度的。」 | That won't do at all. You've got to read ahead, or you'll fall behind. | ✅ `004` |
-| 486 |  | happy | 「有空的時候，你跟我一起去圖書館看書吧，有不懂的地方可以問我。」 | [happy] Come to the library with me when you're free. You can ask me anything you don't understand. | ✅ `005` |
+| 482 |  | normal | 「我已經把所有課本背熟了，當然，只希望這樣就夠應付了。你覺得變形學會很難嗎？」 | [smug] I've learned all our set books off by heart, of course. [nervous] I just hope it'll be enough. Do you think Transfiguration will be hard? | ✅ `002` |
+| 488 |  | surprised | 「什麼？」 | [surprised] What? | ✅ `003` |
+| 491 |  | normal | 「這樣可不行，開學前一定要先預習，不然會跟不上進度的。」 | That won't do at all. You've got to read ahead, or you'll fall behind. | ✅ `004` |
+| 494 |  | happy | 「有空的時候，你跟我一起去圖書館看書吧，有不懂的地方可以問我。」 | [happy] Come to the library with me when you're free. You can ask me anything you don't understand. | ✅ `005` |
 
 ## ch1_03　第三章　地窖裡的魔藥課
 

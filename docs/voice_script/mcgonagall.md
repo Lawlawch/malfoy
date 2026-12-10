@@ -20,9 +20,9 @@
 | 246 |  | normal | 「我叫到名字的人，上來坐到凳子上，戴上帽子。」 | [crisply] When I call your name, you will come forward, sit on the stool, and put on the hat. | ✅ `008` |
 | 248 |  | normal | 「妙麗‧格蘭傑！」 | Granger, Hermione! | ✅ `009` |
 | 261 |  | normal | 「奈威‧隆巴頓！」 | Longbottom, Neville! | ✅ `010` |
-| 278 |  | normal | 「跩珂妮雅‧馬份！」 | Malfoy, Draconia! | ✅ `011` |
-| 300 |  | normal | 「哈利‧波特！」 | Potter, Harry! | ✅ `012` |
-| 389 | *c2_hat_end | normal | 「榮恩‧衛斯理！」 | Weasley, Ronald! | ✅ `013` |
+| 279 |  | normal | 「跩珂妮雅‧馬份！」 | Malfoy, Draconia! | ✅ `011` |
+| 301 |  | normal | 「哈利‧波特！」 | Potter, Harry! | ✅ `012` |
+| 396 | *c2_hat_end | normal | 「榮恩‧衛斯理！」 | Weasley, Ronald! | ✅ `013` |
 
 ## ch1_03　第三章　地窖裡的魔藥課
 

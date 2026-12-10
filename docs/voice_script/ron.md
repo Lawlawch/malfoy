@@ -35,35 +35,35 @@
 | 52 |  | sad | 「……這表示一定很可怕，對吧？不然他早就說了。」 | [nervous] ...That means it's really bad, right? Otherwise he'd have told me. | ✅ `005` |
 | 114 |  | happy | 「……哈利，你有沒有看到？她剛才嚇得差點跳起來。」 | [laughs] ...Harry, did you see that? She nearly jumped out of her skin. | ✅ `006` |
 | 120 |  | shy | 「那是……那是在提醒大家！」 | [flustered] That was... that was me warning everyone! | ✅ `007` |
-| 401 | *c2_hat_end | happy | 「我還以為會被分去赫夫帕夫。我媽說那也不錯，可是……」 | [relieved] I thought I'd end up in Hufflepuff. Mum said that'd be all right, but... | ✅ `008` |
-| 403 | *c2_hat_end | happy | 「能進葛來分多，就可以跟你一起上課了！」 | [excited] In Gryffindor, we'll be in all the same lessons! | ✅ `009` |
-| 450 |  | surprised | 「我知道你！你是差點沒頭的尼克！」 | [excited] I know you! You're Nearly Headless Nick! | ✅ `010` |
-| 617 |  | angry | 「哈利，別理她。走了。」 | [annoyed] Harry, ignore her. Come on. | ✅ `011` |
-| 624 |  | angry | 「他是我們葛來分多的人！」 | [angry] He's one of us — he's a Gryffindor! | ✅ `012` |
-| 709 | *c2_rival_end | normal | 「……我說，你們在斜角巷到底發生了什麼事？」 | [curious] ...So, what actually happened in Diagon Alley? | ✅ `013` |
-| 734 |  | happy | 「我這輩子沒吃過那麼多布丁。」 | [happy] I've never eaten so much pudding in my life. | ✅ `014` |
-| 740 |  | normal | 「好啦，現在可以說了吧。斜角巷到底是怎麼回事？」 | Right, you can tell me now. What happened in Diagon Alley? | ✅ `015` |
-| 745 |  | normal | 「就這樣？」 | [surprised] That's it? | ✅ `016` |
-| 751 |  | angry | 「果然是馬份家會說的話。」 | [angry] Typical Malfoy. | ✅ `017` |
-| 755 |  | angry | 「那你還坐她的船。」 | [annoyed] And you still sat in her boat. | ✅ `018` |
-| 757 |  | angry | 「進了等候室，還一直跟她站在一起。」 | And then you stood next to her the whole time we were waiting. | ✅ `019` |
-| 759 |  | angry | 「我一路上聽妙麗背《霍格華茲：一段歷史》，背到第三章。你知道那有多痛苦嗎？」 | [exasperated] I had Hermione reciting Hogwarts: A History at me the whole way across, right up to chapter three. Do you know how painful that was? | ✅ `020` |
-| 766 |  | angry | 「說真的，你剛才對馬份是不是太客氣了？」 | Honestly, weren't you a bit too nice to Malfoy back there? | ✅ `021` |
-| 770 |  | angry | 「還問她是不是朋友？她可是當面嘲笑我家養不起孩子的人耶！」 | [angry][hurt] You asked if you were friends? She laughed at my family for not being able to afford us — to my face! | ✅ `022` |
-| 774 |  | angry | 「還要分她巧克力蛙？她可是當面嘲笑我家養不起孩子的人耶！」 | [angry][hurt] You offered her a Chocolate Frog? She laughed at my family for not being able to afford us — to my face! | ✅ `023` |
-| 780 |  | angry | 「我爸跟我說，馬份家沒有一個不是壞人。」 | My dad says there isn't a single Malfoy who isn't bad. | ✅ `024` |
-| 782 |  | angry | 「到了學校，千萬不能跟馬份家的人打交道。」 | Whatever you do at school, don't get mixed up with the Malfoys. | ✅ `025` |
-| 790 |  | normal | 「對了，還沒正式介紹。這是斑斑。」 | Oh, I never introduced you properly. This is Scabbers. | ✅ `026` |
-| 792 |  | normal | 「本來是派西的。他當上級長，爸媽買了一隻貓頭鷹給他，斑斑就丟給我了。」 | He was Percy's. Mum and Dad got him an owl for making prefect, so I got stuck with Scabbers. | ✅ `027` |
-| 795 |  | disdain | 「我在火車上想把牠變成黃色，結果咒語一點用都沒有。」 | [scoffs] I tried to turn him yellow on the train, but the spell didn't do a thing. | ✅ `028` |
-| 804 |  | normal | 「喔，那個啊。從我拿到牠的時候就這樣了，大概是跟別的老鼠打架吧。」 | Oh, that? He's been like that since I got him. Probably got in a fight with another rat. | ✅ `029` |
-| 809 |  | normal | 「算了。不過我先把話說清楚。」 | Anyway. But let's get one thing straight. | ✅ `030` |
-| 811 |  | normal | 「你最好的朋友是我。火車上第一個跟你分糖果的是誰？是我。」 | [smug] I'm your best friend. Who was the first to share sweets with you on the train? Me. | ✅ `031` |
-| 822 | *c2_ron_a | angry | 「細節不重要！」 | [flustered] Details don't matter! | ✅ `032` |
-| 830 | *c2_ron_b | happy | 「這還差不多。」 | [happy] That's more like it. | ✅ `033` |
-| 833 | *c2_ron_b | shy | 「……我只是確認一下而已。」 | [embarrassed][happy] ...I was just checking. | ✅ `034` |
-| 841 | *c2_ron_c | disdain | 「斑斑？牠只會吃跟睡，排不上名次。」 | [scoffs] Scabbers? All he does is eat and sleep. He doesn't even make the list. | ✅ `035` |
-| 850 | *c2_ron_end | surprised | 「啊——！」 | [shouting] Argh—! | ✅ `036` |
+| 409 | *c2_hat_end | happy | 「我還以為會被分去赫夫帕夫。我媽說那也不錯，可是……」 | [relieved] I thought I'd end up in Hufflepuff. Mum said that'd be all right, but... | ✅ `008` |
+| 411 | *c2_hat_end | happy | 「能進葛來分多，就可以跟你一起上課了！」 | [excited] In Gryffindor, we'll be in all the same lessons! | ✅ `009` |
+| 458 |  | surprised | 「我知道你！你是差點沒頭的尼克！」 | [excited] I know you! You're Nearly Headless Nick! | ✅ `010` |
+| 625 |  | angry | 「哈利，別理她。走了。」 | [annoyed] Harry, ignore her. Come on. | ✅ `011` |
+| 632 |  | angry | 「他是我們葛來分多的人！」 | [angry] He's one of us — he's a Gryffindor! | ✅ `012` |
+| 717 | *c2_rival_end | normal | 「……我說，你們在斜角巷到底發生了什麼事？」 | [curious] ...So, what actually happened in Diagon Alley? | ✅ `013` |
+| 742 |  | happy | 「我這輩子沒吃過那麼多布丁。」 | [happy] I've never eaten so much pudding in my life. | ✅ `014` |
+| 748 |  | normal | 「好啦，現在可以說了吧。斜角巷到底是怎麼回事？」 | Right, you can tell me now. What happened in Diagon Alley? | ✅ `015` |
+| 753 |  | normal | 「就這樣？」 | [surprised] That's it? | ✅ `016` |
+| 759 |  | angry | 「果然是馬份家會說的話。」 | [angry] Typical Malfoy. | ✅ `017` |
+| 763 |  | angry | 「那你還坐她的船。」 | [annoyed] And you still sat in her boat. | ✅ `018` |
+| 765 |  | angry | 「進了等候室，還一直跟她站在一起。」 | And then you stood next to her the whole time we were waiting. | ✅ `019` |
+| 767 |  | angry | 「我一路上聽妙麗背《霍格華茲：一段歷史》，背到第三章。你知道那有多痛苦嗎？」 | [exasperated] I had Hermione reciting Hogwarts: A History at me the whole way across, right up to chapter three. Do you know how painful that was? | ✅ `020` |
+| 774 |  | angry | 「說真的，你剛才對馬份是不是太客氣了？」 | Honestly, weren't you a bit too nice to Malfoy back there? | ✅ `021` |
+| 778 |  | angry | 「還問她是不是朋友？她可是當面嘲笑我家養不起孩子的人耶！」 | [angry][hurt] You asked if you were friends? She laughed at my family for not being able to afford us — to my face! | ✅ `022` |
+| 782 |  | angry | 「還要分她巧克力蛙？她可是當面嘲笑我家養不起孩子的人耶！」 | [angry][hurt] You offered her a Chocolate Frog? She laughed at my family for not being able to afford us — to my face! | ✅ `023` |
+| 788 |  | angry | 「我爸跟我說，馬份家沒有一個不是壞人。」 | My dad says there isn't a single Malfoy who isn't bad. | ✅ `024` |
+| 790 |  | angry | 「到了學校，千萬不能跟馬份家的人打交道。」 | Whatever you do at school, don't get mixed up with the Malfoys. | ✅ `025` |
+| 798 |  | normal | 「對了，還沒正式介紹。這是斑斑。」 | Oh, I never introduced you properly. This is Scabbers. | ✅ `026` |
+| 800 |  | normal | 「本來是派西的。他當上級長，爸媽買了一隻貓頭鷹給他，斑斑就丟給我了。」 | He was Percy's. Mum and Dad got him an owl for making prefect, so I got stuck with Scabbers. | ✅ `027` |
+| 803 |  | disdain | 「我在火車上想把牠變成黃色，結果咒語一點用都沒有。」 | [scoffs] I tried to turn him yellow on the train, but the spell didn't do a thing. | ✅ `028` |
+| 812 |  | normal | 「喔，那個啊。從我拿到牠的時候就這樣了，大概是跟別的老鼠打架吧。」 | Oh, that? He's been like that since I got him. Probably got in a fight with another rat. | ✅ `029` |
+| 817 |  | normal | 「算了。不過我先把話說清楚。」 | Anyway. But let's get one thing straight. | ✅ `030` |
+| 819 |  | normal | 「你最好的朋友是我。火車上第一個跟你分糖果的是誰？是我。」 | [smug] I'm your best friend. Who was the first to share sweets with you on the train? Me. | ✅ `031` |
+| 830 | *c2_ron_a | angry | 「細節不重要！」 | [flustered] Details don't matter! | ✅ `032` |
+| 838 | *c2_ron_b | happy | 「這還差不多。」 | [happy] That's more like it. | ✅ `033` |
+| 841 | *c2_ron_b | shy | 「……我只是確認一下而已。」 | [embarrassed][happy] ...I was just checking. | ✅ `034` |
+| 849 | *c2_ron_c | disdain | 「斑斑？牠只會吃跟睡，排不上名次。」 | [scoffs] Scabbers? All he does is eat and sleep. He doesn't even make the list. | ✅ `035` |
+| 858 | *c2_ron_end | surprised | 「啊——！」 | [shouting] Argh—! | ✅ `036` |
 
 ## ch1_03　第三章　地窖裡的魔藥課
 

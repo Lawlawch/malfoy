@@ -17,7 +17,7 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 370 | *c2_hat_end | normal | 「我們有波特了！」 | [cheering][excited] We got Potter! | ✅ `001` |
+| 377 | *c2_hat_end | normal | 「我們有波特了！」 | [cheering][excited] We got Potter! | ✅ `001` |
 
 ## ch1_04　第四章　飛行課與記憶球
 
