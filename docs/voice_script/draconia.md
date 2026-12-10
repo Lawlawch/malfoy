@@ -524,66 +524,68 @@
 | 245 | *c8_ask_a | smug | 「我……寫信叫母親幫忙找找看好了。」 | [hesitant] I'll... write to Mother and ask her to look. | ✅ `024` |
 | 249 | *c8_ask_a | smug | 「放假回家的時候，我幫你翻翻看好了。」 | [hesitant] When I go home for the holidays, I'll have a look for you. | ✅ `025` |
 | 254 | *c8_ask_a | cute | 「別、別誤會！我只是好奇而已！」 | [flustered] D-don't get the wrong idea! I'm just curious, that's all! | ✅ `026` |
-| 271 | *c8_ask_b | disdain | 「……哼。不說就算了。」 | [hurt][cold] ...Hmph. Don't tell me, then. | ✅ `027` |
-| 305 |  | normal | 「沒什麼。寫信給父親而已。」 | [hesitant] Nothing. Just writing to Father. | ✅ `028` |
-| 314 |  | normal | 「……不用了。」 | [hesitant] ...There's no need. | ✅ `029` |
-| 316 |  | normal | 「父親最近很忙，未必有空招待客人。」 | [hesitant][evasive] Father's been very busy lately. He may not have time for guests. | ✅ `030` |
-| 321 |  | normal | 「我先回房了。晚安，潘西。」 | I'm going up to bed. Goodnight, Pansy. | ✅ `031` |
-| 368 |  | normal | 「聖誕快樂。」 | [quietly] Merry Christmas. | ✅ `032` |
-| 376 |  | normal | 「書的事……我寫信叫母親幫忙找了。」 | [whispers] About the book... I've written to Mother to ask her to look. | ✅ `033` |
-| 378 |  | normal | 「有消息的話，再、再告訴你。」 | [embarrassed] If I hear anything, I-I'll let you know. | ✅ `034` |
-| 385 |  | shy | 「……我才不是因為你才留下來的。」 | [embarrassed][whispers] ...I'm not staying behind because of you. | ✅ `035` |
-| 408 | *c8_bye_a | happy | 「聖誕快樂。」 | [happy] Merry Christmas. | ✅ `036` |
-| 420 | *c8_bye_b | happy | 「……回來見。」 | [happy] ...See you when I'm back. | ✅ `037` |
-| 491 |  | normal | 「我、我剛好經過而已！」 | [flustered] I-I just happened to be passing! | ✅ `038` |
-| 497 |  | shy | 「給、給你。」 | [embarrassed] H-here. | ✅ `039` |
-| 500 |  | shy | 「順、順便買的！不要誤會！」 | [flustered] I-I just picked it up while I was at it! Don't get the wrong idea! | ✅ `040` |
-| 506 |  | shy | 「你在走廊上老是把手縮在袖子裡，看了就礙眼。」 | [annoyed] You're always hiding your hands in your sleeves in the corridors. It's annoying to look at. | ✅ `041` |
-| 508 |  | shy | 「搜捕手的手要是凍壞了，還抓什麼金探子。」 | [scoffs] If a Seeker's hands freeze, how's he supposed to catch the Snitch? | ✅ `042` |
-| 510 |  | shy | 「……我才沒有一直盯著你的手看！」 | [flustered] ...I have NOT been staring at your hands! | ✅ `043` |
-| 516 |  | normal | 「對了，母親回信了。」 | Oh, and Mother wrote back. | ✅ `044` |
-| 518 |  | normal | 「她說書房裡找不到那個人，不過我會繼續幫忙找的。」 | She says she couldn't find him anywhere in our library, but I'll keep looking. | ✅ `045` |
-| 537 | *c8_gift_a | disdain | 「……你拿衛斯理家的東西送我？」 | [surprised][suspicious] ...You're giving me something from the Weasleys? | ✅ `046` |
-| 548 | *c8_gift_a | cute | 「不用……又沒說不要。」 | [embarrassed] No need... I never said I didn't want it. | ✅ `047` |
-| 560 | *c8_gift_b | surprised | 「這是……回禮？」 | [surprised] Is this... a present in return? | ✅ `048` |
-| 563 | *c8_gift_b | angry | 「這、這本來就是我的東西！」 | [flustered][angry] Th-this was mine in the first place! | ✅ `049` |
-| 569 | *c8_gift_b | cute | 「……白痴。」 | [embarrassed][happy] ...Idiot. | ✅ `050` |
-| 571 | *c8_gift_b | cute | 「這不算數……你還欠我一份禮物。」 | [embarrassed] This doesn't count... you still owe me a present. | ✅ `051` |
-| 574 | *c8_gift_b | shy | 「……你該不會偷偷拿起來聞過吧？」 | [flustered][quietly] ...You didn't secretly sniff it, did you? | ✅ `052` |
-| 581 | *c8_gift_b | shy | 「哼。」 | [scoffs] Hmph. | ✅ `053` |
-| 596 | *c8_gift_c | normal | 「沒關係。馬份不缺什麼。」 | [hesitant] It doesn't matter. A Malfoy doesn't want for anything. | ✅ `054` |
-| 598 | *c8_gift_c | normal | 「只要我寫信給父親，什麼都能買到。」 | I only have to write to Father, and I can buy whatever I like. | ✅ `055` |
-| 600 | *c8_gift_c | normal | 「手套好好用就是了。」 | [softly] Just make good use of the gloves. | ✅ `056` |
-| 768 |  | disdain | 「吃飽了就跑到雪地裡大呼小叫，你們葛來分多是小孩子嗎？」 | [scoffs] Running about in the snow shrieking the moment you've eaten. Are you Gryffindors children? | ✅ `057` |
-| 776 |  | smug | 「打雪仗？無聊死了。我才不玩那種——」 | [scoffs] A snowball fight? How tedious. I'd never play something like that— | ✅ `058` |
-| 791 |  | smug | 「……誰丟的？」 | [cold] ...Who threw that? | ✅ `059` |
-| 793 |  | smug | 「衛斯理，你們全都給我站好。」 | [angry] Weasley, all of you — line up. | ✅ `060` |
-| 826 |  | smug | 「發什麼呆，波特？這可是打仗。」 | [teasing] What are you daydreaming for, Potter? This is war. | ✅ `061` |
-| 840 | *c8_snow_a | happy | 「你完蛋了，波特！」 | [laughs] You're done for, Potter! | ✅ `062` |
-| 850 | *c8_snow_b | disdain | 「戰場上哪有什麼偷襲。」 | [scoffs] There's no such thing as a sneak attack in war. | ✅ `063` |
-| 856 | *c8_snow_b | smug | 「這叫戰術。」 | [smug] It's called tactics. | ✅ `064` |
-| 865 | *c8_snow_c | surprised | 「……波特？喂，你、你沒事吧？」 | [nervous] ...Potter? Hey, a-are you all right? | ✅ `065` |
-| 871 | *c8_snow_c | angry | 「你、你這個騙子！」 | [relieved][angry] Y-you liar! | ✅ `066` |
-| 883 | *c8_snow_end | normal | 「……你今天也有戴。」 | [quietly] ...You're wearing them today, too. | ✅ `067` |
-| 889 | *c8_snow_end | cute | 「……那當然。我挑的東西。」 | [embarrassed][smug] ...Of course they are. I picked them. | ✅ `068` |
-| 980 | *c8_mirror_a | surprised | 「呀——！」 | [gasps] Ah—! | ✅ `069` |
-| 986 | *c8_mirror_a | surprised | 「這、這是什麼斗篷？我的腳不見了！」 | [whispers] Wh-what is this cloak? My feet have vanished! | ✅ `070` |
-| 991 | *c8_mirror_a | surprised | 「隱形斗篷……？你從哪裡弄來這麼稀有的東西？」 | [whispers] An Invisibility Cloak...? Where did you get something this rare? | ✅ `071` |
-| 997 | *c8_mirror_a | shy | 「……不准靠太近。」 | [embarrassed][whispers] ...Don't stand so close. | ✅ `072` |
-| 1008 | *c8_mirror_a | normal | 「……什麼特別的東西？」 | [curious] ...What sort of special things? | ✅ `073` |
-| 1026 | *c8_mirror_a | surprised | 「……父親站在我後面。」 | [quietly] ...Father is standing behind me. | ✅ `074` |
-| 1028 | *c8_mirror_a | surprised | 「他把手放在我肩上……在對我笑。」 | [quietly] He's got his hand on my shoulder... and he's smiling at me. | ✅ `075` |
-| 1030 | *c8_mirror_a | surprised | 「好像我做了什麼……讓他很驕傲的事。」 | [quietly] As if I'd done something... that made him really proud. | ✅ `076` |
-| 1046 | *c8_mirror_a | sad | 「……你呢？你看到什麼？」 | [sad] ...What about you? What do you see? | ✅ `077` |
-| 1055 | *c8_mirror_a | sad | 「……你想念他們嗎？」 | [sad] ...Do you miss them? | ✅ `078` |
-| 1064 | *c8_mirror_a | sad | 「……這樣啊。」 | [whispers] ...I see. | ✅ `079` |
-| 1140 | *c8_mirror_c | sad | 「波特，你最近到底——」 | [nervous] Potter, what on earth has been going on with you— | ✅ `080` |
-| 1207 | *c8_night3_a | normal | 「……我就知道你還會再來。」 | [softly] ...I knew you'd come back again. | ✅ `081` |
-| 1212 | *c8_night3_a | normal | 「剛、剛好經過而已。」 | [nervous] J-just happened to be passing. | ✅ `082` |
-| 1220 | *c8_night3_a | sad | 「……是嗎。」 | [sad] ...Is that so. | ✅ `083` |
-| 1225 | *c8_night3_a | sad | 「其實，那樣也好。」 | [sad] Actually, maybe that's for the best. | ✅ `084` |
-| 1227 | *c8_night3_a | sad | 「再看下去，我大概會一直站在那裡，不想走了。」 | [sighs] If I kept looking, I'd probably stand there forever and never want to leave. | ✅ `085` |
-| 1230 | *c8_night3_a | normal | 「……晚安，波特。」 | [whispers] ...Goodnight, Potter. | ✅ `086` |
+| 273 | *c8_ask_b | disdain | 「……哼。不說就算了。」 | [hurt][cold] ...Hmph. Don't tell me, then. | ✅ `027` |
+| 307 |  | normal | 「沒什麼。寫信給父親而已。」 | [hesitant] Nothing. Just writing to Father. | ✅ `028` |
+| 316 |  | normal | 「……不用了。」 | [hesitant] ...There's no need. | ✅ `029` |
+| 318 |  | normal | 「父親最近很忙，未必有空招待客人。」 | [hesitant][evasive] Father's been very busy lately. He may not have time for guests. | ✅ `030` |
+| 323 |  | normal | 「我先回房了。晚安，潘西。」 | I'm going up to bed. Goodnight, Pansy. | ✅ `031` |
+| 370 |  | normal | 「聖誕快樂。」 | [quietly] Merry Christmas. | ✅ `032` |
+| 378 |  | normal | 「書的事……我寫信叫母親幫忙找了。」 | [whispers] About the book... I've written to Mother to ask her to look. | ✅ `033` |
+| 380 |  | normal | 「有消息的話，再、再告訴你。」 | [embarrassed] If I hear anything, I-I'll let you know. | ✅ `034` |
+| 391 |  | shy | 「這、這是因為……一年級的課業比預想中還多，我想留下來溫習。」 | [flustered] Th-that's because... first year has a lot more coursework than I expected. I want to stay and revise. | ✅ `087` |
+| 393 |  | shy | 「而且家裡的舞會每年都一樣，無聊死了。」 | [scoffs] And the ball at home is the same every single year. It's deadly dull. | ✅ `088` |
+| 395 |  | shy | 「……我才不是因為你才留下來的。」 | [embarrassed][whispers] ...I'm not staying behind because of you. | ✅ `035` |
+| 410 | *c8_bye_a | happy | 「聖誕快樂。」 | [happy] Merry Christmas. | ✅ `036` |
+| 430 | *c8_bye_b | happy | 「……回來見。」 | [happy] ...See you when I'm back. | ✅ `037` |
+| 502 |  | normal | 「我、我剛好經過而已！」 | [flustered] I-I just happened to be passing! | ✅ `038` |
+| 508 |  | shy | 「給、給你。」 | [embarrassed] H-here. | ✅ `039` |
+| 511 |  | shy | 「順、順便買的！不要誤會！」 | [flustered] I-I just picked it up while I was at it! Don't get the wrong idea! | ✅ `040` |
+| 517 |  | shy | 「你在走廊上老是把手縮在袖子裡，看了就礙眼。」 | [annoyed] You're always hiding your hands in your sleeves in the corridors. It's annoying to look at. | ✅ `041` |
+| 519 |  | shy | 「搜捕手的手要是凍壞了，還抓什麼金探子。」 | [scoffs] If a Seeker's hands freeze, how's he supposed to catch the Snitch? | ✅ `042` |
+| 521 |  | shy | 「……我才沒有一直盯著你的手看！」 | [flustered] ...I have NOT been staring at your hands! | ✅ `043` |
+| 527 |  | normal | 「對了，母親回信了。」 | Oh, and Mother wrote back. | ✅ `044` |
+| 529 |  | normal | 「她說書房裡找不到那個人，不過我會繼續幫忙找的。」 | She says she couldn't find him anywhere in our library, but I'll keep looking. | ✅ `045` |
+| 548 | *c8_gift_a | disdain | 「……你拿衛斯理家的東西送我？」 | [surprised][suspicious] ...You're giving me something from the Weasleys? | ✅ `046` |
+| 559 | *c8_gift_a | cute | 「不用……又沒說不要。」 | [embarrassed] No need... I never said I didn't want it. | ✅ `047` |
+| 571 | *c8_gift_b | surprised | 「這是……回禮？」 | [surprised] Is this... a present in return? | ✅ `048` |
+| 574 | *c8_gift_b | angry | 「這、這本來就是我的東西！」 | [flustered][angry] Th-this was mine in the first place! | ✅ `049` |
+| 580 | *c8_gift_b | cute | 「……白痴。」 | [embarrassed][happy] ...Idiot. | ✅ `050` |
+| 582 | *c8_gift_b | cute | 「這不算數……你還欠我一份禮物。」 | [embarrassed] This doesn't count... you still owe me a present. | ✅ `051` |
+| 585 | *c8_gift_b | shy | 「……你該不會偷偷拿起來聞過吧？」 | [flustered][quietly] ...You didn't secretly sniff it, did you? | ✅ `052` |
+| 592 | *c8_gift_b | shy | 「哼。」 | [scoffs] Hmph. | ✅ `053` |
+| 607 | *c8_gift_c | normal | 「沒關係。馬份不缺什麼。」 | [hesitant] It doesn't matter. A Malfoy doesn't want for anything. | ✅ `054` |
+| 609 | *c8_gift_c | normal | 「只要我寫信給父親，什麼都能買到。」 | I only have to write to Father, and I can buy whatever I like. | ✅ `055` |
+| 611 | *c8_gift_c | normal | 「手套好好用就是了。」 | [softly] Just make good use of the gloves. | ✅ `056` |
+| 779 |  | disdain | 「吃飽了就跑到雪地裡大呼小叫，你們葛來分多是小孩子嗎？」 | [scoffs] Running about in the snow shrieking the moment you've eaten. Are you Gryffindors children? | ✅ `057` |
+| 787 |  | smug | 「打雪仗？無聊死了。我才不玩那種——」 | [scoffs] A snowball fight? How tedious. I'd never play something like that— | ✅ `058` |
+| 802 |  | smug | 「……誰丟的？」 | [cold] ...Who threw that? | ✅ `059` |
+| 804 |  | smug | 「衛斯理，你們全都給我站好。」 | [angry] Weasley, all of you — line up. | ✅ `060` |
+| 837 |  | smug | 「發什麼呆，波特？這可是打仗。」 | [teasing] What are you daydreaming for, Potter? This is war. | ✅ `061` |
+| 851 | *c8_snow_a | happy | 「你完蛋了，波特！」 | [laughs] You're done for, Potter! | ✅ `062` |
+| 861 | *c8_snow_b | disdain | 「戰場上哪有什麼偷襲。」 | [scoffs] There's no such thing as a sneak attack in war. | ✅ `063` |
+| 867 | *c8_snow_b | smug | 「這叫戰術。」 | [smug] It's called tactics. | ✅ `064` |
+| 876 | *c8_snow_c | surprised | 「……波特？喂，你、你沒事吧？」 | [nervous] ...Potter? Hey, a-are you all right? | ✅ `065` |
+| 882 | *c8_snow_c | angry | 「你、你這個騙子！」 | [relieved][angry] Y-you liar! | ✅ `066` |
+| 894 | *c8_snow_end | normal | 「……你今天也有戴。」 | [quietly] ...You're wearing them today, too. | ✅ `067` |
+| 900 | *c8_snow_end | cute | 「……那當然。我挑的東西。」 | [embarrassed][smug] ...Of course they are. I picked them. | ✅ `068` |
+| 991 | *c8_mirror_a | surprised | 「呀——！」 | [gasps] Ah—! | ✅ `069` |
+| 997 | *c8_mirror_a | surprised | 「這、這是什麼斗篷？我的腳不見了！」 | [whispers] Wh-what is this cloak? My feet have vanished! | ✅ `070` |
+| 1002 | *c8_mirror_a | surprised | 「隱形斗篷……？你從哪裡弄來這麼稀有的東西？」 | [whispers] An Invisibility Cloak...? Where did you get something this rare? | ✅ `071` |
+| 1008 | *c8_mirror_a | shy | 「……不准靠太近。」 | [embarrassed][whispers] ...Don't stand so close. | ✅ `072` |
+| 1019 | *c8_mirror_a | normal | 「……什麼特別的東西？」 | [curious] ...What sort of special things? | ✅ `073` |
+| 1037 | *c8_mirror_a | surprised | 「……父親站在我後面。」 | [quietly] ...Father is standing behind me. | ✅ `074` |
+| 1039 | *c8_mirror_a | surprised | 「他把手放在我肩上……在對我笑。」 | [quietly] He's got his hand on my shoulder... and he's smiling at me. | ✅ `075` |
+| 1041 | *c8_mirror_a | surprised | 「好像我做了什麼……讓他很驕傲的事。」 | [quietly] As if I'd done something... that made him really proud. | ✅ `076` |
+| 1057 | *c8_mirror_a | sad | 「……你呢？你看到什麼？」 | [sad] ...What about you? What do you see? | ✅ `077` |
+| 1066 | *c8_mirror_a | sad | 「……你想念他們嗎？」 | [sad] ...Do you miss them? | ✅ `078` |
+| 1075 | *c8_mirror_a | sad | 「……這樣啊。」 | [whispers] ...I see. | ✅ `079` |
+| 1151 | *c8_mirror_c | sad | 「波特，你最近到底——」 | [nervous] Potter, what on earth has been going on with you— | ✅ `080` |
+| 1218 | *c8_night3_a | normal | 「……我就知道你還會再來。」 | [softly] ...I knew you'd come back again. | ✅ `081` |
+| 1223 | *c8_night3_a | normal | 「剛、剛好經過而已。」 | [nervous] J-just happened to be passing. | ✅ `082` |
+| 1231 | *c8_night3_a | sad | 「……是嗎。」 | [sad] ...Is that so. | ✅ `083` |
+| 1236 | *c8_night3_a | sad | 「其實，那樣也好。」 | [sad] Actually, maybe that's for the best. | ✅ `084` |
+| 1238 | *c8_night3_a | sad | 「再看下去，我大概會一直站在那裡，不想走了。」 | [sighs] If I kept looking, I'd probably stand there forever and never want to leave. | ✅ `085` |
+| 1241 | *c8_night3_a | normal | 「……晚安，波特。」 | [whispers] ...Goodnight, Potter. | ✅ `086` |
 
 ## ch1_09　第九章　挪威脊背龍
 
