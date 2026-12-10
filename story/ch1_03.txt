@@ -17,11 +17,13 @@
 走進大廳的時候，天花板是一片灰濛濛的陰天。原來它真的會跟著外面的天氣變。
 @show ron normal
 #榮恩
+@voice ron_ch1_03_001
 「快點吃，聽說第一堂課的教室很難找。派西說他一年級的時候迷路過三次。」
 #哈利
 「派西也會迷路？」
 @face ron happy
 #榮恩
+@voice ron_ch1_03_002
 「他說那是因為樓梯故意捉弄他。我覺得是他自己笨。」
 #
 話音剛落，頭頂忽然傳來一陣急促的拍翅聲。
@@ -29,8 +31,10 @@
 一隻灰撲撲的老貓頭鷹歪歪斜斜地飛過來，一頭栽進了榮恩的玉米片碗裡。
 @face ron surprised
 #榮恩
+@voice ron_ch1_03_003
 「愛落！」
 @face ron sad
+@voice ron_ch1_03_004
 「……這是我們家的貓頭鷹。牠年紀大了，常常這樣。」
 #
 愛落從牛奶裡爬起來，抖了抖羽毛，把一封濕答答的信放在榮恩的吐司上。
@@ -70,7 +74,9 @@
 @hide draconia
 @face ron happy
 #榮恩
+@voice ron_ch1_03_005
 「哈！幹得好！」
+@voice ron_ch1_03_006
 「下次記得把舌頭吐得再長一點。」
 @jump *c3_breakfast_end
 *c3_breakfast_b
@@ -83,10 +89,12 @@
 @hide draconia
 @face ron surprised
 #榮恩
+@voice ron_ch1_03_007
 「你……剛剛是在跟她乾杯嗎？」
 #哈利
 「我只是在喝南瓜汁。」
 #榮恩
+@voice ron_ch1_03_008
 「喝南瓜汁需要把杯子舉那麼高嗎？」
 @jump *c3_breakfast_end
 *c3_breakfast_c
@@ -97,7 +105,9 @@
 @hide draconia
 @face ron normal
 #榮恩
+@voice ron_ch1_03_009
 「對！別理她！」
+@voice ron_ch1_03_010
 「不過她剛才那個臉，好像有點……不高興？」
 #哈利
 「她一直都是那個臉吧。」
@@ -112,35 +122,44 @@
 @if c3_breakfast == 1
 @face pansy smug
 #潘西
+@voice pansy_ch1_03_001
 「欸，妮雅，剛才波特對妳做鬼臉耶。」
+@voice pansy_ch1_03_002
 「妳還回他一個。你們兩個……很熟嘛？」
 @face draconia shy
 #馬份
 @voice draconia_ch1_03_001
 「誰、誰跟他熟！是他先挑釁的！」
 #潘西
+@voice pansy_ch1_03_003
 「喔～是他先的啊～」
 @elif c3_breakfast == 2
 @face pansy smug
 #潘西
+@voice pansy_ch1_03_004
 「欸，妮雅，剛才波特在跟妳乾杯耶。」
+@voice pansy_ch1_03_005
 「史萊哲林跟救世主乾杯，這件事要是傳出去……」
 @face draconia shy
 #馬份
 @voice draconia_ch1_03_002
 「我、我只是剛好在喝南瓜汁！」
 #潘西
+@voice pansy_ch1_03_006
 「喝到嗆到的那種？」
 @elif c3_breakfast == 3
 @face pansy smug
 #潘西
+@voice pansy_ch1_03_007
 「欸，妮雅，妳一直在看葛來分多那邊耶。」
+@voice pansy_ch1_03_008
 「可是人家根本沒在看妳。好可憐喔～」
 @face draconia angry
 #馬份
 @voice draconia_ch1_03_003
 「我才沒在看他！我是在看……天花板！」
 #潘西
+@voice pansy_ch1_03_009
 「天花板在上面。」
 @endif
 #
@@ -160,12 +179,14 @@
 「和史萊哲林一起上。」
 @show ron angry
 #榮恩
+@voice ron_ch1_03_011
 「什麼？跟史萊哲林？還是兩堂？」
 #妙麗
 @voice hermione_ch1_03_004
 「而且是石內卜教授教的。他是史萊哲林的院長。」
 @face ron sad
 #榮恩
+@voice ron_ch1_03_012
 「……我想回家。」
 @hideall
 
@@ -182,6 +203,7 @@
 我們爬上一道樓梯，它就轉到另一邊去；推開一扇門，後面卻是一堵牆。
 @show ron panic
 #榮恩
+@voice ron_ch1_03_013
 「這裡剛才不是走廊嗎？」
 #哈利
 「……我們好像又回到原地了。」
@@ -199,6 +221,7 @@
 「葛來分多的方向感，跟你們的品味一樣差。」
 @face ron angry
 #榮恩
+@voice ron_ch1_03_014
 「關妳什麼事！」
 @face draconia normal
 #馬份
@@ -210,6 +233,7 @@
 @voice draconia_ch1_03_008
 「往這邊。穿過那幅掛毯，上一層樓，右轉第二扇門。」
 #榮恩
+@voice ron_ch1_03_015
 「……妳怎麼知道？」
 @face draconia smug
 #馬份
@@ -217,6 +241,7 @@
 「馬份從不會迷路。」
 @face ron disdain
 #榮恩
+@voice ron_ch1_03_016
 「哈利，別理她。說不定她故意要把我們帶去錯的地方。」
 @choice 要繼續跟榮恩找路，還是跟馬份走？
 - 繼續跟榮恩找路 -> *c3_lost_a | c3_lost=1
@@ -235,7 +260,9 @@
 我們躡手躡腳走進去，講桌上那隻虎斑貓忽然縱身躍下，在半空中化成了表情嚴肅的麥教授。
 @show mcgonagall normal
 #麥教授
+@voice mcgonagall_ch1_03_001
 「波特，衛斯理。開學第一堂課就遲到。」
+@voice mcgonagall_ch1_03_002
 「要不要我把你們其中一個變成懷錶？這樣至少有一個人能準時。」
 @hide mcgonagall
 @face ron sad
@@ -247,6 +274,7 @@
 「馬份，拜託妳了。」
 @face ron surprised
 #榮恩
+@voice ron_ch1_03_017
 「哈利！」
 @face draconia happy
 #馬份
@@ -265,6 +293,7 @@
 @hide draconia
 @face ron disdain
 #榮恩
+@voice ron_ch1_03_018
 「……溫室不是在城堡外面嗎？」
 #
 我這才發現，她根本一點都不順路。
@@ -282,6 +311,7 @@
 「今天下午沒課，我們去圖書館預習魔藥學。星期五就要上課了。」
 @show ron happy
 #榮恩
+@voice ron_ch1_03_019
 「哈利，今天下午我教你下巫師棋。我哥送了我一副，棋子都很有個性。」
 #
 兩個人同時看著我。
@@ -297,6 +327,7 @@
 「太好了！走吧，去晚了好位子就沒了。」
 @face ron sad
 #榮恩
+@voice ron_ch1_03_020
 「圖書館……哪有什麼好位子……」
 @jump *c3_lib_end
 *c3_lib_b
@@ -304,6 +335,7 @@
 「我跟榮恩下棋。」
 @face ron happy
 #榮恩
+@voice ron_ch1_03_021
 「我就知道！」
 @face hermione angry
 #妙麗
@@ -456,18 +488,23 @@
 我的騎士一直拒絕往前走。
 它說，那邊站著一個主教，看起來就不好惹。
 #榮恩
+@voice ron_ch1_03_022
 「你要給它們信心。它們不信任你，因為你是新來的。」
 #哈利
 「我要怎麼讓一顆棋子信任我？」
 #榮恩
+@voice ron_ch1_03_023
 「多輸幾盤就好了。」
 #
 結果我輸了七盤。我的皇后在第六盤的時候，乾脆把自己的皇冠摘下來丟在棋盤上。
 壁爐裡的柴火劈啪作響，榮恩默默把棋子一顆顆擺回原位，神情忽然安靜下來。
 @face ron sad
 #榮恩
+@voice ron_ch1_03_024
 「……說真的，下棋是我在家裡唯一贏得過哥哥們的事。」
+@voice ron_ch1_03_025
 「比爾是男學生會長，查理是魁地奇隊長，派西是級長，弗雷和喬治……很會惹麻煩。」
+@voice ron_ch1_03_026
 「不管我做什麼，都有人已經做過了。」
 #
 他說得很輕鬆，可是一直盯著棋盤，沒有抬頭。
@@ -475,7 +512,9 @@
 「那你下棋比他們都厲害。這個就沒人做過。」
 @face ron happy
 #榮恩
+@voice ron_ch1_03_027
 「……對耶。」
+@voice ron_ch1_03_028
 「再來一盤！這次我讓你一個城堡！」
 @hide ron
 @endif
@@ -505,22 +544,28 @@
 @show snape normal
 他開始點名。點到我的名字時，他停了下來。
 #石內卜
+@voice snape_ch1_03_001
 「啊，對了。哈利‧波特。我們的新……名人。」
 #
 史萊哲林那邊傳來幾聲竊笑。
 石內卜點完名，抬起頭，用那雙冰冷的黑眼睛掃過整間教室。
 #石內卜
+@voice snape_ch1_03_002
 「你們來這裡，是為了學習熬製魔藥的精細科學與嚴謹藝術。」
+@voice snape_ch1_03_003
 「這門課用不著傻氣地揮舞魔杖。所以，我想很多人不會把它當一回事。」
+@voice snape_ch1_03_004
 「不過，對少數真正有天分的人來說——魔藥能做到的事，遠超過你們的想像。」
 #
 教室裡安靜得連呼吸聲都聽得見。妙麗在椅子上坐得筆直，好像迫不及待要證明自己就是那「少數人」。
 @face snape angry
 #石內卜
+@voice snape_ch1_03_005
 「波特！」
 #
 我嚇了一跳。
 #石內卜
+@voice snape_ch1_03_006
 「如果我把水仙根粉末加進艾草浸液裡，會得到什麼？」
 #
 水仙根？艾草？
@@ -533,7 +578,9 @@
 #哈利
 「我不知道，教授。」
 #石內卜
+@voice snape_ch1_03_007
 「看來，名氣並不能代表一切。」
+@voice snape_ch1_03_008
 「那第二題。波特，如果我要你幫我找一顆毛糞石，你會去哪裡找？」
 #
 妙麗的手舉得更高了，高到她整個人幾乎要從椅子上站起來。
@@ -559,13 +606,17 @@
 馬份正專心地研究天花板上的一道裂縫，好像那是全世界最有趣的東西。
 @face snape normal
 #石內卜
+@voice snape_ch1_03_009
 「……答對了。」
+@voice snape_ch1_03_010
 「看來，有人在開學第一週，就學會了找人幫忙。」
+@voice snape_ch1_03_011
 「對吧，馬份同學。」
 @face draconia cute
 #
 石內卜瞄了她一眼。馬份別開視線，抿緊嘴唇裝作什麼事都沒發生。
 #石內卜
+@voice snape_ch1_03_012
 「葛來分多，不加分。」
 #
 他冷冷地丟下這句話，轉身走回講台。沒有扣分，也沒有追究。
@@ -577,13 +628,17 @@
 #哈利
 「我不知道，教授。」
 #石內卜
+@voice snape_ch1_03_013
 「看來，你在開學前連課本都懶得翻開，對嗎，波特？」
+@voice snape_ch1_03_014
 「沒有預習就來上課。葛來分多，扣一分。」
 #
 史萊哲林那邊的笑聲更大了。
 @show pansy smug
 #潘西
+@voice pansy_ch1_03_010
 「救世主連課本都沒翻過呢。」
+@voice pansy_ch1_03_011
 「是不是名氣太大，覺得不用讀書呀？」
 @hide pansy
 @face draconia disdain
@@ -598,18 +653,21 @@
 #
 好幾個人笑了出來。妙麗忍不住站了起來，手還高高地舉著。
 #石內卜
+@voice snape_ch1_03_015
 「……坐下，格蘭傑。」
 @face hermione sad
 #
 妙麗紅著臉坐了回去。
 @hide hermione
 #石內卜
+@voice snape_ch1_03_016
 「波特，目無尊長，葛來分多扣一分。」
 @face draconia smug
 #
 隔壁桌的馬份卻揚起嘴角，露出一抹看好戲般的得意笑容。
 @show pansy smug
 #潘西
+@voice pansy_ch1_03_012
 「妮雅，妳在笑什麼？被扣分的可是葛來分多喔。」
 @face draconia normal
 #馬份
@@ -623,7 +681,9 @@
 所有人都低頭拚命寫，只有我覺得，每個字都像在往我頭上砸。
 @face snape normal
 #石內卜
+@voice snape_ch1_03_017
 「兩人一組。今天熬一劑治療膿包的簡單藥水。」
+@voice snape_ch1_03_018
 「照黑板上的步驟。我不想再說第二次。」
 @hide snape
 #
@@ -679,12 +739,16 @@
 @hide draconia
 @show snape angry
 #石內卜
+@voice snape_ch1_03_019
 「白痴！」
 #
 石內卜一揮魔杖，地上的藥水全都消失了。
 #石內卜
+@voice snape_ch1_03_020
 「隆巴頓，送你去醫院廂房。」
+@voice snape_ch1_03_021
 「還有你，波特。你就站在他旁邊，為什麼不提醒他，要先把大釜從火上拿下來再放豪豬刺？」
+@voice snape_ch1_03_022
 「你以為他做錯了，就能顯得你比較聰明，是嗎？葛來分多，扣一分。」
 #
 我張開嘴想反駁，榮恩在桌子底下踢了我一腳。
@@ -741,18 +805,22 @@
 @hide draconia
 @show ron angry
 #榮恩
+@voice ron_ch1_03_029
 「別理她。今天真是糟透了。」
 @if c3_answer == 1
 #榮恩
+@voice ron_ch1_03_030
 「不過，她上課時為什麼要暗中幫你？」
 #哈利
 「我也不知道。」
 @face ron angry
 #榮恩
+@voice ron_ch1_03_031
 「肯定有什麼陰謀。」
 @endif
 @face ron happy
 #榮恩
+@voice ron_ch1_03_032
 「對了，你下午不是要去海格那裡嗎？我跟你去。」
 @hide ron
 
@@ -767,6 +835,7 @@
 海格的小屋就在禁忌森林的邊上。我們一敲門，裡面就傳來一陣瘋狂的狗叫聲。
 @show hagrid happy
 #海格
+@voice hagrid_ch1_03_001
 「退後，牙牙，退後！」
 #
 門先開了一條縫，海格的大臉擠出來看清是我們，這才把門拉開。
@@ -774,7 +843,9 @@
 一隻巨大的黑色獵犬從他腳邊衝出來，撲到榮恩身上，把他的耳朵舔得濕淋淋的。
 牙牙塊頭大得嚇人，門外一陣風吹過，這傢伙竟當場夾起尾巴，躲到海格身後發抖。
 #海格
+@voice hagrid_ch1_03_002
 「來，坐，坐。我給你們泡茶。」
+@voice hagrid_ch1_03_003
 「這兒還有剛烤好的岩石餅，嘗嘗。」
 #
 岩石餅的名字取得真好。我咬了一口，差點崩掉一顆牙。
@@ -783,32 +854,42 @@
 @face hagrid normal
 @face ron normal
 #海格
+@voice hagrid_ch1_03_004
 「第一個禮拜還好吧？」
 #哈利
 「……魔藥學很糟糕。石內卜好像很討厭我。」
 #海格
+@voice hagrid_ch1_03_005
 「胡說！他為什麼要討厭你？」
 #
 海格說這句話的時候，沒有看著我的眼睛。
 @if c1_wand == 1
 #海格
+@voice hagrid_ch1_03_006
 「對了，哈利，你之前說在長袍店遇到、還送你貓頭鷹的那個淺金髮小姑娘……」
+@voice hagrid_ch1_03_007
 「我在學校見著她啦，是馬份家的孩子吧？還分到史萊哲林了。」
 #哈利
 「嗯。她叫跩珂妮雅‧馬份。」
 @elif c1_wand == 2
 @face ron angry
 #榮恩
+@voice ron_ch1_03_033
 「海格，你知道嗎？馬份家那個女生，一直在找哈利麻煩。」
+@voice ron_ch1_03_034
 「她分到史萊哲林了，我就知道。」
 @endif
 #
 海格放下茶壺，難得用很認真的表情看著我。
 #海格
+@voice hagrid_ch1_03_008
 「哈利，你聽我說。」
+@voice hagrid_ch1_03_009
 「我不是說史萊哲林每個人都壞。但是……」
+@voice hagrid_ch1_03_010
 「那些走上歪路的巫師，沒有一個不是從史萊哲林出來的。」
 @face hagrid sad
+@voice hagrid_ch1_03_011
 「那個人也是。他以前就是史萊哲林的。」
 #
 小屋裡忽然安靜下來。連牙牙都不叫了。
@@ -823,7 +904,9 @@
 #
 海格看了我很久，最後嘆了一口氣。
 #海格
+@voice hagrid_ch1_03_012
 「你跟你爸媽一樣，總是相信別人。」
+@voice hagrid_ch1_03_013
 「這沒什麼不好，哈利。只是……你自個兒多留神，別傷著了。」
 @face ron surprised
 #
@@ -834,6 +917,7 @@
 「我會小心的。」
 @face hagrid happy
 #海格
+@voice hagrid_ch1_03_014
 「好孩子。」
 #
 海格用力拍了拍我的背。這次我真的差點被拍進地底。
@@ -844,6 +928,7 @@
 #
 海格回頭一看，茶壺正冒著黑煙。
 #海格
+@voice hagrid_ch1_03_015
 「哎呀！」
 #
 他手忙腳亂地把茶壺從火上拿下來，結果燙到了手，在小屋裡跳來跳去。
@@ -861,6 +946,7 @@
 「海格，那天你從金庫拿走的那個包裹……」
 @face hagrid normal
 #海格
+@voice hagrid_ch1_03_016
 「再來一塊岩石餅吧，哈利！」
 #
 他把一整盤岩石餅推到我面前。他還是沒有看著我的眼睛。
@@ -877,11 +963,13 @@
 回城堡的路上，我的口袋裡塞滿了吃不完的岩石餅，腦子裡塞滿了問題。
 @show ron normal
 #榮恩
+@voice ron_ch1_03_035
 「你在想什麼？」
 #哈利
 「那個包裹。」
 「如果海格那天沒先拿走，那東西就落到小偷手裡了。」
 #榮恩
+@voice ron_ch1_03_036
 「那它現在在哪裡？」
 #
 我沒有回答。
@@ -907,19 +995,24 @@
 @show draconia normal
 @show pansy happy
 #潘西
+@voice pansy_ch1_03_013
 「石內卜教授今天真是太棒了！葛來分多被扣分的時候，波特那張臉好好笑。」
 @face pansy smug
 @if c3_breakfast == 1
 #潘西
+@voice pansy_ch1_03_014
 「說到波特……前幾天早上你們互扮鬼臉，扮得還真起勁呢。」
 @elif c3_breakfast == 2
 #潘西
+@voice pansy_ch1_03_015
 「說到波特……前幾天早上那杯南瓜汁，喝得開心嗎？」
 @elif c3_breakfast == 3
 #潘西
+@voice pansy_ch1_03_016
 「說到波特……妳這幾天在餐廳裡，可是一直在偷看葛來分多那邊喔。」
 @endif
 #潘西
+@voice pansy_ch1_03_017
 「妳跟他的關係，好像不錯嘛？」
 @face draconia smug
 #馬份
@@ -931,7 +1024,9 @@
 「這種人留在葛來分多，簡直是浪費。遲早，他都應該要被馬份家所用。」
 @face pansy happy
 #潘西
+@voice pansy_ch1_03_018
 「被馬份家所用……？」
+@voice pansy_ch1_03_019
 「說得真好聽～我看，是妳自己想把他留在身邊吧？」
 @face draconia shy
 #馬份

@@ -14,6 +14,7 @@
    - 更新 `README.md` 第一行標題的版本號
    - 在 README「版本」段落最上方加一條紀錄（中文，寫清楚這版改了什麼）
    - 很小的修正（例如改一個字）維持目前版本號，不加新版本
+   - README 的版本紀錄超過約 15 條時，把最舊的整段小版本號（例如整個 v1.4.x）移到 `CHANGELOG.md` 最上方，文字不改，並更新兩邊與本表的「vX.Y.Z 以前」
 5. **Commit 訊息**：中文，第一行是 `vX.Y.Z：一句話摘要`，下面用條列寫重點。
 6. **劇本內容**：照劇本文件忠實轉檔，不改寫文字。只修明顯的結構錯誤（例如少了跳轉、標籤打錯），而且要回報給使用者，讓他同步到劇本聊天室。
 7. **測試份量**：
@@ -42,7 +43,7 @@
 | `engine/style/theme.css`、`screens.css` | 外觀 |
 | `story/*.txt`、`story/story.js` | 劇本與設定（章節、角色、表情、服裝、CG、結局）。語法見 `story/README.md` |
 | `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（`README.md` 規則，`draconia.md`、`ron.md`、`hermione.md` 依角色分檔） |
-| `CHANGELOG.md` | v0.8.1 以前的版本紀錄（新紀錄寫在 README） |
+| `CHANGELOG.md` | v1.3.9 以前的版本紀錄（新紀錄寫在 README） |
 | `tools/check_story.mjs` | 劇本檢查（每次動劇本都要跑） |
 | `tools/fix_sprite.py` | 立繪修透底、轉 WebP |
 | `tools/make_*.py/js` | 字型分片、佔位立繪／頭像、暫代背景、紋理、羽毛筆等產生器 |

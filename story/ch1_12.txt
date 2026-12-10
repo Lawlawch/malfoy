@@ -15,93 +15,124 @@
 @bgm warm
 @show dumbledore normal
 #鄧不利多
+@voice dumbledore_ch1_12_001
 「午安，哈利。」
 #哈利
 「教授！石頭——奎若他——」
 #鄧不利多
+@voice dumbledore_ch1_12_002
 「冷靜一點，孩子。你有點跟不上時間了。奎若沒有拿到石頭。」
 #
 我這才發現，自己躺在醫院廂房的病床上。
 床邊的桌子上，堆滿了糖果和禮物，像一座小山。
 #鄧不利多
+@voice dumbledore_ch1_12_003
 「這些是你的朋友和仰慕者送來的。」
+@voice dumbledore_ch1_12_004
 「你和奎若教授在地底下發生的事，本來應該是個秘密。」
 @face dumbledore happy
+@voice dumbledore_ch1_12_005
 「不過，這種秘密在霍格華茲，通常藏不過一個早上。現在，整個學校大概都知道了。」
 #哈利
 「我……睡了多久？」
 @face dumbledore normal
 #鄧不利多
+@voice dumbledore_ch1_12_006
 「三天。」
 @if c11_path == 1
 #鄧不利多
+@voice dumbledore_ch1_12_007
 「我趕到的時候，奎若的魔杖已經被打飛了。」
+@voice dumbledore_ch1_12_008
 「而你身邊，跪著一位史萊哲林的小姐。」
+@voice dumbledore_ch1_12_009
 「她的手臂燒傷了，卻一直抓著你的手，怎麼樣也不肯放開。」
 #
 我想起昏過去之前，看到的那一抹淺金色。還有落在我臉上的，溫熱的東西。
 #哈利
 「馬份她……沒事吧？」
 #鄧不利多
+@voice dumbledore_ch1_12_010
 「龐芮夫人說，只是一些皮外傷。她恢復得比你快多了。」
 #
 鄧不利多的眼睛，在鏡片後面閃了一下。
 @elif c11_path == 2 or c11_path == 3
 #鄧不利多
+@voice dumbledore_ch1_12_011
 「我在前往魔法部的半路上，才發現那封信是個騙局。」
+@voice dumbledore_ch1_12_012
 「趕回城堡的時候，麥教授已經在門口等我了。」
+@voice dumbledore_ch1_12_013
 「是一位史萊哲林的小姐去找她的。」
+@voice dumbledore_ch1_12_014
 「她在活板門上面，遇到了剛爬出來的格蘭傑小姐和衛斯理先生。」
 #
 我愣住了。她真的……一直在那裡等著。
 @elif c11_path == 4
 #鄧不利多
+@voice dumbledore_ch1_12_011
 「我在前往魔法部的半路上，才發現那封信是個騙局。」
+@voice dumbledore_ch1_12_015
 「趕回城堡的時候，我在入口大廳遇到了格蘭傑小姐和衛斯理先生。」
+@voice dumbledore_ch1_12_016
 「他們似乎剛從活板門爬出來，正要去貓頭鷹屋寄信給我。」
 @endif
 #哈利
 「那石頭呢？」
 #鄧不利多
+@voice dumbledore_ch1_12_017
 「已經毀掉了。我和尼樂談過，我們都認為，這樣是最好的。」
 #哈利
 「可是，勒梅先生他……會死掉吧？」
 #鄧不利多
+@voice dumbledore_ch1_12_018
 「他還有足夠的長生不老藥，把事情安排好。對一個準備好的人來說，死亡不過是下一段旅程。」
 #哈利
 「奎若……為什麼碰不到我？」
 #鄧不利多
+@voice dumbledore_ch1_12_019
 「因為你的母親，是為了救你而死的。」
+@voice dumbledore_ch1_12_020
 「那樣深的愛，會在一個人身上留下印記。」
+@voice dumbledore_ch1_12_021
 「不是看得見的疤，而是深深烙在皮膚底下的東西。」
+@voice dumbledore_ch1_12_022
 「心裡裝滿仇恨與貪婪的人，碰不了被這種愛保護著的人。」
 #哈利
 「那麼……佛地魔當年，為什麼一定要殺了我？」
 #
 鄧不利多深吸了一口氣，銀白色的長鬍子在陽光下微微晃動。
 #鄧不利多
+@voice dumbledore_ch1_12_023
 「哈利，有些真相太過沉重。我今天還不能告訴你。」
+@voice dumbledore_ch1_12_024
 「等時機到了，你再長大一點的時候，你自然會知道的。」
 #
 我轉過頭，看著窗外，好一陣子沒有說話。
 #哈利
 「那件隱形斗篷……是您送的吧？」
 #鄧不利多
+@voice dumbledore_ch1_12_025
 「你的父親把它留在我這裡。我想，你可能會喜歡。」
 #哈利
 「還有石內卜教授。他一直很討厭我，可是他卻——」
 #鄧不利多
+@voice dumbledore_ch1_12_026
 「你的父親曾經救過他一命。石內卜教授一直不喜歡欠別人人情。」
+@voice dumbledore_ch1_12_027
 「他這一整年保護你，大概是想還清這筆債，然後就能心安理得地繼續討厭你的父親。」
 #哈利
 「那面鏡子呢？我怎麼會拿到石頭？」
 @face dumbledore happy
 #鄧不利多
+@voice dumbledore_ch1_12_028
 「那是我最得意的點子之一。」
+@voice dumbledore_ch1_12_029
 「只有想找到石頭、卻不想使用它的人，才能把它拿出來。」
 @face dumbledore normal
 @if c11_lie == 4
 #鄧不利多
+@voice dumbledore_ch1_12_030
 「說起來……那個時候，你在鏡子裡看見了什麼？」
 #
 我想起自己在奎若面前編的謊話。
@@ -113,11 +144,13 @@
 鄧不利多笑了。他什麼也沒有再問。
 @endif
 #鄧不利多
+@voice dumbledore_ch1_12_031
 「好了。龐芮夫人要是發現我在這裡待這麼久，一定會把我趕出去的。」
 #
 他從我的糖果堆裡拿了一顆柏蒂全口味豆，放進嘴裡仔細嚼了嚼。
 @face dumbledore happy
 #鄧不利多
+@voice dumbledore_ch1_12_032
 「……啊，運氣不好。是耳屎口味。」
 @hide dumbledore
 
@@ -224,8 +257,10 @@
 妙麗衝過來，差一點就要撲到我身上，最後還是忍住了。
 @face ron angry
 #榮恩
+@voice ron_ch1_12_001
 「你差點就沒命了，你知道嗎！」
 @face ron happy
+@voice ron_ch1_12_002
 「不過說真的，那盤棋是我這輩子下過最精采的一盤！」
 @face hermione normal
 #妙麗
@@ -233,14 +268,18 @@
 「他被白皇后打昏了。是我把他叫醒的。」
 @face ron angry
 #榮恩
+@voice ron_ch1_12_003
 「那是戰術性的犧牲！」
 @face ron sad
+@voice ron_ch1_12_004
 「對了，還有一個壞消息。」
 #妙麗
 @voice hermione_ch1_12_003
 「榮恩，他才剛醒過來——」
 #榮恩
+@voice ron_ch1_12_005
 「他遲早會知道的！」
+@voice ron_ch1_12_006
 「你昏迷的時候，學校照樣舉行了魁地奇決賽，對雷文克勞。」
 @if c11_path == 1 or c11_path == 3 or c11_path == 4
 #哈利
@@ -252,14 +291,18 @@
 #
 榮恩和妙麗互看了一眼。
 #榮恩
+@voice ron_ch1_12_007
 「沒有搜捕手，弗雷就自告奮勇代替你上場。」
+@voice ron_ch1_12_008
 「他追著一道金光飛了半個球場，最後抓到的是一隻迷路的貓頭鷹。」
 @face hermione sad
 #妙麗
 @voice hermione_ch1_12_004
 「木透說，這是葛來分多三百年來輸得最慘的一次。」
 #榮恩
+@voice ron_ch1_12_009
 「木透比賽一結束，就把自己鎖在更衣室裡。」
+@voice ron_ch1_12_010
 「喬治說，他到現在還在裡面，拿頭撞置物櫃。」
 #哈利
 「我應該去跟他道歉。」
@@ -292,6 +335,7 @@
 @endif
 @face ron surprised
 #榮恩
+@voice ron_ch1_12_011
 「她怎麼也在這裡？」
 #妙麗
 @voice hermione_ch1_12_006
@@ -322,6 +366,7 @@
 「格蘭傑！」
 @face ron surprised
 #榮恩
+@voice ron_ch1_12_012
 「真的假的？馬份居然會關心我？」
 @face draconia angry
 #馬份
@@ -331,7 +376,9 @@
 「是你倒在棋盤上，害我們差點過不去！」
 @face ron disdain
 #榮恩
+@voice ron_ch1_12_013
 「嘖……嘴巴還是這麼壞。」
+@voice ron_ch1_12_014
 「……反正，謝了。」
 @face draconia cute
 #馬份
@@ -407,6 +454,7 @@
 @if c11_path == 2
 @face ron surprised
 #榮恩
+@voice ron_ch1_12_015
 「對了，我們剛才在門口差點撞到的……是馬份吧？她怎麼會比我們還早來？」
 @endif
 #妙麗
@@ -414,12 +462,15 @@
 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」
 @face ron normal
 #榮恩
+@voice ron_ch1_12_016
 「我們跟她說你一個人留在底下，她臉色刷地白了，二話不說就往城堡裡衝去找麥教授。」
+@voice ron_ch1_12_017
 「雖然我很不想承認，不過……這次的確是她的功勞。」
 #哈利
 「你不是說過，馬份家沒一個好人嗎？」
 @face ron shy
 #榮恩
+@voice ron_ch1_12_018
 「我是說過啦……可是凡事總有例外，行了吧！」
 @face hermione happy
 #妙麗
@@ -534,6 +585,7 @@
 「她在門口站了很久，最後還是走了。」
 @face ron disdain
 #榮恩
+@voice ron_ch1_12_019
 「大概是來看你笑話的吧。」
 #
 我沒有說話。
@@ -550,12 +602,15 @@
 #
 傍晚，海格來了。他一走進病房，眼淚就掉了下來。
 #海格
+@voice hagrid_ch1_12_001
 「都是我的錯！是我把怎麼通過毛毛的方法，告訴了那個陌生人！」
+@voice hagrid_ch1_12_002
 「你差點就沒命了，哈利……全都是因為我……」
 #哈利
 「海格，真的不是你的錯。那個人太狡猾了，誰都會中計的。」
 @face hagrid happy
 #海格
+@voice hagrid_ch1_12_003
 「……我、我差點忘了。我有東西要給你。」
 #
 他從大衣口袋裡拿出一本漂亮的皮面相簿。
@@ -563,6 +618,7 @@
 我打開它。裡面的每一張照片裡，都有一對微笑著向我揮手的男女。
 我的爸爸和媽媽。
 #海格
+@voice hagrid_ch1_12_004
 「我寫信給你爸媽以前的老同學，跟他們討來的。我知道你這兒一張都沒有……」
 #
 喉頭像是被什麼堵住了一樣，我一個字也說不出來，只是緊緊抱住了那本相簿。
@@ -575,7 +631,9 @@
 兩個人隔著病床面面相覷，空氣一時有些尷尬。
 @face hagrid normal
 #海格
+@voice hagrid_ch1_12_005
 「馬份家的小姑娘……我聽鄧不利多說了。」
+@voice hagrid_ch1_12_006
 「謝謝妳衝過那道黑火，救了哈利一命。」
 #
 馬份皺起眉，下巴習慣性地抬了起來。
@@ -588,8 +646,11 @@
 我正想打圓場，海格卻一點也沒生氣，只是抓了抓亂糟糟的頭髮，露出一個誠懇的笑容。
 @face hagrid happy
 #海格
+@voice hagrid_ch1_12_007
 「以前我總說史萊哲林沒好人……」
+@voice hagrid_ch1_12_008
 「看來這回是我看走眼了。妳是個好孩子。」
+@voice hagrid_ch1_12_009
 「多謝妳成為哈利的朋友。」
 @face draconia surprised
 #
@@ -618,19 +679,26 @@
 我一走進門，整個大廳瞬間安靜下來，接著又嗡嗡地議論起來。
 @show dumbledore normal
 #鄧不利多
+@voice dumbledore_ch1_12_033
 「又是一年過去了！在大家把肚子填飽之前，先來宣布今年的學院盃。」
+@voice dumbledore_ch1_12_034
 「第四名，葛來分多，三百一十二分。第三名，赫夫帕夫，三百五十二分。第二名，雷文克勞，四百二十六分。」
+@voice dumbledore_ch1_12_035
 「第一名，史萊哲林，四百七十二分。」
 @se cheer
 #
 史萊哲林的長桌爆出一陣歡呼。
 #鄧不利多
+@voice dumbledore_ch1_12_036
 「不過，最近發生的事，也得算進去。我這裡還有幾個最後的加分。」
+@voice dumbledore_ch1_12_037
 「第一，給榮恩‧衛斯理先生。為了這幾年來，霍格華茲最精采的一盤棋。葛來分多，加五十分。」
 #
 榮恩的臉，紅得像一顆曬傷的蘿蔔。
 #鄧不利多
+@voice dumbledore_ch1_12_038
 「第二，給妙麗‧格蘭傑小姐。為了在火焰面前，仍然冷靜地運用邏輯。葛來分多，加五十分。」
+@voice dumbledore_ch1_12_039
 「第三，給哈利‧波特先生。為了他的膽識與勇氣。葛來分多，加六十分。」
 #
 大廳裡一下子吵了起來。有人在心裡算分，有人直接數了出來。
@@ -639,9 +707,11 @@
 鄧不利多舉起一隻手，大廳慢慢安靜了下來。
 @if c11_path == 1 or c11_path == 2 or c11_path == 3
 #鄧不利多
+@voice dumbledore_ch1_12_040
 「然後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」
 @elif c11_path == 4
 #鄧不利多
+@voice dumbledore_ch1_12_041
 「最後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」
 @endif
 @if c11_nev == 1
@@ -652,11 +722,14 @@
 葛來分多四百八十二分，史萊哲林四百七十二分。葛來分多的長桌整個沸騰了起來。
 @if c11_path == 1
 #鄧不利多
+@voice dumbledore_ch1_12_042
 「不過——」
 #
 大廳裡一下子安靜了。
 #鄧不利多
+@voice dumbledore_ch1_12_043
 「打破學院之間的隔閡，為了朋友，穿過了那道火焰。」
+@voice dumbledore_ch1_12_044
 「給跩珂妮雅‧馬份小姐，史萊哲林，加二十分。」
 @hide dumbledore
 @se cheer
@@ -673,7 +746,9 @@
 「看到了沒，波特？今年，是我贏了。」
 @show ron angry
 #榮恩
+@voice ron_ch1_12_020
 「我們輸了！我們居然輸給了史萊哲林！」
+@voice ron_ch1_12_021
 「明年一定要贏回來！」
 @show hermione happy
 #妙麗
@@ -720,6 +795,7 @@
 宴會快結束的時候，一個身影猶豫地走到她旁邊。是潘西。
 @show pansy sad
 #潘西
+@voice pansy_ch1_12_001
 「妮雅……妳、妳的手，沒事吧？」
 @face draconia normal
 #馬份
@@ -734,12 +810,15 @@
 #
 潘西愣了一下，然後笑了。
 #潘西
+@voice pansy_ch1_12_002
 「真的嗎？太好了！我們還要一起去斜角巷，嚐嚐冰淇淋店新出的口味！」
 #
 說完，她立刻轉過頭來看著我。
 @face pansy smug
 #潘西
+@voice pansy_ch1_12_003
 「波特！看到了沒？史萊哲林，第一名！」
+@voice pansy_ch1_12_004
 「不管是學院盃還是妮雅，都是我的！」
 @hide pansy
 @face draconia normal
@@ -763,21 +842,26 @@
 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」
 @elif c11_path == 2 or c11_path == 3
 #鄧不利多
+@voice dumbledore_ch1_12_042
 「不過——」
 #
 大廳裡一下子安靜了。
 @if c11_path == 2
 #鄧不利多
+@voice dumbledore_ch1_12_045
 「為了守住朋友回來的路，在活板門前守了一整夜。」
 @elif c11_path == 3
 #鄧不利多
+@voice dumbledore_ch1_12_046
 「即使有了心結，仍然為朋友守住了那扇門。」
 @endif
 #鄧不利多
+@voice dumbledore_ch1_12_047
 「給跩珂妮雅‧馬份小姐，史萊哲林，加十分。」
 #
 四百八十二比四百八十二。
 #鄧不利多
+@voice dumbledore_ch1_12_048
 「看來今年的學院盃，得由兩個學院共享了。」
 @hide dumbledore
 #
@@ -786,6 +870,7 @@
 兩張長桌同時爆出了歡呼聲。
 @show ron surprised
 #榮恩
+@voice ron_ch1_12_022
 「平、平手？我們跟史萊哲林平手？」
 @show hermione happy
 #妙麗
@@ -793,6 +878,7 @@
 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」
 @show pansy disdain
 #潘西
+@voice pansy_ch1_12_005
 「哼。為什麼史萊哲林非得跟葛來分多共享學院盃不可啊……」
 @hideall
 @if c11_path == 2
@@ -851,6 +937,7 @@
 宴會結束後，大家往外走的時候，榮恩和馬份剛好擠在了門口。
 @show ron disdain
 #榮恩
+@voice ron_ch1_12_023
 「要不是你們多那十分，今年就是我們贏了。」
 @show draconia smug
 #馬份
@@ -858,6 +945,7 @@
 「要不是我在上面守著，你們連活板門都爬不出來，衛斯理。」
 @face ron angry
 #榮恩
+@voice ron_ch1_12_024
 「妳——！」
 #
 我站在旁邊，笑得停不下來。
@@ -1167,6 +1255,7 @@
 @show ron happy
 @show hermione happy
 #榮恩
+@voice ron_ch1_12_025
 「暑假你一定要來我家玩，哈利。」
 #妙麗
 @voice hermione_ch1_12_017
@@ -1222,6 +1311,7 @@
 @show ron happy
 @show hermione happy
 #榮恩
+@voice ron_ch1_12_025
 「暑假你一定要來我家玩，哈利。」
 #妙麗
 @voice hermione_ch1_12_017

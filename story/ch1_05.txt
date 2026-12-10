@@ -17,10 +17,12 @@
 十一點半，交誼廳裡只剩下壁爐的餘火。
 @show ron normal
 #榮恩
+@voice ron_ch1_05_001
 「時間快到了。離約好的午夜，還有半個鐘頭。」
 #哈利
 「差不多該出發了。從這裡到獎盃室，得穿過大半個城堡。」
 #榮恩
+@voice ron_ch1_05_002
 「小聲點。現在是宵禁時間，要是被飛七或者級長撞見，我們就完了。」
 #哈利
 「那就一路貼著牆走，一點聲音都不能出。」
@@ -37,6 +39,7 @@
 我翻了個身。又翻了回來。
 @show ron normal
 #榮恩
+@voice ron_ch1_05_003
 「你睡不著？」
 #
 隔壁床的帷幔拉開了一條縫，榮恩探出頭來。
@@ -44,6 +47,7 @@
 「我在想，她是不是真的在等。」
 @face ron angry
 #榮恩
+@voice ron_ch1_05_004
 「她在耍你啦。馬份家的人，哪會半夜乖乖等人。」
 #哈利
 「如果不是呢？」
@@ -51,7 +55,9 @@
 榮恩盯著我看了很久，最後嘆了一口氣，掀開被子坐了起來。
 @face ron disdain
 #榮恩
+@voice ron_ch1_05_005
 「……唉。」
+@voice ron_ch1_05_006
 「我就知道你想去。走吧，我當你的見證人。」
 @hide ron
 #
@@ -69,6 +75,7 @@
 「我會告訴派西。他是級長，他會阻止你們——」
 @show ron angry
 #榮恩
+@voice ron_ch1_05_007
 「走了，哈利。」
 @hideall
 @bg entrance_hall_night
@@ -85,11 +92,13 @@
 走廊的角落裡，忽然傳來一聲含糊的夢話。
 @show neville normal
 #奈威
+@voice neville_ch1_05_001
 「……哈利？」
 #
 是奈威。他從醫院廂房回來，忘了口令，只好睡在走廊上。
 @face neville panic
 #奈威
+@voice neville_ch1_05_002
 「別、別丟下我一個人。這裡好暗……」
 @hide neville
 #
@@ -118,6 +127,7 @@
 她已經在了。一個人，站在月光下，連克拉都沒帶。
 @show ron normal
 #榮恩
+@voice ron_ch1_05_008
 「妳的見證人呢？」
 @face draconia normal
 #馬份
@@ -127,6 +137,7 @@
 「沒有見證人，決鬥就不算數。所以……決鬥取消。」
 @face ron disdain
 #榮恩
+@voice ron_ch1_05_009
 「……就這樣？」
 @face draconia disdain
 #馬份
@@ -134,6 +145,7 @@
 「好了，衛斯理，沒你的事了。你可以滾了。」
 @face ron angry
 #榮恩
+@voice ron_ch1_05_010
 「我是哈利的見證人。就算決鬥取消了，我也得留下來盯著妳！」
 @face draconia angry
 #
@@ -142,6 +154,7 @@
 @voice draconia_ch1_05_004
 「叫你滾還敢頂嘴，衛斯理，你是想在這裡試試我的魔杖嗎？」
 #榮恩
+@voice ron_ch1_05_011
 「來啊！誰怕誰！」
 #哈利
 「好了好了，你們兩個都停一下。」
@@ -248,17 +261,20 @@
 @hidecg
 @show ron disdain
 #榮恩
+@voice ron_ch1_05_012
 「喂喂，你們兩個是不是忘了我還在這裡？」
 @face draconia angry
 #馬份
 @voice draconia_ch1_05_026
 「誰叫你要跟來！」
 #榮恩
+@voice ron_ch1_05_013
 「是誰半夜約別人出來決鬥的？」
 #馬份
 @voice draconia_ch1_05_027
 「我約的是波特，不是你！」
 #榮恩
+@voice ron_ch1_05_014
 「那妳怎麼不白天約？」
 #馬份
 @voice draconia_ch1_05_028
@@ -311,6 +327,7 @@
 她越過我，用手肘狠狠頂了榮恩一下。
 @face ron angry
 #榮恩
+@voice ron_ch1_05_015
 「痛！妳這個暴力女……」
 #馬份
 @voice draconia_ch1_05_032
@@ -344,6 +361,7 @@
 @show draconia normal
 我們這才小心翼翼地從藏身處走了出來。
 #榮恩
+@voice ron_ch1_05_016
 「……是妳告密的吧！」
 @face draconia surprised
 #馬份
@@ -382,6 +400,7 @@
 「哎呀呀，半夜在走廊上亂跑的一年級小鬼？」
 「嘖嘖嘖，被抓到的話，可是要受罰的喔。」
 #榮恩
+@voice ron_ch1_05_017
 「拜託，別叫——」
 #皮皮鬼
 「我應該去告訴飛七才對。這可是為了你們好呀！」
@@ -397,7 +416,9 @@
 獎盃室裡空無一人。
 @show ron disdain
 #榮恩
+@voice ron_ch1_05_018
 「她不在。」
+@voice ron_ch1_05_019
 「我就說吧。她在耍你。」
 #
 聽見榮恩的話，在門外把風的妙麗和奈威也走了進來。
@@ -413,6 +434,7 @@
 她真的來過。而且，等了很久。
 @face ron surprised
 #榮恩
+@voice ron_ch1_05_020
 「……那是什麼？」
 #哈利
 「沒什麼。」
@@ -438,6 +460,7 @@
 走到一半，一隻老鼠從我們腳邊竄了過去。
 @face neville panic
 #奈威
+@voice neville_ch1_05_003
 「哇啊！」
 #
 奈威驚叫一聲，一把抓住榮恩，兩個人一起撞上了旁邊的一副盔甲。
@@ -485,6 +508,7 @@
 最後，被一扇上了鎖的門擋住了去路。身後傳來飛七的腳步聲，越來越近。
 @show ron panic
 #榮恩
+@voice ron_ch1_05_021
 「鎖住了！完蛋了！」
 @show draconia normal
 #
@@ -497,6 +521,7 @@
 喀的一聲，門開了。
 @face ron surprised
 #榮恩
+@voice ron_ch1_05_022
 「……妳怎麼會這個？」
 #馬份
 @voice draconia_ch1_05_037
@@ -537,6 +562,7 @@
 三顆頭在我眼前停了一瞬。那一瞬間，夠了。
 她回過神來，抓住我的袍子，把我往門口拖。
 #榮恩
+@voice ron_ch1_05_023
 「等等我！」
 @hidecg
 @jump *c5_fluffy_end
@@ -549,6 +575,7 @@
 #
 她被我拖著跑，跌跌撞撞，可是一直沒有鬆開手。
 #榮恩
+@voice ron_ch1_05_023
 「等等我！」
 @jump *c5_fluffy_end
 *c5_fluffy_c
@@ -602,6 +629,7 @@
 @voice draconia_ch1_05_041
 「……你們，看到了嗎？」
 #榮恩
+@voice ron_ch1_05_024
 「看到什麼？三顆頭？我看得很清楚！」
 @face draconia disdain
 #馬份
@@ -613,6 +641,7 @@
 我和榮恩對看了一眼。我們兩個都只顧著看那三顆頭了。
 遠處的鐘樓傳來一聲鐘響。已經凌晨一點了。
 #榮恩
+@voice ron_ch1_05_025
 「……我們得回去了。要是再碰到飛七，今晚就真的完了。」
 @face draconia smug
 #馬份
@@ -628,6 +657,7 @@
 「聽到沒有，衛斯理？」
 @face ron surprised
 #榮恩
+@voice ron_ch1_05_026
 「妳連史萊哲林的人都不說？」
 @face draconia angry
 #馬份
@@ -635,6 +665,7 @@
 「你把我當成什麼人了！」
 @face ron angry
 #榮恩
+@voice ron_ch1_05_027
 「我也不想跟任何人說，我半夜跟馬份一起被三頭犬追。」
 @face draconia disdain
 #馬份
@@ -651,7 +682,9 @@
 @hide draconia
 回塔樓的路上，榮恩一直沒說話。直到胖女士的畫像出現在眼前，他才開口。
 #榮恩
+@voice ron_ch1_05_028
 「……飛七說，有人跟他告密。」
+@voice ron_ch1_05_029
 「真的不是她嗎？」
 #
 我想起她說「不是我說的」時，那張慌張的臉。
@@ -724,6 +757,7 @@
 魔杖的尖端，只冒出了幾點火花。
 三顆頭一起撲了下來。
 #榮恩
+@voice ron_ch1_05_030
 「哈利——！」
 #
 我最後聽到的，是眼鏡掉在石板地上的聲音。
@@ -776,13 +810,16 @@
 @hide hermione
 @face ron angry
 #榮恩
+@voice ron_ch1_05_031
 「我就說吧。是馬份叫飛七來的。她從一開始就是在設陷阱。」
 #哈利
 「不會是她。」
 「我晚餐時就跟她說了不去。她要設陷阱，也不會挑一個我不會去的晚上。」
 @face ron disdain
 #榮恩
+@voice ron_ch1_05_032
 「哼。你還真是信任那位大小姐啊。」
+@voice ron_ch1_05_033
 「我就說過，馬份家的人說話沒一句可信。」
 #
 我把手伸進口袋，摸到了那張皺皺的糖果包裝紙。
@@ -808,15 +845,19 @@
 第二天早上，我和榮恩頂著如出一轍的黑眼圈，沒精打采地走進了大廳。
 @show ron normal
 #榮恩
+@voice ron_ch1_05_034
 「……我想了一個晚上。」
 @if c4_go == 1
 #榮恩
+@voice ron_ch1_05_035
 「她跟我們一起被三頭犬追，差點被吃掉。要是她告的密，她自己也會被飛七抓到。」
+@voice ron_ch1_05_036
 「哪有人會設一個連自己都跑不掉的陷阱。」
 #哈利
 「所以，你也覺得不是她？」
 @face ron angry
 #榮恩
+@voice ron_ch1_05_037
 「我可沒這麼說！我只是說……大概、可能、也許不是她。」
 #
 史萊哲林的長桌上，馬份正低頭吃著燕麥粥。
@@ -830,10 +871,12 @@
 @elif c4_go == 2
 @show ron disdain
 #榮恩
+@voice ron_ch1_05_038
 「我還是覺得是她叫飛七來的。」
 #哈利
 「她不是那種人。」
 #榮恩
+@voice ron_ch1_05_039
 「你才認識她沒多久！」
 #
 這時，有個人經過我們的桌子旁，腳步停了一下。
@@ -862,6 +905,7 @@
 她轉身走回了史萊哲林的長桌。
 @hide draconia
 #榮恩
+@voice ron_ch1_05_040
 「呵！演得倒挺像那麼一回事。」
 @jump *c5_reply_end
 *c5_reply_b
@@ -880,8 +924,10 @@
 @hide draconia
 @face ron surprised
 #榮恩
+@voice ron_ch1_05_041
 「……她真的在那裡等你？」
 @face ron normal
+@voice ron_ch1_05_042
 「不過，這也不代表告密的人不是她。」
 @jump *c5_reply_end
 *c5_reply_c
@@ -895,7 +941,9 @@
 她沒再說話，轉身走了，背影看起來比平常還要小。
 @hide draconia
 #榮恩
+@voice ron_ch1_05_043
 「說得好。對付馬份家的人，就是要這樣。」
+@voice ron_ch1_05_044
 「況且告密的人本就是她，還真會裝模作樣。」
 #
 我把手伸進口袋，摸到那張皺皺的糖果包裝紙，突然有點後悔。
@@ -936,7 +984,9 @@
 @hide hermione
 @face ron angry
 #榮恩
+@voice ron_ch1_05_045
 「……她真是個萬事通。」
+@voice ron_ch1_05_046
 「我就不懂，怎麼會有人想跟她做朋友。」
 #
 就在這時，大廳上空傳來一陣翅膀拍動的聲音。
@@ -946,7 +996,9 @@
 最後一行寫著：「今晚七點，魁地奇球場，木透會在那裡等你。　麥教授」
 @face ron surprised
 #榮恩
+@voice ron_ch1_05_047
 「光輪兩千！」
+@voice ron_ch1_05_048
 「我連摸都沒摸過！」
 @face ron happy
 #
@@ -971,6 +1023,7 @@
 克拉和高爾一左一右地站在樓梯口，雙手抱胸，硬是把路堵住了。
 @show ron angry
 #榮恩
+@voice ron_ch1_05_049
 「幹嘛？想打架嗎？」
 @hide crabbe
 @hide goyle
@@ -1023,6 +1076,7 @@
 「這種掃帚，我寫信給父親，要買十把都行。」
 @face ron happy
 #榮恩
+@voice ron_ch1_05_050
 「那妳幹嘛還低著頭求哈利給妳看？」
 @face draconia angry
 #馬份
@@ -1046,6 +1100,7 @@
 「……什麼時候？」
 @face ron angry
 #榮恩
+@voice ron_ch1_05_051
 「哈利！那是你的掃帚耶！」
 @jump *c5_broom_end
 *c5_broom_d
@@ -1071,6 +1126,7 @@
 克拉和高爾在她身後點頭，卻沒敢笑出聲。
 @face ron happy
 #榮恩
+@voice ron_ch1_05_052
 「哈！吹牛誰不會，我倒要看看是不是真的有十把。」
 @face draconia angry
 #馬份
@@ -1087,6 +1143,7 @@
 @hide draconia
 @face ron disdain
 #榮恩
+@voice ron_ch1_05_053
 「……我越來越搞不懂她了。」
 #
 我也是。

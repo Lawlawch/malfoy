@@ -12,19 +12,25 @@
 門開了。站在門後的，是一位穿著翠綠色長袍、頭髮盤得一絲不苟的女巫。
 @show mcgonagall normal
 #麥教授
+@voice mcgonagall_ch1_02_001
 「歡迎來到霍格華茲。我是麥教授。」
+@voice mcgonagall_ch1_02_002
 「開學宴會馬上就要開始。在入座之前，你們要先分配學院。」
+@voice mcgonagall_ch1_02_003
 「葛來分多、赫夫帕夫、雷文克勞、史萊哲林。」
+@voice mcgonagall_ch1_02_004
 「在這裡的七年，學院就像是你們的家。」
 @show ron normal
 #
 她的目光掃過我們，在榮恩鼻頭上的那塊髒污停了一下。
 #麥教授
+@voice mcgonagall_ch1_02_005
 「我建議各位，趁現在把儀容整理好。」
 @face ron shy
 #
 榮恩趕緊用袖子擦了擦鼻子。結果擦得更髒了。
 #麥教授
+@voice mcgonagall_ch1_02_006
 「儀式準備好之後，我會回來帶你們進去。在這裡安靜等候。」
 @hide mcgonagall
 #
@@ -33,11 +39,16 @@
 @if c1_boat == 1
 @face ron surprised
 #榮恩
+@voice ron_ch1_02_001
 「到底要怎麼分院啊？弗雷說會很痛。」
+@voice ron_ch1_02_002
 「他還說，要跟一隻山怪打一架。」
+@voice ron_ch1_02_003
 「喬治說不是山怪，是要在全校面前表演一個咒語，表演失敗的人就會被送回家。」
+@voice ron_ch1_02_004
 「我問派西，他只叫我閉嘴。」
 @face ron sad
+@voice ron_ch1_02_005
 「……這表示一定很可怕，對吧？不然他早就說了。」
 #
 榮恩的臉白得像紙。我也開始緊張起來。
@@ -99,11 +110,13 @@
 @hide draconia
 @face ron happy
 #榮恩
+@voice ron_ch1_02_006
 「……哈利，你有沒有看到？她剛才嚇得差點跳起來。」
 #哈利
 「你剛才也叫了一聲。」
 @face ron shy
 #榮恩
+@voice ron_ch1_02_007
 「那是……那是在提醒大家！」
 @hide ron
 @elif c1_boat == 2
@@ -183,6 +196,7 @@
 #
 門開了，麥教授走了回來。
 #麥教授
+@voice mcgonagall_ch1_02_007
 「分院儀式要開始了。跟我來，排成一列。」
 @hide mcgonagall
 
@@ -223,7 +237,9 @@
 要是帽子看穿我的腦袋，發現裡面什麼都沒有，怎麼辦？
 @show mcgonagall normal
 #麥教授
+@voice mcgonagall_ch1_02_008
 「我叫到名字的人，上來坐到凳子上，戴上帽子。」
+@voice mcgonagall_ch1_02_009
 「妙麗‧格蘭傑！」
 @show hermione happy
 #
@@ -235,6 +251,7 @@
 右邊那張長桌響起一陣歡呼。妙麗紅著臉，快步朝那邊走了過去。
 @hide hermione
 #麥教授
+@voice mcgonagall_ch1_02_010
 「奈威‧隆巴頓！」
 @show neville normal
 @if c1_toad == 1
@@ -250,6 +267,7 @@
 全場哄堂大笑。他滿臉通紅地跑回台前，把帽子放回四腳凳上。
 @hide neville
 #麥教授
+@voice mcgonagall_ch1_02_011
 「跩珂妮雅‧馬份！」
 @show draconia smug
 #
@@ -270,6 +288,7 @@
 名字一個接一個被叫到。
 我的心跳越來越快，快得我覺得前排的人都聽得見。
 #麥教授
+@voice mcgonagall_ch1_02_012
 「哈利‧波特！」
 #
 整個大廳忽然安靜下來，接著響起一片嗡嗡的耳語。
@@ -343,6 +362,7 @@
 @hide draconia
 最後剩下的幾個人裡，有一頭熟悉的紅髮。
 #麥教授
+@voice mcgonagall_ch1_02_013
 「榮恩‧衛斯理！」
 @show ron sad
 #
@@ -353,7 +373,9 @@
 我和其他人一起用力鼓掌。榮恩一屁股坐到我旁邊，整個人癱在桌上。
 @face ron happy
 #榮恩
+@voice ron_ch1_02_008
 「我還以為會被分去赫夫帕夫。我媽說那也不錯，可是……」
+@voice ron_ch1_02_009
 「能進葛來分多，就可以跟你一起上課了！」
 @hideall
 
@@ -368,8 +390,11 @@
 #
 校長鄧不利多站了起來。他有一把長得可以塞進腰帶裡的銀白鬍子。
 #鄧不利多
+@voice dumbledore_ch1_02_001
 「歡迎！歡迎來到霍格華茲新的一年！」
+@voice dumbledore_ch1_02_002
 「在宴會開始之前，我想說幾句話。那就是：蘿蔔！襪子！打嗝！咕嚕！」
+@voice dumbledore_ch1_02_003
 「謝謝大家！」
 @se applause
 #
@@ -394,6 +419,7 @@
 「容我自我介紹，尼古拉斯‧德敏西—波平頓爵士，葛來分多塔的駐塔幽靈。」
 @show ron surprised
 #榮恩
+@voice ron_ch1_02_010
 「我知道你！你是差點沒頭的尼克！」
 #差點沒頭的尼克
 「……我比較希望大家叫我尼古拉斯爵士。」
@@ -465,8 +491,11 @@
 @show dumbledore normal
 吃完甜點，鄧不利多又站了起來。大廳安靜下來。
 #鄧不利多
+@voice dumbledore_ch1_02_004
 「再宣布幾件事。學校場地上的禁忌森林，所有學生都不准進入。」
+@voice dumbledore_ch1_02_005
 「另外，今年四樓右側的走廊禁止進入。」
+@voice dumbledore_ch1_02_006
 「除非你想以非常痛苦的方式死去。」
 #
 他說得很平靜。我笑了一聲，但是周圍沒有人笑。
@@ -480,6 +509,7 @@
 @showcg cg_song
 @face dumbledore happy
 #鄧不利多
+@voice dumbledore_ch1_02_007
 「那麼，在上床睡覺之前，我們來唱校歌吧！」
 #
 每個人都用自己喜歡的調子唱，大廳裡亂成一團。
@@ -550,12 +580,14 @@
 她身後，克拉和高爾一左一右地站著，像兩座安靜的雕像。
 @show ron angry
 #榮恩
+@voice ron_ch1_02_011
 「哈利，別理她。走了。」
 @face draconia disdain
 #馬份
 @voice draconia_ch1_02_027
 「我在跟波特說話，衛斯理。輪不到你插嘴。」
 #榮恩
+@voice ron_ch1_02_012
 「他是我們葛來分多的人！」
 #馬份
 @voice draconia_ch1_02_028
@@ -639,6 +671,7 @@
 史萊哲林的隊伍轉過身，消失在通往地窖的樓梯轉角。
 @face ron normal
 #榮恩
+@voice ron_ch1_02_013
 「……我說，你們在斜角巷到底發生了什麼事？」
 @hide ron
 @show percy
@@ -662,43 +695,55 @@
 @show ron happy
 榮恩仰頭倒在隔壁的床上，滿足地拍了拍肚子。
 #榮恩
+@voice ron_ch1_02_014
 「我這輩子沒吃過那麼多布丁。」
 @face ron normal
 #
 他翻了個身，忽然盯著我看。
 #榮恩
+@voice ron_ch1_02_015
 「好啦，現在可以說了吧。斜角巷到底是怎麼回事？」
 #哈利
 「在長袍店遇到的。她站在我隔壁的凳子上，講了一堆魁地奇的事。」
 #榮恩
+@voice ron_ch1_02_016
 「就這樣？」
 #哈利
 「……還說了一些純血家族的事。她說，霍格華茲根本不該收家裡不是巫師的人。」
 @face ron angry
 #榮恩
+@voice ron_ch1_02_017
 「果然是馬份家會說的話。」
 @if c1_boat == 2
 #榮恩
+@voice ron_ch1_02_018
 「那你還坐她的船。」
+@voice ron_ch1_02_019
 「進了等候室，還一直跟她站在一起。」
+@voice ron_ch1_02_020
 「我一路上聽妙麗背《霍格華茲：一段歷史》，背到第三章。你知道那有多痛苦嗎？」
 #哈利
 「她船上的人只會說『嗯』。也沒有比較好。」
 @endif
 @if c2_rival == 1 or c2_rival == 3
 #榮恩
+@voice ron_ch1_02_021
 「說真的，你剛才對馬份是不是太客氣了？」
 @if c2_rival == 1
 #榮恩
+@voice ron_ch1_02_022
 「還問她是不是朋友？她可是當面嘲笑我家養不起孩子的人耶！」
 @elif c2_rival == 3
 #榮恩
+@voice ron_ch1_02_023
 「還要分她巧克力蛙？她可是當面嘲笑我家養不起孩子的人耶！」
 @endif
 #哈利
 「我只是……覺得她沒有那麼壞。」
 #榮恩
+@voice ron_ch1_02_024
 「我爸跟我說，馬份家沒有一個不是壞人。」
+@voice ron_ch1_02_025
 「到了學校，千萬不能跟馬份家的人打交道。」
 @endif
 @face ron normal
@@ -706,9 +751,12 @@
 這時，他的口袋忽然動了一下。
 榮恩伸手進去，掏出一隻又肥又灰的老鼠，一臉嫌棄地拎到我面前。
 #榮恩
+@voice ron_ch1_02_026
 「對了，還沒正式介紹。這是斑斑。」
+@voice ron_ch1_02_027
 「本來是派西的。他當上級長，爸媽買了一隻貓頭鷹給他，斑斑就丟給我了。」
 @face ron disdain
+@voice ron_ch1_02_028
 「我在火車上想把牠變成黃色，結果咒語一點用都沒有。」
 #
 斑斑在他手心裡打了個呵欠，看起來對變色一點興趣都沒有。
@@ -717,11 +765,14 @@
 「牠的腳……」
 @face ron normal
 #榮恩
+@voice ron_ch1_02_029
 「喔，那個啊。從我拿到牠的時候就這樣了，大概是跟別的老鼠打架吧。」
 #
 他把斑斑往被子上一放。斑斑慢吞吞地鑽了進去，一下子就不見了。
 #榮恩
+@voice ron_ch1_02_030
 「算了。不過我先把話說清楚。」
+@voice ron_ch1_02_031
 「你最好的朋友是我。火車上第一個跟你分糖果的是誰？是我。」
 @choice 榮恩說他是我最好的朋友，我該怎麼回？
 - 「是我分糖果給你的吧。」 -> *c2_ron_a | c2_ron=1
@@ -732,6 +783,7 @@
 「是我分糖果給你的吧。」
 @face ron angry
 #榮恩
+@voice ron_ch1_02_032
 「細節不重要！」
 @jump *c2_ron_end
 *c2_ron_b
@@ -739,8 +791,10 @@
 「當然是你。」
 @face ron happy
 #榮恩
+@voice ron_ch1_02_033
 「這還差不多。」
 @face ron shy
+@voice ron_ch1_02_034
 「……我只是確認一下而已。」
 @jump *c2_ron_end
 *c2_ron_c
@@ -748,6 +802,7 @@
 「那斑斑排第幾？」
 @face ron disdain
 #榮恩
+@voice ron_ch1_02_035
 「斑斑？牠只會吃跟睡，排不上名次。」
 *c2_ron_end
 @face ron happy
@@ -756,6 +811,7 @@
 就在這時，斑斑從被子裡鑽了出來，一口咬住他的手指。
 @face ron surprised
 #榮恩
+@voice ron_ch1_02_036
 「啊——！」
 #
 隔壁床的奈威嚇得從床上滾了下去。

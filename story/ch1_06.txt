@@ -229,6 +229,7 @@
 我正忙著拍熄火星，就聽見隔壁桌的榮恩和妙麗已經拌起嘴來。
 @show ron angry
 #榮恩
+@voice ron_ch1_06_001
 「溫咖癲啦唯啊薩！」
 #
 榮恩像風車一樣揮著長長的手臂。羽毛動都沒動。
@@ -238,6 +239,7 @@
 「你唸錯了。是溫咖癲啦唯啊薩，『啊』那個音要拉長。」
 @face ron disdain
 #榮恩
+@voice ron_ch1_06_002
 「妳那麼厲害，妳來啊。」
 #
 妙麗捲起袖子，輕輕一揮魔杖。
@@ -257,8 +259,11 @@
 下課後，我和榮恩走出教室。走廊上擠滿了人。
 @show ron angry
 #榮恩
+@voice ron_ch1_06_003
 「哼，飄得起來有什麼了不起。」
+@voice ron_ch1_06_004
 「你剛剛看到了吧？格蘭傑那副『我什麼都會』的樣子。」
+@voice ron_ch1_06_005
 「難怪沒人受得了她。她根本就是一場惡夢。」
 @bgm longing
 #
@@ -271,6 +276,7 @@
 @hide hermione
 @face ron surprised
 #榮恩
+@voice ron_ch1_06_006
 「……她聽見了。」
 #
 妙麗頭也不回地跑過了走廊轉角。
@@ -283,6 +289,7 @@
 「榮恩，你太過分了。」
 @face ron angry
 #榮恩
+@voice ron_ch1_06_007
 「……她自己也該早就有數了吧，根本沒人想跟她做朋友。」
 #
 榮恩嘴上這麼說，耳朵卻紅了。
@@ -436,6 +443,7 @@
 「該不會是咒語學不會，被教授罵了吧？」
 @face ron angry
 #榮恩
+@voice ron_ch1_06_008
 「閉嘴，馬份！」
 #
 榮恩吼完這一句，轉身就走，連看都沒看我一眼。
@@ -583,7 +591,9 @@
 @show quirrell panic
 奎若教授衝了進來，頭巾歪了一邊，臉上滿是驚恐。
 #奎若
+@voice quirrell_ch1_06_001
 「山、山怪……在地窖裡……」
+@voice quirrell_ch1_06_002
 「我、我想……應該告訴大家一聲。」
 #
 說完，他就昏倒在地上。
@@ -598,8 +608,10 @@
 「我們得去找她。」
 @face ron sad
 #榮恩
+@voice ron_ch1_06_009
 「……她會躲在那裡，都是我害的。」
 @face ron normal
+@voice ron_ch1_06_010
 「好吧！我們去。可是別讓派西看到。」
 @hide ron
 @if c6_tell == 1
@@ -628,11 +640,13 @@
 山怪在一扇門前停下，看了看，慢吞吞地走了進去。
 @show ron surprised
 #榮恩
+@voice ron_ch1_06_011
 「鑰匙插在門上！我們可以把牠鎖在裡面！」
 #
 我們衝過去，用盡全身力氣推上厚重的木門，飛快轉動鑰匙。
 @face ron happy
 #榮恩
+@voice ron_ch1_06_012
 「成功了！」
 #
 我們剛鬆一口氣，轉身要跑時，身後剛剛鎖上的房間裡，卻突然炸出一聲淒厲的尖叫。
@@ -641,6 +655,7 @@
 「呀啊啊啊啊啊——！」
 @face ron panic
 #榮恩
+@voice ron_ch1_06_013
 「……糟糕，那是女生廁所！」
 #哈利
 「妙麗！」
@@ -699,6 +714,7 @@
 山怪轉過頭來，看著我。
 @show ron panic
 #榮恩
+@voice ron_ch1_06_014
 「哈利，快躲開！」
 @se thud
 #
@@ -761,6 +777,7 @@
 @endif
 @show ron angry
 #榮恩
+@voice ron_ch1_06_015
 「溫咖癲啦唯啊薩！」
 #
 這一次，「啊」的那個音，他唸得又長又準。
@@ -786,7 +803,9 @@
 奎若教授看了山怪一眼，嗚咽一聲，坐倒在一個馬桶上。
 @show mcgonagall angry
 #麥教授
+@voice mcgonagall_ch1_06_001
 「你們到底在想什麼？」
+@voice mcgonagall_ch1_06_002
 「沒被殺死，算你們運氣好。為什麼不待在宿舍裡？」
 @show hermione sad
 #妙麗
@@ -806,16 +825,21 @@
 #
 妙麗……在對老師說謊？
 #麥教授
+@voice mcgonagall_ch1_06_003
 「格蘭傑小姐，妳太讓我失望了。葛來分多扣五分。」
 @hide hermione
 @face mcgonagall normal
+@voice mcgonagall_ch1_06_004
 「至於你們兩個。兩個一年級生，打倒了一頭成年的山怪。」
+@voice mcgonagall_ch1_06_005
 「葛來分多，各加五分。」
 @if c6_tell == 1
 @show snape normal
 #石內卜
+@voice snape_ch1_06_001
 「……馬份小姐。」
 @show draconia surprised
+@voice snape_ch1_06_002
 「妳又為什麼會在這裡？」
 #
 馬份張了張嘴，卻說不出話。
@@ -839,6 +863,7 @@
 @voice draconia_ch1_06_061
 「我……我只是剛好來洗手。」
 #石內卜
+@voice snape_ch1_06_003
 「剛好。」
 #
 石內卜重複了一遍，語氣聽不出是信，還是不信。
@@ -857,11 +882,13 @@
 @voice draconia_ch1_06_061
 「我……我只是剛好來洗手。」
 #石內卜
+@voice snape_ch1_06_003
 「剛好。」
 #
 石內卜重複了一遍，語氣聽不出是信，還是不信。
 *c6_snape_end
 #石內卜
+@voice snape_ch1_06_004
 「……無論如何，面對山怪沒有逃走。史萊哲林，加五分。」
 @hide draconia
 @endif
@@ -882,6 +909,7 @@
 @voice hermione_ch1_06_009
 「謝謝。」
 #榮恩
+@voice ron_ch1_06_016
 「謝……謝謝。」
 #哈利
 「謝謝。」
@@ -889,6 +917,7 @@
 說完，三個人都愣住了，又同時別開了臉。
 @face ron shy
 #榮恩
+@voice ron_ch1_06_017
 「……我、我去拿點吃的。」
 @face hermione happy
 #妙麗
@@ -897,6 +926,7 @@
 @voice hermione_ch1_06_011
 「你剛才那個漂浮咒，『啊』的音唸得很標準。」
 #榮恩
+@voice ron_ch1_06_018
 「……那還用說。」
 #
 他轉身走向擺滿食物的桌子，耳朵紅得跟頭髮一個顏色。
@@ -958,18 +988,21 @@
 妙麗笑了。那是我第一次看見她對馬份笑。
 @face ron surprised
 #榮恩
+@voice ron_ch1_06_019
 「……這個世界是怎麼了？」
 #馬份
 @voice draconia_ch1_06_068
 「閉嘴，衛斯理。」
 @face ron angry
 #榮恩
+@voice ron_ch1_06_020
 「喂，我這回可什麼都沒說啊！」
 @elif c6_tell == 2
 #
 她和妙麗擦身而過。兩個人互看了一眼，誰也沒有開口。
 @face ron normal
 #榮恩
+@voice ron_ch1_06_021
 「走吧，妙麗。早餐要被弗雷和喬治吃光了。」
 @hide hermione
 @hide ron
@@ -1000,9 +1033,11 @@
 #
 她臉上的笑容，一點一點地消失了。
 #潘西
+@voice pansy_ch1_06_001
 「……妮雅，居然會跟那個麻種站在那裡說話？」
 @elif c6_tell == 2
 #潘西
+@voice pansy_ch1_06_002
 「……又是波特。」
 @endif
 @hide pansy
