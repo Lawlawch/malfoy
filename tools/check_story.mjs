@@ -42,11 +42,13 @@ function doomedChoices(r) {
   }
   return cmds.filter((c, i) => c.op === "choice" && doom[i]);
 }
+const cgSeenIn = {};   // CG id → 出現的章節（@showcg、@cg、@ending），給圖鑑提示的 ch／years 檢查用
 for (const ch of story.chapters.filter((c) => c.ready)) {
   const file = path.join(root, "story", ch.id + ".txt");
   if (!fs.existsSync(file)) { console.log(`✗ ${ch.id}：找不到 story/${ch.id}.txt（章節標為 ready）`); bad++; continue; }
   const r = parseScript(fs.readFileSync(file, "utf8"), { characters: story.characters, speakers: Object.keys(story.speakers), cgIds });
   const warn = [...r.warnings];
+  for (const c of r.cmds) if (c.op === "showcg" || c.op === "unlock") (cgSeenIn[c.id] = cgSeenIn[c.id] || new Set()).add(ch.id);
   for (const c of r.cmds) {
     if (c.op === "bg" && !fs.existsSync(path.join(root, "assets/bg", c.name + ".webp"))) warn.push({ line: c.line, msg: `背景圖不存在：assets/bg/${c.name}.webp` });
     if (c.op === "show" || c.op === "face") {
@@ -64,6 +66,22 @@ for (const ch of story.chapters.filter((c) => c.ready)) {
   r.errors.forEach((e) => console.log(`   錯誤 第 ${e.line} 行：${e.msg}`));
   warn.forEach((e) => console.log(`   提醒 第 ${e.line} 行：${e.msg}`));
   bad += r.errors.length;
+}
+// 圖鑑提示：一般 CG 的 ch 要和劇本裡實際出現的章節一致；結局的 years 要涵蓋出現的年級
+const termCg = new Set(story.cgs.ending.filter((x) => x.cg).map((x) => x.cg));
+const yearOf = (id) => (story.chapters.find((c) => c.id === id) || {}).year;
+for (const c of story.cgs.normal.filter((x) => !termCg.has(x.id))) {
+  const seen = cgSeenIn[c.id];
+  if (!seen) continue;   // 還沒有劇本用到
+  if (!c.ch) { console.log(`✗ 圖鑑 ${c.id}：缺少 ch（出現在 ${[...seen].join("、")}）`); bad++; }
+  else if (!seen.has(c.ch)) { console.log(`✗ 圖鑑 ${c.id}：ch「${c.ch}」不對，劇本裡出現在 ${[...seen].join("、")}`); bad++; }
+}
+for (const e of story.cgs.ending) {
+  const seen = cgSeenIn[e.id];
+  if (!seen) continue;
+  const ys = [...new Set([...seen].map(yearOf))];
+  const miss = ys.filter((y) => !(e.years || []).includes(y));
+  if (miss.length) { console.log(`✗ 圖鑑 ${e.id}：years 少了 ${miss.join("、")} 年級（劇本裡出現在 ${[...seen].join("、")}）`); bad++; }
 }
 console.log(bad ? `共 ${bad} 個錯誤` : "全部正確");
 process.exit(bad ? 1 : 0);

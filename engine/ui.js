@@ -185,7 +185,7 @@ export function toast(text) {
   toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
 }
 
-// confirm({title, sub, ok, cancel, single}) → Promise<boolean>
+// confirm({title, sub, node, ok, cancel, single})：node＝放在說明下方的額外元素（例如輸入框） → Promise<boolean>
 export function confirm(o) {
   return new Promise((resolve) => {
     $("#vn_confirm")?.remove();
@@ -194,6 +194,7 @@ export function confirm(o) {
       el("div.vn_cf_box", {},
         el("div.vn_cf_title", { text: o.title || "" }),
         o.sub ? el("div.vn_cf_sub", { text: o.sub }) : null,
+        o.node || null,
         el("div.vn_cf_btns", {},
           o.single ? null : tap(el("span.vn_cf_btn.vn_cf_no", { text: o.cancel || "取消" }), () => close(false)),
           tap(el("span.vn_cf_btn.vn_cf_yes", { text: o.ok || "確定" }), () => close(true)))));

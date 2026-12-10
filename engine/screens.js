@@ -1,9 +1,10 @@
 /* =============================================================
    screens.js  首頁、存檔／讀檔、儲思盆、圖鑑、設定、過渡畫面、章節完結、年級結算
    ============================================================= */
-import { G, $, el, tap, sf, saveSf, db, cfg, fontPx, story, chapterById, chapterLabel, NUM_CN, DEBUG } from "./core.js";
+import { G, $, el, tap, sf, saveSf, db, cfg, CFG_DEF, fontPx, story, chapterById, chapterLabel, NUM_CN, DEBUG } from "./core.js";
 import * as ui from "./ui.js";
 import * as audio from "./audio.js";
+import * as backup from "./backup.js";
 import { sealHtml, LOCK_HTML, decorateRange, cardFrameHtml, CARD_STAR, cardRuleHtml, cardMotes } from "./deco.js";
 import { P, hooks, preloadChapter, preloadContinue, startChapter, hasContinue, doContinue, makeSave, loadSnap, saveStatus, quitToTitle, setAuto, setSkip, toggleHide, stopAutoSkip, syncTools, rewindTarget, rewind } from "./player.js";
 
@@ -223,6 +224,7 @@ function openGallery() {
       else th.append(el("span.q", { text: "？" }));
       const item = el("div.vn_cg_item" + (got ? "" : ".locked"), {}, th, el("div.nm", { text: "#" + no + " " + (got ? it.name : "？？？") }));
       if (got) tap(item, () => viewCG(it, no));
+      else tap(item, () => { audio.uiSfx("ui_open"); ui.confirm({ title: "#" + no + " ？？？", sub: cgHint(it, cat), ok: "知道了", single: true }).then(() => audio.uiSfx("ui_close")); });
       grid.append(item);
     });
     // 不滿 6 張時補空格，縮圖區永遠是一整頁的高度，頁碼位置不會跳動
@@ -242,6 +244,13 @@ function openGallery() {
     }
   }
   render();
+}
+// 未解鎖格子的提示：一般 CG 看 ch（該章讀完）；結局／終結／彩蛋看 years（任一年級的最後一章讀完）。沒讀完顯示「？？？」
+function cgHint(it, cat) {
+  const done = (id) => !!(sf.done && sf.done[id]);
+  const lastOf = (y) => story.chapters.filter((c) => c.year === y).reduce((a, c) => (!a || c.n > a.n ? c : a), null);
+  const open = cat === 0 ? !!it.ch && done(it.ch) : (it.years || []).some((y) => { const c = lastOf(y); return c && done(c.id); });
+  return open ? (it.hint || "再讀一次這一章，就會遇見") : "？？？";
 }
 // 圖鑑與年級結算的 CG 縮圖：載入成功後套上圖檔與焦點（story.js cgs 的 pos）
 const imgId = (it) => it.cg || it.id;   // 結局項目可用 cg 欄位指定要顯示的圖（終結結局）
@@ -323,6 +332,39 @@ function openConfig() {
     S.body.innerHTML = ""; S.body.append(el("div.vn_cfg_wrap", {}, main));
   }
   render();
+  // 底欄：左邊匯出／匯入存檔代碼，右邊還原預設
+  const btn = (t, fn) => tap(el("span.vn_tab.vn_cfg_btn", { text: t }), fn);
+  S.foot.classList.add("vn_cfg_foot");
+  S.foot.append(el("div", {}, btn("匯出存檔", exportSave), btn("匯入存檔", importSave)), el("div", {}, btn("還原預設", async () => {
+    audio.uiSfx("ui_open");
+    if (!(await ui.confirm({ title: "還原預設？", sub: "文字速度、自動播放與音量會回到預設值。\n存檔與進度不受影響。", ok: "還原", cancel: "取消" }))) { audio.uiSfx("ui_close"); return; }
+    for (const k in CFG_DEF) c[k] = CFG_DEF[k];
+    saveSf(); audio.applyVolumes(); audio.uiSfx("ui_save"); render();
+  })));
+}
+const codeBox = (attrs) => el("textarea.vn_code", { spellcheck: "false", autocomplete: "off", ...attrs });
+async function exportSave() {
+  audio.uiSfx("ui_open");
+  let code = "";
+  try { code = await backup.exportCode(); } catch (e) { ui.toast("無法產生存檔代碼"); return; }
+  const ta = codeBox({ readonly: "readonly" }); ta.value = code;
+  const ok = await ui.confirm({ title: "匯出存檔", sub: "複製這串代碼，貼到備忘錄或訊息裡保存。\n換裝置時，在「匯入存檔」貼上即可。", node: ta, ok: "複製代碼", cancel: "關閉" });
+  if (!ok) { audio.uiSfx("ui_close"); return; }
+  let copied = false;
+  try { await navigator.clipboard.writeText(code); copied = true; } catch (e) {}
+  if (!copied) { const t = codeBox(); t.value = code; G.root.append(t); t.select(); try { copied = document.execCommand("copy"); } catch (e) {} t.remove(); }
+  audio.uiSfx(copied ? "ui_save" : "ui_close");
+  ui.toast(copied ? "已複製代碼" : "無法自動複製，請長按代碼手動複製");
+}
+async function importSave() {
+  audio.uiSfx("ui_open");
+  const ta = codeBox({ placeholder: "在這裡貼上代碼" });
+  if (!(await ui.confirm({ title: "匯入存檔", sub: "貼上之前匯出的代碼。", node: ta, ok: "匯入", cancel: "取消" }))) { audio.uiSfx("ui_close"); return; }
+  const d = await backup.decodeCode(ta.value);
+  if (!d) { audio.uiSfx("ui_close"); ui.toast("代碼無法辨識，請確認是否完整複製"); return; }
+  if (!(await ui.confirm({ title: "確定匯入？", sub: "匯入會取代目前所有存檔與進度，無法復原。", ok: "匯入", cancel: "取消" }))) { audio.uiSfx("ui_close"); return; }
+  await backup.applyBackup(d);
+  location.reload();
 }
 
 /* =============================================================
