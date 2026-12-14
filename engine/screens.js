@@ -225,7 +225,7 @@ function openGallery() {
   function yearPick(d) { const n = story.years.length; if (n < 2) return; yi = (yi + n + d) % n; cat = 0; page = 0; audio.uiSfx("ui_page"); render(); }
   function render() {
     const y = yi + 1, cats = catsOf(y), empty = cats.every((c) => !c.list.length), multi = story.years.length > 1;
-    tabs(S, empty ? [] : cats.map((c) => c.name), cat, (i) => { cat = i; page = 0; render(); });
+    tabs(S, cats.map((c) => c.name), cat, (i) => { cat = i; page = 0; render(); });
     // 年級切換：直向在分頁上方「‹ 一年級 ›」；橫向在左側欄，上下箭嘴夾直排年級名（兩種都放，CSS 依方向顯示）
     S.tabs.prepend(
       el("div.vn_year.vn_year_h", {},
@@ -238,7 +238,6 @@ function openGallery() {
         tap(el("span.ar.dn" + (multi ? "" : ".off")), () => yearPick(1))));
     S.foot.querySelector(".vn_pager")?.remove();
     S.body.innerHTML = "";
-    if (empty) { S.body.append(soonBox()); return; }
     const C = cats[cat], pages = Math.max(1, Math.ceil(C.list.length / 6));
     page = Math.min(page, pages - 1);
     const grid = el("div.vn_cg_grid");
@@ -259,7 +258,9 @@ function openGallery() {
       el("span.vn_pg_no", { text: `${page + 1} / ${pages}` }),
       tap(el("span.vn_pg_btn" + (page >= pages - 1 ? ".off" : ""), { text: "›" }), () => { if (page < pages - 1) { page++; audio.uiSfx("ui_page"); render(); } }),
       el("span.vn_pg_dots", { html: Array.from({ length: pages }, (_, i) => `<i${i === page ? ' class="on"' : ""}></i>`).join("") }));
-    S.body.append(grid);
+    // 該年級沒有 CG：格子與頁碼照樣排版但隱藏，「尚未開放」疊在上面，版面尺寸和有圖的年級完全相同
+    if (empty) { grid.classList.add("ghost"); pager.classList.add("ghost"); S.body.append(el("div.vn_soon_wrap", {}, grid, soonBox())); }
+    else S.body.append(grid);
     S.foot.append(pager);                          // 頁碼與翻頁鈕放在底欄，緊接縮圖區下方
     if (DEBUG) {
       const d = el("div.vn_debug", { text: "測試用：" });

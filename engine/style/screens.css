@@ -805,3 +805,7 @@
 .vn_soon .em b { font-size: 110px; line-height: 1; color: var(--vn-wine); opacity: 0.8; font-weight: 700; text-shadow: 0 2px 0 rgba(255, 240, 200, 0.5); }
 .vn_soon .t { font-size: 34px; font-weight: 700; letter-spacing: 0.4em; padding-left: 0.4em; color: var(--vn-wine); }
 .vn_soon .s { font-size: 20px; letter-spacing: 0.2em; color: rgba(59, 42, 26, 0.55); }
+/* 圖鑑「尚未開放」：疊在隱藏的空白格子上，版面尺寸不因年級改變 */
+.vn_soon_wrap { position: relative; }
+.vn_soon_wrap .vn_soon { position: absolute; inset: 0; min-height: 0; }
+.vn_gallery .ghost { visibility: hidden; }
