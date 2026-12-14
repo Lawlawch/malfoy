@@ -169,7 +169,8 @@ function openChapters() {
   const S = ui.panel("儲思盆");
   sf.unlocked = sf.unlocked || {}; sf.unlocked[story.chapters[0].id] = 1;
   let yi = 0;
-  const CH_SLOTS = 12;   // 每個年級暫定 12 章：沒做好的顯示上鎖格
+  const CH_SLOTS = 12;
+  const TITLE_MAX = 10;   // 章名一行最多約 10 字（橫向、有已讀印章的格子）；超過時縮小字體保持一行（check_story 也會提醒）   // 每個年級暫定 12 章：沒做好的顯示上鎖格
   function render() {
     const multi = story.years.length > 1;
     S.tabs.innerHTML = "";
@@ -183,7 +184,7 @@ function openChapters() {
       const c = chs[i];
       const open = !!(c && c.ready && sf.unlocked[c.id]);
       if (!open) { list.append(el("div.vn_ch_row.locked", {}, el("span.lock", { html: LOCK_HTML }))); continue; }
-      const row = el("div.vn_ch_row", {}, el("span.no", { text: "第" + NUM_CN[c.n] + "章" }), el("span.nm", { text: c.title }), sf.done && sf.done[c.id] ? el("span.done", { "aria-label": "已讀", html: sealHtml() }) : null);
+      const row = el("div.vn_ch_row", {}, el("span.no", { text: "第" + NUM_CN[c.n] + "章" }), el("span.nm", { text: c.title, style: c.title.length > TITLE_MAX ? `font-size:${Math.max(18, Math.floor(26 * TITLE_MAX / c.title.length))}px` : "" }), sf.done && sf.done[c.id] ? el("span.done", { "aria-label": "已讀", html: sealHtml() }) : null);
       tap(row, async () => {
         preloadChapter(c.id);   // 點下某一章時才預載那一章（確認框與章名卡期間即可載完）
         const note = sf.head !== undefined && c.n > sf.head && !!(sf.chStart && sf.chStart[c.id]);   // 沿用舊時間線留下的進度
@@ -197,7 +198,7 @@ function openChapters() {
       });
       list.append(row);
     }
-    S.body.innerHTML = ""; S.body.append(list);
+    S.body.innerHTML = ""; S.body.append(chs.length ? list : soonBox());   // 這個年級一章都沒有：尚未開放
   }
   render();
 }
@@ -208,12 +209,36 @@ function openChapters() {
 function openGallery() {
   const S = ui.panel("圖鑑");
   S.root.classList.add("vn_gallery");
-  // 終結結局的圖（cg 欄位）只放在「結局 CG」，不在一般 CG 重複出現
+  // 終結結局的圖（cg 欄位）只放在「結局」分頁，不在一般 CG 重複出現
   const termCg = new Set(story.cgs.ending.filter((x) => x.cg).map((x) => x.cg));
-  const cats = [{ name: "一般", list: story.cgs.normal.filter((x) => !termCg.has(x.id)), flag: "cgsSeen", base: 0 }, { name: "結局", list: story.cgs.ending.filter((x) => !x.hidden), flag: "endings", base: 900 }, { name: "彩蛋", list: story.cgs.ending.filter((x) => x.hidden), flag: "endings", base: 1000 }];   // 結局 CG #901 起、彩蛋 #1001 起
-  let cat = 0, page = 0;
+  const yearOf = (ch) => (chapterById(ch) || {}).year;
+  // 年級 y 的三個分頁。編號：一年級 #1 起、二年級 #101 起……；一般 CG → 年級結局 → 終結 → 彩蛋，連續編號
+  function catsOf(y) {
+    const inY = (x) => (x.years || []).includes(y);
+    const normal = story.cgs.normal.filter((x) => !termCg.has(x.id) && yearOf(x.ch) === y);
+    const ends = story.cgs.ending.filter((x) => inY(x) && !x.hidden && !x.terminal).concat(story.cgs.ending.filter((x) => inY(x) && x.terminal));
+    const eggs = story.cgs.ending.filter((x) => inY(x) && x.hidden);
+    const base = (y - 1) * 100;
+    return [{ name: "一般", list: normal, flag: "cgsSeen", base }, { name: "結局", list: ends, flag: "endings", base: base + normal.length }, { name: "彩蛋", list: eggs, flag: "endings", base: base + normal.length + ends.length }];
+  }
+  let yi = 0, cat = 0, page = 0;
+  function yearPick(d) { const n = story.years.length; if (n < 2) return; yi = (yi + n + d) % n; cat = 0; page = 0; audio.uiSfx("ui_page"); render(); }
   function render() {
-    tabs(S, cats.map((c) => c.name), cat, (i) => { cat = i; page = 0; render(); });
+    const y = yi + 1, cats = catsOf(y), empty = cats.every((c) => !c.list.length), multi = story.years.length > 1;
+    tabs(S, empty ? [] : cats.map((c) => c.name), cat, (i) => { cat = i; page = 0; render(); });
+    // 年級切換：直向在分頁上方「‹ 一年級 ›」；橫向在左側欄，上下箭嘴夾直排年級名（兩種都放，CSS 依方向顯示）
+    S.tabs.prepend(
+      el("div.vn_year.vn_year_h", {},
+        tap(el("span.vn_year_arrow" + (multi ? "" : ".off"), { text: "‹" }), () => yearPick(-1)),
+        el("span.vn_year_name", { text: story.years[yi] }),
+        tap(el("span.vn_year_arrow" + (multi ? "" : ".off"), { text: "›" }), () => yearPick(1))),
+      el("div.vn_year_v", {},
+        tap(el("span.ar.up" + (multi ? "" : ".off")), () => yearPick(-1)),
+        el("span.nm", { text: story.years[yi] }),
+        tap(el("span.ar.dn" + (multi ? "" : ".off")), () => yearPick(1))));
+    S.foot.querySelector(".vn_pager")?.remove();
+    S.body.innerHTML = "";
+    if (empty) { S.body.append(soonBox()); return; }
     const C = cats[cat], pages = Math.max(1, Math.ceil(C.list.length / 6));
     page = Math.min(page, pages - 1);
     const grid = el("div.vn_cg_grid");
@@ -224,7 +249,7 @@ function openGallery() {
       else th.append(el("span.q", { text: "？" }));
       const item = el("div.vn_cg_item" + (got ? "" : ".locked"), {}, th, el("div.nm", { text: "#" + no + " " + (got ? it.name : "？？？") }));
       if (got) tap(item, () => viewCG(it, no));
-      else tap(item, () => { audio.uiSfx("ui_open"); ui.confirm({ title: "#" + no + " ？？？", sub: cgHint(it, cat), ok: "知道了", single: true }).then(() => audio.uiSfx("ui_close")); });
+      else tap(item, () => { audio.uiSfx("ui_open"); ui.confirm({ title: "#" + no + " ？？？", sub: cgHint(it, y), ok: "知道了", single: true }).then(() => audio.uiSfx("ui_close")); });
       grid.append(item);
     });
     // 不滿 6 張時補空格，縮圖區永遠是一整頁的高度，頁碼位置不會跳動
@@ -234,8 +259,7 @@ function openGallery() {
       el("span.vn_pg_no", { text: `${page + 1} / ${pages}` }),
       tap(el("span.vn_pg_btn" + (page >= pages - 1 ? ".off" : ""), { text: "›" }), () => { if (page < pages - 1) { page++; audio.uiSfx("ui_page"); render(); } }),
       el("span.vn_pg_dots", { html: Array.from({ length: pages }, (_, i) => `<i${i === page ? ' class="on"' : ""}></i>`).join("") }));
-    S.body.innerHTML = ""; S.body.append(grid);
-    S.foot.querySelector(".vn_pager")?.remove();
+    S.body.append(grid);
     S.foot.append(pager);                          // 頁碼與翻頁鈕放在底欄，緊接縮圖區下方
     if (DEBUG) {
       const d = el("div.vn_debug", { text: "測試用：" });
@@ -245,17 +269,17 @@ function openGallery() {
   }
   render();
 }
-// 未解鎖格子的提示：一般 CG 看 ch（該章讀完）；結局／終結／彩蛋看 years（任一年級的最後一章讀完）。沒讀完顯示「？？？」
-function cgHint(it, cat) {
-  const done = (id) => !!(sf.done && sf.done[id]);
-  const lastOf = (y) => story.chapters.filter((c) => c.year === y).reduce((a, c) => (!a || c.n > a.n ? c : a), null);
-  const open = cat === 0 ? !!it.ch && done(it.ch) : (it.years || []).some((y) => { const c = lastOf(y); return c && done(c.id); });
+// 該年級還沒有任何 CG／章節時的「尚未開放」
+function soonBox() { return el("div.vn_soon", {}, el("div.em", {}, el("b", { text: "？" })), el("div.t", { text: "尚未開放" }), el("div.s", { text: "記憶仍在沉睡" })); }
+// 未解鎖格子的提示：該年級達成任一年級結局（不含終結、彩蛋）後才顯示，否則「？？？」。必得的 CG 沒寫 hint，顯示通用句
+function cgHint(it, y) {
+  const open = story.cgs.ending.some((e) => !e.terminal && !e.hidden && (e.years || []).includes(y) && sf.endings && sf.endings[e.id]);
   return open ? (it.hint || "再讀一次這一章，就會遇見") : "？？？";
 }
 // 圖鑑與年級結算的 CG 縮圖：載入成功後套上圖檔與焦點（story.js cgs 的 pos）
 const imgId = (it) => it.cg || it.id;   // 結局項目可用 cg 欄位指定要顯示的圖（終結結局）
 function tryImg(id, ok) { const u = `./assets/cg/${id}.webp`, im = new Image(); im.onload = () => ok(u); im.src = u; }
-function cgPos(id) { const c = [...story.cgs.normal, ...story.cgs.ending].find((x) => x.id === id); return (c && c.pos) || "50% 50%"; }
+function cgPos(id) { const c = [...story.cgs.normal, ...story.cgs.ending].find((x) => x.id === id); return (c && ((!G.land && c.posP) || c.pos)) || "50% 50%"; }   // 直向可另設 posP
 /* CG 檢視：預設「遊戲畫面」（橫向 16:9、直向 9:16，依焦點裁切，跟劇情中一致），可切換「原圖」（方框完整原圖）
    每次打開都從遊戲畫面開始。關閉：✕、Esc、點圖框外的暗處；點圖片本身不關閉 */
 const CG_ICON_ORIG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="5" width="14" height="14" rx="1"/></svg>';

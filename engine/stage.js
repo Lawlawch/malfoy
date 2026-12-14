@@ -14,7 +14,7 @@ export function initStage(root) {
   cgLayer = el("div#cgl.cgl", {}, el("span.ph"));
   tagEl = el("div#vn_tag");                       // 左上角角標（@tag）
   root.append(bgA, bgB, layer, cgLayer, tagEl);
-  G.onResize.push(() => relayout(currentState, 0));
+  G.onResize.push(() => { relayout(currentState, 0); if (currentState.cg) cgLayer.style.backgroundPosition = cgPos(currentState.cg); });
 }
 
 let currentState = { bg: "", charas: [] };
@@ -168,7 +168,8 @@ export async function hideAll(state, fade, sink) {
 /* ---------- 劇情 CG：蓋住背景與立繪，對話框在上面。沒有圖檔時顯示佔位畫面與 CG 名稱 ---------- */
 function cgName(id) { const c = [...story.cgs.normal, ...story.cgs.ending].find((x) => x.id === id); return c ? c.name : id; }
 // CG 焦點：story.js 的 cgs 可加 pos（例如 "50% 15%"），裁切時以這一點為準；沒寫就置中
-export function cgPos(id) { const c = [...story.cgs.normal, ...story.cgs.ending].find((x) => x.id === id); return (c && c.pos) || "50% 50%"; }
+// 直向可另設 posP（直向裁切左右，常需要水平焦點不同）；沒寫就沿用 pos
+export function cgPos(id) { const c = [...story.cgs.normal, ...story.cgs.ending].find((x) => x.id === id); return (c && ((!G.land && c.posP) || c.pos)) || "50% 50%"; }
 function cgFrac(id) { const m = cgPos(id).match(/([\d.]+)%\s+([\d.]+)%/); return m ? [m[1] / 100, m[2] / 100] : [0.5, 0.5]; }
 function paintCg(id, im) {
   cgLayer.style.backgroundImage = im ? `url("${cgUrl(id)}")` : "";

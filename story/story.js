@@ -64,8 +64,8 @@ export const characters = {
 export const speakers = { "德思禮姨丈": "unknown", "佛地魔": "unknown" };   // 哈利已登記在 characters（不顯示頭像）
 
 // 圖鑑（圖檔放 assets/cg/<id>.webp，沒有圖時顯示佔位）
-// ch：CG 出現的章節；hint：圖鑑提示（未解鎖、該章已讀完時點格子顯示；沒有 hint 時顯示通用句）。結局的 years：有這個結局的年級，該年級最後一章讀完才顯示提示
-// pos：CG 裁切焦點（"水平% 垂直%"，預設 "50% 50%"）。CG 是方圖，橫向會裁上下、直向會裁左右，焦點決定保留哪一塊；由 Claude Code 決定，原則是橫向、直向都盡可能保持人物完整
+// ch：CG 出現的章節（決定歸在哪個年級）；hint：圖鑑提示（該年級達成任一年級結局後，點未解鎖格子顯示；沒有 hint 時顯示通用句）。結局的 years：有這個結局的年級
+// pos：CG 裁切焦點（"水平% 垂直%"，預設 "50% 50%"）。CG 是方圖，橫向會裁上下、直向會裁左右，焦點決定保留哪一塊；由 Claude Code 決定，原則是橫向、直向都盡可能保持人物完整。posP：直向另設的焦點（直向裁左右，常需要不同的水平焦點），沒寫就用 pos
 export const cgs = {
   normal: [
     { id: "cg_robeshop", ch: "ch1_01", name: "長袍店的初遇", pos: "50% 10%" },
@@ -93,7 +93,7 @@ export const cgs = {
     { id: "cg_cracker", ch: "ch1_08", hint: "在空蕩蕩的長桌旁，與她共度聖誕晚宴",  name: "拉炮裡的花帽子", pos: "50% 0%" },
     { id: "cg_xmas", ch: "ch1_08", hint: "她回家過聖誕節，但寄了聖誕禮物給你",     name: "聖誕節早晨的禮物", pos: "50% 95%" },
     { id: "cg_mirror", ch: "ch1_08",   name: "意若思鏡", pos: "50% 20%" },
-    { id: "cg_cloak", ch: "ch1_08", hint: "再去看那面鏡子時，帶她一起去",    name: "斗篷下的兩人", pos: "40% 15%" },
+    { id: "cg_cloak", ch: "ch1_08", hint: "再去看那面鏡子時，帶她一起去",    name: "斗篷下的兩人", pos: "40% 15%", posP: "55% 15%" },
     { id: "cg_mirror_her", ch: "ch1_08", hint: "鏡中映出的，是她內心的渴望", name: "鏡前的她", pos: "40% 3%" },
     { id: "cg_snowball", ch: "ch1_08", hint: "留校的聖誕節，和她打一場雪仗", name: "雪仗", pos: "50% 12%" },
     { id: "cg_norbert", ch: "ch1_09",  name: "破殼的蘿蔔", pos: "50% 73%" },

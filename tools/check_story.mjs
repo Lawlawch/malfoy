@@ -57,6 +57,7 @@ for (const ch of story.chapters.filter((c) => c.ready)) {
       for (const d of dirs) if (!fs.existsSync(path.join(root, "assets/chara", d, c.face + ".webp"))) warn.push({ line: c.line, msg: `立繪不存在：assets/chara/${d}/${c.face}.webp` });
     }
   }
+  if ([...ch.title].length > 10) warn.push({ line: 0, msg: `章名「${ch.title}」${[...ch.title].length} 字，超過 10 字：儲思盆會縮小字體才放得下，請劇本聊天室改短` });
   // 年級最後一章：要有 @ending（年級結算頁顯示這一輪的結局 CG 與標題）
   const i = story.chapters.indexOf(ch), nx = story.chapters[i + 1];
   if ((!nx || nx.year !== ch.year) && !r.cmds.some((c) => c.op === "unlock" && c.kind === "ending")) warn.push({ line: 0, msg: "這是年級最後一章，但沒有 @ending：年級結算頁會沒有結局 CG" });

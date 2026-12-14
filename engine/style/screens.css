@@ -780,3 +780,28 @@
 }
 #game textarea.vn_code { -webkit-touch-callout: default; }
 .vn_cfg_foot .vn_scr_msg:empty { display: none; }
+
+/* ---------- v1.7.0 圖鑑年級切換：直向在分頁上方「‹ 一年級 ›」；橫向在左側欄，上下箭嘴夾直排年級名 ---------- */
+.vn_gallery .vn_year_h { padding-bottom: 4px; }
+.vn_year_v { display: none; }
+.land .vn_gallery .vn_year_h { display: none; }
+.land .vn_gallery .vn_year_v { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 6px 0 44px; }   /* 和下方分類鈕同一條中線；與分類鈕之間留空 */
+.vn_year_v .ar { width: 60px; height: 34px; display: flex; align-items: center; justify-content: center; cursor: pointer; user-select: none; touch-action: manipulation; }
+.vn_year_v .ar::before { content: ""; width: 16px; height: 16px; border: solid var(--vn-ink); border-width: 3px 3px 0 0; }
+.vn_year_v .up::before { transform: translateY(4px) rotate(-45deg); }
+.vn_year_v .dn::before { transform: translateY(-4px) rotate(135deg); }
+.vn_year_v .ar.off { opacity: 0.25; cursor: default; }
+.vn_year_v .nm { writing-mode: vertical-rl; font-size: 38px; font-weight: 700; letter-spacing: 0.15em; color: var(--vn-ink); line-height: 1; }
+
+/* ---------- v1.7.0 尚未開放（圖鑑、儲思盆：該年級還沒有 CG／章節）---------- */
+.vn_soon { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; min-height: 440px; gap: 14px; }
+.port .vn_soon { min-height: 1000px; }
+.vn_soon .em { position: relative; width: 170px; height: 170px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle, rgba(201, 162, 74, 0.18), rgba(201, 162, 74, 0) 70%);
+  box-shadow: inset 0 0 0 2px rgba(138, 106, 31, 0.55), inset 0 0 0 9px rgba(201, 162, 74, 0.12), inset 0 0 0 11px rgba(138, 106, 31, 0.35); }
+.vn_soon .em::before, .vn_soon .em::after { content: "✦"; position: absolute; font-size: 18px; color: #b08a3a; top: 50%; transform: translateY(-50%); }
+.vn_soon .em::before { left: -30px; }
+.vn_soon .em::after { right: -30px; }
+.vn_soon .em b { font-size: 110px; line-height: 1; color: var(--vn-wine); opacity: 0.8; font-weight: 700; text-shadow: 0 2px 0 rgba(255, 240, 200, 0.5); }
+.vn_soon .t { font-size: 34px; font-weight: 700; letter-spacing: 0.4em; padding-left: 0.4em; color: var(--vn-wine); }
+.vn_soon .s { font-size: 20px; letter-spacing: 0.2em; color: rgba(59, 42, 26, 0.55); }
