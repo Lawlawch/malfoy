@@ -4,6 +4,8 @@
 import * as story from "../story/story.js";
 
 export const SAVE_FORMAT = 1;                     // 存檔資料結構的版本：只有結構改了才升（不同的無法讀取）
+// 版本號：首頁右下角顯示。每次推送與 README 標題同步
+export const VERSION = "v1.7.2";
 export const DEBUG = /[?&]debug=1(&|$)/.test(location.search || "");
 export { story };
 

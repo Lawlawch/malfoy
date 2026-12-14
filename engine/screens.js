@@ -1,7 +1,7 @@
 /* =============================================================
    screens.js  首頁、存檔／讀檔、儲思盆、圖鑑、設定、過渡畫面、章節完結、年級結算
    ============================================================= */
-import { G, $, el, tap, sf, saveSf, db, cfg, CFG_DEF, fontPx, story, chapterById, chapterLabel, NUM_CN, DEBUG } from "./core.js";
+import { G, $, el, tap, sf, saveSf, db, cfg, CFG_DEF, fontPx, story, chapterById, chapterLabel, NUM_CN, DEBUG, VERSION } from "./core.js";
 import * as ui from "./ui.js";
 import * as audio from "./audio.js";
 import * as backup from "./backup.js";
@@ -39,7 +39,7 @@ export function showHome(panelName) {
   $("#vn_end")?.remove();
   const items = [];
   if (hasContinue()) items.push(["continue", "繼續"]);
-  items.push(["new", "新遊戲"], ["load", "讀檔"], ["chapters", "儲思盆"], ["gallery", "圖鑑"], ["config", "設定"]);
+  items.push(["new", "新遊戲"], ["load", "讀檔"], ["chapters", "儲思盆"], ["gallery", "圖鑑"], ["config", "設定"], ["credits", "鳴謝"]);
   const menu = el("div.menu");
   items.forEach(([a, label]) => menu.append(tap(el("div.item", { "data-a": a, text: label }), () => homeAction(a))));
   const img = (n, c) => el("img" + (c ? "." + c : ""), { src: HOME + n + ".webp", alt: "", draggable: "false" });
@@ -54,7 +54,8 @@ export function showHome(panelName) {
     el("div.hl.hvig"),
     ...lv.slice(3),                                                    // 立繪前方的光葉
     el("div.ttl", {}, el("div.fr", {}, img("title_frame"), el("div.t1", { text: "鉑金色的馬份" })), el("div.sub", { text: "DRACONIA'S STORY" })),
-    menu);
+    menu,
+    el("div.hver", { text: VERSION }));
   G.root.append(h);
   blinkLoop(ch);
   // 轉向時才切換另一張首頁背景，避免開機同時把橫直兩張大圖都解碼進記憶體
@@ -99,7 +100,7 @@ async function homeAction(a) {
 export function openPanel(name) {
   $("#vn_boot")?.remove();   // 秒開面板時立即清掉仍在淡出的開機畫面，避免三層全螢幕疊加
   stopAutoSkip();
-  ({ save: () => openSaveLoad("save"), load: () => openSaveLoad("load"), chapters: openChapters, gallery: openGallery, config: openConfig })[name]?.();
+  ({ save: () => openSaveLoad("save"), load: () => openSaveLoad("load"), chapters: openChapters, gallery: openGallery, config: openConfig, credits: openCredits })[name]?.();
 }
 
 /* =============================================================
@@ -269,6 +270,23 @@ function openGallery() {
     }
   }
   render();
+}
+/* 鳴謝：只列授權規定必須標註作者的素材（目前是 CC BY 效果音，見 assets/sound/CREDITS.md）；新增 CC BY 素材時要補上 */
+const CREDITS = [
+  ["效果音", [
+    ["applause", "Littleboot（Freesound #198091）CC BY 4.0"],
+    ["cheer", "Johanneskristjansson（Freesound #371339）CC BY 3.0"],
+    ["troll_roar", "Sea Fury（Freesound #48688）CC BY 3.0"],
+    ["unlock", "digifishmusic（Freesound #43707）CC BY 4.0"]]],
+];
+function openCredits() {
+  const S = ui.panel("鳴謝");
+  S.root.classList.add("vn_credits");
+  S.tabs.remove();
+  CREDITS.forEach(([sec, rows]) => {
+    S.body.append(el("div.vn_cfg_sec", { text: sec }));
+    rows.forEach(([a, b]) => S.body.append(el("div.vn_cr_row", {}, el("span.a", { text: a }), el("span.b", { text: b }))));
+  });
 }
 // 該年級還沒有任何 CG／章節時的「尚未開放」
 function soonBox() { return el("div.vn_soon", {}, el("div.em", {}, el("b", { text: "？" })), el("div.t", { text: "尚未開放" }), el("div.s", { text: "記憶仍在沉睡" })); }

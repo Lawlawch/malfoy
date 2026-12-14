@@ -809,3 +809,15 @@
 .vn_soon_wrap { position: relative; }
 .vn_soon_wrap .vn_soon { position: absolute; inset: 0; min-height: 0; }
 .vn_gallery .ghost { visibility: hidden; }
+/* 設定的項目名稱與數值用淺一點的棕色，和面板標題區分 */
+.vn_cfg_row .lb, .vn_cfg_row .val { color: #42261a; }
+/* 首頁版本號：右下角小字，淡金色 */
+#vn_home .hver { position: absolute; right: 26px; bottom: 18px; z-index: 5; font-size: 18px; letter-spacing: 0.12em; color: rgba(240, 217, 154, 0.6); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); pointer-events: none; }
+/* 鳴謝 */
+.vn_credits .vn_cfg_sec { margin-top: 18px; }
+.vn_credits .vn_cfg_sec:first-child { margin-top: 4px; }
+.vn_cr_row { display: flex; gap: 24px; padding: 10px 6px; border-bottom: 1px solid rgba(78, 46, 18, 0.22); font-size: 22px; color: #42261a; }
+.vn_cr_row .a { flex: 0 0 200px; font-weight: 700; }
+.vn_cr_row .b { flex: 1 1 auto; }
+.port .vn_cr_row { flex-direction: column; gap: 4px; }
+.port .vn_cr_row .a { flex: none; }
