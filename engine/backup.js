@@ -7,6 +7,7 @@
 import { sf, saveSf, db } from "./core.js";
 import { P } from "./player.js";
 import * as stage from "./stage.js";
+import { gunzip } from "./inflate.js";
 
 const PREFIX = "DCS1:", VER = 1;
 
@@ -25,16 +26,25 @@ export async function exportCode() {
   return PREFIX + toB64(buf);
 }
 
-// 解碼並檢查；壞掉的代碼回傳 null（不寫入任何東西）
+// 解碼並檢查。成功回傳 { d }；失敗回傳 { err: 原因 }（不寫入任何東西）
+// 只保留 base64 字元（貼上時可能混入零寬空格、換行等看不見的字元）
+// 解壓先用瀏覽器內建的 DecompressionStream，失敗或不支援時改用 inflate.js
 export async function decodeCode(code) {
-  try {
-    const s = String(code || "").replace(/\s+/g, "");
-    if (!s.startsWith(PREFIX)) return null;
-    const res = await gzip(fromB64(s.slice(PREFIX.length)), "unzip");
-    const d = JSON.parse(await res.text());
-    if (!d || d.v !== VER || typeof d.sf !== "object" || typeof d.meta !== "object" || typeof d.snap !== "object") return null;
-    return d;
-  } catch (e) { return null; }
+  const raw = String(code || "");
+  const i = raw.indexOf(PREFIX);
+  if (i < 0) return { err: raw.trim() ? "開頭不是存檔代碼" : "沒有貼上代碼" };
+  const b64 = raw.slice(i + PREFIX.length).replace(/[^A-Za-z0-9+/=]/g, "");
+  let bytes;
+  try { bytes = fromB64(b64); } catch (e) { return { err: "代碼不完整（長度 " + b64.length + "）" }; }
+  let text = null;
+  try { text = await (await gzip(bytes, "unzip")).text(); } catch (e) {}
+  if (text === null) {
+    try { text = new TextDecoder().decode(gunzip(bytes)); } catch (e) { return { err: "解壓失敗，代碼可能不完整（長度 " + b64.length + "）" }; }
+  }
+  let d;
+  try { d = JSON.parse(text); } catch (e) { return { err: "內容格式錯誤" }; }
+  if (!d || d.v !== VER || typeof d.sf !== "object" || typeof d.meta !== "object" || typeof d.snap !== "object") return { err: "代碼版本不符" };
+  return { d };
 }
 
 // 取代目前的系統檔與全部存檔，之後由呼叫端重新載入頁面
