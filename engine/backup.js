@@ -31,7 +31,7 @@ export async function exportCode() {
 // 解壓先用瀏覽器內建的 DecompressionStream，失敗或不支援時改用 inflate.js
 export async function decodeCode(code) {
   const raw = String(code || "");
-  const i = raw.indexOf(PREFIX);
+  const i = raw.toUpperCase().indexOf(PREFIX);   // iPhone 貼上時可能把開頭改成小寫「dcs1:」，前綴不分大小寫
   if (i < 0) return { err: raw.trim() ? "開頭不是存檔代碼" : "沒有貼上代碼" };
   const b64 = raw.slice(i + PREFIX.length).replace(/[^A-Za-z0-9+/=]/g, "");
   let bytes;

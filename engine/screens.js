@@ -385,17 +385,21 @@ function openConfig() {
     saveSf(); audio.applyVolumes(); audio.uiSfx("ui_save"); render();
   })));
 }
-const codeBox = (attrs) => el("textarea.vn_code", { spellcheck: "false", autocomplete: "off", ...attrs });
+const codeBox = (attrs) => el("textarea.vn_code", { spellcheck: "false", autocomplete: "off", autocorrect: "off", autocapitalize: "off", ...attrs });
 async function exportSave() {
   audio.uiSfx("ui_open");
   let code = "";
   try { code = await backup.exportCode(); } catch (e) { ui.toast("無法產生存檔代碼"); return; }
   const ta = codeBox({ readonly: "readonly" }); ta.value = code;
-  const ok = await ui.confirm({ title: "匯出存檔", sub: "複製這串代碼，貼到備忘錄或訊息裡保存。\n換裝置時，在「匯入存檔」貼上即可。", node: ta, ok: "複製代碼", cancel: "關閉" });
-  if (!ok) { audio.uiSfx("ui_close"); return; }
+  // 在按鈕的點擊事件裡直接複製：先選取畫面上的代碼框用 execCommand，再用 clipboard API 補一次
   let copied = false;
-  try { await navigator.clipboard.writeText(code); copied = true; } catch (e) {}
-  if (!copied) { const t = codeBox(); t.value = code; G.root.append(t); t.focus(); t.select(); t.setSelectionRange(0, code.length); try { copied = document.execCommand("copy"); } catch (e) {} t.remove(); }
+  const copy = () => {
+    try { ta.focus(); ta.select(); ta.setSelectionRange(0, code.length); copied = document.execCommand("copy"); } catch (e) {}
+    try { navigator.clipboard?.writeText(code).then(() => { copied = true; }, () => {}); } catch (e) {}
+  };
+  const ok = await ui.confirm({ title: "匯出存檔", sub: "複製這串代碼，貼到備忘錄或訊息裡保存。\n換裝置時，在「匯入存檔」貼上即可。", node: ta, ok: "複製代碼", cancel: "關閉", onOk: copy });
+  if (!ok) { audio.uiSfx("ui_close"); return; }
+  await new Promise((r) => setTimeout(r, 300));     // 等 clipboard API 的結果
   audio.uiSfx(copied ? "ui_save" : "ui_close");
   ui.toast(copied ? "已複製代碼" : "無法自動複製，請長按代碼手動複製");
 }
@@ -404,7 +408,7 @@ async function importSave() {
   const ta = codeBox({ placeholder: "在這裡貼上代碼" });
   if (!(await ui.confirm({ title: "匯入存檔", sub: "貼上之前匯出的代碼。", node: ta, ok: "匯入", cancel: "取消" }))) { audio.uiSfx("ui_close"); return; }
   const { d, err } = await backup.decodeCode(ta.value);
-  if (!d) { audio.uiSfx("ui_close"); ui.toast("代碼無法辨識：" + err); return; }
+  if (!d) { audio.uiSfx("ui_close"); ui.toast("代碼無法辨識：" + err + (ta.value.trim() ? "（貼上的開頭：" + ta.value.trim().slice(0, 12) + "）" : "")); return; }
   if (!(await ui.confirm({ title: "確定匯入？", sub: "匯入會取代目前所有存檔與進度，無法復原。", ok: "匯入", cancel: "取消" }))) { audio.uiSfx("ui_close"); return; }
   await backup.applyBackup(d);
   location.reload();

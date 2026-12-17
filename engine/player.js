@@ -288,6 +288,7 @@ async function exec(c, token) {
       capture(P.pc, ui.currentLine());
       P.lastChoice = noLc(P.snap);
       P.atChoice = true;
+      const keepAuto = P.auto;                                           // 自動播放中遇到選項：選完後繼續自動播放（略過則照舊停止）
       stopAutoSkip();                                                    // （同時更新「回溯」按鈕）
       commitAutosave();                                                  // 進入選項：寫入自動存檔
       saveSf();
@@ -296,6 +297,7 @@ async function exec(c, token) {
       P.atChoice = false;
       const o = c.opts[i];
       applyFx(o.fx);
+      if (keepAuto && !P.skip) P.auto = true;
       syncTools();
       ui.clearLine();
       return P.script.labels[o.target];

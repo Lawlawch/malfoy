@@ -186,6 +186,7 @@ export function toast(text) {
 }
 
 // confirm({title, sub, node, ok, cancel, single})：node＝放在說明下方的額外元素（例如輸入框） → Promise<boolean>
+// o.onOk：按確定時在點擊當下同步執行（iPhone 的複製到剪貼簿必須在點擊事件裡直接呼叫，await 之後會失效）
 export function confirm(o) {
   return new Promise((resolve) => {
     $("#vn_confirm")?.remove();
@@ -197,7 +198,7 @@ export function confirm(o) {
         o.node || null,
         el("div.vn_cf_btns", {},
           o.single ? null : tap(el("span.vn_cf_btn.vn_cf_no", { text: o.cancel || "取消" }), () => close(false)),
-          tap(el("span.vn_cf_btn.vn_cf_yes", { text: o.ok || "確定" }), () => close(true)))));
+          tap(el("span.vn_cf_btn.vn_cf_yes", { text: o.ok || "確定" }), () => { o.onOk?.(); close(true); }))));
     box.dataset.esc = "no";
     G.root.append(box);
   });
