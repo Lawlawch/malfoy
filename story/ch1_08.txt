@@ -5,6 +5,7 @@
 @outfit draconia winter
 @outfit ron winter
 @outfit hermione winter
+@outfit pansy winter
 @scene y1c8_hall
 @bgm daily
 @bg great_hall_day

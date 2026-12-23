@@ -8,6 +8,7 @@
 @outfit neville gryffindor
 @outfit crabbe slytherin
 @outfit goyle slytherin
+@outfit pansy slytherin
 @scene y1c6_pitch
 @bgm daily
 @bg quidditch_pitch_sunset

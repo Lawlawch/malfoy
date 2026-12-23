@@ -8,6 +8,7 @@
 @outfit neville gryffindor
 @outfit crabbe slytherin
 @outfit goyle slytherin
+@outfit pansy slytherin
 @scene y1c5_midnight
 @bgm night
 @if c4_go == 1

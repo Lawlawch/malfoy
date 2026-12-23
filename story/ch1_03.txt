@@ -11,6 +11,7 @@
 @outfit neville gryffindor
 @outfit crabbe slytherin
 @outfit goyle slytherin
+@outfit pansy slytherin
 @wait 300
 #
 第二天早上，我是被榮恩的鼾聲吵醒的。

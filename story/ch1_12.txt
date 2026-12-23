@@ -5,6 +5,7 @@
 @outfit draconia slytherin
 @outfit ron gryffindor
 @outfit hermione gryffindor
+@outfit pansy slytherin
 @scene y1c12_hospital
 @bgm stop fade=3000
 @bg hospital_wing
@@ -605,7 +606,7 @@
 我看著那扇門，想了很久。
 @endif
 @bgm warm
-@show hagrid sad
+@show hagrid cry
 #
 傍晚，海格來了。他一走進病房，眼淚就掉了下來。
 #海格

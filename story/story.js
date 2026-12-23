@@ -23,10 +23,10 @@ export const years = ["一年級", "二年級", "三年級", "四年級"];
 // 角色。id = 立繪資料夾名（assets/chara/<id>/<表情>.webp，規格見 docs/sprite_spec.md）與頭像檔名（assets/avatar/<id>.png）
 export const characters = {
   // outfits：有這一欄的角色立繪放在 assets/chara/<角色>/<服裝>/<表情>.webp，劇本用 @outfit 切換（跨場景、跨章節沿用）；outfit：預設服裝
-  draconia: { name: "馬份",     faces: ["normal", "happy", "sad", "angry", "disdain", "shy", "surprised", "smug", "panic", "cute", "cry"], outfits: ["casual", "slytherin", "winter"], outfit: "casual" },   // casual 貴族服（便服）（入學前到分院前）、slytherin 史萊哲林校服（分院後）、winter 冬裝（史萊哲林校服＋頸巾，表情同校服）
+  draconia: { name: "馬份",     faces: ["normal", "happy", "sad", "angry", "disdain", "shy", "surprised", "smug", "panic", "cute", "cry", "flustered"], outfits: ["casual", "slytherin", "winter", "quidditch", "harry_scarf"], outfit: "casual" },   // casual 貴族服（便服）（入學前到分院前）、slytherin 史萊哲林校服（分院後）、winter 冬裝（史萊哲林校服＋頸巾）、quidditch 史萊哲林球隊服、harry_scarf 校服＋哈利的葛來分多圍巾；五套表情相同
   ron:      { name: "榮恩",     faces: ["normal", "happy", "sad", "angry", "surprised", "disdain", "shy", "panic"], outfits: ["casual", "gryffindor", "winter"], outfit: "casual" },   // casual 便服（分院前）、gryffindor 葛來分多校服、winter 冬裝（校服＋頸巾）
-  hermione: { name: "妙麗",     faces: ["normal", "happy", "sad", "angry", "shy", "surprised", "cry", "panic"], outfits: ["casual", "gryffindor", "winter"], outfit: "casual" },   // casual 便服（分院前）、gryffindor 葛來分多校服、winter 冬裝（校服＋頸巾）
-  hagrid:   { name: "海格",     faces: ["normal", "happy", "sad"], scale: 1 },   // scale：立繪縮放倍率（預設 1），高大的角色往上長（原 1.15，頭會被裁切，暫時改回 1）
+  hermione: { name: "妙麗",     faces: ["normal", "happy", "sad", "angry", "shy", "surprised", "cry", "panic", "disdain"], outfits: ["casual", "gryffindor", "winter"], outfit: "casual" },   // casual 便服（分院前）、gryffindor 葛來分多校服、winter 冬裝（校服＋頸巾）
+  hagrid:   { name: "海格",     faces: ["normal", "happy", "sad", "cry"], outfits: ["adult"], outfit: "adult", scale: 1 },   // adult 成年（現時）；二年級第七章的少年 young 有圖後再加。scale：立繪縮放倍率（預設 1），高大的角色往上長（原 1.15，頭會被裁切，暫時改回 1）
   molly:    { name: "茉莉", faces: ["normal"] },
   ollivander: { name: "奧利凡德", faces: ["normal"] },
   malkin:   { name: "摩金夫人", faces: ["normal"] },
@@ -34,18 +34,18 @@ export const characters = {
   goyle:    { name: "高爾",     faces: ["normal"], outfits: ["casual", "slytherin"], outfit: "casual" },
   mcgonagall:  { name: "麥教授",   faces: ["normal", "angry"] },
   sorting_hat: { name: "分類帽",   faces: ["normal"] },
-  neville:     { name: "奈威",     faces: ["normal", "happy", "sad", "cry", "panic"], outfits: ["casual", "gryffindor"], outfit: "casual" },
-  fred:        { name: "弗雷",     faces: ["normal"], outfits: ["casual", "gryffindor"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 F）、gryffindor 葛來分多校服
-  george:      { name: "喬治",     faces: ["normal"], outfits: ["casual", "gryffindor"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 G）、gryffindor 葛來分多校服
+  neville:     { name: "奈威",     faces: ["normal", "happy", "sad", "cry", "panic"], outfits: ["casual", "gryffindor", "winter"], outfit: "casual" },   // casual 便服（分院前）、gryffindor 葛來分多校服、winter 冬裝（校服＋頸巾）
+  fred:        { name: "弗雷",     faces: ["normal", "angry"], outfits: ["casual", "gryffindor", "quidditch"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 F）、gryffindor 葛來分多校服、quidditch 葛來分多球隊服
+  george:      { name: "喬治",     faces: ["normal", "angry"], outfits: ["casual", "gryffindor", "quidditch"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 G）、gryffindor 葛來分多校服、quidditch 葛來分多球隊服；angry 跟弗雷共用五官
   dumbledore:  { name: "鄧不利多", faces: ["normal", "happy"] },
   percy:       { name: "派西",     faces: ["normal"] },
-  pansy:       { name: "潘西",     faces: ["normal", "happy", "sad", "angry", "smug", "disdain", "surprised", "panic", "cry"] },
-  snape:       { name: "石內卜",   faces: ["normal", "angry"] },
+  pansy:       { name: "潘西",     faces: ["normal", "happy", "sad", "angry", "smug", "disdain", "surprised", "panic", "cry"], outfits: ["slytherin", "winter"], outfit: "slytherin" },   // slytherin 史萊哲林校服、winter 冬裝（校服＋頸巾）
+  snape:       { name: "石內卜",   faces: ["normal", "angry", "disdain"] },
   hooch:       { name: "胡奇夫人", faces: ["normal"] },
   wood:        { name: "木透",     faces: ["normal"] },
   flitwick:    { name: "孚立維教授", faces: ["normal"] },
   quirrell:    { name: "奎若",   faces: ["normal", "evil", "angry", "panic"] },   // evil＝暴露陰謀後的邪惡表情
-  filch:       { name: "飛七",     faces: ["normal"] },
+  filch:       { name: "飛七",     faces: ["normal", "panic", "angry"], outfits: ["casual"], outfit: "casual" },   // casual 平常（肩上趴著拿樂絲太太）；二年級第三章的 nocat 沒抱貓有圖後再加
   firenze:     { name: "翡冷翠",   faces: ["normal"] },   // 人馬
   peeves:      { name: "皮皮鬼",   faces: ["normal"], alpha: 0.7 },   // alpha：立繪半透明（幽靈）
   nick:        { name: "差點沒頭的尼克", faces: ["normal"], alpha: 0.7 },   // 葛來分多的幽靈（第二章新增）

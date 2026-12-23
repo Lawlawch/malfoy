@@ -6,6 +6,7 @@
 @outfit ron gryffindor
 @outfit hermione gryffindor
 @outfit neville gryffindor
+@outfit pansy slytherin
 @scene y1c10_hall
 @bgm longing
 @bg great_hall_day

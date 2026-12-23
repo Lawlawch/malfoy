@@ -5,13 +5,15 @@
 @outfit draconia winter
 @outfit ron winter
 @outfit hermione winter
-@outfit neville gryffindor
+@outfit neville winter
+@outfit pansy winter
 @scene y1c9_return
 @bgm daily
 @bg entrance_hall_day
 @wait 300
 @outfit draconia winter
 @outfit ron winter
+@outfit neville winter
 #
 假期結束，學生們陸陸續續回到了學校。城堡裡又熱鬧了起來。
 @if c8_stay == 1
@@ -477,6 +479,8 @@
 @outfit draconia slytherin
 @outfit ron gryffindor
 @outfit hermione gryffindor
+@outfit neville gryffindor
+@outfit pansy slytherin
 #
 日子一天天過去，天氣慢慢暖和了起來。
 有一天，我們在圖書館裡碰到了海格。他抱著一疊書，一看到我們，就慌慌張張地藏到背後。
@@ -608,7 +612,7 @@
 #
 星期六午夜。
 我和妙麗披著隱形斗篷，一路摸黑來到了海格的小屋。
-@show hagrid sad
+@show hagrid cry
 海格已經把蘿蔔裝進一個大木箱裡了。
 他哭得一塌糊塗，還在箱子裡塞了一隻泰迪熊，怕牠路上寂寞。
 我真懷疑那隻泰迪熊撐不撐得到羅馬尼亞，恐怕半路就會被噴成焦炭。

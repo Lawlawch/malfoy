@@ -8,6 +8,7 @@
 @outfit neville gryffindor
 @outfit crabbe slytherin
 @outfit goyle slytherin
+@outfit pansy slytherin
 @scene y1c4_breakfast
 @bgm daily
 @bg gryffindor_common_day

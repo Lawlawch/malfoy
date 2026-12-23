@@ -8,6 +8,7 @@
 @outfit neville gryffindor
 @outfit crabbe slytherin
 @outfit goyle slytherin
+@outfit pansy winter
 @scene y1c7_hall
 @bgm curious
 @bg entrance_hall_day
@@ -15,6 +16,7 @@
 @outfit draconia winter
 @outfit ron winter
 @outfit hermione winter
+@outfit pansy winter
 #
 十一月一到，天氣突然冷了起來。
 學校四周的山巒轉為灰暗，湖面像一塊凍硬的鐵板。每天早上草地都結了白霜，城堡走廊也像冰窖一樣，大家都把學院圍巾裹得緊緊的。
