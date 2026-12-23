@@ -641,7 +641,7 @@
 #馬份
 @voice draconia_ch1_04_044
 「克拉。」
-@show crabbe
+@show crabbe normal
 #
 克拉在她身後點了點頭。
 @face draconia normal

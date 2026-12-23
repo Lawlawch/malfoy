@@ -42,8 +42,8 @@ const info = (p) => p.evaluate(() => { const P = window.VN.P; return { pc: P.pc,
     if (!back || now.f !== cur.f || now.boxes !== 1) bad++;
   }
   ok(bad === 0, `快速反覆「選擇→回溯」20 次：每次都回到同一個選項、數值相同（失敗 ${bad} 次）`);
-  // 4) 回溯中途返回標題，再繼續
-  await tap(p, '#choices.on .vn_opt'); await p.waitForTimeout(300);
+  // 4) 回溯中途返回標題，再繼續（等 500ms：選項剛出現的 0.35 秒內引擎不接受點擊）
+  await tap(p, '#choices.on .vn_opt', 500); await p.waitForTimeout(300);
   const target = await p.evaluate(() => window.VN.P.lastChoice && window.VN.P.lastChoice.pc);
   await tap(p, '#vn_toolbar [data-act=rewind]'); await tap(p, '.vn_cf_yes', 100);
   await p.evaluate(() => import('./engine/player.js').then((P) => P.quitToTitle()));

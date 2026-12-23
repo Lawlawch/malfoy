@@ -167,7 +167,7 @@
 「我是在扶你！你應該謝謝我才對！」
 #
 她瞪著我，臉從蒼白一路紅到了耳根。
-@show goyle
+@show goyle normal
 #高爾
 @voice goyle_ch1_02_001
 「……她剛才抓得很緊。」
@@ -698,7 +698,7 @@
 @face draconia cute
 @voice draconia_ch1_02_038
 「……有鄧不利多以外的卡片嗎？」
-@show crabbe
+@show crabbe normal
 #克拉
 @voice crabbe_ch1_02_001
 「……我要。」

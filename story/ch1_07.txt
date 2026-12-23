@@ -8,7 +8,6 @@
 @outfit neville gryffindor
 @outfit crabbe slytherin
 @outfit goyle slytherin
-@outfit pansy winter
 @scene y1c7_hall
 @bgm curious
 @bg entrance_hall_day
@@ -16,7 +15,6 @@
 @outfit draconia winter
 @outfit ron winter
 @outfit hermione winter
-@outfit pansy winter
 #
 十一月一到，天氣突然冷了起來。
 學校四周的山巒轉為灰暗，湖面像一塊凍硬的鐵板。每天早上草地都結了白霜，城堡走廊也像冰窖一樣，大家都把學院圍巾裹得緊緊的。
@@ -669,6 +667,7 @@
 @bgm draconia
 @bg pitch_passage
 @wait 300
+@outfit pansy winter
 #
 我換好衣服，最後一個走出更衣室。
 通道裡很安靜，看台上的歡呼聲隔著木板傳下來，悶悶的。

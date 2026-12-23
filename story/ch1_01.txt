@@ -6,6 +6,7 @@
 @bgm wonder
 @bg diagon_alley
 @wait 300
+@outfit hagrid adult
 #
 一個星期前，我還是德思禮家樓梯底下那個沒人在意的男孩。
 半夜裡，一個巨人撞破門，說我是巫師。直到現在，我都還覺得像在做夢。
@@ -1140,11 +1141,11 @@
 #馬份
 @voice draconia_ch1_01_091
 「不用跟她們說話，她們也沒什麼話好說。不過很可靠。」
-@show crabbe
+@show crabbe normal
 #克拉
 @voice crabbe_ch1_01_001
 「嗯。」
-@show goyle
+@show goyle normal
 #高爾
 @voice goyle_ch1_01_001
 「嗯。」
