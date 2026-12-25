@@ -1,5 +1,5 @@
 const H = require('./h.js');
-const OUT = process.argv[2], MODE = process.argv[3] || 'desktop';
+const OUT = H.outDir(process.argv[2]), MODE = process.argv[3] || 'desktop';
 const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) process.exitCode = 1; };
 const CASES = [
   ['第五章 路線A 三頭犬', 'ch1_05', { bond: 60, c4_go: 1 }, 'c5_fluffy', 'ch1_06', 'end_ward', '缺席的一年'],
@@ -56,23 +56,23 @@ const only = process.argv[4];
     ok(info.autoOp === 'choice' && JSON.stringify(info.autoF) === JSON.stringify(fChoice), '自動存檔改回觸發終結的選擇，數值與選擇前相同');
     // 回到上一個選擇
     await (await p.$('.se_btn[data-a=rewind]')).click();
-    await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 });
+    await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 });
     const st = await H.state(p);
     const shown = await p.$$eval('#choices.on .vn_opt', (es) => es.map((e) => e.textContent));
     ok(JSON.stringify(st.f) === JSON.stringify(fChoice) && JSON.stringify(shown) === JSON.stringify(optsAt), `回到上一個選擇：選項重新出現、旗標與羈絆回到選擇前（bond ${st.f.bond}）`);
     // 改選別的，把這一章玩完
     const r2 = await H.play(p, H.makePolicy({ targets: targets || {} }));
     const fin = await p.evaluate(async ([next, term]) => { const c = await import('./engine/core.js'); return { unlocked: !!c.sf.unlocked[next], hasTerm: c.sf.chStart && c.sf.chStart[next] && c.sf.chStart[next][term], f: c.sf.chStart && c.sf.chStart[next] }; }, [next, term]);
-    ok(r2.end.includes('chend') && fin.unlocked && fin.hasTerm !== H.TERMINAL_FX[term], `改選後正常玩完：下一章解鎖，旗標 ${term}=${fin.hasTerm}（不是終結值）`);
+    ok(r2.end.includes('chend') && fin.unlocked && ![].concat(H.TERMINAL_FX[term]).includes(fin.hasTerm), `改選後正常玩完：下一章解鎖，旗標 ${term}=${fin.hasTerm}（不是終結值）`);
     if (name.includes('山怪')) {
       ok(saved, '終結分支中途的手動存檔帶有「最近一次選擇」');
       await p.evaluate(() => import('./engine/player.js').then((P) => P.quitToTitle())); await p.waitForTimeout(800);
       await p.evaluate(() => import('./engine/player.js').then((P) => P.loadSnap(window.__save.snap)));
-      await p.waitForFunction(() => window.VN.P.inGame, null, { timeout: 10000 });
+      await p.waitForFunction(() => window.VN.P.inGame, null, { timeout: 30000 });
       const r3 = await H.play(p, () => 0);
       ok(r3.end.includes('term'), '讀回分支中途的存檔：照樣走到終結頁面');
       await (await p.$('.se_btn[data-a=rewind]')).click();
-      await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 });
+      await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 });
       const st2 = await H.state(p);
       ok(JSON.stringify(st2.f) === JSON.stringify(fChoice), '讀檔後的終結也能回到正確的選擇');
     }
@@ -83,9 +83,9 @@ const only = process.argv[4];
       await p.reload(); await p.waitForSelector('#vn_home .item');
       const cont = await p.evaluate(async () => { const P = await import('./engine/player.js'); return P.hasContinue(); });
       await p.evaluate(async () => { const P = await import('./engine/player.js'); P.doContinue(); });
-      await p.waitForSelector('#vn_end.term .se_btn[data-a=rewind]', { timeout: 10000 });
+      await p.waitForSelector('#vn_end.term .se_btn[data-a=rewind]', { timeout: 30000 });
       await p.waitForTimeout(500); await (await p.$('.se_btn[data-a=rewind]')).click();
-      await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 });
+      await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 });
       const st3 = await H.state(p);
       ok(cont && JSON.stringify(st3.f) === JSON.stringify(fChoice), '終結後重新整理網頁：「繼續」回到終結畫面，再按「回到上一個選擇」回到正確的選擇');
     }
@@ -95,15 +95,21 @@ const only = process.argv[4];
   // 圖鑑：結局分頁多三格、一般 CG 不重複
   const p = await H.newPage(b, MODE); await H.boot(p);
   await p.evaluate(async () => { const c = await import('./engine/core.js'); c.sf.endings = { end_ward: 1, end_death: 1 }; c.sf.cgsSeen = { cg_end_ward: 1 }; c.saveSf(); (await import('./engine/screens.js')).openPanel('gallery'); });
-  await p.waitForTimeout(800);
+  await p.waitForSelector('.vn_pg_no');
   const normalPages = await p.$eval('.vn_pg_no', (e) => e.textContent);
-  const normalNames = await p.evaluate(async () => { const c = await import('./engine/core.js'); return c.story.cgs.normal.length; });
+  // 頁數與編號從 story.js 算出來，CG 增減時不用改這裡
+  const want = await p.evaluate(async () => {
+    const { story } = await import('./engine/core.js'), y1 = (id) => (story.chapters.find((c) => c.id === id) || {}).year === 1, E = story.cgs.ending, terms = new Set(E.filter((e) => e.cg).map((e) => e.cg));
+    const nN = story.cgs.normal.filter((c) => y1(c.ch) && !terms.has(c.id)).length, nE = E.filter((e) => (e.years || []).includes(1) && !e.hidden && !e.terminal).length;
+    const T = E.filter((e) => (e.years || []).includes(1) && e.terminal);
+    return { nN, pages: '1 / ' + Math.ceil(nN / 6), names: T.map((e, i) => '#' + (nN + nE + i + 1) + ' ' + (['end_ward', 'end_death'].includes(e.id) ? e.name : '？？？')) };
+  });
   await p.locator('.vn_tab').nth(1).click(); await p.waitForTimeout(500);
   let names = await p.$$eval('.vn_cg_item .nm', (es) => es.map((e) => e.textContent));
   await p.locator('.vn_pg_btn').nth(1).click(); await p.waitForTimeout(500);
   names = names.concat(await p.$$eval('.vn_cg_item .nm', (es) => es.map((e) => e.textContent)));
   if (OUT) await p.screenshot({ path: `${OUT}/gallery_end_${MODE}.png` });
-  ok(normalPages === '1 / 7', `一般 CG 頁數 ${normalPages}（story.js 共 ${normalNames} 項，終結圖不重複列出）`);
-  ok(names.join('|').includes('#43 終結：缺席的一年') && names.join('|').includes('#44 終結：沒有活下來的男孩') && names.join('|').includes('#45 ？？？'), '結局 CG：' + names.filter((x) => x.trim()).join('、'));
+  ok(normalPages === want.pages, `一般 CG 頁數 ${normalPages}（一年級共 ${want.nN} 項，終結圖不重複列出）`);
+  ok(want.names.length === 3 && want.names.every((n) => names.includes(n)), '結局 CG（應有 ' + want.names.join('、') + '）：' + names.filter((x) => x.trim()).join('、'));
   await b.close();
 })();

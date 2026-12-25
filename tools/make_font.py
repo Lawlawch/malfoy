@@ -1,14 +1,15 @@
 # 重新產生字體分片：python3 tools/make_font.py
-# 來源：Noto Serif CJK TC（Regular / Bold）。把整套字型（約 4.4 萬字）切成約 60 個小檔（slice），
+# 來源：Noto Serif CJK TC（Regular / Bold）。把繁體中文範圍（Big5 約 1.3 萬字＋標點、假名、注音）切成 36 個小檔（slice），
 # 並產生 assets/font/fonts.css（每片一個 @font-face + unicode-range）。
 # 瀏覽器只會下載畫面上實際用到的字所在的分片，所以新增任何繁體字都不需要再重跑這支。
+# 但新字會散落在 a、b 分片，每多碰到一片就多下載約 0.35 MB；新增一個年級或大量台詞後重跑一次，新字就會收進常用的 s 分片（v1.8.0 時每章要下載 5～8 MB，重跑後約 3 MB）。
 # 另外產生 font/vn_preload.js：劇本與介面實際用字，開機時先預載這些分片。引擎在每章開始前也會先下載該章用到的字（player.js loadFonts），劇本更新後不重跑也不會閃字；字體未到時暫時留白（font-display: block），不會先用系統字體再換回來。
-import glob, os, shutil
+import glob, hashlib, os, shutil
 from fontTools.ttLib import TTCollection
 from fontTools import subset
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
-SRC = "/usr/share/fonts/opentype/noto/NotoSerifCJK-%s.ttc"
+SRC = os.environ.get("NOTO_SERIF", "/usr/share/fonts/opentype/noto/NotoSerifCJK-%s.ttc")   # Ubuntu 套件 fonts-noto-cjk；放在別處時用環境變數 NOTO_SERIF 指定（保留 %s）
 OUT = os.path.join(ROOT, "font")
 SL = os.path.join(OUT, "slices")
 
@@ -58,7 +59,7 @@ slices = [("base", base)]
 def chunk(name, lst, n):
     for i in range(0, len(lst), n):
         slices.append(("%s%02d" % (name, i // n), lst[i:i + n]))
-chunk("s", hot, 700); chunk("x", other, 1500); chunk("a", common, 300); chunk("b", rare, 400); chunk("c", rest, 900)
+chunk("s", hot, 700); chunk("a", common, 300); chunk("b", rare, 400)   # 只做 Big5 範圍（約 1.3 萬字）；韓文、簡體、日文漢字等（other、rest）用不到，不產生。劇本真的用到 Big5 以外的字時會自動進 s 分片
 print("slices:", len(slices), "base", len(base), "other", len(other), "common", len(common), "rare", len(rare), "rest", len(rest))
 
 # 劇本與介面用字（供預載與缺字檢查）
@@ -75,7 +76,7 @@ for tag, w, wt in (("R", "Regular", 400), ("B", "Bold", 700)):
         o.hinting = False; o.notdef_outline = (name == "base"); o.name_IDs = ["*"] if name == "base" else []
         s = subset.Subsetter(o); s.populate(unicodes=cps); s.subset(f)
         fn = "%s-%s.woff2" % (tag, name); f.flavor = "woff2"; f.save(os.path.join(SL, fn))
-        css.append("@font-face { font-family: 'VN Serif'; font-style: normal; font-weight: %d; font-display: block; src: url('./slices/%s') format('woff2'); unicode-range: %s; }" % (wt, fn, ranges(cps)))
+        css.append("@font-face { font-family: 'VN Serif'; font-style: normal; font-weight: %d; font-display: block; src: url('./slices/%s?v=%s') format('woff2'); unicode-range: %s; }" % (wt, fn, hashlib.md5(open(os.path.join(SL, fn), 'rb').read()).hexdigest()[:8], ranges(cps)))   # ?v= 內容指紋：重做後檔名不變，避免瀏覽器拿到舊的快取而缺字
     print(w, "done")
 import re as _re
 _c = "\n".join(css)

@@ -3,7 +3,7 @@ const H = require('./h.js');
 const MODE = process.argv[2] || 'desktop';
 const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) process.exitCode = 1; };
 async function tap(p, sel) {
-  await p.waitForSelector(sel, { timeout: 10000 }); await p.waitForTimeout(350);
+  await p.waitForSelector(sel, { timeout: 30000 }); await p.waitForTimeout(350);
   const e = await p.$(sel);
   if (p.mode === 'desktop') await e.click({ force: true }); else { const b = await e.boundingBox(); await p.touchscreen.tap(b.x + b.width / 2, b.y + b.height / 2); }
 }
@@ -11,7 +11,7 @@ const btnOff = (p) => p.$eval('#vn_toolbar [data-act=rewind]', (e) => e.classLis
 const opts = (p) => p.$$eval('#choices.on .vn_opt', (es) => es.map((e) => e.textContent));
 async function toChoice(p) {
   for (let i = 0; i < 4000; i++) {
-    if (await p.$('#choices.on .vn_opt')) { await p.waitForTimeout(400); return true; }
+    if (await p.$('#choices.on .vn_opt')) { await p.waitForTimeout(500); return true; }
     if (await p.$('#vn_end')) return false;
     const s = await H.state(p); if (s.inGame && !s.skip) await p.evaluate(() => import('./engine/player.js').then((P) => P.setSkip(true)));
     await p.waitForTimeout(60);
@@ -20,12 +20,12 @@ async function toChoice(p) {
 }
 async function pick(p, i) { const els = await p.$$('#choices.on .vn_opt'); if (p.mode === 'desktop') await els[i].click(); else { const b = await els[i].boundingBox(); await p.touchscreen.tap(b.x + b.width / 2, b.y + b.height / 2); } await p.waitForFunction(() => !document.querySelector('#choices.on')); await p.waitForTimeout(300); }
 async function stepLines(p, n) { for (let i = 0; i < n; i++) { await p.evaluate(() => import('./engine/player.js').then((P) => { P.advance(); P.advance(); })); await p.waitForTimeout(120); } }
-async function doRewind(p, yes = true) { await tap(p, '#vn_toolbar [data-act=rewind]'); await tap(p, yes ? '.vn_cf_yes' : '.vn_cf_no'); if (yes) await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 }); await p.waitForTimeout(500); }
+async function doRewind(p, yes = true) { await tap(p, '#vn_toolbar [data-act=rewind]'); await tap(p, yes ? '.vn_cf_yes' : '.vn_cf_no'); if (yes) await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 }); await p.waitForTimeout(500); }
 const choiceInfo = (p) => p.evaluate(() => { const P = window.VN.P; return { pc: P.pc, f: JSON.parse(JSON.stringify(P.state.f)) }; });
 (async () => {
   const b = await H.chromium.launch();
   const p = await H.newPage(b, MODE); await H.boot(p);
-  await H.startCh(p, 'ch1_01', null, true); await p.waitForTimeout(2500);
+  await H.startCh(p, 'ch1_01', null, true); await H.playing(p);
   ok(await btnOff(p), '章節開頭沒有選擇：「回溯」是灰色');
   const pc0 = (await H.state(p)).pc;
   await tap(p, '#vn_toolbar [data-act=rewind]'); await p.waitForTimeout(400);
@@ -63,16 +63,17 @@ const choiceInfo = (p) => p.evaluate(() => { const P = window.VN.P; return { pc:
   const c2b = await choiceInfo(p), o2b = await opts(p);
   await pick(p, 0); await stepLines(p, 3);
   await p.evaluate(() => import('./engine/player.js').then((P) => P.setSkip(false)));
+  await H.autosaved(p);
   const save = await p.evaluate(async () => { const P = await import('./engine/player.js'); await new Promise((r) => setTimeout(r, 300)); return await P.makeSave(); });
   await p.reload(); await p.waitForSelector('#vn_home .item');
-  await tap(p, '#vn_home .item[data-a=continue]'); await p.waitForFunction(() => window.VN.P.inGame); await p.waitForTimeout(1500);
+  await tap(p, '#vn_home .item[data-a=continue]'); await H.playing(p);
   ok(!(await btnOff(p)), '重新整理後「繼續」：「回溯」可按');
   await doRewind(p, true);
   st = await choiceInfo(p);
   ok(st.pc === c2b.pc && JSON.stringify(st.f) === JSON.stringify(c2b.f) && JSON.stringify(await opts(p)) === JSON.stringify(o2b), '重新整理後回溯：回到正確的選擇');
   // 讀手動存檔後回溯
   await p.evaluate(async (s) => { const P = await import('./engine/player.js'); P.quitToTitle(); await P.loadSnap(s.snap); }, save);
-  await p.waitForFunction(() => window.VN.P.inGame); await p.waitForTimeout(1200);
+  await H.playing(p);
   ok(!(await btnOff(p)), '讀手動存檔後：「回溯」可按');
   await doRewind(p, true);
   st = await choiceInfo(p);
@@ -83,17 +84,17 @@ const choiceInfo = (p) => p.evaluate(() => { const P = window.VN.P; return { pc:
   if (!(await p.$('#choices.on'))) {
     await tap(p, '#vn_toolbar [data-act=rewind]');
     const sk = (await H.state(p)).skip;
-    await tap(p, '.vn_cf_yes'); await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 }); await p.waitForTimeout(400);
+    await tap(p, '.vn_cf_yes'); await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 }); await p.waitForTimeout(400);
     ok(!sk && (await choiceInfo(p)).pc === c2b.pc, '略過中按「回溯」：先停下略過，回溯正確');
   }
   // 連點回溯＋確認
   await pick(p, 0); await stepLines(p, 2);
   await tap(p, '#vn_toolbar [data-act=rewind]'); await p.waitForTimeout(300);
   const yes = await p.$('.vn_cf_yes'); await yes.click(); await yes.click().catch(() => {});
-  await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 }); await p.waitForTimeout(800);
+  await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 }); await p.waitForTimeout(800);
   ok((await choiceInfo(p)).pc === c2b.pc && (await p.$$('#choices.on .vn_opt')).length === o2b.length, '連點確認：狀態正確，沒有卡住');
   // 新的一章：不能退回上一章
-  await H.startCh(p, 'ch1_02'); await p.waitForTimeout(2500);
+  await H.startCh(p, 'ch1_02'); await H.playing(p);
   ok(await btnOff(p), '進入下一章開頭：「回溯」是灰色（不會退回上一章）');
   ok(p.errs.length === 0, '沒有錯誤 ' + p.errs.slice(0, 3).join(' | '));
   await p.context().close();
@@ -103,7 +104,7 @@ const choiceInfo = (p) => p.evaluate(() => { const P = window.VN.P; return { pc:
     await H.startCh(q, 'ch1_08', { bond: 70 });
     const r = await H.play(q, H.makePolicy({ forceTerminal: 'c8_mirror' }));
     ok(r.end.includes('term'), '第八章到達終結');
-    await tap(q, '.se_btn[data-a=rewind]'); await q.waitForSelector('#choices.on .vn_opt', { timeout: 10000 }); await q.waitForTimeout(600);
+    await tap(q, '.se_btn[data-a=rewind]'); await q.waitForSelector('#choices.on .vn_opt', { timeout: 30000 }); await q.waitForTimeout(600);
     ok(await btnOff(q), '終結→回到上一個選擇後：「回溯」是灰色（已用掉一步）');
     ok(q.errs.length === 0, '沒有錯誤 ' + q.errs.slice(0, 3).join(' | '));
     await q.context().close();

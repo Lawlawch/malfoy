@@ -3,7 +3,8 @@ import fs from "node:fs";
 import { parseScript } from "../../engine/parser.js";
 import * as story from "../../story/story.js";
 const ROOT = new URL("../../story/", import.meta.url).pathname;
-const OUT = process.argv[2] || ".";
+const OUT = process.argv[2] || new URL("out", import.meta.url).pathname;
+fs.mkdirSync(OUT, { recursive: true });
 const terminalIds = new Set(story.cgs.ending.filter((x) => x.terminal).map((x) => x.id));
 const chars = story.characters;
 const nameToId = {}; for (const [id, c] of Object.entries(chars)) { nameToId[c.name] = id; for (const a of c.aliases || []) nameToId[a] = id; }

@@ -44,12 +44,12 @@
 | `engine/deco.js` | 裝飾元件（封蠟、鎖、卡片框、星芒） |
 | `engine/style/theme.css`、`screens.css` | 外觀 |
 | `story/*.txt`、`story/story.js` | 劇本與設定（章節、角色、表情、服裝、CG、結局）。語法見 `story/README.md` |
-| `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（`README.md` 規則，`draconia.md`、`ron.md`、`hermione.md` 依角色分檔） |
+| `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（`README.md` 規則與各角色的聲音，其餘依角色分檔，例：`draconia.md`） |
 | `CHANGELOG.md` | v1.5.3 以前的版本紀錄（新紀錄寫在 README） |
 | `tools/check_story.mjs` | 劇本檢查（每次動劇本都要跑） |
 | `tools/fix_sprite.py` | 立繪修透底、轉 WebP |
 | `tools/make_*.py/js` | 字型分片、佔位立繪／頭像、暫代背景、紋理、羽毛筆等產生器 |
-| `tools/test/` | 自動化測試（Playwright），用法見 `tools/test/README.md` |
+| `tools/test/` | 自動化測試（Playwright），用法見 `tools/test/README.md`；輸出在 `tools/test/out/`，不進版控 |
 
 網址加 `?debug=1` 是測試模式：圖鑑可全部解鎖、主控台顯示數值，並開放 `window.VN = { P }`、`window.VN_TRACE`（條件判斷紀錄）、`window.VN_SFX`（播過的介面音效），自動化測試都靠這些。
 
@@ -104,16 +104,16 @@
 - 立繪：`assets/chara/<角色>/[<服裝>/]<表情>.webp`，規格見 `docs/sprite_spec.md`。服裝資料夾名要和 `story.js` 的 `outfits` 一致（曾有 `slytherin_winter` 對 `winter` 的錯）。缺圖用 `tools/make_placeholders.py` 補佔位圖。
 - CG：`assets/cg/<id>.webp`，1408×1408（Grok 方形最高解析度，不放大）。`story.js` 設 `pos`（例如 `"50% 4%"`）作為裁切焦點，橫向、直向共用；直向需要不同焦點時另設 `posP`；由 Claude Code 決定，原則是盡可能保持人物完整。
 - 背景：`assets/bg/<名稱>.webp`，1408×1408。同一地點有多個時段版本才加 `_day`／`_night`／`_sunset`，代號清單見 `docs/writing_rules.md` 第六節；轉檔時依場景時段選用。舊名稱在 `stage.js` 的 `BG_RENAMED` 對照。收到不是 1408 的圖不要自行縮放。
-- 字型：思源宋體分片。新增字之後用 `tools/make_font.py` 重做；`fonts.css` 是產生出來的，請勿手改。
+- 字型：思源宋體分片，範圍是 Big5（約 1.3 萬字）。範圍內的字不重做也不會缺，但新字會多下載分片；範圍外的罕用字、簡體字要重做才有（重做時會自動收進）；新章節轉檔後用 `tools/make_font.py` 重做，每章下載量才維持約 3 MB（需要 Ubuntu 套件 `fonts-noto-cjk` 與 `pip install fonttools brotli`）；`fonts.css` 是產生出來的，請勿手改。
 
 ---
 
 ## 五、測試（摘要）
 
 - 劇本檢查：`node tools/check_story.mjs`，每次動到劇本或 `story.js` 都要跑，要顯示「全部正確」。
-- 自動化測試：`tools/test/`，先在 repo 根目錄開 `python3 -m http.server 8765`；模式有 `desktop`、`iphone-port`、`iphone-land`。各檔用途見 `tools/test/README.md`。
+- 自動化測試：`tools/test/`，先在 repo 根目錄開 `python3 -m http.server 8765`；模式有 `desktop`、`iphone-port`、`iphone-land`。各檔用途、環境變數（`SEED` 重現隨機路線、`SLOW` 模擬慢機器、`VN_URL` 換網址）與寫測試的注意事項見 `tools/test/README.md`。改過測試後用 `SLOW=4` 跑一次，確認不是靠機器夠快才過。
 - 完整測試（新章節或大改動，三種模式都要跑）要確認：引擎無錯誤／卡死；選項與後續劇情、合流對得上（讀 `analyze.mjs` 的輸出）；羈絆增減與門檻正確（`chain.js`）；各結局、終結可到達且能回到上一個選擇；存讀檔；章節與圖鑑解鎖（讀完才標記已讀）；儲思盆沿用最近一次的數值；回溯；立繪與合流舞台一致；沒有卡頓（`perf.js`）。
 - 已知誤報（都人工確認過）：
-  - `chain.js`「選項與台詞不一致」：ch1_05、ch1_09、ch1_10 各一處是刻意改寫。
+  - `chain.js`「選項與台詞不一致」：ch1_05（「我去了。」）、ch1_10（「那晚，妳為什麼會在那裡？」那一題）各一處是刻意改寫；只會列出，不算失敗。
   - `analyze.mjs`「合流時舞台不一致」「說話者不在場」是刻意安排。
   - `analyze.mjs`「換表情但角色不在場」：ch1_10 的 8 處（`*c10_team_a`、`c10_ask_a|b`）是分析工具沒有把兩處 `@if c9_route == 1` 連起來看，實際遊玩時馬份一定在場。

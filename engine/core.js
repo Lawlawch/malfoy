@@ -5,7 +5,7 @@ import * as story from "../story/story.js";
 
 export const SAVE_FORMAT = 1;                     // 存檔資料結構的版本：只有結構改了才升（不同的無法讀取）
 // 版本號：首頁右下角顯示。每次推送與 README 標題同步
-export const VERSION = "v1.8.0";
+export const VERSION = "v1.8.1";
 export const DEBUG = /[?&]debug=1(&|$)/.test(location.search || "");
 export { story };
 
@@ -79,67 +79,107 @@ export function saveSf() {
   try { localStorage.setItem(SF_KEY, JSON.stringify(sf)); } catch (e) { console.warn("saveSf", e); storageWarn(); }
 }
 
-/* ---------- IndexedDB（存檔用，容量比 localStorage 大；不能用時退回 localStorage）---------- */
+/* ---------- IndexedDB（存檔用，容量比 localStorage 大；不能用時退回 localStorage）----------
+   iPhone 上資料庫偶爾會一直不回應，或切到背景回來後連線已斷。所以：
+   - 開啟最多等 OPEN_MS，每次讀寫最多等 TX_MS，不會讓畫面一直等下去
+   - 連線斷了就重開一次再試，還是不行才退回 localStorage
+   - 資料庫之後恢復時，把退回期間存在 localStorage 的存檔搬回去 */
 export const db = (() => {
+  const LS = "malfoy_db_", OPEN_MS = 4000, TX_MS = 5000;
+  const lsKey = (store, key) => LS + store + "_" + key;
   let h = null, failed = false, waiting = null;
-  const LS = "malfoy_db_";
+  const drop = () => { try { h && h.close(); } catch (e) {} h = null; waiting = null; };
   function open() {
     if (h || failed) return Promise.resolve(h);
     if (waiting) return waiting;
     waiting = new Promise((res) => {
+      const fail = () => { if (h) return; failed = true; console.warn("IndexedDB 無法使用，改用 localStorage"); res(null); };
+      const timer = setTimeout(fail, OPEN_MS);
       try {
         const rq = indexedDB.open("malfoy_vn", 1);
         rq.onupgradeneeded = () => { rq.result.createObjectStore("meta"); rq.result.createObjectStore("snap"); };
-        rq.onsuccess = () => { h = rq.result; res(h); };
-        rq.onerror = rq.onblocked = () => { failed = true; res(null); };
-      } catch (e) { failed = true; res(null); }
+        rq.onsuccess = async () => {                    // 逾時之後才成功也接受：之後改回資料庫
+          clearTimeout(timer);
+          const d = rq.result;
+          d.onclose = () => { if (h === d) drop(); };
+          d.onversionchange = () => { d.close(); if (h === d) drop(); };
+          try { await fromLocal(d); } catch (e) { console.warn("搬回存檔", e); }
+          h = d; failed = false; res(h);
+        };
+        rq.onerror = rq.onblocked = () => { clearTimeout(timer); fail(); };
+      } catch (e) { clearTimeout(timer); fail(); }
     });
     return waiting;
   }
-  const lsKey = (store, key) => LS + store + "_" + key;
+  // 在資料庫上做一件事；連線斷了或沒回應就重開再試一次。回傳 { ok, v }；ok=false 代表資料庫不能用
+  async function use(job) {
+    for (let i = 0; i < 2; i++) {
+      const d = await open();
+      if (!d) return { ok: false };
+      try {
+        const v = await new Promise((res, rej) => { const t = setTimeout(() => rej(new Error("逾時")), TX_MS); job(d, (x) => { clearTimeout(t); res(x); }); });
+        return { ok: true, v };
+      } catch (e) { console.warn("IndexedDB", e); if (h === d) drop(); }
+    }
+    failed = true;                                      // 重開也沒用：這次開啟網頁期間改用 localStorage，下次開啟時再搬回資料庫
+    return { ok: false };
+  }
+  const putJob = (store, key, val) => (d, done) => {
+    const tx = d.transaction(store, "readwrite");
+    tx.objectStore(store).put(val, key);
+    tx.oncomplete = () => done(true);
+    tx.onerror = tx.onabort = () => done(false);
+  };
+  function localKeys(pre) { const out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(pre)) out.push(k); } } catch (e) {} return out; }
+  // 把退回期間存在 localStorage 的存檔搬回資料庫；兩份都寫成功才刪掉 localStorage 那份，中途有任何失敗就停，下次再搬。
+  // 手動存檔格：退回期間讀不到資料庫裡的存檔，玩家看到的是空格。那一格其實已有存檔時，改放到下一個空格，兩份都留著
+  const SLOT_N = 18;                                    // 手動存檔 3 頁 × 6 格（screens.js）
+  async function fromLocal(d) {
+    const ask = (job) => new Promise((res) => { setTimeout(() => res(undefined), TX_MS); try { job(d, res); } catch (e) { res(undefined); } });
+    const has = (id) => ask((d, done) => { const rq = d.transaction("snap").objectStore("snap").count(id); rq.onsuccess = () => done(rq.result > 0); rq.onerror = () => done(undefined); });
+    const ids = [...new Set(["snap", "meta"].flatMap((s) => localKeys(LS + s + "_").map((k) => k.slice((LS + s + "_").length))))];
+    for (const id of ids) {
+      let to = id;
+      if (/^m\d+$/.test(id)) {
+        let used = await has(id);
+        for (let n = 1; used && n <= SLOT_N; n++) if (!ids.includes("m" + n)) { used = await has("m" + n); to = "m" + n; }
+        if (used === undefined) return;
+        if (used) continue;                             // 18 格全滿：先留在 localStorage，有空格時再搬
+      }
+      for (const store of ["snap", "meta"]) {
+        const raw = localStorage.getItem(lsKey(store, id));
+        if (raw && !(await ask(putJob(store, to, JSON.parse(raw))))) return;
+      }
+      for (const store of ["snap", "meta"]) localStorage.removeItem(lsKey(store, id));
+    }
+  }
   return {
     async put(store, key, val) {
-      const d = await open();
-      if (!d) { try { localStorage.setItem(lsKey(store, key), JSON.stringify(val)); return true; } catch (e) { storageWarn(); return false; } }
-      return new Promise((res) => {
-        try {
-          const tx = d.transaction(store, "readwrite");
-          tx.objectStore(store).put(val, key);
-          tx.oncomplete = () => res(true);
-          tx.onerror = tx.onabort = () => { storageWarn(); res(false); };
-        } catch (e) { storageWarn(); res(false); }
-      });
+      const r = await use(putJob(store, key, val));
+      if (r.ok) { if (!r.v) storageWarn(); return r.v; }
+      try { localStorage.setItem(lsKey(store, key), JSON.stringify(val)); return true; } catch (e) { storageWarn(); return false; }
     },
     async get(store, key) {
-      const d = await open();
-      if (!d) { try { return JSON.parse(localStorage.getItem(lsKey(store, key))); } catch (e) { return null; } }
-      return new Promise((res) => {
-        try { const rq = d.transaction(store).objectStore(store).get(key); rq.onsuccess = () => res(rq.result ?? null); rq.onerror = () => res(null); }
-        catch (e) { res(null); }
-      });
+      const r = await use((d, done) => { const rq = d.transaction(store).objectStore(store).get(key); rq.onsuccess = () => done(rq.result ?? null); rq.onerror = () => done(null); });
+      if (r.ok) return r.v;
+      try { return JSON.parse(localStorage.getItem(lsKey(store, key))); } catch (e) { return null; }
     },
     async all(store) {
-      const d = await open(), out = {};
-      if (!d) {
-        const pre = LS + store + "_";
-        for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(pre)) try { out[k.slice(pre.length)] = JSON.parse(localStorage.getItem(k)); } catch (e) {} }
-        return out;
-      }
-      return new Promise((res) => {
-        try {
-          const rq = d.transaction(store).objectStore(store).openCursor();
-          rq.onsuccess = () => { const c = rq.result; if (c) { out[c.key] = c.value; c.continue(); } else res(out); };
-          rq.onerror = () => res(out);
-        } catch (e) { res(out); }
+      const r = await use((d, done) => {
+        const out = {}, rq = d.transaction(store).objectStore(store).openCursor();
+        rq.onsuccess = () => { const c = rq.result; if (c) { out[c.key] = c.value; c.continue(); } else done(out); };
+        rq.onerror = () => done(out);
       });
+      if (r.ok) return r.v;
+      const out = {}, pre = LS + store + "_";
+      for (const k of localKeys(pre)) try { out[k.slice(pre.length)] = JSON.parse(localStorage.getItem(k)); } catch (e) {}
+      return out;
     },
     async del(store, key) {
-      const d = await open();
-      if (!d) { try { localStorage.removeItem(lsKey(store, key)); } catch (e) {} return true; }
-      return new Promise((res) => {
-        try { const tx = d.transaction(store, "readwrite"); tx.objectStore(store).delete(key); tx.oncomplete = () => res(true); tx.onerror = () => res(false); }
-        catch (e) { res(false); }
-      });
+      const r = await use((d, done) => { const tx = d.transaction(store, "readwrite"); tx.objectStore(store).delete(key); tx.oncomplete = () => done(true); tx.onerror = tx.onabort = () => done(false); });
+      if (r.ok) return r.v;
+      try { localStorage.removeItem(lsKey(store, key)); } catch (e) {}
+      return true;
     }
   };
 })();
@@ -175,9 +215,9 @@ export function chapterLabel(c) { return `${story.years[c.year - 1] || ""}．第
 // 對話紀錄的頭像。角色設了 avatar: false（哈利）或不在角色表／說話者表裡：回傳 null，頭像留空
 export function avatarUrl(key) {
   const ch = story.characters[key];
-  if (ch) return ch.avatar === false ? null : `./assets/avatar/${key}.png`;
+  if (ch) return ch.avatar === false ? null : `./assets/avatar/${key}.webp`;
   const file = story.speakers[key];
-  return file ? `./assets/avatar/${file}.png` : null;
+  return file ? `./assets/avatar/${file}.webp` : null;
 }
 
 /* ---------- 已讀記錄（逐句）：用「章節＋句子文字」算短代碼，劇本改動後只有改過的句子變回未讀 ---------- */

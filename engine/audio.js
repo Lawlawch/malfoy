@@ -68,6 +68,8 @@ let hiddenAt = 0;
 function rebuild() {
   const old = ctx, name = bgmName, vol = bgmVol;
   if (!old) return;
+  stopVoice();                                                    // 舊的 AudioContext 關掉後語音不會再回報「播完」，不停掉的話自動播放會一直等
+  for (const [k, v] of [...voiceBufs]) if (v && v.then) voiceBufs.delete(k);   // 還在用舊的解碼的也丟掉
   ctx = null; bufs.clear(); loading.clear(); bgmBufs.clear(); bgmTok++;
   bgm = null; bgmName = "";
   try { old.close(); } catch (e) {}
@@ -138,7 +140,8 @@ const masterBgm = () => (cfg().bgm / 100) * (bgmVol / 100);
 
 // name = "" 代表停止
 const BGM_FADE = 1000;   // 背景音樂預設淡出、淡入 1 秒；只有劇本明寫 fade= 時才用別的長度
-const bgmBufs = new Map(), BGM_KEEP = 3;   // 背景音樂解碼後很大（約 30MB／首），只留最近幾首
+const bgmBufs = new Map(), BGM_KEEP = 2;   // 背景音樂解碼後很大（平均 31MB／首），只留目前這首和預載的下一首，避免 iPhone 記憶體不足把網頁關掉
+const BGM_RETRY = [3000, 10000, 30000];    // 下載失敗：隔幾秒再試（還在播這首的時候）
 let bgmTok = 0;
 function loadBgm(name) {
   const path = url("bgm", name);
@@ -157,8 +160,8 @@ function rampGain(g, target, ms) {
   g.gain.setValueAtTime(g.gain.value, t);
   if (ms > 0) g.gain.linearRampToValueAtTime(target, t + ms / 1000); else g.gain.setValueAtTime(target, t);
 }
-export function playBgm(name, fade = BGM_FADE, vol = 100) {
-  if (name === bgmName && bgm) return;
+export function playBgm(name, fade = BGM_FADE, vol = 100, retry = 0) {
+  if (name === bgmName && bgm && !bgm.failed) return;
   const c = getCtx();
   if (!c) return playBgmTag(name, fade, vol);
   const old = bgm;
@@ -170,7 +173,8 @@ export function playBgm(name, fade = BGM_FADE, vol = 100) {
   const cur = { gain: g, src: null };
   bgm = cur;
   Promise.resolve(loadBgm(name)).then((buf) => {
-    if (tok !== bgmTok || !buf) { if (tok !== bgmTok) g.disconnect(); return; }
+    if (tok !== bgmTok) { g.disconnect(); return; }
+    if (!buf) { cur.failed = true; if (retry < BGM_RETRY.length) setTimeout(() => { if (tok === bgmTok) playBgm(name, fade, vol, retry + 1); }, BGM_RETRY[retry]); return; }
     const src = c.createBufferSource(); src.buffer = buf; src.loop = true; src.connect(g);
     src.start(0); cur.src = src;
     rampGain(g, masterBgm(), fade);
@@ -219,7 +223,13 @@ export function stopVoice() {
   voice = null;
 }
 // 自動模式用：語音還在唸（或還在載入）就先不換句
-export function voicePlaying() { return !!(voice && (voice.pause ? !voice.paused && !voice.ended : !voice.done)); }
+// 加上時間上限：下載停住（8 秒）或手機把聲音暫停時，不會收到「播完」的通知，自動播放不能一直等
+export function voicePlaying() {
+  if (!voice) return false;
+  if (voice.pause) return !voice.paused && !voice.ended;
+  if (voice.done) return false;
+  return performance.now() - voice.t0 < (voice.len ? voice.len * 1000 + 1500 : 8000);
+}
 export function playSe(name, vol = 100) {
   if (!unlocked) return;
   const v = Math.min(1, (cfg().se / 100) * (vol / 100));
@@ -241,14 +251,14 @@ export function playVoice(name, vol = 100) {
   }
   if (c.state !== "running") c.resume().catch(() => {});
   const g = c.createGain(); g.gain.value = v; g.connect(c.destination);
-  const cur = { gain: g, src: null, done: false };
+  const cur = { gain: g, src: null, done: false, t0: performance.now(), len: 0 };   // t0：開始載入或開始播的時間；len：語音長度（秒）
   voice = cur;
   const tok = voiceTok;
   const go = (b) => {
     if (tok !== voiceTok || !b) { if (tok === voiceTok) { cur.done = true; g.disconnect(); } return; }
     const src = c.createBufferSource(); src.buffer = b; src.connect(g);
     src.onended = () => { cur.done = true; };
-    src.start(0); cur.src = src;
+    src.start(0); cur.src = src; cur.t0 = performance.now(); cur.len = b.duration;
   };
   const b = loadVoice(name);
   if (b && !b.then) go(b); else b.then(go);   // 已預載：馬上播；沒預載：下載、解碼完再播

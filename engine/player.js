@@ -29,11 +29,18 @@ export const hooks = {};  // 由 screens.js 填入：card(chapter) 過渡畫面�
 
 /* ---------- 劇本載入（同一章只抓一次）---------- */
 const cache = {};
+// 先向伺服器確認有沒有新版（最多等 15 秒）；連不上就用瀏覽器裡已下載過的那一份，兩者都沒有才算失敗
+async function fetchScript(url) {
+  const get = async (mode, ms) => {
+    const ac = new AbortController(), t = setTimeout(() => ac.abort(), ms);
+    try { const r = await fetch(url, { cache: mode, signal: ac.signal }); if (!r.ok) throw new Error(`找不到劇本 ${url}（${r.status}）`); return await r.text(); }
+    finally { clearTimeout(t); }
+  };
+  try { return await get("no-cache", 15000); } catch (e) { return get("force-cache", 5000); }
+}
 export async function loadScript(id) {
   if (cache[id]) return cache[id];
-  const res = await fetch(`./story/${id}.txt`, { cache: "no-cache" });
-  if (!res.ok) throw new Error(`找不到劇本 story/${id}.txt`);
-  const src = await res.text();
+  const src = await fetchScript(`./story/${id}.txt`);
   const r = parseScript(src, { characters: story.characters, speakers: Object.keys(story.speakers) });
   if (r.errors.length) {
     console.error(`劇本 ${id} 有錯誤`, r.errors);
@@ -191,12 +198,24 @@ export function toggleHide() {
 const fast = () => P.skip;
 const dur = (ms) => (fast() ? 0 : ms);
 
+// 執行到一半出錯：畫面、聲音類的指令跳過就好，劇情照走；台詞、選項、數值等出錯就停下來，請玩家回標題（自動存檔還在，按「繼續」可回到這一句）
+const SKIPPABLE = ["scene", "bg", "show", "face", "outfit", "hide", "hideall", "wait", "bgm", "se", "voice", "showcg", "hidecg", "tag", "hint"];
 async function run(token) {
   P.running = true;
   while (token === P.token) {
     const c = P.script.cmds[P.pc];
     if (!c) break;
-    const next = await exec(c, token);
+    let next;
+    try { next = await exec(c, token); }
+    catch (e) {
+      console.error(`指令出錯：${P.state && P.state.ch} 第 ${c.line} 行 @${c.op}`, e);
+      if (token !== P.token) return;
+      if (!SKIPPABLE.includes(c.op)) {
+        P.running = false; stopAutoSkip();
+        ui.confirm({ title: "遊戲發生錯誤", sub: "返回標題後按「繼續」，會回到最近一句。", ok: "返回標題", single: true }).then(quitToTitle);
+        return;
+      }
+    }
     if (token !== P.token) return;
     if (next === "stop") break;
     P.pc = typeof next === "number" ? next : P.pc + 1;
@@ -394,13 +413,21 @@ export async function startChapter(id, opt = {}) {
   leaveGame();
   ui.closeOverlays();
   // 章名畫面期間或第一個自動存檔寫入前就關掉遊戲：「繼續」重新開始這一章（第一次自動存檔時清掉）
+  const back = { cont: sf.cont, endScr: sf.endScr };   // 劇本下載失敗時還原，「繼續」才不會被改成重玩這一章
   sf.cont = id; delete sf.endScr; saveSf();
   const card = hooks.card ? hooks.card(c) : null;  // 過渡畫面（章名），先蓋住畫面，再在後面準備場景
   // 首頁等章名畫面淡入（0.5 秒）蓋滿之後才移除，否則淡入期間會露出舞台上前一次留下的背景
-  if (card) setTimeout(() => hooks.leaveHome && hooks.leaveHome(), 550); else hooks.leaveHome && hooks.leaveHome();
+  const leaveT = setTimeout(() => hooks.leaveHome && hooks.leaveHome(), card ? 550 : 0);
   const token = P.token;
   let script;
-  try { script = await loadScript(id); } catch (e) { card && card.close(); ui.toast("讀取劇本失敗"); hooks.home && hooks.home(); return; }
+  try { script = await loadScript(id); } catch (e) {
+    if (token !== P.token) return;
+    clearTimeout(leaveT);                          // 否則下面剛開好的首頁會被移除，變成全黑
+    for (const k in back) if (back[k]) sf[k] = back[k]; else delete sf[k];
+    saveSf();
+    card && card.close(); hooks.home && hooks.home(); ui.toast("讀取劇本失敗，請檢查網路後再試一次");
+    return;
+  }
   await loadFonts(script);
   prefetchNextBgm(script, -1);
   prefetchNextVoice(script, -1);
@@ -421,6 +448,7 @@ export async function startChapter(id, opt = {}) {
   saveSf();
   ui.resetLog();
   await stage.rebuild(P.state.stage);
+  if (token !== P.token) return;
   P.pc = 0;
   card && card.close();
   enterGame();
@@ -520,6 +548,7 @@ export async function doContinue() {
   if (sf.cont) { const c = chapterById(sf.cont); if (c && c.ready) return startChapter(c.id); }
   const snap = await db.get("snap", "auto");
   if (snap) return loadSnap(snap);
+  ui.toast("讀不到自動存檔，請重新整理網頁再試，或改用「讀檔」「儲思盆」");
 }
 
 /* ---------- 手動存檔：回傳要存的資料（沒有可存的位置時回傳 null）---------- */

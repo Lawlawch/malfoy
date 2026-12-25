@@ -1,6 +1,6 @@
 const H = require('./h.js'); const fs = require('fs');
 const ROOT = require('path').join(__dirname, '../../story/') ;
-const MODE = process.argv[2] || 'desktop', OUT = process.argv[3], WHICH = process.argv[4] || 'ABCDRR', RW_P = Number(process.argv[5] || 0);
+const MODE = process.argv[2] || 'desktop', OUT = H.outDir(process.argv[3]), WHICH = process.argv[4] || 'ABCDRR', RW_P = Number(process.argv[5] || 0);
 const POL = {
   A: ['同行線（真結局）', { targets: { c4_go: 1, c7_snape: 1, c8_mirror: 1, c10_trust: 2, c10_team: 1, c10_tell: 1, c9_route: 1 } }, '綠色的學院盃'],
   B: ['守候 A', { targets: { c4_go: 1, c7_snape: 1, c8_mirror: 1, c10_trust: 2, c10_team: 1, c10_tell: 2, c9_route: 1 } }, '紅與綠之間'],
@@ -19,6 +19,7 @@ function evalCond(text, f) {   // 獨立的條件判斷（不經過引擎）
   }));
 }
 (async () => {
+  console.log('SEED=' + H.SEED + '（要重跑同樣的隨機路線：SEED=' + H.SEED + ' node chain.js …）');
   const b = await H.chromium.launch();
   for (const k of WHICH) {
     const [name, pol, expect] = POL[k];
@@ -30,9 +31,9 @@ function evalCond(text, f) {   // 獨立的條件判斷（不經過引擎）
     const tapEl = async (sel) => { const e = await p.$(sel); if (!e) return false; if (p.mode === 'desktop') await e.click({ force: true }); else { const bx = await e.boundingBox(); await p.touchscreen.tap(bx.x + bx.width / 2, bx.y + bx.height / 2); } return true; };
     const onChoice = async (rec, idx, info) => {
       const key = info.ch + ':' + info.line;
-      if (!RW_P || rewound.has(key) || Math.random() > RW_P) return;
+      if (!RW_P || rewound.has(key) || H.rand() > RW_P) return;
       rewound.add(key);
-      const toNext = Math.random() < 0.4;
+      const toNext = H.rand() < 0.4;
       await p.evaluate(() => import('./engine/player.js').then((P) => P.setSkip(true)));
       const t1 = Date.now();
       while (Date.now() - t1 < (toNext ? 6000 : 350)) { if (await p.$('#choices.on .vn_opt') || await p.$('#vn_end')) break; await p.waitForTimeout(50); }
@@ -83,7 +84,7 @@ function evalCond(text, f) {   // 獨立的條件判斷（不經過引擎）
         await (await p.$('.se_btn[data-a=next]')).click();
         await p.waitForTimeout(500);
         if (await p.$('#vn_end.yrend')) continue;
-        await p.waitForFunction(() => window.VN.P.inGame, null, { timeout: 20000 });
+        await p.waitForFunction(() => window.VN.P.inGame, null, { timeout: 30000 });
         const cs = await p.evaluate(() => JSON.stringify(window.VN.P.state.chstart));
         if (cs !== JSON.stringify(st.f)) issues.push(`${st.next} 開始時的數值和 ${st.ch} 結束時不同`);
         continue;
@@ -103,6 +104,7 @@ function evalCond(text, f) {   // 獨立的條件判斷（不經過引擎）
     if (RW_P) console.log(`   回溯：${rwN} 次（其中停在下一個選項上回溯 ${rwAtChoice} 次），每次都檢查選項、數值、按鈕狀態`);
     console.log('   效能（每章完結時）：' + perf.map((x) => `${(x.ch || '').slice(-2)} 節點${x.nodes} 記憶體${x.heap}MB 長任務${x.lt}（最長${x.ltMax}ms、≥300ms ${x.lt300}）`).join('\n                     '));
     console.log(issues.length ? '   ✗ 問題：\n     ' + issues.join('\n     ') : '   ✓ 沒有發現問題');
+    if (p.errs.length || !ending || (expect && ending.ttl !== expect) || issues.some((x) => !/^選項與接下來的台詞不一致/.test(x))) process.exitCode = 1;   // 「選項與台詞不一致」有已知的刻意改寫，只列出、不算失敗
     if (p.errs.length) console.log('   ✗ 錯誤：' + p.errs.join(' | ')); else console.log('   ✓ 沒有錯誤／缺圖');
     fs.writeFileSync(`${OUT}/chain_${MODE}_${k}_choices.txt`, chosen.join('\n'));
     await p.context().close();

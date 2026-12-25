@@ -35,15 +35,29 @@ const urlOf = (c) => charaUrl(c.id, c.face, c.outfit);
 export const cgUrl = (id) => `./assets/cg/${id}.webp`;
 
 const aspect = {}, lastAspect = {};                // 圖檔路徑 → 高 / 寬（立繪排位用：3:4 或 9:16）；角色 id → 上一次用的高寬比
+// 載入成功回傳圖；載入失敗回傳 null；等太久回傳 undefined（劇情先往下走，圖到了瀏覽器會自己補上）
+const IMG_MS = 10000;
 function preload(url) {
-  return new Promise((res) => { const im = new Image(); im.onload = () => { aspect[url] = im.height / im.width; res(im); }; im.onerror = () => res(null); im.src = url; });
+  return new Promise((res) => {
+    const im = new Image();
+    let late = false;
+    const t = setTimeout(() => { late = true; res(undefined); }, IMG_MS);
+    im.onload = () => { clearTimeout(t); aspect[url] = im.height / im.width; if (late) relayout(currentState, 0); res(im); };
+    im.onerror = () => { clearTimeout(t); res(null); };
+    im.src = url;
+  });
 }
+// 舞台編號：每次讀檔、換章重建舞台就加一。等圖或等淡入的途中編號變了，代表這個動作屬於舊畫面，直接放棄，
+// 否則舊場景的背景、立繪、CG 晚到時會蓋到新畫面上
+let epoch = 0;
 
 /* ---------- 背景 ---------- */
 export async function setBg(state, name, fade) {
   currentState = state;
   state.bg = name;
+  const ep = epoch;
   await preload(bgUrl(name));
+  if (ep !== epoch) return;
   const [front, back] = bgA.classList.contains("on") ? [bgB, bgA] : [bgA, bgB];
   front.style.transition = "none";
   front.style.backgroundImage = name ? `url("${bgUrl(name)}")` : "none";
@@ -54,7 +68,7 @@ export async function setBg(state, name, fade) {
   front.style.opacity = "1";
   front.classList.add("on"); back.classList.remove("on");
   if (fade > 0) await sleep(fade);
-  back.style.backgroundImage = "none";
+  if (ep === epoch) back.style.backgroundImage = "none";
 }
 
 /* ---------- 立繪位置：以立繪上方 3:4 段（頭頂到腰）排位，底部藏在對話框後面 ----------
@@ -90,7 +104,9 @@ export async function show(state, id, face, slot, fade, outfit) {
   const entry = { id, face };
   if (outfit) entry.outfit = outfit;
   if (slot === "left") state.charas.unshift(entry); else state.charas.push(entry);
+  const ep = epoch;
   await preload(urlOf(entry));
+  if (ep !== epoch) return;
   const img = el("img.chara", { alt: "", src: urlOf(entry), draggable: "false" });
   img.style.opacity = "0"; img.style.filter = cfil(id, false);
   charaEls[id] = img;
@@ -172,17 +188,19 @@ function cgName(id) { const c = [...story.cgs.normal, ...story.cgs.ending].find(
 export function cgPos(id) { const c = [...story.cgs.normal, ...story.cgs.ending].find((x) => x.id === id); return (c && ((!G.land && c.posP) || c.pos)) || "50% 50%"; }
 function cgFrac(id) { const m = cgPos(id).match(/([\d.]+)%\s+([\d.]+)%/); return m ? [m[1] / 100, m[2] / 100] : [0.5, 0.5]; }
 function paintCg(id, im) {
-  cgLayer.style.backgroundImage = im ? `url("${cgUrl(id)}")` : "";
+  const no = im === null;                          // null＝沒有圖檔；undefined＝還在下載，到了會自己顯示
+  cgLayer.style.backgroundImage = no ? "" : `url("${cgUrl(id)}")`;
   cgLayer.style.backgroundPosition = cgPos(id);
-  cgLayer.classList.toggle("noimg", !im);
-  cgLayer.querySelector(".ph").textContent = im ? "" : cgName(id);
+  cgLayer.classList.toggle("noimg", no);
+  cgLayer.querySelector(".ph").textContent = no ? cgName(id) : "";
 }
 // CG 顯示中又換另一張：把舊 CG 複製一份墊在下面，新 CG 疊上去淡入，中間不會露出背景
 function dropCgUnder() { if (cgUnder) { cgUnder.remove(); cgUnder = null; } }
 export async function showCg(state, id, fade) {
   const swap = !!state.cg && cgLayer.classList.contains("on") && fade > 0;
   state.cg = id;
-  const im = await preload(cgUrl(id));
+  const ep = epoch, im = await preload(cgUrl(id));
+  if (ep !== epoch) return;
   dropCgUnder();
   if (swap) {
     cgUnder = cgLayer.cloneNode(true); cgUnder.removeAttribute("id");
@@ -194,15 +212,16 @@ export async function showCg(state, id, fade) {
   cgLayer.offsetWidth;
   cgLayer.style.transition = `opacity ${fade}ms ease`; cgLayer.style.opacity = "1";
   if (fade > 0) await sleep(fade);
-  if (state.cg === id) dropCgUnder();
+  if (ep === epoch && state.cg === id) dropCgUnder();
 }
 export async function hideCg(state, fade) {
   if (!state.cg) return;
   state.cg = "";
+  const ep = epoch;
   dropCgUnder();
   cgLayer.style.transition = `opacity ${fade}ms ease`; cgLayer.style.opacity = "0";
   if (fade > 0) await sleep(fade);
-  if (!state.cg) cgLayer.classList.remove("on");
+  if (ep === epoch && !state.cg) cgLayer.classList.remove("on");
 }
 
 // 說話者高亮：兩人以上在場、而且說話者在場時，其他人稍微變暗
@@ -219,6 +238,7 @@ function cfil(id, dimmed) {
 
 // 從狀態直接重建整個舞台（讀檔用，不播轉場）
 export async function rebuild(state) {
+  const ep = ++epoch;
   currentState = state;
   Object.keys(charaEls).forEach((id) => { charaEls[id].remove(); delete charaEls[id]; });
   Object.keys(ghosts).forEach(dropGhost); dropCgUnder();
@@ -229,6 +249,7 @@ export async function rebuild(state) {
     bgA.style.backgroundImage = `url("${bgUrl(state.bg)}")`; bgA.style.opacity = "1"; bgA.classList.add("on");
   }
   await Promise.all(state.charas.map((c) => preload(urlOf(c))));   // 先載入立繪，才知道高寬比（3:4 或 9:16）
+  if (ep !== epoch) return;
   state.charas.forEach((c) => {
     const img = el("img.chara", { alt: "", src: urlOf(c), draggable: "false" });
     img.style.filter = cfil(c.id, false);
@@ -236,7 +257,7 @@ export async function rebuild(state) {
   });
   relayout(state, 0);
   cgLayer.style.transition = "none";
-  if (state.cg) { const im = await preload(cgUrl(state.cg)); paintCg(state.cg, im); cgLayer.style.opacity = "1"; cgLayer.classList.add("on"); }
+  if (state.cg) { const im = await preload(cgUrl(state.cg)); if (ep !== epoch) return; paintCg(state.cg, im); cgLayer.style.opacity = "1"; cgLayer.classList.add("on"); }
   else { cgLayer.style.opacity = "0"; cgLayer.classList.remove("on"); }
   tagEl.style.transition = "none"; setTag(state, state.tag); void tagEl.offsetWidth; tagEl.style.transition = "";   // 讀檔還原角標（不淡入）
   await Promise.all(jobs);

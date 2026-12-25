@@ -1,4 +1,4 @@
-# 用正式立繪裁出對話紀錄的圓形頭像（256x256），覆蓋 assets/avatar/<角色id>.png
+# 用正式立繪裁出對話紀錄的圓形頭像（256x256），覆蓋 assets/avatar/<角色id>.webp
 #   python3 tools/avatar_from_sprite.py draconia draconia/casual/normal.webp 508 318 400
 #   參數：角色id、立繪路徑（assets/chara/ 之下）、臉部中心 x、y、裁切邊長（原圖像素）
 # 同一個角色的參數換表情、換服裝都通用（同尺寸）。長立繪 1008x1792 的頭頂約 y≈126、下巴約 y≈546（舊 1200x1600 的 0.84 倍）。
@@ -19,7 +19,7 @@ def make(cid, sprite, cx, cy, size, bg1=(28, 58, 46), bg2=(10, 26, 20)):
     mask = Image.new("L", (S * 2, S * 2), 0); ImageDraw.Draw(mask).ellipse([4, 4, S * 2 - 5, S * 2 - 5], fill=255)
     out.putalpha(mask)
     ImageDraw.Draw(out).ellipse([4, 4, S * 2 - 5, S * 2 - 5], outline=(201, 162, 74, 255), width=10)   # 金邊
-    out.resize((S, S), Image.LANCZOS).save(os.path.join(ROOT, "avatar", cid + ".png"))
+    out.resize((S, S), Image.LANCZOS).save(os.path.join(ROOT, "avatar", cid + ".webp"), "WEBP", quality=92, method=6, alpha_quality=100)
     print("ok", cid)
 
 if __name__ == "__main__":

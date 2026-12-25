@@ -41,7 +41,7 @@ const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) process.e
   await p.evaluate(() => import('./engine/player.js').then((P) => P.quitToTitle())); await p.waitForTimeout(200);
   await H.startCh(p, 'ch1_06', { bond: 70 }); await p.waitForTimeout(400);
   await p.evaluate(() => import('./engine/player.js').then((P) => P.quitToTitle())); await H.startCh(p, 'ch1_07', { bond: 70 });
-  await p.waitForTimeout(4000);
+  await H.playing(p);
   const s7 = await H.state(p); const cards = await p.$$('#vn_card'); const ends = await p.$$('#vn_end');
   ok(s7.ch === 'ch1_07' && s7.inGame && cards.length === 0 && ends.length === 0, '連續快速開始兩章：只剩最後一章在跑，沒有殘留畫面');
   // 8. 顯示 CG 時讀檔／返回標題：CG 正確收起或還原

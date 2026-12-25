@@ -4,7 +4,7 @@ const MODE = process.argv[2] || 'desktop';
 const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) process.exitCode = 1; };
 const tapXY = async (p, x, y) => { if (p.mode === 'desktop') await p.mouse.click(x, y); else await p.touchscreen.tap(x, y); };
 async function tap(p, sel, wait = 300) { await p.waitForSelector(sel, { timeout: 10000 }); await p.waitForTimeout(wait); const b = await (await p.$(sel)).boundingBox(); await tapXY(p, b.x + b.width / 2, b.y + b.height / 2); }
-async function toChoice(p) { for (let i = 0; i < 3000; i++) { if (await p.$('#choices.on .vn_opt')) { await p.waitForTimeout(350); return true; } const s = await H.state(p); if (s.inGame && !s.skip) await p.evaluate(() => import('./engine/player.js').then((P) => P.setSkip(true))); await p.waitForTimeout(50); } return false; }
+async function toChoice(p) { for (let i = 0; i < 3000; i++) { if (await p.$('#choices.on .vn_opt')) { await p.waitForTimeout(500); return true; } const s = await H.state(p); if (s.inGame && !s.skip) await p.evaluate(() => import('./engine/player.js').then((P) => P.setSkip(true))); await p.waitForTimeout(50); } return false; }
 const info = (p) => p.evaluate(() => { const P = window.VN.P; return { pc: P.pc, line: P.script.cmds[P.pc] && P.script.cmds[P.pc].line, f: JSON.stringify(P.state.f), boxes: document.querySelectorAll('#choices.on').length, opts: document.querySelectorAll('#choices.on .vn_opt').length }; });
 (async () => {
   const b = await H.chromium.launch();
@@ -17,7 +17,7 @@ const info = (p) => p.evaluate(() => { const P = window.VN.P; return { pc: P.pc,
   // 1) 回溯後連點 40 下＋空白鍵
   await tap(p, '#vn_toolbar [data-act=rewind]'); await tap(p, '.vn_cf_yes', 200);
   for (let i = 0; i < 40; i++) { await tapXY(p, vp.width / 2, vp.height * 0.3); if (i % 5 === 0) await p.keyboard.press('Space'); await p.waitForTimeout(15); }
-  await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 }); await p.waitForTimeout(500);
+  await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 }); await p.waitForTimeout(500);
   let s = await info(p);
   ok(s.line === c1.line && s.f === c1.f && s.boxes === 1, `回溯後立刻連點 40 下＋空白鍵：停在正確選項，只有一組選項（第 ${s.line} 行）`);
   // 2) 確認框按 Esc
@@ -33,11 +33,11 @@ const info = (p) => p.evaluate(() => { const P = window.VN.P; return { pc: P.pc,
   let bad = 0;
   for (let k = 0; k < 20; k++) {
     const cur = await info(p);
-    await tap(p, '#choices.on .vn_opt', 120);
-    const gone = await p.waitForFunction(() => !document.querySelector('#choices.on'), null, { timeout: 3000 }).then(() => true).catch(() => false);
-    if (!gone) { await tap(p, '#choices.on .vn_opt', 200); await p.waitForFunction(() => !document.querySelector('#choices.on'), null, { timeout: 3000 }); }
+    await tap(p, '#choices.on .vn_opt', 400);   // 引擎在選項出現 0.35 秒內不接受點擊
+    const gone = await p.waitForFunction(() => !document.querySelector('#choices.on'), null, { timeout: 10000 }).then(() => true).catch(() => false);
+    if (!gone) { bad++; continue; }
     await tap(p, '#vn_toolbar [data-act=rewind]', 60); await tap(p, '.vn_cf_yes', 80);
-    const back = await p.waitForFunction((ln) => { const P = window.VN.P; return document.querySelector('#choices.on .vn_opt') && P.script.cmds[P.pc] && P.script.cmds[P.pc].line === ln; }, cur.line, { timeout: 8000 }).then(() => true).catch(() => false);
+    const back = await p.waitForFunction((ln) => { const P = window.VN.P; return document.querySelector('#choices.on .vn_opt') && P.script.cmds[P.pc] && P.script.cmds[P.pc].line === ln; }, cur.line, { timeout: 30000 }).then(() => true).catch(() => false);
     const now = await info(p);
     if (!back || now.f !== cur.f || now.boxes !== 1) bad++;
   }
@@ -49,13 +49,13 @@ const info = (p) => p.evaluate(() => { const P = window.VN.P; return { pc: P.pc,
   await p.evaluate(() => import('./engine/player.js').then((P) => P.quitToTitle()));
   await p.waitForSelector('#vn_home .item'); await p.waitForTimeout(500);
   await tap(p, '#vn_home .item[data-a=continue]');
-  await p.waitForFunction(() => window.VN.P.inGame, null, { timeout: 10000 }); await p.waitForTimeout(1500);
+  await H.playing(p); await H.choiceReady(p).catch(() => {});
   s = await info(p);
   ok(!!(await p.$('#choices.on .vn_opt')) && s.pc === target, '回溯途中返回標題 →「繼續」停在回溯到的選項');
   // 5) 回溯後立刻存檔，讀回來按鈕狀態正確
   const sv = await p.evaluate(async () => { const P = await import('./engine/player.js'); const s = await P.makeSave(); return s; });
   await p.evaluate(async (sv) => { const P = await import('./engine/player.js'); await P.loadSnap(sv.snap); }, sv);
-  await p.waitForSelector('#choices.on .vn_opt', { timeout: 10000 }); await p.waitForTimeout(500);
+  await p.waitForSelector('#choices.on .vn_opt', { timeout: 30000 }); await p.waitForTimeout(500);
   const off = await p.$eval('#vn_toolbar [data-act=rewind]', (e) => e.classList.contains('off'));
   ok(off, '回溯後立刻存檔、讀回：按鈕仍是灰色（只退一步）');
   await tap(p, '#choices.on .vn_opt'); await p.waitForTimeout(500);

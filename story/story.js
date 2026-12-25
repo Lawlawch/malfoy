@@ -20,7 +20,7 @@ export const chapters = [
 
 export const years = ["一年級", "二年級", "三年級", "四年級"];
 
-// 角色。id = 立繪資料夾名（assets/chara/<id>/<表情>.webp，規格見 docs/sprite_spec.md）與頭像檔名（assets/avatar/<id>.png）
+// 角色。id = 立繪資料夾名（assets/chara/<id>/<表情>.webp，規格見 docs/sprite_spec.md）與頭像檔名（assets/avatar/<id>.webp）
 export const characters = {
   // outfits：有這一欄的角色立繪放在 assets/chara/<角色>/<服裝>/<表情>.webp，劇本用 @outfit 切換（跨場景、跨章節沿用）；outfit：預設服裝
   draconia: { name: "馬份",     faces: ["normal", "happy", "sad", "angry", "disdain", "shy", "surprised", "smug", "panic", "cute", "cry", "flustered"], outfits: ["casual", "slytherin", "winter", "quidditch", "harry_scarf"], outfit: "casual" },   // casual 貴族服（便服）（第一、二章）、slytherin 史萊哲林校服（第三章起）、winter 冬裝（史萊哲林校服＋頸巾）、quidditch 史萊哲林球隊服、harry_scarf 校服＋哈利的葛來分多圍巾；五套表情相同
@@ -56,8 +56,8 @@ export const characters = {
   james:       { name: "詹姆", faces: ["normal"] },   // 哈利的父親；主要當 CG 參考（cg_mirror、cg_album）
   lily:        { name: "莉莉", faces: ["normal"] },   // 哈利的母親；同上
   harry:       { name: "哈利", faces: ["normal"], outfits: ["casual", "gryffindor", "quidditch", "winter"], outfit: "casual", avatar: false },   // 主角，第一人稱：劇本裡不上台，對話紀錄不顯示頭像（avatar: false）；立繪只當 CG 參考。quidditch 球隊服、winter 校服＋頸巾（不戴手套）
-  lee:         { name: "李‧喬丹", faces: ["normal"] },   // 只出聲音、從不 @show；頭像 assets/avatar/lee.png
-  unknown:     { name: "？？？",     faces: ["normal"] }   // 刻意隱藏身分的說話者共用：無形黑影立繪（說話者寫 #？？？，用 @show unknown 上台）；頭像 assets/avatar/unknown.png
+  lee:         { name: "李‧喬丹", faces: ["normal"] },   // 只出聲音、從不 @show；頭像 assets/avatar/lee.webp
+  unknown:     { name: "？？？",     faces: ["normal"] }   // 刻意隱藏身分的說話者共用：無形黑影立繪（說話者寫 #？？？，用 @show unknown 上台）；頭像 assets/avatar/unknown.webp
 };
 
 // 沒有立繪、但會說話的人（#名字 不會被當成打錯字）。值 = 頭像檔名
