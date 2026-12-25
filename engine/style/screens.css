@@ -783,6 +783,7 @@
 
 /* ---------- v1.7.0 圖鑑年級切換：直向在分頁上方「‹ 一年級 ›」；橫向在左側欄，上下箭嘴夾直排年級名 ---------- */
 .vn_gallery .vn_year_h { padding-bottom: 4px; }
+.port .vn_gallery .vn_tabs { padding-bottom: 15px; }   /* 分類鈕與底線之間留空，和底線到圖片的 16px 對稱 */
 .vn_year_v { display: none; }
 .land .vn_gallery .vn_year_h { display: none; }
 .land .vn_gallery .vn_year_v { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 6px 0 44px; }   /* 和下方分類鈕同一條中線；與分類鈕之間留空 */
