@@ -45,10 +45,10 @@
 | `engine/style/theme.css`、`screens.css` | 外觀 |
 | `story/*.txt`、`story/story.js` | 劇本與設定（章節、角色、表情、服裝、CG、結局）。語法見 `story/README.md` |
 | `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（`README.md` 規則與各角色的聲音，其餘依角色分檔，例：`draconia.md`） |
-| `CHANGELOG.md` | v1.5.3 以前的版本紀錄（新紀錄寫在 README） |
+| `CHANGELOG.md` | v1.6.6 以前的版本紀錄（新紀錄寫在 README） |
 | `tools/check_story.mjs` | 劇本檢查（每次動劇本都要跑） |
 | `tools/fix_sprite.py` | 立繪修透底、轉 WebP |
-| `tools/make_*.py/js` | 字型分片、佔位立繪／頭像、暫代背景、紋理、羽毛筆等產生器 |
+| `tools/make_*.py/js` | 字型分片、佔位立繪／頭像、暫代背景、回憶圖層與回憶版背景（圖層在 `tools/layers/`）、紋理、羽毛筆等產生器 |
 | `tools/test/` | 自動化測試（Playwright），用法見 `tools/test/README.md`；輸出在 `tools/test/out/`，不進版控 |
 
 網址加 `?debug=1` 是測試模式：圖鑑可全部解鎖、主控台顯示數值，並開放 `window.VN = { P }`、`window.VN_TRACE`（條件判斷紀錄）、`window.VN_SFX`（播過的介面音效），自動化測試都靠這些。
@@ -104,6 +104,9 @@
 - 立繪：`assets/chara/<角色>/[<服裝>/]<表情>.webp`，規格見 `docs/sprite_spec.md`。服裝資料夾名要和 `story.js` 的 `outfits` 一致（曾有 `slytherin_winter` 對 `winter` 的錯）。缺圖用 `tools/make_placeholders.py` 補佔位圖。
 - CG：`assets/cg/<id>.webp`，1408×1408（Grok 方形最高解析度，不放大）。`story.js` 設 `pos`（例如 `"50% 4%"`）作為裁切焦點，橫向、直向共用；直向需要不同焦點時另設 `posP`；由 Claude Code 決定，原則是盡可能保持人物完整。
 - 背景：`assets/bg/<名稱>.webp`，1408×1408。同一地點有多個時段版本才加 `_day`／`_night`／`_sunset`，代號清單見 `docs/writing_rules.md` 第六節；轉檔時依場景時段選用。舊名稱在 `stage.js` 的 `BG_RENAMED` 對照。收到不是 1408 的圖不要自行縮放。
+  - **回憶版**（`<原名>_memory`）：回憶場景的背景不另外生圖，用 `python3 tools/make_memory_bg.py <原名>` 把 `tools/layers/memory_layer.png`（只供合成，遊戲不讀取）疊在原圖上。轉檔時劇本寫了 `_memory` 代號而 `assets/bg` 沒有這張，就自動合成並放進 `assets/bg`。
+  - 只去掉結尾的 `_memory`，時段要保留（`entrance_hall_night_memory` 的底圖是 `entrance_hall_night`）。底圖不存在時不要用別張代替，回報給使用者。底圖換了新版，`_memory` 版也要重新合成。
+  - 合成後截圖檢查橫向和直向。底圖太亮（例如 `grounds_snow`）、霧看不清楚時回報給使用者，不要自己調圖層。使用者要求調整時改 `tools/make_memory_layer.py` 的數值重做圖層，現有的 `_memory` 背景全部重新合成。
 - 字型：思源宋體分片，範圍是 Big5（約 1.3 萬字）。範圍內的字不重做也不會缺，但新字會多下載分片；範圍外的罕用字、簡體字要重做才有（重做時會自動收進）；新章節轉檔後用 `tools/make_font.py` 重做，每章下載量才維持約 3 MB（需要 Ubuntu 套件 `fonts-noto-cjk` 與 `pip install fonttools brotli`）；`fonts.css` 是產生出來的，請勿手改。
 
 ---

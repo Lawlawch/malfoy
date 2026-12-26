@@ -174,6 +174,12 @@
 | 全黑畫面（例：戴上分類帽的黑暗中） | black |
 
 - **新增時段版本**：某個地點需要第二個時段時，原本的代號要改名加上時段（例：library → library_day），Claude Code 會同步改劇本與舊存檔對照；先跟 Lawch 確認。
+- **回憶版背景**：回憶場景的背景代號寫「原名_memory」，例：`［背景切換：entrance_hall_night_memory］`。
+  - 不用另外生圖：Claude Code 轉檔時會用固定的「回憶」圖層（薄霧＋舊照片褪色感）疊在原圖上，自動合成並放進引擎。
+  - 時段要保留，只在最後加 `_memory`：`entrance_hall_night_memory` 的底圖是 `entrance_hall_night`。
+  - 底圖必須是引擎已有的背景。底圖不存在時不會用別張代替，Claude Code 會回報 Lawch。
+  - 底圖換了新版，回憶版也會重新合成。
+  - 合成後 Claude Code 會截圖檢查橫向和直向；底圖太亮（例如 grounds_snow）、霧看不清楚時會回報 Lawch，不自行調整圖層。
 - **背景切換的寫法**見第四節第 14 條。
 - **走廊一律用 entrance_hall_day（白天）或 entrance_hall_night（夜晚）**，不另開走廊背景（胖女士畫像前、盔甲長廊、四樓走廊都用這兩張）。
 - 霍格華茲樓層用中文譯法：禁止進入的是「四樓」右側走廊。
