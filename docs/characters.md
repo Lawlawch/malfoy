@@ -21,7 +21,7 @@
 | 妙麗 | hermione | normal、happy、sad、angry、shy、surprised、cry、panic、disdain（便服、葛來分多校服、冬裝三套，共 27 張） |
 | 海格 | hagrid | normal、happy、sad、cry（adult 成年；少年 young 待補） |
 | 麥教授 | mcgonagall | normal、angry |
-| 鄧不利多 | dumbledore | normal、happy |
+| 鄧不利多 | dumbledore | normal、happy（elder 年老；五十年前 adult 待補） |
 | 分類帽 | sorting_hat | normal |
 | 茉莉 | molly | normal |
 | 派西 | percy | normal |
@@ -157,6 +157,7 @@
 ### 鄧不利多（dumbledore）
 - 校長。高瘦、非常年老；銀白長髮和長過腰的銀白長鬍子，長鼻子上架著半月形眼鏡，閃亮的淺藍眼睛。
 - 深紫色長袍繡著小小的銀色星星和月亮，配同色斗篷，不戴帽；雙手輕輕交握在身前。
+- 服裝：elder 年老（現時）；adult 五十年前（紅褐色長髮和長鬍子，二年級第七章回憶用，只有 normal，有圖後再加）。
 - 表情 normal、happy：慈祥、愛開玩笑，開懷大笑時用 happy（例：第二章開學宴會、第八章羊毛襪、第十二章病房）。第一章只出現在巧克力蛙卡片上。
 
 ### 分類帽（sorting_hat）

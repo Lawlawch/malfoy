@@ -418,6 +418,7 @@
 @bgm hogwarts
 @bg great_hall_night
 @wait 300
+@outfit dumbledore elder
 @show dumbledore happy
 #
 校長鄧不利多站了起來。他有一把長得可以塞進腰帶裡的銀白鬍子。

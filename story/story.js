@@ -37,7 +37,7 @@ export const characters = {
   neville:     { name: "奈威",     faces: ["normal", "happy", "sad", "cry", "panic"], outfits: ["casual", "gryffindor", "winter"], outfit: "casual" },   // casual 便服（第一、二章）、gryffindor 葛來分多校服、winter 冬裝（校服＋頸巾）
   fred:        { name: "弗雷",     faces: ["normal", "angry"], outfits: ["casual", "gryffindor", "quidditch"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 F）、gryffindor 葛來分多校服、quidditch 葛來分多球隊服
   george:      { name: "喬治",     faces: ["normal", "angry"], outfits: ["casual", "gryffindor", "quidditch"], outfit: "gryffindor" },   // casual 便服（茉莉手織毛衣，胸前織 G）、gryffindor 葛來分多校服、quidditch 葛來分多球隊服；angry 跟弗雷共用五官
-  dumbledore:  { name: "鄧不利多", faces: ["normal", "happy"] },
+  dumbledore:  { name: "鄧不利多", faces: ["normal", "happy"], outfits: ["elder"], outfit: "elder" },   // elder 年老（現時）
   percy:       { name: "派西",     faces: ["normal"] },
   pansy:       { name: "潘西",     faces: ["normal", "happy", "sad", "angry", "smug", "disdain", "surprised", "panic", "cry"], outfits: ["slytherin", "winter"], outfit: "slytherin" },   // slytherin 史萊哲林校服、winter 冬裝（校服＋頸巾）
   snape:       { name: "石內卜",   faces: ["normal", "angry", "disdain"] },
