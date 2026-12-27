@@ -68,8 +68,8 @@ export const speakers = { "德思禮姨丈": "unknown", "佛地魔": "unknown" }
 // pos：CG 裁切焦點（"水平% 垂直%"，預設 "50% 50%"）。CG 是方圖，橫向會裁上下、直向會裁左右，焦點決定保留哪一塊；由 Claude Code 決定，原則是橫向、直向都盡可能保持人物完整。posP：直向另設的焦點（直向裁左右，常需要不同的水平焦點），沒寫就用 pos
 export const cgs = {
   normal: [
-    { id: "cg_robeshop", ch: "ch1_01", name: "長袍店的初遇", pos: "50% 10%" },
-    { id: "cg_wandshop", ch: "ch1_01", hint: "盒子落下的那一刻，護住她", name: "魔杖店．落下的盒子", pos: "50% 30%" },
+    { id: "cg_robeshop", ch: "ch1_01", name: "長袍店的初遇", pos: "64% 13%" },
+    { id: "cg_wandshop", ch: "ch1_01", hint: "盒子落下的那一刻，護住她", name: "魔杖店．落下的盒子", pos: "55% 32%" },
     { id: "cg_handshake", ch: "ch1_01", name: "伸出的手", pos: "50% 25%" },
     { id: "cg_hat", ch: "ch1_02",      name: "分類帽下的她", pos: "50% 15%" },
     { id: "cg_song", ch: "ch1_02",     name: "星空下的校歌", pos: "50% 70%" },
@@ -87,7 +87,7 @@ export const cgs = {
     { id: "cg_troll", ch: "ch1_06",      name: "山怪背上", pos: "55% 55%" },
     { id: "cg_shield", ch: "ch1_06", hint: "把秘密告訴她，山怪面前她會選擇保護妙麗",     name: "護在身後的人", pos: "50% 40%" },
     { id: "cg_candy", ch: "ch1_07", hint: "當她足夠在乎你的時候",      name: "掌心裡的糖", pos: "50% 3%" },
-    { id: "cg_stands", ch: "ch1_07",     name: "看台上的她", pos: "50% 45%" },
+    { id: "cg_stands", ch: "ch1_07",     name: "看台上的她", pos: "51% 26%" },
     { id: "cg_handkerchief", ch: "ch1_07", name: "手帕", pos: "50% 20%" },
     { id: "cg_gift_hall", ch: "ch1_08", hint: "和她一起留校過聖誕節，她會親手送上禮物", name: "走廊上的禮物", pos: "50% 25%" },
     { id: "cg_cracker", ch: "ch1_08", hint: "在空蕩蕩的長桌旁，與她共度聖誕晚宴",  name: "拉炮裡的花帽子", pos: "50% 0%" },
