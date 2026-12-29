@@ -104,20 +104,20 @@ export const cgs = {
     { id: "cg_flute", ch: "ch1_11",    name: "笛聲與三頭犬", pos: "50% 55%" },
     { id: "cg_keys", ch: "ch1_11", hint: "鑰匙的房間裡，和她分頭包抄",     name: "並肩追逐", pos: "88% 12%" },
     { id: "cg_chess", ch: "ch1_11",    name: "榮恩的棋局", pos: "55% 0%" },
-    { id: "cg_potions", ch: "ch1_11",  name: "七個瓶子", pos: "50% 20%" },
+    { id: "cg_potions", ch: "ch1_11",  name: "七個瓶子", pos: "52% 18%" },
     { id: "cg_quirrell", ch: "ch1_11", name: "灼燒", pos: "50% 30%" },
     { id: "cg_blur", ch: "ch1_11", hint: "與她一起走下活板門，她始終在你身旁",     name: "朦朧中的金髮", pos: "50% 20%" },
     { id: "cg_album", ch: "ch1_12",    name: "爸媽的相簿", pos: "50% 65%" },
     { id: "cg_end_ward",    name: "缺席的一年", pos: "50% 15%" },   // 終結結局（重傷）；畫面：病房的天花板
     { id: "cg_end_glasses", name: "沒有活下來的男孩", pos: "35% 55%" },   // 終結結局（死亡）；畫面：碎裂的眼鏡
     { id: "cg_end_mirror",  name: "沉淪鏡中", pos: "50% 30%" },    // 終結結局（意若思鏡）
-    { id: "sp_drunk",       name: "一杯倒的救世主", pos: "50% 30%" }    // 隱藏結局 sp_drunk（第十一章魔藥謎題）
+    { id: "sp_drunk",       name: "一杯倒的救世主", pos: "31% 22%" }    // 隱藏結局 sp_drunk（第十一章魔藥謎題）
   ],
   ending: [   // line：年級結算頁的結局語句（可用 \n 換行）
     { id: "y1_A", years: [1], hint: "跟她和好，如果她早知道你懷疑石內卜，就把秘密告訴她", name: "一年級結局：綠色的學院盃", pos: "45% 22%", line: "那一年的學院盃是綠色的。\n可是那天晚上，我一點也不覺得自己輸了。" },
     { id: "y1_B", years: [1], hint: "跟她和好，卻把秘密留在心裡", name: "一年級結局：紅與綠之間", pos: "45% 28%", line: "紅色與綠色的旗幟底下，\n她沒有看著獎盃，只是看著我。" },
     { id: "y1_C", years: [1], hint: "即使彼此有了心結，她依然在遠處守護著你", name: "一年級結局：隔著人群的約定", pos: "45% 12%", line: "隔著月台上的人群，她說：「寫信給我。」\n我們的友情，從這個夏天重新出發。" },
-    { id: "y1_D", years: [1], hint: "跟原著一樣，由你們三個人走下活板門", name: "一年級結局：三個人的歸途", pos: "50% 25%", line: "那一年，我們三個一起走出了月台。\n九月一日，還會再來。" },
+    { id: "y1_D", years: [1], hint: "跟原著一樣，由你們三個人走下活板門", name: "一年級結局：三個人的歸途", pos: "51% 26%", line: "那一年，我們三個一起走出了月台。\n九月一日，還會再來。" },
     // 終結結局（三種：重傷、死亡、沉淪鏡中；id 不分年級，名稱與 CG 同名）：terminal＝不解鎖下一章；cg＝結算頁與圖鑑要用的圖（共用一般 CG）。需引擎支援，見 terminal_ending_spec.md
     { id: "end_ward", years: [1], hint: "這一年，在病床上度過",   cg: "cg_end_ward",    name: "終結：缺席的一年", terminal: true, line: "等我能再握住魔杖的時候，\n這一年已經過完了。" },
     { id: "end_death", years: [1], hint: "不是每次都能活下來",  cg: "cg_end_glasses", name: "終結：沒有活下來的男孩", terminal: true, line: "那道閃電形的疤，\n再也不會痛了。" },

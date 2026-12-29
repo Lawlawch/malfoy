@@ -898,8 +898,25 @@
 #
 那頭淺金色的長髮出現在門口，灰色的眼睛居高臨下地看著我。
 她身後站著兩個女孩，一左一右，像兩道不說話的影子。
-她的目光這才掃向我身邊的榮恩。
-@face draconia smug
+@if c1_wand == 1
+#馬份
+@voice draconia_ch1_01_072
+「上次光顧著挑魔杖，連名字都忘了告訴你。」
+@elif c1_wand == 2
+#馬份
+@voice draconia_ch1_01_073
+「上次你急著走，我還來不及自我介紹。」
+@endif
+#馬份
+@voice draconia_ch1_01_074
+「我是跩珂妮雅‧馬份。叫我馬份就好。」
+#
+馬份。我完全沒聽過這個姓氏。
+@face ron happy
+身旁的榮恩卻輕輕咳了一聲，聽起來很像在忍笑。
+@face draconia disdain
+@face ron normal
+她的笑容僵住了。她的目光這才掃向我身邊的榮恩。
 #馬份
 @voice draconia_ch1_01_069
 「紅頭髮，舊袍子，還有一件打了補丁的外套。」
@@ -916,28 +933,12 @@
 榮恩的耳朵一下子紅了，手裡的巧克力蛙被他捏得變了形。
 @face draconia happy
 她轉過頭來看著我，語氣忽然輕快起來。
-@if c1_wand == 1
-#馬份
-@voice draconia_ch1_01_072
-「上次光顧著挑魔杖，連名字都忘了告訴你。」
-@elif c1_wand == 2
-#馬份
-@voice draconia_ch1_01_073
-「上次你急著走，我還來不及自我介紹。」
-@endif
-@showcg cg_handshake
-#馬份
-@voice draconia_ch1_01_074
-「我是跩珂妮雅‧馬份。叫我馬份就好。」
-#
-馬份。我完全沒聽過這個姓氏，但身旁榮恩的臉色卻一下子沉了下來。
-@face draconia normal
 #馬份
 @voice draconia_ch1_01_075
 「巫師家族有好有壞。你剛來，什麼都不認得，我可以教你。」
-@face draconia disdain
 @voice draconia_ch1_01_076
 「別跟這種人混在一起。跟我來，我給你介紹真正值得結交的人。」
+@showcg cg_handshake
 #
 她朝我伸出手。手指細長，指甲修得整整齊齊。
 榮恩在我身邊一動也不動，像是在等我的答案。
@@ -952,11 +953,10 @@
 「……好。」
 #
 她的手比我想的還要涼，卻握得很緊。
-@face draconia happy
+@face draconia smug
 #馬份
 @voice draconia_ch1_01_077
 「哼，看來你還分得清輕重。」
-@face draconia smug
 @voice draconia_ch1_01_078
 「開學之後，我期待你的表現。波特。」
 #
