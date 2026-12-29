@@ -188,12 +188,12 @@
 #海格
 @voice hagrid_ch1_10_004
 「哈利，你跟誰一組？」
-@if c9_route == 1 and c10_trust == 2 and bond >= 85
+@if c9_route == 1 and c10_trust == 2 and bond >= 80
 @choice 要跟誰一組？
 - 馬份 -> *c10_team_a | bond+2 c10_team=1 c10_end=1
 - 妙麗 -> *c10_team_b | c10_team=2 c10_end=2
 - 奈威 -> *c10_team_c | c10_team=3 c10_end=2
-@elif c9_route == 1 and c10_trust == 1 or c9_route == 1 and bond < 85
+@elif c9_route == 1 and c10_trust == 1 or c9_route == 1 and bond < 80
 #
 我看向她。她卻別過臉，自己走到了海格身邊。
 @hide draconia
@@ -1162,13 +1162,13 @@
 #
 分頭準備之前，我在入口大廳的樓梯下看到了馬份，她正準備下樓回地窖。
 @show draconia normal
-@if c4_go == 1 and c7_snape == 1 and c8_mirror == 1 and c10_end == 1 and bond >= 90
+@if c7_snape == 1 and c10_end == 1
 #
 要是現在不叫住她，今晚就再也沒機會說了。
 @choice 要不要告訴她今晚的計劃？
 - 告訴她 -> *c10_tell_a | c10_tell=1
 - 不告訴她 -> *c10_tell_b | c10_tell=2
-@else
+@elif not c7_snape or c7_snape == 2 or c10_end == 2
 @set c10_tell=2
 @jump *c10_tell_b
 @endif
@@ -1186,10 +1186,6 @@
 她瞪著我，瞪了很久。
 @face draconia normal
 #馬份
-@voice draconia_ch1_10_060
-「……三頭犬的事，我知道。」
-@voice draconia_ch1_10_061
-「你懷疑石內卜教授的事，你也跟我說過。」
 @voice draconia_ch1_10_062
 「那天在禁忌森林，你沒有丟下我。」
 @voice draconia_ch1_10_063

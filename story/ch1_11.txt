@@ -253,9 +253,13 @@
 #馬份
 @voice draconia_ch1_11_017
 「波特！我剛才說了什麼？」
+@if c4_go == 1
+#馬份
 @voice draconia_ch1_11_018
 「你再說一次那種話，我就先把你丟給那隻三頭犬！」
+@endif
 @face draconia cute
+#馬份
 @voice draconia_ch1_11_019
 「……烏鴉嘴。」
 @jump *c11_word_end
@@ -567,6 +571,7 @@
 棋子們讓出了位子。我們站了上去。
 @se thud
 棋盤上，白棋毫不留情。被吃掉的棋子，會被一拳打碎在地上。
+@showcg cg_chess
 榮恩一步一步地指揮著。我第一次發現，他下起棋來，像是另一個人。
 @if c11_path == 1
 @se thud
@@ -625,6 +630,7 @@
 @voice ron_ch1_11_021
 「再兩步……再兩步就能將軍了。」
 @endif
+@hidecg
 #
 然後，他停了下來。
 @face ron sad
@@ -722,6 +728,7 @@
 @voice hermione_ch1_11_017
 「很多了不起的巫師，其實一點邏輯都沒有。換成他們，大概會被困在這裡一輩子。」
 @face hermione normal
+@showcg cg_potions
 #
 她一邊唸，一邊用手指點著桌上的瓶子。
 #妙麗
@@ -744,6 +751,7 @@
 #妙麗
 @voice hermione_ch1_11_024
 「別吵，讓我想！」
+@hidecg
 @if c11_path == 1
 @show draconia smug
 #馬份

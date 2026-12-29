@@ -76,7 +76,7 @@ export const cgs = {
     { id: "cg_library", ch: "ch1_03", hint: "她拿不到的那本書",  name: "書本後的臉", pos: "50% 8%" },
     { id: "cg_mouth", ch: "ch1_03",    name: "地窖裡的嘴型", pos: "58% 14%" },
     { id: "cg_flight", ch: "ch1_04", hint: "在空中抓住她的手",   name: "空中握住的手", pos: "50% 6%" },
-    { id: "cg_remembrall", ch: "ch1_04", name: "草地上的記憶球", pos: "42% 8%" },
+    { id: "cg_remembrall", ch: "ch1_04", name: "草地上的記憶球", pos: "62% 8%" },
     { id: "cg_duel", ch: "ch1_05", hint: "赴午夜之約，她會說出心底話",     name: "午夜的月光", pos: "50% 11%" },
     { id: "cg_closet", ch: "ch1_05", hint: "黑暗又狹窄的地方，只容得下兩個人",   name: "櫃子裡", pos: "50% 25%" },
     { id: "cg_fluffy", ch: "ch1_05", hint: "三頭犬面前，站在她身前",   name: "緊抓袍角的手", pos: "45% 78%" },
@@ -102,7 +102,9 @@ export const cgs = {
     { id: "cg_shadow", ch: "ch1_10",   name: "戴著兜帽的黑影", pos: "50% 30%" },
     { id: "cg_tears", ch: "ch1_10", hint: "禁林裡，與她冰釋前嫌",    name: "月光下的眼淚", pos: "50% 12%" },
     { id: "cg_flute", ch: "ch1_11",    name: "笛聲與三頭犬", pos: "50% 55%" },
-    { id: "cg_keys", ch: "ch1_11", hint: "鑰匙的房間裡，和她分頭包抄",     name: "並肩追逐", pos: "40% 40%" },
+    { id: "cg_keys", ch: "ch1_11", hint: "鑰匙的房間裡，和她分頭包抄",     name: "並肩追逐", pos: "88% 12%" },
+    { id: "cg_chess", ch: "ch1_11",    name: "榮恩的棋局", pos: "55% 0%" },
+    { id: "cg_potions", ch: "ch1_11",  name: "七個瓶子", pos: "50% 20%" },
     { id: "cg_quirrell", ch: "ch1_11", name: "灼燒", pos: "50% 30%" },
     { id: "cg_blur", ch: "ch1_11", hint: "與她一起走下活板門，她始終在你身旁",     name: "朦朧中的金髮", pos: "50% 20%" },
     { id: "cg_album", ch: "ch1_12",    name: "爸媽的相簿", pos: "50% 65%" },
@@ -112,10 +114,10 @@ export const cgs = {
     { id: "sp_drunk",       name: "一杯倒的救世主", pos: "50% 30%" }    // 隱藏結局 sp_drunk（第十一章魔藥謎題）
   ],
   ending: [   // line：年級結算頁的結局語句（可用 \n 換行）
-    { id: "y1_A", years: [1], hint: "把一切都告訴她，她會陪你走下活板門", name: "一年級結局：綠色的學院盃", pos: "45% 22%", line: "那一年的學院盃是綠色的。\n可是那天晚上，我一點也不覺得自己輸了。" },
+    { id: "y1_A", years: [1], hint: "跟她和好，如果她早知道你懷疑石內卜，就把秘密告訴她", name: "一年級結局：綠色的學院盃", pos: "45% 22%", line: "那一年的學院盃是綠色的。\n可是那天晚上，我一點也不覺得自己輸了。" },
     { id: "y1_B", years: [1], hint: "跟她和好，卻把秘密留在心裡", name: "一年級結局：紅與綠之間", pos: "45% 28%", line: "紅色與綠色的旗幟底下，\n她沒有看著獎盃，只是看著我。" },
     { id: "y1_C", years: [1], hint: "即使彼此有了心結，她依然在遠處守護著你", name: "一年級結局：隔著人群的約定", pos: "45% 12%", line: "隔著月台上的人群，她說：「寫信給我。」\n我們的友情，從這個夏天重新出發。" },
-    { id: "y1_D", years: [1], hint: "跟原著一樣", name: "一年級結局：三個人的歸途", pos: "50% 25%", line: "那一年，我們三個一起走出了月台。\n九月一日，還會再來。" },
+    { id: "y1_D", years: [1], hint: "跟原著一樣，由你們三個人走下活板門", name: "一年級結局：三個人的歸途", pos: "50% 25%", line: "那一年，我們三個一起走出了月台。\n九月一日，還會再來。" },
     // 終結結局（三種：重傷、死亡、沉淪鏡中；id 不分年級，名稱與 CG 同名）：terminal＝不解鎖下一章；cg＝結算頁與圖鑑要用的圖（共用一般 CG）。需引擎支援，見 terminal_ending_spec.md
     { id: "end_ward", years: [1], hint: "這一年，在病床上度過",   cg: "cg_end_ward",    name: "終結：缺席的一年", terminal: true, line: "等我能再握住魔杖的時候，\n這一年已經過完了。" },
     { id: "end_death", years: [1], hint: "不是每次都能活下來",  cg: "cg_end_glasses", name: "終結：沒有活下來的男孩", terminal: true, line: "那道閃電形的疤，\n再也不會痛了。" },

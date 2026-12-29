@@ -2,7 +2,7 @@ const H = require('./h.js'); const fs = require('fs');
 const ROOT = require('path').join(__dirname, '../../story/') ;
 const MODE = process.argv[2] || 'desktop', OUT = H.outDir(process.argv[3]), WHICH = process.argv[4] || 'ABCDRR', RW_P = Number(process.argv[5] || 0);
 const POL = {
-  A: ['同行線（真結局）', { targets: { c4_go: 1, c7_snape: 1, c8_mirror: 1, c10_trust: 2, c10_team: 1, c10_tell: 1, c9_route: 1 } }, '綠色的學院盃'],
+  A: ['同行線', { targets: { c4_go: 1, c7_snape: 1, c8_mirror: 2, c10_trust: 2, c10_team: 1, c10_tell: 1, c9_route: 1 } }, '綠色的學院盃'],
   B: ['守候 A', { targets: { c4_go: 1, c7_snape: 1, c8_mirror: 1, c10_trust: 2, c10_team: 1, c10_tell: 2, c9_route: 1 } }, '紅與綠之間'],
   C: ['守候 B', { targets: { c9_route: 1, c10_trust: 1 } }, '隔著人群的約定'],
   D: ['決裂線', { targets: { c9_route: 2 } }, '三個人的歸途'],

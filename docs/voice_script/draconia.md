@@ -684,8 +684,6 @@
 | 1036 |  | normal | 「那天在禁忌森林……你真的沒事吧？」 | [softly] That day in the Forbidden Forest... you really are all right? | ✅ `057` |
 | 1180 | *c10_tell_a | surprised | 「今晚？就你們三個？」 | [surprised] Tonight? Just the three of you? | ✅ `058` |
 | 1183 | *c10_tell_a | angry | 「你瘋了嗎，波特！」 | [angry] Have you gone mad, Potter?! | ✅ `059` |
-| 1189 | *c10_tell_a | normal | 「……三頭犬的事，我知道。」 | [quietly] ...I know about the three-headed dog. | ✅ `060` |
-| 1191 | *c10_tell_a | normal | 「你懷疑石內卜教授的事，你也跟我說過。」 | You've told me you suspect Professor Snape, too. | ✅ `061` |
 | 1193 | *c10_tell_a | normal | 「那天在禁忌森林，你沒有丟下我。」 | [softly] That day in the Forbidden Forest, you didn't leave me behind. | ✅ `062` |
 | 1195 | *c10_tell_a | normal | 「所以這一次，我也不會丟下你。」 | [determined] So this time, I won't leave you behind either. | ✅ `063` |
 | 1197 | *c10_tell_a | normal | 「我也要去。」 | [determined] I'm coming too. | ✅ `064` |
