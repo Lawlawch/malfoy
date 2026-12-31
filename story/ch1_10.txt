@@ -143,7 +143,7 @@
 ; 場景 2　禁忌森林
 ;==============================================================
 @scene y1c10_forest
-@bgm stop fade=3000
+@bgm stop
 @bg entrance_hall_night
 @wait 300
 #
@@ -605,7 +605,7 @@
 「哈、哈利！」
 @endif
 @hideall
-@bgm stop fade=3000
+@bgm stop
 #
 黑影停住了。兜帽慢慢轉向我。
 兜帽底下什麼也看不清楚。可是我知道，它在看我額頭上的疤。

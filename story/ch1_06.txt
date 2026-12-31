@@ -331,7 +331,7 @@
 ; 場景 3　下午的課後
 ;==============================================================
 @scene y1c6_afternoon
-@bgm stop fade=3000
+@bgm stop
 @bg entrance_hall_day
 @wait 300
 #
@@ -808,7 +808,7 @@
 ; 場景 6　教授趕到
 ;==============================================================
 @scene y1c6_teachers
-@bgm stop fade=3000
+@bgm stop
 @bg girls_bathroom
 @wait 300
 #
@@ -1039,7 +1039,7 @@
 明明就是在擔心我。我差點笑了出來。
 @endif
 @hideall
-@bgm stop fade=3000
+@bgm stop
 @show pansy disdain
 #
 大廳門口的柱子旁，潘西抱著胸靜靜站在陰影裡，把剛才那一幕看在眼底。

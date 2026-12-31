@@ -719,7 +719,7 @@
 我們太高興了，一邊說笑一邊走下樓梯，完全忘了一件事。
 隱形斗篷，還留在塔頂。
 @hide hermione
-@bgm stop fade=3000
+@bgm stop
 @bg entrance_hall_night
 @show filch normal
 #飛七

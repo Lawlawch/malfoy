@@ -544,7 +544,7 @@
 @voice draconia_ch1_05_037
 「這麼簡單的咒語，馬份當然會。」
 @hideall
-@bgm stop fade=3000
+@bgm stop
 @bg fluffy_room
 #
 我們三個擠進門裡，把門關上，貼著門聽外面的動靜。
@@ -724,7 +724,7 @@
 #
 喀的一聲，門開了。
 @hide hermione
-@bgm stop fade=3000
+@bgm stop
 @bg fluffy_room
 我們四個擠進門裡，把門關上，貼著門聽外面的動靜。
 飛七的腳步聲，慢慢地遠去了。
@@ -843,7 +843,7 @@
 誰告的密，我也不知道。我只知道，不是她。
 @hide ron
 @endif
-@bgm stop fade=3000
+@bgm stop
 @bg gryffindor_dorm_night
 #
 那天晚上，我躺在床上，怎麼也睡不著。

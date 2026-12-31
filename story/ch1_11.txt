@@ -306,7 +306,7 @@
 「……我在這裡等你。你要是不回來，我就去告訴麥教授。」
 @endif
 @hideall
-@bgm stop fade=3000
+@bgm stop
 @bg fluffy_room
 #
 那扇門已經開了一條縫。
@@ -834,7 +834,7 @@
 @hideall
 @jump *c11_potion_end
 *c11_potion_b
-@bgm stop fade=3000
+@bgm stop
 #
 我拿起最大的那瓶，仰頭灌了下去。
 ……甜的？而且有點辣，一股熱氣從喉嚨一路燒到肚子裡。
@@ -900,7 +900,7 @@
 @ending sp_drunk
 @jump *c11_potion_end
 *c11_potion_c
-@bgm stop fade=3000
+@bgm stop
 #
 我拿起最左邊的瓶子，一口氣喝了下去。
 藥水滑進喉嚨的瞬間，像吞下了一團火。
@@ -959,7 +959,7 @@
 ;==============================================================
 @scene y1c11_interlude
 @if c11_path == 1
-@bgm stop fade=3000
+@bgm stop
 @bg potion_room
 @wait 300
 @tag 幕間
@@ -1178,7 +1178,7 @@
 「現在，殺了他。」
 #
 一道綠光。
-@bgm stop fade=3000
+@bgm stop
 @showcg cg_end_glasses
 時間好像忽然慢了下來。
 那道光，我見過。在碗櫃裡做的每一個噩夢，最後都是這樣一片刺眼的綠。
@@ -1250,7 +1250,7 @@
 @show draconia cry
 我的眼前，越來越暗了。
 有人在喊我的名字。
-@bgm stop fade=3000
+@bgm stop
 @showcg cg_blur
 #馬份
 @voice draconia_ch1_11_060
@@ -1274,7 +1274,7 @@
 我不顧一切，又撲了上去，緊緊抓住奎若。
 奎若在尖叫，佛地魔也在尖叫。我的疤痛得像要裂開，什麼也看不見，什麼也聽不見。
 我只知道，不能放手。不能放手……
-@bgm stop fade=3000
+@bgm stop
 @hideall
 然後，一切都變黑了。
 在一片黑暗中，意識徹底消散了。

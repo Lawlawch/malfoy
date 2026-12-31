@@ -7,7 +7,7 @@
 @outfit hermione gryffindor
 @outfit pansy slytherin
 @scene y1c12_hospital
-@bgm stop fade=3000
+@bgm stop
 @bg hospital_wing
 @wait 300
 #
