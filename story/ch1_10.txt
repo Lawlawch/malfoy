@@ -52,7 +52,7 @@
 @choice 榮恩在罵她，我該怎麼做？
 - 「是妳告密嗎？」 -> *c10_trust_a | bond-2 c10_trust=1
 - 「我相信馬份。」 -> *c10_trust_b | bond+2 c10_trust=2
-- 「告密的人是潘西吧。」 -> *c10_trust_c | bond+1 c10_trust=2
+- 「告密的人是潘西吧。」 -> *c10_trust_c | bond+1 c10_trust=3
 *c10_trust_a
 #哈利
 「……是妳告密嗎？」
@@ -188,7 +188,7 @@
 #海格
 @voice hagrid_ch1_10_004
 「哈利，你跟誰一組？」
-@if c9_route == 1 and c10_trust == 2 and bond >= 80
+@if c9_route == 1 and c10_trust == 2 and bond >= 80 or c9_route == 1 and c10_trust == 3 and bond >= 80
 @choice 要跟誰一組？
 - 馬份 -> *c10_team_a | bond+2 c10_team=1 c10_end=1
 - 妙麗 -> *c10_team_b | c10_team=2 c10_end=2

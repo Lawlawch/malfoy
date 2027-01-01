@@ -561,7 +561,7 @@
 #馬份
 @voice draconia_ch1_12_050
 「哼。現在知道自己有多蠢了？」
-@elif c10_trust == 2
+@elif c10_trust == 2 or c10_trust == 3
 #哈利
 「我知道，我一直都相信不是妳。妳不會是做那種事的人。」
 @face draconia surprised
