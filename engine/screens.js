@@ -5,6 +5,8 @@ import { G, $, el, tap, sf, saveSf, db, cfg, CFG_DEF, fontPx, story, chapterById
 import * as ui from "./ui.js";
 import * as audio from "./audio.js";
 import * as backup from "./backup.js";
+import * as offline from "./offline.js";
+import { openOffline, renderHomeCard } from "./offline_ui.js";
 import { sealHtml, LOCK_HTML, decorateRange, cardFrameHtml, CARD_STAR, cardRuleHtml, cardMotes } from "./deco.js";
 import { P, hooks, preloadChapter, preloadContinue, startChapter, hasContinue, doContinue, makeSave, loadSnap, saveStatus, quitToTitle, setAuto, setSkip, toggleHide, stopAutoSkip, syncTools, rewindTarget, rewind } from "./player.js";
 
@@ -39,7 +41,7 @@ export function showHome(panelName) {
   $("#vn_end")?.remove();
   const items = [];
   if (hasContinue()) items.push(["continue", "繼續"]);
-  items.push(["new", "新遊戲"], ["load", "讀檔"], ["chapters", "儲思盆"], ["gallery", "圖鑑"], ["config", "設定"], ["credits", "鳴謝"]);
+  items.push(["new", "新遊戲"], ["load", "讀檔"], ["chapters", "儲思盆"], ["gallery", "圖鑑"], ["offline", "離線下載"], ["config", "設定"]);
   const menu = el("div.menu");
   items.forEach(([a, label]) => menu.append(tap(el("div.item", { "data-a": a, text: label }), () => homeAction(a))));
   const img = (n, c) => el("img" + (c ? "." + c : ""), { src: HOME + n + ".webp", alt: "", draggable: "false" });
@@ -55,8 +57,9 @@ export function showHome(panelName) {
     ...lv.slice(3),                                                    // 立繪前方的光葉
     el("div.ttl", {}, el("div.fr", {}, img("title_frame"), el("div.t1", { text: "鉑金色的馬份" })), el("div.sub", { text: "DRACONIA'S STORY" })),
     menu,
-    el("div.hver", { text: VERSION }));
+    el("div.hver", {}, tap(el("span.hcr", { role: "button", text: "鳴謝" }), () => openPanel("credits")), el("span", { text: VERSION })));
   G.root.append(h);
+  renderHomeCard();
   blinkLoop(ch);
   // 轉向時才切換另一張首頁背景，避免開機同時把橫直兩張大圖都解碼進記憶體
   const onResize = () => {
@@ -67,7 +70,7 @@ export function showHome(panelName) {
   G.onResize.push(onResize);
   homeOff = () => { const i = G.onResize.indexOf(onResize); if (i >= 0) G.onResize.splice(i, 1); };
   // 首頁停穩後才做單一目標精準預載（自動存檔的那一章＋當下背景，或第一章），不與秒開儲思盆搶資源
-  homeTimers.push(setTimeout(() => { if (!G.root.querySelector(".vn_scr, #vn_confirm")) preloadContinue(); }, 800));
+  homeTimers.push(setTimeout(() => { if (!G.root.querySelector(".vn_scr, #vn_confirm")) preloadContinue(); offline.check(); }, 800));   // 順便確認離線下載有沒有更新（沒下載過的不會連線）
   preloadUi();
   if (panelName) openPanel(panelName);
 }
@@ -100,7 +103,7 @@ async function homeAction(a) {
 export function openPanel(name) {
   $("#vn_boot")?.remove();   // 秒開面板時立即清掉仍在淡出的開機畫面，避免三層全螢幕疊加
   stopAutoSkip();
-  ({ save: () => openSaveLoad("save"), load: () => openSaveLoad("load"), chapters: openChapters, gallery: openGallery, config: openConfig, credits: openCredits })[name]?.();
+  ({ save: () => openSaveLoad("save"), load: () => openSaveLoad("load"), chapters: openChapters, gallery: openGallery, offline: openOffline, config: openConfig, credits: openCredits })[name]?.();
 }
 
 /* =============================================================
@@ -367,10 +370,10 @@ function openConfig() {
     seg(main, "文字顯示速度", "text", ["慢", "普通", "快"]);
     seg(main, "自動播放速度", "auto", ["慢", "普通", "快"]);
     const box = el("span.ctl.vn_seg");
-    [["開", 1], ["關", 0]].forEach(([nm, v], i) => box.append(tap(el("span" + (c.skipRead === v ? ".on" : ""), { text: nm }), () => {
+    [["只限已讀", 1], ["全部", 0]].forEach(([nm, v], i) => box.append(tap(el("span" + (c.skipRead === v ? ".on" : ""), { text: nm }), () => {
       c.skipRead = v; [...box.children].forEach((x, j) => x.classList.toggle("on", j === i)); saveSf();   // 用位置判斷：按鈕裡有裝飾元素時，比對文字會失準
     })));
-    main.append(el("div.vn_cfg_row", {}, el("span.lb", { text: "只略過已讀的句子" }), box), el("div.vn_cfg_note", { text: "關閉時，會略過尚未閱讀的句子" }));
+    main.append(el("div.vn_cfg_row", {}, el("span.lb", { text: "略過範圍" }), box));
     slider(main, "背景音樂", "bgm"); slider(main, "語音", "voice"); slider(main, "效果音", "se");
     S.body.innerHTML = ""; S.body.append(el("div.vn_cfg_wrap", {}, main));
   }

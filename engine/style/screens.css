@@ -218,7 +218,6 @@
 .vn_seg span.on { background: linear-gradient(180deg, #a03342, var(--vn-wine)); color: var(--vn-parch-1); border-color: var(--vn-gold-light); }
 .vn_cfg_row input[type=range] { width: 360px; accent-color: var(--vn-wine); height: 34px; }
 .vn_cfg_row .val { min-width: 52px; text-align: right; font-size: 24px; font-weight: 700; color: var(--vn-ink); }
-.vn_cfg_note { padding: 6px 6px 0; font-size: 18px; color: rgba(59, 42, 26, 0.6); }
 
 /* ---------- 直向 ---------- */
 .port .vn_slots { grid-template-columns: 1fr; }
@@ -289,7 +288,6 @@
 .vn_ch_row.locked { background: rgba(80, 48, 16, 0.14); border-color: rgba(78, 46, 18, 0.35); }
 .vn_cg_item .thumb { border: 1px solid rgba(78, 46, 18, 0.65); box-shadow: inset 0 0 0 3px rgba(250, 236, 200, 0.35); }
 .vn_cfg_row { border-bottom: 1px solid rgba(78, 46, 18, 0.22); }
-.vn_cfg_note { color: #4a2e16; font-weight: 600; }
 
 
 .vn_log_name { color: var(--p-ink-title); }
@@ -514,7 +512,6 @@
 .vn_cfg_wrap { display: block; }
 .vn_cfg_main { width: 100%; }
 .vn_cfg_row { padding: 9px 6px; }
-.vn_cfg_note { padding-bottom: 8px; border-bottom: 1px solid rgba(78, 46, 18, 0.22); }
 .vn_cfg_row .val { display: inline-block; min-width: 2.4em; text-align: right; }
 .land .vn_cfg_row input[type=range] { width: 420px; }
 
@@ -649,7 +646,6 @@
 .vn_cg_item .nm { color: #2e1a0a; font-weight: 800; }
 .vn_pg_dots i { background: rgba(58, 32, 10, 0.55); box-shadow: 0 0 0 1px rgba(255, 236, 200, 0.25); }
 .vn_pg_dots i.on { background: #3a200a; box-shadow: 0 0 0 2px rgba(255, 228, 170, 0.75); }
-.vn_cfg_note { color: #2e1a0a; font-weight: 700; }
 .vn_debug { color: #3a220e; }
 
 /* ---------- v0.8.2：章名、章節完結、年級完結、終結畫面改用背景圖 ---------- */
@@ -686,7 +682,7 @@
 #vn_end .head span { padding-left: 0.3em; }
 
 /* ---------- v0.9.1：面板標題深棕、內文淺一階的棕色 ---------- */
-.vn_slot .ln, .vn_ch_row .nm, .vn_cfg_row .lb, .vn_cfg_row .val, .vn_pg_no, .vn_log_text, .vn_cg_item .nm, .vn_cfg_note { color: #4e3018; }
+.vn_slot .ln, .vn_ch_row .nm, .vn_cfg_row .lb, .vn_cfg_row .val, .vn_pg_no, .vn_log_text, .vn_cg_item .nm { color: #4e3018; }
 .vn_slot .hd, .vn_slot .no { color: #6a4626; }
 .vn_slot_empty { color: #6a4626 !important; }
 .vn_cg_item .q { color: rgba(90, 58, 30, 0.8); }
@@ -718,7 +714,6 @@
 
 /* 設定：文字壓在羊皮紙的污漬與燒痕上會撞色，字色加深（不加光暈） */
 .vn_cfg_row .lb, .vn_cfg_row .val { color: #1e0f03; }
-.vn_cfg_note { color: #2e1a08; }
 
 /* 隱藏結局（彩蛋）：搞笑的糖果亮色風。整頁版面同終結頁，只換成亮色，像同一個畫面被惡作劇了 */
 #vn_end.egg { background: radial-gradient(ellipse 60% 50% at 50% 48%, rgba(255, 255, 255, 0.75), transparent 75%), linear-gradient(160deg, #fff3c4 0%, #ffe9d6 50%, #ffe0ee 100%); }
@@ -813,7 +808,10 @@
 /* 設定的項目名稱與數值用淺一點的棕色，和面板標題區分 */
 .vn_cfg_row .lb, .vn_cfg_row .val { color: #42261a; }
 /* 首頁版本號：右下角小字，淡金色 */
-#vn_home .hver { position: absolute; right: 26px; bottom: 18px; z-index: 5; font-size: 18px; letter-spacing: 0.12em; color: rgba(240, 217, 154, 0.6); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); pointer-events: none; }
+#vn_home .hver { position: absolute; right: 26px; bottom: 18px; z-index: 5; display: flex; flex-direction: column; align-items: flex-end; font-size: 18px; line-height: 1; letter-spacing: 0.12em; color: rgba(240, 217, 154, 0.6); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); pointer-events: none; }
+/* 鳴謝：版本號上面；內距是為了好按 */
+#vn_home .hcr { margin: -14px -16px -1px; padding: 14px 16px; font-size: 20px; color: rgba(240, 217, 154, 0.85); pointer-events: auto; cursor: pointer; }
+#vn_home .hcr:hover, #vn_home .hcr:active { color: #ffe9b0; }
 /* 鳴謝 */
 .vn_credits .vn_cfg_sec { margin-top: 18px; }
 .vn_credits .vn_cfg_sec:first-child { margin-top: 4px; }
@@ -822,3 +820,48 @@
 .vn_cr_row .b { flex: 1 1 auto; }
 .port .vn_cr_row { flex-direction: column; gap: 4px; }
 .port .vn_cr_row .a { flex: none; }
+
+/* =============================================================
+   離線下載：面板、首頁右下角的提示
+   ============================================================= */
+#vn_home .item .nb { display: inline-block; width: 20px; height: 20px; margin-left: 10px; vertical-align: -2px; }
+.off_card { position: absolute; right: 24px; bottom: 92px; z-index: 6; box-sizing: border-box; width: 322px; padding: 20px 20px 18px; text-align: center; color: #f3e3b4; filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.6)); }
+.off_card > svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; overflow: visible; }
+.off_card .t { font-size: 22px; font-weight: 700; letter-spacing: 0.06em; white-space: nowrap; text-shadow: 0 1px 3px #000; }
+.off_card .t small { font-size: 18px; letter-spacing: 0; color: #e0cb94; margin-right: -9px; }
+.off_card .bs { display: flex; gap: 12px; margin-top: 14px; }
+.off_card .bs span { flex: 1; padding: 10px 0; font-size: 21px; font-weight: 700; letter-spacing: 0.14em; text-indent: 0.14em; border: 1px solid rgba(217, 184, 106, 0.55); color: #e9d8a8; background: rgba(8, 14, 20, 0.35); cursor: pointer; }
+.off_card .bs .y { background: linear-gradient(180deg, #1f7a52, #0f4a32); border-color: #d9b86a; color: #fff3cf; }
+.off_card .bs span:hover { filter: brightness(1.15); }
+.off_card .pb { height: 8px; margin: 16px 2px 4px; border: 1px solid rgba(217, 184, 106, 0.7); background: rgba(0, 0, 0, 0.45); }
+.off_card .pb i { display: block; height: 100%; background: linear-gradient(90deg, #1f9a62, #6edca0); transition: width 0.2s linear; }
+
+.off_main { display: flex; align-items: center; height: 100%; gap: 56px; padding: 0 36px 0 30px; box-sizing: border-box; }
+.port .off_main { flex-direction: column; justify-content: flex-start; gap: 34px; padding: 50px 20px 0; }
+.off_main .gw { flex: none; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.off_gem { display: block; width: 250px; height: 250px; }
+.port .off_gem { width: 280px; height: 280px; }
+.off_gem svg { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 2px 2px rgba(40, 20, 6, 0.45)); }
+.off_tag { padding: 5px 26px; font-size: 22px; font-weight: 700; letter-spacing: 0.06em; color: #f6e7c6; background: #8a6c48; clip-path: polygon(13px 0, calc(100% - 13px) 0, 100% 50%, calc(100% - 13px) 100%, 13px 100%, 0 50%); }
+.off_tag.load { background: #8a6420; } .off_tag.ok { background: #155a3c; } .off_tag.new { background: #8c2f2a; }
+.off_main .r { flex: 1 1 auto; min-width: 0; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
+.port .off_main .r { flex: 0 0 auto; }
+.off_main .h { font-size: 34px; font-weight: 700; letter-spacing: 0.06em; color: #2e170a; }
+.off_main .p { font-size: 22px; font-weight: 600; line-height: 1.6; color: #42261a; white-space: pre-line; }
+.off_main .info { display: flex; align-items: center; gap: 18px; font-size: 24px; font-weight: 700; color: #42261a; }
+.off_vt { display: inline-flex; align-items: center; gap: 6px; padding: 3px 16px 3px 12px; font-size: 22px; line-height: 1.45; white-space: nowrap; border: 1.5px solid currentColor; border-radius: 4px; color: #6b4a2c; }
+.off_vt.y { color: #155a3c; background: rgba(21, 90, 60, 0.1); }
+.off_vt svg { width: 20px; height: 20px; }
+#game .off_main .bt { gap: 20px; }
+#game .off_main .bt > span { padding: 11px 44px; font-size: 25px; letter-spacing: 0.06em; }
+.off_main .bar { width: 470px; }
+.off_main .bar .dz_range { width: 100% !important; pointer-events: none; }
+.off_main .bar .dz_range_svg > g, .off_main .bar .dz_rg_tick { display: none; }
+.off_main .bar .n { display: flex; justify-content: space-between; padding: 0 12px; font-size: 22px; font-weight: 700; color: #42261a; }
+.off_opt { display: flex; gap: 16px; justify-content: center; }
+#vn_confirm .off_opt { margin-top: 22px; }
+.off_opt .o { position: relative; flex: 0 0 210px; padding: 12px 0 10px; font-size: 25px; font-weight: 700; line-height: 1.45; color: #42261a; background: rgba(250, 236, 200, 0.45); border: 2px solid rgba(78, 46, 18, 0.45); cursor: pointer; }
+.off_opt .o small { display: block; font-size: 19px; font-weight: 600; }
+.off_opt .o.on { color: #fbe9bd; background: linear-gradient(180deg, #6b4826, #3c2410); border-color: #c9a24a; box-shadow: inset 0 0 0 3px rgba(201, 162, 74, 0.35); }
+.off_opt .o.on::after { content: ""; position: absolute; left: 50%; top: -9px; width: 14px; height: 14px; margin-left: -8px; transform: rotate(45deg); background: #2fbf78; border: 2px solid #c9a24a; }
+.vn_offline .vn_scr_body { padding-bottom: 24px; }

@@ -6,6 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseScript } from "../engine/parser.js";
 import * as story from "../story/story.js";
+import { listIsFresh } from "./make_offline_list.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cgIds = [...story.cgs.normal, ...story.cgs.ending].map((c) => c.id);
@@ -84,5 +85,6 @@ for (const e of story.cgs.ending) {
   const miss = ys.filter((y) => !(e.years || []).includes(y));
   if (miss.length) { console.log(`✗ 圖鑑 ${e.id}：years 少了 ${miss.join("、")} 年級（劇本裡出現在 ${[...seen].join("、")}）`); bad++; }
 }
+if (!listIsFresh()) console.log("提醒：離線清單（offline.json）不是最新的，推送前要跑 node tools/make_offline_list.mjs");
 console.log(bad ? `共 ${bad} 個錯誤` : "全部正確");
 process.exit(bad ? 1 : 0);

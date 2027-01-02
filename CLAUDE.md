@@ -13,6 +13,7 @@
 4. **版本號由使用者決定**。每次回報「改完、等推送」時，都要附上版本號建議：小改動（改字、只改文件、小修正）維持現有版本號；功能或內容的改動升級版本（小功能 +0.0.1，大改動、新章節 +0.1.0）。每次推送都要：
    - 更新 `README.md` 第一行標題的版本號
    - 同步更新 `engine/core.js` 的 `VERSION`（首頁右下角顯示的版本號）
+   - 版本號改好之後、commit 之前跑 `node tools/make_offline_list.mjs`，重做 `offline.json`（離線下載的檔案清單）。**只要動過 `index.html`、`engine/`、`story/`、`assets/` 就要跑，版本號沒變也一樣**：清單和網站上的檔案對不上，玩家的離線下載會失敗
    - 在 README「版本」段落最上方加一條紀錄（中文，寫清楚這版改了什麼）
    - 很小的修正（例如改一個字）維持目前版本號，不加新版本
    - README 的版本紀錄超過約 15 條時，把最舊的整段小版本號（例如整個 v1.4.x）移到 `CHANGELOG.md` 最上方，文字不改，並更新兩邊與本表的「vX.Y.Z 以前」
@@ -32,6 +33,7 @@
 | 位置 | 內容 |
 |---|---|
 | `index.html` | 入口：載入畫面、字型、圖示、網站設定檔、引擎 |
+| `sw.js`、`offline.json` | 離線下載：沒有網路時怎麼給檔案、檔案清單（由 `tools/make_offline_list.mjs` 產生，勿手改） |
 | `manifest.webmanifest` | 網站設定檔：名稱、短名稱「Draconia's Story」、App 模式開啟、圖示（含 Android 可裁切） |
 | `engine/core.js` | 共用：版面尺寸 `LAYOUT`（橫 1280×720、直 720×1280）、全域狀態 `G`、`sf`（系統檔，存 localStorage）、`db`（IndexedDB）、設定 `cfg()`、`tap()` 點擊包裝、`fit()` 轉向縮放 |
 | `engine/parser.js` | 劇本解析：把 `story/*.txt` 轉成指令陣列（ops） |
@@ -41,12 +43,14 @@
 | `engine/screens.js` | 各畫面：首頁、存讀檔、儲思盆、圖鑑與 CG 檢視、設定、章節卡、章節完結／年級結算／終結畫面 |
 | `engine/audio.js` | 音樂、效果音、語音、介面音效 |
 | `engine/backup.js` | 存檔代碼：匯出／匯入（設定底欄），見 `docs/engine_notes.md` |
+| `engine/offline.js`、`offline_ui.js` | 離線下載：下載／更新／刪除、面板與首頁右下角的更新提示，見 `docs/engine_notes.md` |
 | `engine/deco.js` | 裝飾元件（封蠟、鎖、卡片框、星芒） |
 | `engine/style/theme.css`、`screens.css` | 外觀 |
 | `story/*.txt`、`story/story.js` | 劇本與設定（章節、角色、表情、服裝、CG、結局）。語法見 `story/README.md` |
 | `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（`README.md` 規則與各角色的聲音，其餘依角色分檔，例：`draconia.md`） |
 | `CHANGELOG.md` | v1.6.6 以前的版本紀錄（新紀錄寫在 README） |
 | `tools/check_story.mjs` | 劇本檢查（每次動劇本都要跑） |
+| `tools/make_offline_list.mjs` | 重做離線下載的檔案清單（推送前跑；`--check` 只檢查） |
 | `tools/fix_sprite.py` | 立繪修透底、轉 WebP |
 | `tools/make_*.py/js` | 字型分片、佔位立繪／頭像、暫代背景、回憶圖層與回憶版背景（圖層在 `tools/layers/`）、紋理、羽毛筆等產生器 |
 | `tools/test/` | 自動化測試（Playwright），用法見 `tools/test/README.md`；輸出在 `tools/test/out/`，不進版控 |
@@ -115,7 +119,7 @@
 
 - 劇本檢查：`node tools/check_story.mjs`，每次動到劇本或 `story.js` 都要跑，要顯示「全部正確」。
 - 自動化測試：`tools/test/`，先在 repo 根目錄開 `python3 -m http.server 8765`；模式有 `desktop`、`iphone-port`、`iphone-land`。各檔用途、環境變數（`SEED` 重現隨機路線、`SLOW` 模擬慢機器、`VN_URL` 換網址）與寫測試的注意事項見 `tools/test/README.md`。改過測試後用 `SLOW=4` 跑一次，確認不是靠機器夠快才過。
-- 完整測試（新章節或大改動，三種模式都要跑）要確認：引擎無錯誤／卡死；選項與後續劇情、合流對得上（讀 `analyze.mjs` 的輸出）；羈絆增減與門檻正確（`chain.js`）；各結局、終結可到達且能回到上一個選擇；存讀檔；章節與圖鑑解鎖（讀完才標記已讀）；儲思盆沿用最近一次的數值；回溯；立繪與合流舞台一致；沒有卡頓（`perf.js`）。
+- 完整測試（新章節或大改動，三種模式都要跑）要確認：引擎無錯誤／卡死；選項與後續劇情、合流對得上（讀 `analyze.mjs` 的輸出）；羈絆增減與門檻正確（`chain.js`）；各結局、終結可到達且能回到上一個選擇；存讀檔；章節與圖鑑解鎖（讀完才標記已讀）；儲思盆沿用最近一次的數值；回溯；立繪與合流舞台一致；沒有卡頓（`perf.js`）；改過離線下載、`sw.js`、首頁或新增了載入檔案的方式時，離線下載也要測（`offline.js`，不用開 8765）。
 - 已知誤報（都人工確認過）：
   - `chain.js`「選項與台詞不一致」：ch1_05（「我去了。」）、ch1_10（「那晚，妳為什麼會在那裡？」那一題）各一處是刻意改寫；只會列出，不算失敗。
   - `analyze.mjs`「合流時舞台不一致」「說話者不在場」是刻意安排。
