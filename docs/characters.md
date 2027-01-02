@@ -45,7 +45,7 @@
 | 福林 | flint | normal（史萊哲林球隊服） |
 | 翡冷翠 | firenze | normal |
 | 龐芮夫人 | pomfrey | normal |
-| 水仙 | narcissa | normal |
+| 水仙 | narcissa | normal、happy |
 | 魯休思 | lucius | normal、smug、angry（劇本目前未用到；立繪檔尚未放進 repo） |
 | 詹姆、莉莉 | james、lily | normal（主要當意若思鏡、相簿 CG 的參考；立繪檔不在 repo） |
 | ？？？ | unknown | normal（無形黑影立繪，所有刻意隱藏身分的說話者共用；唯一的黑影立繪） |
@@ -265,7 +265,7 @@
 ### 水仙‧馬份（narcissa）
 - 馬份的母親。高挑纖細、站得非常挺直；有光澤的淺香檳金髮（和馬份同色），盤成優雅的低髻，用鑲小祖母綠的細銀髮梳固定，一綹長捲髮垂在一邊肩前；灰眼睛，精緻、銳利而美麗的臉。
 - 黑天鵝絨長禮服（高窄立領鑲白蕾絲、銀色藤葉刺繡、細銀鍊腰帶），外搭深祖母綠天鵝絨短披肩，戴祖母綠垂墜耳環、黑蕾絲手套。
-- 父母叫馬份「小水仙」。第十二章登場，只有 normal。
+- 父母叫馬份「小水仙」。第十二章登場，normal、happy（露齒的溫和微笑）。
 
 ### 詹姆、莉莉（james、lily）
 - 哈利的父母，只在意若思鏡和相簿出現；立繪主要當 CG（cg_mirror、cg_album）的參考，劇本不一定會讓他們上台（`story.js` 已登記為 `james`、`lily`，立繪檔不在 repo）。

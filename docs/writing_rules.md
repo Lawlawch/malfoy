@@ -96,7 +96,8 @@
 | 奎若教授 | normal、evil、angry、panic（evil＝露出真面目後的邪惡表情） |
 | 弗雷、喬治（便服、葛來分多校服、球隊服） | normal、angry |
 | 飛七（casual 平常抱貓） | normal、panic、angry |
-| 茉莉、派西、分類帽、木透、翡冷翠、龐芮夫人、水仙 | normal |
+| 水仙 | normal、happy |
+| 茉莉、派西、分類帽、木透、翡冷翠、龐芮夫人 | normal |
 | 皮皮鬼、差點沒頭的尼克（幽靈，半透明顯示） | normal |
 | 孚立維教授、摩金夫人、奧利凡德、胡奇夫人、福林 | normal |
 | 李‧喬丹（只出聲音，不上台） | normal |

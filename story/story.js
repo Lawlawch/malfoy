@@ -51,7 +51,7 @@ export const characters = {
   nick:        { name: "差點沒頭的尼克", faces: ["normal"], alpha: 0.7 },   // 葛來分多的幽靈（第二章新增）
   flint:       { name: "福林",     faces: ["normal"] },
   pomfrey:     { name: "龐芮夫人", faces: ["normal"] },
-  narcissa:    { name: "水仙", faces: ["normal"] },
+  narcissa:    { name: "水仙", faces: ["normal", "happy"] },
   lucius:      { name: "魯休思", faces: ["normal", "smug", "angry"] },   // 馬份的父親；smug＝囂張挑釁的閉嘴冷笑、angry＝冷漠沉著的狂怒
   james:       { name: "詹姆", faces: ["normal"] },   // 哈利的父親；主要當 CG 參考（cg_mirror、cg_album）
   lily:        { name: "莉莉", faces: ["normal"] },   // 哈利的母親；同上

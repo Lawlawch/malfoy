@@ -41,53 +41,53 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 19 |  | normal | 「午安，哈利。」 | [gently] Good afternoon, Harry. | ✅ `001` |
-| 24 |  | normal | 「冷靜一點，孩子。你有點跟不上時間了。奎若沒有拿到石頭。」 | [calmly] Calm yourself, my dear boy. You are a little behind the times. Quirrell does not have the Stone. | ✅ `002` |
-| 30 |  | normal | 「這些是你的朋友和仰慕者送來的。」 | [warmly] These are from your friends and admirers. | ✅ `003` |
-| 32 |  | normal | 「你和奎若教授在地底下發生的事，本來應該是個秘密。」 | [gently] What happened down there between you and Professor Quirrell is supposed to be a complete secret. | ✅ `004` |
-| 35 |  | happy | 「不過，這種秘密在霍格華茲，通常藏不過一個早上。現在，整個學校大概都知道了。」 | [amused] But at Hogwarts, a secret like that rarely lasts past breakfast. I imagine the whole school knows by now. | ✅ `005` |
-| 41 |  | normal | 「三天。」 | [gently] Three days. | ✅ `006` |
-| 45 |  | normal | 「我趕到的時候，奎若的魔杖已經被打飛了。」 | [gravely] By the time I arrived, Quirrell's wand had already been knocked from his hand. | ✅ `007` |
-| 47 |  | normal | 「而你身邊，跪著一位史萊哲林的小姐。」 | [gently] And kneeling beside you was a young lady from Slytherin. | ✅ `008` |
-| 49 |  | normal | 「她的手臂燒傷了，卻一直抓著你的手，怎麼樣也不肯放開。」 | [softly] Her arms were burnt, and yet she held on to your hand and would not let go. | ✅ `009` |
-| 56 |  | normal | 「龐芮夫人說，只是一些皮外傷。她恢復得比你快多了。」 | [reassuring] Madam Pomfrey says it's nothing more than a few burns. She has recovered rather faster than you. | ✅ `010` |
-| 62 |  | normal | 「我在前往魔法部的半路上，才發現那封信是個騙局。」 | I was halfway to the Ministry when I realised the letter was a trick. | ✅ `011` |
-| 64 |  | normal | 「趕回城堡的時候，麥教授已經在門口等我了。」 | When I returned to the castle, Professor McGonagall was already waiting at the door. | ✅ `012` |
-| 66 |  | normal | 「是一位史萊哲林的小姐去找她的。」 | A young lady from Slytherin had gone to fetch her. | ✅ `013` |
-| 68 |  | normal | 「她在活板門上面，遇到了剛爬出來的格蘭傑小姐和衛斯理先生。」 | She met Miss Granger and Mr Weasley as they climbed out through the trapdoor. | ✅ `014` |
-| 74 |  | normal | 「我在前往魔法部的半路上，才發現那封信是個騙局。」 | I was halfway to the Ministry when I realised the letter was a trick. | ✅ `011`（同 L62） |
-| 76 |  | normal | 「趕回城堡的時候，我在入口大廳遇到了格蘭傑小姐和衛斯理先生。」 | When I returned to the castle, I met Miss Granger and Mr Weasley in the entrance hall. | ✅ `015` |
-| 78 |  | normal | 「他們似乎剛從活板門爬出來，正要去貓頭鷹屋寄信給我。」 | They seemed to have just climbed out through the trapdoor, and were on their way to the Owlery to write to me. | ✅ `016` |
-| 84 |  | normal | 「已經毀掉了。我和尼樂談過，我們都認為，這樣是最好的。」 | [calmly] It has been destroyed. Nicolas and I have had a little chat, and we agreed it is for the best. | ✅ `017` |
-| 89 |  | normal | 「他還有足夠的長生不老藥，把事情安排好。對一個準備好的人來說，死亡不過是下一段旅程。」 | [gently] He has enough Elixir stored to set his affairs in order. To the well-prepared mind, death is but the next great journey. | ✅ `018` |
-| 94 |  | normal | 「因為你的母親，是為了救你而死的。」 | [softly] Because your mother died to save you. | ✅ `019` |
-| 96 |  | normal | 「那樣深的愛，會在一個人身上留下印記。」 | [warmly] Love as deep as that leaves its own mark. | ✅ `020` |
-| 98 |  | normal | 「不是看得見的疤，而是深深烙在皮膚底下的東西。」 | [warmly] Not a scar, nor any visible sign — but something buried deep beneath the skin. | ✅ `021` |
-| 100 |  | normal | 「心裡裝滿仇恨與貪婪的人，碰不了被這種愛保護著的人。」 | [gently] Those whose hearts are full of hatred and greed cannot touch someone protected by such love. | ✅ `022` |
-| 107 |  | normal | 「哈利，有些真相太過沉重。我今天還不能告訴你。」 | [sighs][gently] Harry, some truths are very heavy. I cannot tell you today. | ✅ `023` |
-| 109 |  | normal | 「等時機到了，你再長大一點的時候，你自然會知道的。」 | [gently] When the time is right, when you are a little older, you will know. | ✅ `024` |
-| 116 |  | normal | 「你的父親把它留在我這裡。我想，你可能會喜歡。」 | [warmly] Your father left it in my keeping. I thought you might like it. | ✅ `025` |
-| 121 |  | normal | 「你的父親曾經救過他一命。石內卜教授一直不喜歡欠別人人情。」 | [gently] Your father once saved his life. Professor Snape has never liked being in anyone's debt. | ✅ `026` |
-| 123 |  | normal | 「他這一整年保護你，大概是想還清這筆債，然後就能心安理得地繼續討厭你的父親。」 | [amused] I believe he protected you this year to repay that debt, so that he could go back to hating your father's memory in peace. | ✅ `027` |
-| 129 |  | happy | 「那是我最得意的點子之一。」 | [pleased] Ah, that was one of my more brilliant ideas. | ✅ `028` |
-| 131 |  | happy | 「只有想找到石頭、卻不想使用它的人，才能把它拿出來。」 | [pleased] Only someone who wanted to find the Stone, but not use it, would be able to get it. | ✅ `029` |
-| 136 |  | normal | 「說起來……那個時候，你在鏡子裡看見了什麼？」 | [curious] Which reminds me... what did you see in the mirror, at the end? | ✅ `030` |
-| 148 |  | normal | 「好了。龐芮夫人要是發現我在這裡待這麼久，一定會把我趕出去的。」 | [amused] Well. If Madam Pomfrey finds me here this long, she'll throw me out. | ✅ `031` |
-| 154 |  | happy | 「……啊，運氣不好。是耳屎口味。」 | [wry] ...Ah. Bad luck. Earwax. | ✅ `032` |
-| 690 |  | normal | 「又是一年過去了！在大家把肚子填飽之前，先來宣布今年的學院盃。」 | [cheerful] Another year gone! Before we all tuck in, the House Cup needs awarding. | ✅ `033` |
-| 692 |  | normal | 「第四名，葛來分多，三百一十二分。第三名，赫夫帕夫，三百五十二分。第二名，雷文克勞，四百二十六分。」 | In fourth place, Gryffindor, with three hundred and twelve points. Third, Hufflepuff, with three hundred and fifty-two. In second place, Ravenclaw, with four hundred and twenty-six. | ✅ `034` |
-| 694 |  | normal | 「第一名，史萊哲林，四百七十二分。」 | And in first place, Slytherin, with four hundred and seventy-two. | ✅ `035` |
-| 700 |  | normal | 「不過，最近發生的事，也得算進去。我這裡還有幾個最後的加分。」 | [playful] However, recent events must be taken into account. I have a few last-minute points to award. | ✅ `036` |
-| 702 |  | normal | 「第一，給榮恩‧衛斯理先生。為了這幾年來，霍格華茲最精采的一盤棋。葛來分多，加五十分。」 | [cheerful] First — to Mr Ronald Weasley, for the best-played game of chess Hogwarts has seen in many years. Fifty points to Gryffindor. | ✅ `037` |
-| 707 |  | normal | 「第二，給妙麗‧格蘭傑小姐。為了在火焰面前，仍然冷靜地運用邏輯。葛來分多，加五十分。」 | [cheerful] Second — to Miss Hermione Granger, for the use of cool logic in the face of fire. Fifty points to Gryffindor. | ✅ `038` |
-| 709 |  | normal | 「第三，給哈利‧波特先生。為了他的膽識與勇氣。葛來分多，加六十分。」 | [cheerful] Third — to Mr Harry Potter, for pure nerve and outstanding courage. Sixty points to Gryffindor. | ✅ `039` |
-| 718 |  | normal | 「然後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] And... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `040` |
-| 722 |  | normal | 「最後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] Finally... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `041` |
-| 733 |  | normal | 「不過——」 | [playful] However— | ✅ `042` |
-| 738 |  | normal | 「打破學院之間的隔閡，為了朋友，穿過了那道火焰。」 | [warmly] For crossing the divide between houses, and walking through the fire for a friend. | ✅ `043` |
-| 740 |  | normal | 「給跩珂妮雅‧馬份小姐，史萊哲林，加二十分。」 | [warmly] Twenty points to Miss Draconia Malfoy, of Slytherin. | ✅ `044` |
-| 853 | *c12_feast_end |  | 「不過——」 | [playful] However— | ✅ `042`（同 L733） |
-| 859 | *c12_feast_end |  | 「為了守住朋友回來的路，在活板門前守了一整夜。」 | [warmly] For guarding a friend's way home, keeping watch at the trapdoor all through the night. | ✅ `045` |
-| 863 | *c12_feast_end |  | 「即使有了心結，仍然為朋友守住了那扇門。」 | [warmly] For keeping that door safe for a friend, even when their friendship had been tested. | ✅ `046` |
-| 867 | *c12_feast_end |  | 「給跩珂妮雅‧馬份小姐，史萊哲林，加十分。」 | [warmly] Ten points to Miss Draconia Malfoy, of Slytherin. | ✅ `047` |
-| 872 | *c12_feast_end |  | 「看來今年的學院盃，得由兩個學院共享了。」 | [cheerful] It seems this year's House Cup must be shared between two houses. | ✅ `048` |
+| 20 |  | normal | 「午安，哈利。」 | [gently] Good afternoon, Harry. | ✅ `001` |
+| 25 |  | normal | 「冷靜一點，孩子。你有點跟不上時間了。奎若沒有拿到石頭。」 | [calmly] Calm yourself, my dear boy. You are a little behind the times. Quirrell does not have the Stone. | ✅ `002` |
+| 31 |  | normal | 「這些是你的朋友和仰慕者送來的。」 | [warmly] These are from your friends and admirers. | ✅ `003` |
+| 33 |  | normal | 「你和奎若教授在地底下發生的事，本來應該是個秘密。」 | [gently] What happened down there between you and Professor Quirrell is supposed to be a complete secret. | ✅ `004` |
+| 36 |  | happy | 「不過，這種秘密在霍格華茲，通常藏不過一個早上。現在，整個學校大概都知道了。」 | [amused] But at Hogwarts, a secret like that rarely lasts past breakfast. I imagine the whole school knows by now. | ✅ `005` |
+| 42 |  | normal | 「三天。」 | [gently] Three days. | ✅ `006` |
+| 46 |  | normal | 「我趕到的時候，奎若的魔杖已經被打飛了。」 | [gravely] By the time I arrived, Quirrell's wand had already been knocked from his hand. | ✅ `007` |
+| 48 |  | normal | 「而你身邊，跪著一位史萊哲林的小姐。」 | [gently] And kneeling beside you was a young lady from Slytherin. | ✅ `008` |
+| 50 |  | normal | 「她的手臂燒傷了，卻一直抓著你的手，怎麼樣也不肯放開。」 | [softly] Her arms were burnt, and yet she held on to your hand and would not let go. | ✅ `009` |
+| 57 |  | normal | 「龐芮夫人說，只是一些皮外傷。她恢復得比你快多了。」 | [reassuring] Madam Pomfrey says it's nothing more than a few burns. She has recovered rather faster than you. | ✅ `010` |
+| 63 |  | normal | 「我在前往魔法部的半路上，才發現那封信是個騙局。」 | I was halfway to the Ministry when I realised the letter was a trick. | ✅ `011` |
+| 65 |  | normal | 「趕回城堡的時候，麥教授已經在門口等我了。」 | When I returned to the castle, Professor McGonagall was already waiting at the door. | ✅ `012` |
+| 67 |  | normal | 「是一位史萊哲林的小姐去找她的。」 | A young lady from Slytherin had gone to fetch her. | ✅ `013` |
+| 69 |  | normal | 「她在活板門上面，遇到了剛爬出來的格蘭傑小姐和衛斯理先生。」 | She met Miss Granger and Mr Weasley as they climbed out through the trapdoor. | ✅ `014` |
+| 75 |  | normal | 「我在前往魔法部的半路上，才發現那封信是個騙局。」 | I was halfway to the Ministry when I realised the letter was a trick. | ✅ `011`（同 L63） |
+| 77 |  | normal | 「趕回城堡的時候，我在入口大廳遇到了格蘭傑小姐和衛斯理先生。」 | When I returned to the castle, I met Miss Granger and Mr Weasley in the entrance hall. | ✅ `015` |
+| 79 |  | normal | 「他們似乎剛從活板門爬出來，正要去貓頭鷹屋寄信給我。」 | They seemed to have just climbed out through the trapdoor, and were on their way to the Owlery to write to me. | ✅ `016` |
+| 85 |  | normal | 「已經毀掉了。我和尼樂談過，我們都認為，這樣是最好的。」 | [calmly] It has been destroyed. Nicolas and I have had a little chat, and we agreed it is for the best. | ✅ `017` |
+| 90 |  | normal | 「他還有足夠的長生不老藥，把事情安排好。對一個準備好的人來說，死亡不過是下一段旅程。」 | [gently] He has enough Elixir stored to set his affairs in order. To the well-prepared mind, death is but the next great journey. | ✅ `018` |
+| 95 |  | normal | 「因為你的母親，是為了救你而死的。」 | [softly] Because your mother died to save you. | ✅ `019` |
+| 97 |  | normal | 「那樣深的愛，會在一個人身上留下印記。」 | [warmly] Love as deep as that leaves its own mark. | ✅ `020` |
+| 99 |  | normal | 「不是看得見的疤，而是深深烙在皮膚底下的東西。」 | [warmly] Not a scar, nor any visible sign — but something buried deep beneath the skin. | ✅ `021` |
+| 101 |  | normal | 「心裡裝滿仇恨與貪婪的人，碰不了被這種愛保護著的人。」 | [gently] Those whose hearts are full of hatred and greed cannot touch someone protected by such love. | ✅ `022` |
+| 108 |  | normal | 「哈利，有些真相太過沉重。我今天還不能告訴你。」 | [sighs][gently] Harry, some truths are very heavy. I cannot tell you today. | ✅ `023` |
+| 110 |  | normal | 「等時機到了，你再長大一點的時候，你自然會知道的。」 | [gently] When the time is right, when you are a little older, you will know. | ✅ `024` |
+| 117 |  | normal | 「你的父親把它留在我這裡。我想，你可能會喜歡。」 | [warmly] Your father left it in my keeping. I thought you might like it. | ✅ `025` |
+| 122 |  | normal | 「你的父親曾經救過他一命。石內卜教授一直不喜歡欠別人人情。」 | [gently] Your father once saved his life. Professor Snape has never liked being in anyone's debt. | ✅ `026` |
+| 124 |  | normal | 「他這一整年保護你，大概是想還清這筆債，然後就能心安理得地繼續討厭你的父親。」 | [amused] I believe he protected you this year to repay that debt, so that he could go back to hating your father's memory in peace. | ✅ `027` |
+| 130 |  | happy | 「那是我最得意的點子之一。」 | [pleased] Ah, that was one of my more brilliant ideas. | ✅ `028` |
+| 132 |  | happy | 「只有想找到石頭、卻不想使用它的人，才能把它拿出來。」 | [pleased] Only someone who wanted to find the Stone, but not use it, would be able to get it. | ✅ `029` |
+| 137 |  | normal | 「說起來……那個時候，你在鏡子裡看見了什麼？」 | [curious] Which reminds me... what did you see in the mirror, at the end? | ✅ `030` |
+| 149 |  | normal | 「好了。龐芮夫人要是發現我在這裡待這麼久，一定會把我趕出去的。」 | [amused] Well. If Madam Pomfrey finds me here this long, she'll throw me out. | ✅ `031` |
+| 155 |  | happy | 「……啊，運氣不好。是耳屎口味。」 | [wry] ...Ah. Bad luck. Earwax. | ✅ `032` |
+| 691 |  | normal | 「又是一年過去了！在大家把肚子填飽之前，先來宣布今年的學院盃。」 | [cheerful] Another year gone! Before we all tuck in, the House Cup needs awarding. | ✅ `033` |
+| 693 |  | normal | 「第四名，葛來分多，三百一十二分。第三名，赫夫帕夫，三百五十二分。第二名，雷文克勞，四百二十六分。」 | In fourth place, Gryffindor, with three hundred and twelve points. Third, Hufflepuff, with three hundred and fifty-two. In second place, Ravenclaw, with four hundred and twenty-six. | ✅ `034` |
+| 695 |  | normal | 「第一名，史萊哲林，四百七十二分。」 | And in first place, Slytherin, with four hundred and seventy-two. | ✅ `035` |
+| 701 |  | normal | 「不過，最近發生的事，也得算進去。我這裡還有幾個最後的加分。」 | [playful] However, recent events must be taken into account. I have a few last-minute points to award. | ✅ `036` |
+| 703 |  | normal | 「第一，給榮恩‧衛斯理先生。為了這幾年來，霍格華茲最精采的一盤棋。葛來分多，加五十分。」 | [cheerful] First — to Mr Ronald Weasley, for the best-played game of chess Hogwarts has seen in many years. Fifty points to Gryffindor. | ✅ `037` |
+| 708 |  | normal | 「第二，給妙麗‧格蘭傑小姐。為了在火焰面前，仍然冷靜地運用邏輯。葛來分多，加五十分。」 | [cheerful] Second — to Miss Hermione Granger, for the use of cool logic in the face of fire. Fifty points to Gryffindor. | ✅ `038` |
+| 710 |  | normal | 「第三，給哈利‧波特先生。為了他的膽識與勇氣。葛來分多，加六十分。」 | [cheerful] Third — to Mr Harry Potter, for pure nerve and outstanding courage. Sixty points to Gryffindor. | ✅ `039` |
+| 719 |  | normal | 「然後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] And... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `040` |
+| 723 |  | normal | 「最後……面對敵人需要勇氣，但面對朋友，需要更大的勇氣。給奈威‧隆巴頓先生，加十分。」 | [warmly] Finally... it takes a great deal of bravery to stand up to our enemies, but just as much to stand up to our friends. Ten points to Mr Neville Longbottom. | ✅ `041` |
+| 734 |  | normal | 「不過——」 | [playful] However— | ✅ `042` |
+| 739 |  | normal | 「打破學院之間的隔閡，為了朋友，穿過了那道火焰。」 | [warmly] For crossing the divide between houses, and walking through the fire for a friend. | ✅ `043` |
+| 741 |  | normal | 「給跩珂妮雅‧馬份小姐，史萊哲林，加二十分。」 | [warmly] Twenty points to Miss Draconia Malfoy, of Slytherin. | ✅ `044` |
+| 854 | *c12_feast_end |  | 「不過——」 | [playful] However— | ✅ `042`（同 L734） |
+| 860 | *c12_feast_end |  | 「為了守住朋友回來的路，在活板門前守了一整夜。」 | [warmly] For guarding a friend's way home, keeping watch at the trapdoor all through the night. | ✅ `045` |
+| 864 | *c12_feast_end |  | 「即使有了心結，仍然為朋友守住了那扇門。」 | [warmly] For keeping that door safe for a friend, even when their friendship had been tested. | ✅ `046` |
+| 868 | *c12_feast_end |  | 「給跩珂妮雅‧馬份小姐，史萊哲林，加十分。」 | [warmly] Ten points to Miss Draconia Malfoy, of Slytherin. | ✅ `047` |
+| 873 | *c12_feast_end |  | 「看來今年的學院盃，得由兩個學院共享了。」 | [cheerful] It seems this year's House Cup must be shared between two houses. | ✅ `048` |

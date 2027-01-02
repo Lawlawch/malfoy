@@ -106,12 +106,12 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 613 |  | sad | 「都是我的錯！是我把怎麼通過毛毛的方法，告訴了那個陌生人！」 | [sobbing][guilty] It's all my fault! I told that stranger how ter get past Fluffy! | ✅ `001` |
-| 615 |  | sad | 「你差點就沒命了，哈利……全都是因為我……」 | [sobbing] Yeh nearly died, Harry... an' all 'cause o' me... | ✅ `002` |
-| 621 |  | happy | 「……我、我差點忘了。我有東西要給你。」 | [sniffs] ...I-I nearly forgot. [warmly] I've got somethin' fer yeh. | ✅ `003` |
-| 629 |  | happy | 「我寫信給你爸媽以前的老同學，跟他們討來的。我知道你這兒一張都沒有……」 | [gently] I wrote ter all yer mum an' dad's old school friends, askin' fer photos. Knew yeh didn' have any... | ✅ `004` |
-| 642 |  | normal | 「馬份家的小姑娘……我聽鄧不利多說了。」 | [awkward] Malfoy lass... Dumbledore told me. | ✅ `005` |
-| 644 |  | normal | 「謝謝妳衝過那道黑火，救了哈利一命。」 | [sincere] Thank yeh fer goin' through that black fire an' savin' Harry's life. | ✅ `006` |
-| 657 |  | happy | 「以前我總說史萊哲林沒好人……」 | [warmly] I always used ter say there's no good in Slytherin... | ✅ `007` |
-| 659 |  | happy | 「看來這回是我看走眼了。妳是個好孩子。」 | [warmly] Looks like I got it wrong this time. Yer a good lass. | ✅ `008` |
-| 661 |  | happy | 「多謝妳成為哈利的朋友。」 | [sincere] Thank yeh fer bein' Harry's friend. | ✅ `009` |
+| 614 |  | sad | 「都是我的錯！是我把怎麼通過毛毛的方法，告訴了那個陌生人！」 | [sobbing][guilty] It's all my fault! I told that stranger how ter get past Fluffy! | ✅ `001` |
+| 616 |  | sad | 「你差點就沒命了，哈利……全都是因為我……」 | [sobbing] Yeh nearly died, Harry... an' all 'cause o' me... | ✅ `002` |
+| 622 |  | happy | 「……我、我差點忘了。我有東西要給你。」 | [sniffs] ...I-I nearly forgot. [warmly] I've got somethin' fer yeh. | ✅ `003` |
+| 630 |  | happy | 「我寫信給你爸媽以前的老同學，跟他們討來的。我知道你這兒一張都沒有……」 | [gently] I wrote ter all yer mum an' dad's old school friends, askin' fer photos. Knew yeh didn' have any... | ✅ `004` |
+| 643 |  | normal | 「馬份家的小姑娘……我聽鄧不利多說了。」 | [awkward] Malfoy lass... Dumbledore told me. | ✅ `005` |
+| 645 |  | normal | 「謝謝妳衝過那道黑火，救了哈利一命。」 | [sincere] Thank yeh fer goin' through that black fire an' savin' Harry's life. | ✅ `006` |
+| 658 |  | happy | 「以前我總說史萊哲林沒好人……」 | [warmly] I always used ter say there's no good in Slytherin... | ✅ `007` |
+| 660 |  | happy | 「看來這回是我看走眼了。妳是個好孩子。」 | [warmly] Looks like I got it wrong this time. Yer a good lass. | ✅ `008` |
+| 662 |  | happy | 「多謝妳成為哈利的朋友。」 | [sincere] Thank yeh fer bein' Harry's friend. | ✅ `009` |

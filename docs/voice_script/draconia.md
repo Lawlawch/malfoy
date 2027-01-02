@@ -761,100 +761,100 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 176 |  | angry | 「我已經等了三天了。」 | [angry] I've already waited three days. | ✅ `001` |
-| 178 |  | angry | 「妳再阻止，我就寫信給父親！」 | [angry] Stop me again, and I'll write to Father! | ✅ `002` |
-| 185 |  | cry | 「你說過，你一定會平安回來。」 | [trying not to cry] You said you'd definitely come back safe. | ✅ `003` |
-| 187 |  | cry | 「結果呢？昏了三天！」 | [crying][angry] And what happened? Out cold for three days! | ✅ `004` |
-| 191 |  | cry | 「還有，進去之前你說什麼？」 | [sniffs][angry] And what did you say before you went in? | ✅ `005` |
-| 193 |  | cry | 「『要是我有什麼事？』——結果你還真的出事了！」 | [crying][angry] 'If anything happens to me'? And then something actually did! | ✅ `006` |
-| 201 |  | cute | 「……說好了。」 | [bashful][softly] ...Promise. | ✅ `007` |
-| 203 |  | cute | 「以後不管去哪裡，都一定要帶上我。」 | [embarrassed] From now on, wherever you go, you take me with you. | ✅ `008` |
-| 205 |  | cute | 「畢竟沒有本小姐盯著，你這笨蛋什麼事都做不好。」 | [smug] After all, without me keeping an eye on you, you can't do anything right, you idiot. | ✅ `009` |
-| 210 |  | cute | 「還有，你都不知道，那支笛子有多難吹。我吹到嘴唇都麻了。」 | [exasperated] And you've no idea how hard that flute was to play. My lips went completely numb. | ✅ `010` |
-| 216 |  | angry | 「我是認真的！」 | [angry] I'm being serious! | ✅ `011` |
-| 219 |  | normal | 「話說，葛來分多對雷文克勞的決賽，你應該還沒聽說吧。」 | [smug] By the way, you've probably not heard about the Gryffindor-Ravenclaw final. | ✅ `012` |
-| 221 |  | normal | 「輸得真是慘不忍睹。」 | [scoffs] It was an absolute massacre. | ✅ `013` |
-| 226 |  | normal | 「你連這個都不知道？」 | [surprised] You didn't even know that? | ✅ `014` |
-| 229 |  | smug | 「明年選拔，我會讓你親眼看看，史萊哲林的搜捕手是什麼樣子。」 | [smug] At trials next year, I'll show you exactly what a Slytherin Seeker looks like. | ✅ `015` |
-| 233 |  | smug | 「……所以這個暑假，你得陪我練習。這是你自己說的。」 | [bashful] ...So this summer, you're practising with me. You said so yourself. | ✅ `016` |
-| 244 |  | cute | 「我、我才不要跟那兩個土包子擠在一起！我之後再來。」 | [flustered] I-I'm not squeezing in here with those two bumpkins! I'll come back later. | ✅ `017` |
-| 324 |  | disdain | 「吵死了，衛斯理。整間病房都聽得到你在吹牛。」 | [annoyed] Pipe down, Weasley. The whole ward can hear you bragging. | ✅ `018` |
-| 327 |  | smug | 「三百年來最慘的敗仗……這下可真是名留青史了。」 | [smug] The worst defeat in three hundred years... well, that's one for the history books. | ✅ `019` |
-| 329 |  | smug | 「明年，還是乖乖讓我來抓金探子吧。」 | [teasing] Next year, be a good boy and let me catch the Snitch. | ✅ `020` |
-| 333 |  | smug | 「……暑假你也別偷懶。說好要一起練習的。」 | [bashful] ...And don't slack off over the summer. We agreed to practise together. | ✅ `021` |
-| 353 |  | angry | 「……至少擋住了一半。」 | [annoyed] ...It stopped half of it, at least. | ✅ `022` |
-| 360 |  | sad | 「別說了。這種事要是被父親知道，我一定會收到紅色信封。」 | [sad] Don't. If Father ever hears about this, I'll definitely get a Howler. | ✅ `023` |
-| 368 |  | angry | 「格蘭傑！」 | [flustered][angry] Granger! | ✅ `024` |
-| 376 |  | angry | 「閉嘴，衛斯理！」 | [angry] Shut up, Weasley! | ✅ `025` |
-| 378 |  | angry | 「是你倒在棋盤上，害我們差點過不去！」 | [angry] You're the one who collapsed on the chessboard and nearly stopped us getting through! | ✅ `026` |
-| 388 |  | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ `027` |
-| 403 |  | disdain | 「我又沒有亂動。」 | [annoyed] I am NOT moving about. | ✅ `028` |
-| 412 |  | normal | 「……幹嘛？」 | [hesitant] ...What? | ✅ `029` |
-| 421 |  | normal | 「在禁忌森林，你擋在我前面。」 | [quietly] In the Forbidden Forest, you stood in front of me. | ✅ `030` |
-| 424 |  | smug | 「馬份家的人，從不欠別人人情。」 | [smug] A Malfoy never owes anyone a favour. | ✅ `031` |
-| 429 |  | normal | 「在禁忌森林，是你拉著我跑的。」 | [quietly] In the Forbidden Forest, you were the one who pulled me along. | ✅ `032` |
-| 432 |  | smug | 「這次只是換我拉你一把而已。」 | [smug] This time I just returned the favour. | ✅ `033` |
-| 437 |  | normal | 「我在禁忌森林就說過了，我才不會丟下你。」 | [quietly] I told you in the Forbidden Forest — I'd never leave you behind. | ✅ `034` |
-| 440 |  | smug | 「馬份說話算話。」 | [smug] A Malfoy keeps her word. | ✅ `035` |
-| 445 |  | shy | 「還不是因為你一個人跑進去，讓人放心不下。」 | [bashful] Only because you went in there on your own, and someone had to worry about you. | ✅ `036` |
-| 448 |  | smug | 「你看，最後還不是我救了你。」 | [smug] See? In the end, I'm the one who saved you. | ✅ `037` |
-| 451 |  | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ 共用 `027` |
-| 453 |  | cute | 「我、我要回去躺著了。龐芮夫人說我不能一直坐著。」 | [flustered] I-I'm going back to lie down. Madam Pomfrey says I can't sit up for too long. | ✅ `039` |
-| 506 |  | sad | 「……我才沒有擔心你。」 | [hesitant][embarrassed] ...I wasn't worried about you. | ✅ `040` |
-| 509 |  | normal | 「看你這副樣子，應該是死不了。」 | [scoffs] Looking at you, you're clearly not going to die. | ✅ `041` |
-| 512 |  | disdain | 「話說，葛來分多對雷文克勞的決賽，你聽說了吧？」 | [smug] By the way, you've heard about the Gryffindor-Ravenclaw final, haven't you? | ✅ `042` |
-| 514 |  | disdain | 「輸得真是慘不忍睹。」 | [scoffs] It was an absolute massacre. | ✅ 共用 `013` |
-| 517 |  | smug | 「明年選拔，我會讓你親眼看看，史萊哲林的搜捕手是什麼樣子。」 | [smug] At trials next year, I'll show you exactly what a Slytherin Seeker looks like. | ✅ 共用 `015` |
-| 521 |  | smug | 「……所以這個暑假，你得陪我練習。這是你自己說的。」 | [bashful] ...So this summer, you're practising with me. You said so yourself. | ✅ 共用 `016` |
-| 531 |  | normal | 「……你之前說，回來以後要把全部的事告訴我。」 | [softly] ...You said that when you came back, you'd tell me everything. | ✅ `046` |
-| 543 |  | normal | 「你都不知道，那支笛子有多難吹。我吹到嘴唇都麻了。」 | [exasperated] You've no idea how hard that flute was to play. My lips went completely numb. | ✅ `047` |
-| 549 |  | angry | 「我是認真的！」 | [angry] I'm being serious! | ✅ 共用 `011` |
-| 555 |  | normal | 「隆巴頓的事，不是我出的主意。天文塔那晚，去告密的人也不是我。」 | [sad] What happened to Longbottom wasn't my idea. And it wasn't me who told on you the night of the tower, either. | ✅ `049` |
-| 562 |  | normal | 「哼。現在知道自己有多蠢了？」 | [scoffs] Hmph. Realised how stupid you've been, have you? | ✅ `050` |
-| 572 |  | normal | 「……算你還算有點眼光。」 | [embarrassed][smug] ...So you've got some taste after all. | ✅ `051` |
-| 576 |  | normal | 「馬份家的人向來光明磊落，才不屑用那種手段。」 | [smug] The Malfoys have always played fair. We'd never stoop to tricks like that. | ✅ `052` |
-| 649 |  | normal | 「我沒打算接受野人的道謝。」 | [cold] I've no intention of accepting thanks from an oaf. | ✅ `053` |
-| 669 |  | shy | 「……誰跟他是朋友了。」 | [flustered][hesitant] ...Who said I'm his friend? | ✅ `054` |
-| 753 |  | smug | 「看到了沒，波特？今年，是我贏了。」 | [smug] Did you see that, Potter? This year, I won. | ✅ `055` |
-| 775 | *c12_feast_a | smug | 「你就慢慢等吧，波特。」 | [teasing] Take your time waiting, Potter. | ✅ `056` |
-| 777 | *c12_feast_a | smug | 「不過明年，還會是史萊哲林。」 | [smug] Next year, it'll still be Slytherin. | ✅ `057` |
-| 784 | *c12_feast_b | smug | 「哼。你本來就該恭喜我。」 | [smug] Hmph. You ought to congratulate me. | ✅ `058` |
-| 792 | *c12_feast_c | surprised | 「……你發什麼神經？有什麼好笑的。」 | [flustered][happy] ...What's got into you? What's so funny? | ✅ `059` |
-| 810 | *c12_feast_end | normal | 「沒事。」 | [quietly] I'm fine. | ✅ `060` |
-| 815 | *c12_feast_end | normal | 「潘西，暑假要來我家玩嗎？」 | Pansy, do you want to come and stay at my house over the summer? | ✅ `061` |
-| 834 | *c12_feast_end | normal | 「波特。暑假的時候……我會寫信給你。」 | [hesitant] Potter. Over the summer... I'll write to you. | ✅ `062` |
-| 836 | *c12_feast_end | normal | 「你一定要回信。聽到沒有？」 | [embarrassed] You'd better write back. Do you hear me? | ✅ `063` |
-| 841 | *c12_feast_end | normal | 「真的？」 | [hopeful] Really? | ✅ `064` |
-| 846 | *c12_feast_end | normal | 「這才像樣。」 | [smug] That's more like it. | ✅ `065` |
-| 849 | *c12_feast_end | cute | 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」 | [teasing] If you dare not write back, I'll fly my broom to your house and rip the roof off. | ✅ `066` |
-| 952 | *c12_feast2_end | smug | 「要不是我在上面守著，你們連活板門都爬不出來，衛斯理。」 | [smug] If I hadn't been keeping watch up there, you'd never have made it back through the trapdoor, Weasley. | ✅ `067` |
-| 964 | *c12_feast2_end | normal | 「波特。暑假的時候……我會寫信給你。」 | [hesitant] Potter. Over the summer... I'll write to you. | ✅ 共用 `062` |
-| 966 | *c12_feast2_end | normal | 「你一定要回信。聽到沒有？」 | [embarrassed] You'd better write back. Do you hear me? | ✅ 共用 `063` |
-| 971 | *c12_feast2_end | normal | 「真的？」 | [hopeful] Really? | ✅ 共用 `064` |
-| 976 | *c12_feast2_end | normal | 「這才像樣。」 | [smug] That's more like it. | ✅ 共用 `065` |
-| 979 | *c12_feast2_end | cute | 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」 | [teasing] If you dare not write back, I'll fly my broom to your house and rip the roof off. | ✅ 共用 `066` |
-| 984 | *c12_feast2_end | normal | 「波特。暑假別太鬆懈了，二年級開學後可不會再讓你那麼好過。」 | [smug] Potter. Don't get too lazy over the summer. Second year won't be so easy on you. | ✅ `073` |
-| 987 | *c12_feast2_end | sad | 「還有，那個……暑假的時候……」 | [hesitant] And, um... over the summer... | ✅ `074` |
-| 992 | *c12_feast2_end | sad | 「……算了。沒什麼。」 | [sighs][sad] ...Never mind. It's nothing. | ✅ `075` |
-| 994 | *c12_feast2_end | sad | 「九月見。」 | See you in September. | ✅ `076` |
-| 1040 | *c12_feast3_end | normal | 「……波特。」 | [quietly] ...Potter. | ✅ `077` |
-| 1042 | *c12_feast3_end | normal | 「全校都在傳，你在地底下差點丟了命。」 | [quietly] The whole school's saying you nearly died down there. | ✅ `078` |
-| 1047 | *c12_feast3_end | normal | 「到底……發生了什麼事？」 | [hesitant] What... actually happened? | ✅ `079` |
-| 1052 | *c12_feast3_end | normal | 「原來如此。」 | [quietly] I see. | ✅ `080` |
-| 1054 | *c12_feast3_end | normal | 「幸好你沒死在裡面。」 | [relieved] Good thing you didn't die in there. | ✅ `081` |
-| 1056 | *c12_feast3_end | normal | 「要是你才一年級就這麼退場，史萊哲林贏起來也太沒意思了。」 | [smug] If you'd bowed out in first year, beating Gryffindor would be far too boring. | ✅ `082` |
-| 1059 | *c12_feast3_end | smug | 「今年就先讓你們得意一次。」 | [smug] I'll let you lot gloat just this once. | ✅ `083` |
-| 1061 | *c12_feast3_end | smug | 「明年開學，我會以史萊哲林的身分，親手把學院盃贏回來。」 | When term starts next year, I'll win the House Cup back with my own hands — as a Slytherin. | ✅ `084` |
-| 1073 | *c12_feast3_end | smug | 「……九月見，波特。」 | [softly] ...See you in September, Potter. | ✅ `085` |
-| 1100 |  | smug | 「及格？那當然。也不想想是誰的紙條。」 | [smug] A pass? Naturally. Think whose note it was. | ✅ `086` |
-| 1102 |  | smug | 「不過下次，別想再靠我。」 | [teasing] But next time, don't count on me. | ✅ `087` |
-| 1112 |  | disdain | 「魔藥學，及格邊緣。」 | [scoffs] Potions. Only just scraped through. | ✅ `088` |
-| 1115 |  | smug | 「暑假的時候，我會在信裡出作業給你。你敢不寫就試試看。」 | [smug] Over the summer, I'll set you homework in my letters. Just try not doing it. | ✅ `089` |
-| 1123 |  | normal | 「波特。聽說你考得還不差。」 | [quietly] Potter. I hear you didn't do too badly. | ✅ `090` |
-| 1166 |  | smug | 「波特。九月一日，不准遲到。」 | [smug] Potter. September the first. Don't be late. | ✅ `091` |
-| 1173 |  | happy | 「……我的朋友。」 | [bashful] ...My friend. | ✅ `092` |
-| 1180 |  | panic | 「母親！」 | [flustered][embarrassed] Mother! | ✅ `093` |
-| 1191 |  | cute | 「……只是個笨蛋而已。」 | [bashful][happy] ...He's just an idiot. | ✅ `094` |
-| 1193 |  | cute | 「再見，波特。」 | [happy][embarrassed] Goodbye, Potter. | ✅ `095` |
-| 1199 |  | cute | 「記得那隻貓頭鷹是我挑的。暑假別讓牠閒著。」 | [happy] Remember, I chose that owl. Don't let her sit idle over the summer. | ✅ `096` |
-| 1231 |  | happy | 「……我的朋友。」 | [bashful] ...My friend. | ✅ 共用 `092` |
+| 177 |  | angry | 「我已經等了三天了。」 | [angry] I've already waited three days. | ✅ `001` |
+| 179 |  | angry | 「妳再阻止，我就寫信給父親！」 | [angry] Stop me again, and I'll write to Father! | ✅ `002` |
+| 186 |  | cry | 「你說過，你一定會平安回來。」 | [trying not to cry] You said you'd definitely come back safe. | ✅ `003` |
+| 188 |  | cry | 「結果呢？昏了三天！」 | [crying][angry] And what happened? Out cold for three days! | ✅ `004` |
+| 192 |  | cry | 「還有，進去之前你說什麼？」 | [sniffs][angry] And what did you say before you went in? | ✅ `005` |
+| 194 |  | cry | 「『要是我有什麼事？』——結果你還真的出事了！」 | [crying][angry] 'If anything happens to me'? And then something actually did! | ✅ `006` |
+| 202 |  | cute | 「……說好了。」 | [bashful][softly] ...Promise. | ✅ `007` |
+| 204 |  | cute | 「以後不管去哪裡，都一定要帶上我。」 | [embarrassed] From now on, wherever you go, you take me with you. | ✅ `008` |
+| 206 |  | cute | 「畢竟沒有本小姐盯著，你這笨蛋什麼事都做不好。」 | [smug] After all, without me keeping an eye on you, you can't do anything right, you idiot. | ✅ `009` |
+| 211 |  | cute | 「還有，你都不知道，那支笛子有多難吹。我吹到嘴唇都麻了。」 | [exasperated] And you've no idea how hard that flute was to play. My lips went completely numb. | ✅ `010` |
+| 217 |  | angry | 「我是認真的！」 | [angry] I'm being serious! | ✅ `011` |
+| 220 |  | normal | 「話說，葛來分多對雷文克勞的決賽，你應該還沒聽說吧。」 | [smug] By the way, you've probably not heard about the Gryffindor-Ravenclaw final. | ✅ `012` |
+| 222 |  | normal | 「輸得真是慘不忍睹。」 | [scoffs] It was an absolute massacre. | ✅ `013` |
+| 227 |  | normal | 「你連這個都不知道？」 | [surprised] You didn't even know that? | ✅ `014` |
+| 230 |  | smug | 「明年選拔，我會讓你親眼看看，史萊哲林的搜捕手是什麼樣子。」 | [smug] At trials next year, I'll show you exactly what a Slytherin Seeker looks like. | ✅ `015` |
+| 234 |  | smug | 「……所以這個暑假，你得陪我練習。這是你自己說的。」 | [bashful] ...So this summer, you're practising with me. You said so yourself. | ✅ `016` |
+| 245 |  | cute | 「我、我才不要跟那兩個土包子擠在一起！我之後再來。」 | [flustered] I-I'm not squeezing in here with those two bumpkins! I'll come back later. | ✅ `017` |
+| 325 |  | disdain | 「吵死了，衛斯理。整間病房都聽得到你在吹牛。」 | [annoyed] Pipe down, Weasley. The whole ward can hear you bragging. | ✅ `018` |
+| 328 |  | smug | 「三百年來最慘的敗仗……這下可真是名留青史了。」 | [smug] The worst defeat in three hundred years... well, that's one for the history books. | ✅ `019` |
+| 330 |  | smug | 「明年，還是乖乖讓我來抓金探子吧。」 | [teasing] Next year, be a good boy and let me catch the Snitch. | ✅ `020` |
+| 334 |  | smug | 「……暑假你也別偷懶。說好要一起練習的。」 | [bashful] ...And don't slack off over the summer. We agreed to practise together. | ✅ `021` |
+| 354 |  | angry | 「……至少擋住了一半。」 | [annoyed] ...It stopped half of it, at least. | ✅ `022` |
+| 361 |  | sad | 「別說了。這種事要是被父親知道，我一定會收到紅色信封。」 | [sad] Don't. If Father ever hears about this, I'll definitely get a Howler. | ✅ `023` |
+| 369 |  | angry | 「格蘭傑！」 | [flustered][angry] Granger! | ✅ `024` |
+| 377 |  | angry | 「閉嘴，衛斯理！」 | [angry] Shut up, Weasley! | ✅ `025` |
+| 379 |  | angry | 「是你倒在棋盤上，害我們差點過不去！」 | [angry] You're the one who collapsed on the chessboard and nearly stopped us getting through! | ✅ `026` |
+| 389 |  | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ `027` |
+| 404 |  | disdain | 「我又沒有亂動。」 | [annoyed] I am NOT moving about. | ✅ `028` |
+| 413 |  | normal | 「……幹嘛？」 | [hesitant] ...What? | ✅ `029` |
+| 422 |  | normal | 「在禁忌森林，你擋在我前面。」 | [quietly] In the Forbidden Forest, you stood in front of me. | ✅ `030` |
+| 425 |  | smug | 「馬份家的人，從不欠別人人情。」 | [smug] A Malfoy never owes anyone a favour. | ✅ `031` |
+| 430 |  | normal | 「在禁忌森林，是你拉著我跑的。」 | [quietly] In the Forbidden Forest, you were the one who pulled me along. | ✅ `032` |
+| 433 |  | smug | 「這次只是換我拉你一把而已。」 | [smug] This time I just returned the favour. | ✅ `033` |
+| 438 |  | normal | 「我在禁忌森林就說過了，我才不會丟下你。」 | [quietly] I told you in the Forbidden Forest — I'd never leave you behind. | ✅ `034` |
+| 441 |  | smug | 「馬份說話算話。」 | [smug] A Malfoy keeps her word. | ✅ `035` |
+| 446 |  | shy | 「還不是因為你一個人跑進去，讓人放心不下。」 | [bashful] Only because you went in there on your own, and someone had to worry about you. | ✅ `036` |
+| 449 |  | smug | 「你看，最後還不是我救了你。」 | [smug] See? In the end, I'm the one who saved you. | ✅ `037` |
+| 452 |  | cute | 「……哼。」 | [embarrassed] ...Hmph. | ✅ 共用 `027` |
+| 454 |  | cute | 「我、我要回去躺著了。龐芮夫人說我不能一直坐著。」 | [flustered] I-I'm going back to lie down. Madam Pomfrey says I can't sit up for too long. | ✅ `039` |
+| 507 |  | sad | 「……我才沒有擔心你。」 | [hesitant][embarrassed] ...I wasn't worried about you. | ✅ `040` |
+| 510 |  | normal | 「看你這副樣子，應該是死不了。」 | [scoffs] Looking at you, you're clearly not going to die. | ✅ `041` |
+| 513 |  | disdain | 「話說，葛來分多對雷文克勞的決賽，你聽說了吧？」 | [smug] By the way, you've heard about the Gryffindor-Ravenclaw final, haven't you? | ✅ `042` |
+| 515 |  | disdain | 「輸得真是慘不忍睹。」 | [scoffs] It was an absolute massacre. | ✅ 共用 `013` |
+| 518 |  | smug | 「明年選拔，我會讓你親眼看看，史萊哲林的搜捕手是什麼樣子。」 | [smug] At trials next year, I'll show you exactly what a Slytherin Seeker looks like. | ✅ 共用 `015` |
+| 522 |  | smug | 「……所以這個暑假，你得陪我練習。這是你自己說的。」 | [bashful] ...So this summer, you're practising with me. You said so yourself. | ✅ 共用 `016` |
+| 532 |  | normal | 「……你之前說，回來以後要把全部的事告訴我。」 | [softly] ...You said that when you came back, you'd tell me everything. | ✅ `046` |
+| 544 |  | normal | 「你都不知道，那支笛子有多難吹。我吹到嘴唇都麻了。」 | [exasperated] You've no idea how hard that flute was to play. My lips went completely numb. | ✅ `047` |
+| 550 |  | angry | 「我是認真的！」 | [angry] I'm being serious! | ✅ 共用 `011` |
+| 556 |  | normal | 「隆巴頓的事，不是我出的主意。天文塔那晚，去告密的人也不是我。」 | [sad] What happened to Longbottom wasn't my idea. And it wasn't me who told on you the night of the tower, either. | ✅ `049` |
+| 563 |  | normal | 「哼。現在知道自己有多蠢了？」 | [scoffs] Hmph. Realised how stupid you've been, have you? | ✅ `050` |
+| 573 |  | normal | 「……算你還算有點眼光。」 | [embarrassed][smug] ...So you've got some taste after all. | ✅ `051` |
+| 577 |  | normal | 「馬份家的人向來光明磊落，才不屑用那種手段。」 | [smug] The Malfoys have always played fair. We'd never stoop to tricks like that. | ✅ `052` |
+| 650 |  | normal | 「我沒打算接受野人的道謝。」 | [cold] I've no intention of accepting thanks from an oaf. | ✅ `053` |
+| 670 |  | shy | 「……誰跟他是朋友了。」 | [flustered][hesitant] ...Who said I'm his friend? | ✅ `054` |
+| 754 |  | smug | 「看到了沒，波特？今年，是我贏了。」 | [smug] Did you see that, Potter? This year, I won. | ✅ `055` |
+| 776 | *c12_feast_a | smug | 「你就慢慢等吧，波特。」 | [teasing] Take your time waiting, Potter. | ✅ `056` |
+| 778 | *c12_feast_a | smug | 「不過明年，還會是史萊哲林。」 | [smug] Next year, it'll still be Slytherin. | ✅ `057` |
+| 785 | *c12_feast_b | smug | 「哼。你本來就該恭喜我。」 | [smug] Hmph. You ought to congratulate me. | ✅ `058` |
+| 793 | *c12_feast_c | surprised | 「……你發什麼神經？有什麼好笑的。」 | [flustered][happy] ...What's got into you? What's so funny? | ✅ `059` |
+| 811 | *c12_feast_end | normal | 「沒事。」 | [quietly] I'm fine. | ✅ `060` |
+| 816 | *c12_feast_end | normal | 「潘西，暑假要來我家玩嗎？」 | Pansy, do you want to come and stay at my house over the summer? | ✅ `061` |
+| 835 | *c12_feast_end | normal | 「波特。暑假的時候……我會寫信給你。」 | [hesitant] Potter. Over the summer... I'll write to you. | ✅ `062` |
+| 837 | *c12_feast_end | normal | 「你一定要回信。聽到沒有？」 | [embarrassed] You'd better write back. Do you hear me? | ✅ `063` |
+| 842 | *c12_feast_end | normal | 「真的？」 | [hopeful] Really? | ✅ `064` |
+| 847 | *c12_feast_end | normal | 「這才像樣。」 | [smug] That's more like it. | ✅ `065` |
+| 850 | *c12_feast_end | cute | 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」 | [teasing] If you dare not write back, I'll fly my broom to your house and rip the roof off. | ✅ `066` |
+| 953 | *c12_feast2_end | smug | 「要不是我在上面守著，你們連活板門都爬不出來，衛斯理。」 | [smug] If I hadn't been keeping watch up there, you'd never have made it back through the trapdoor, Weasley. | ✅ `067` |
+| 965 | *c12_feast2_end | normal | 「波特。暑假的時候……我會寫信給你。」 | [hesitant] Potter. Over the summer... I'll write to you. | ✅ 共用 `062` |
+| 967 | *c12_feast2_end | normal | 「你一定要回信。聽到沒有？」 | [embarrassed] You'd better write back. Do you hear me? | ✅ 共用 `063` |
+| 972 | *c12_feast2_end | normal | 「真的？」 | [hopeful] Really? | ✅ 共用 `064` |
+| 977 | *c12_feast2_end | normal | 「這才像樣。」 | [smug] That's more like it. | ✅ 共用 `065` |
+| 980 | *c12_feast2_end | cute | 「要是你敢不回信，我就騎著掃帚飛到你家，把你家的屋頂掀了。」 | [teasing] If you dare not write back, I'll fly my broom to your house and rip the roof off. | ✅ 共用 `066` |
+| 985 | *c12_feast2_end | normal | 「波特。暑假別太鬆懈了，二年級開學後可不會再讓你那麼好過。」 | [smug] Potter. Don't get too lazy over the summer. Second year won't be so easy on you. | ✅ `073` |
+| 988 | *c12_feast2_end | sad | 「還有，那個……暑假的時候……」 | [hesitant] And, um... over the summer... | ✅ `074` |
+| 993 | *c12_feast2_end | sad | 「……算了。沒什麼。」 | [sighs][sad] ...Never mind. It's nothing. | ✅ `075` |
+| 995 | *c12_feast2_end | sad | 「九月見。」 | See you in September. | ✅ `076` |
+| 1041 | *c12_feast3_end | normal | 「……波特。」 | [quietly] ...Potter. | ✅ `077` |
+| 1043 | *c12_feast3_end | normal | 「全校都在傳，你在地底下差點丟了命。」 | [quietly] The whole school's saying you nearly died down there. | ✅ `078` |
+| 1048 | *c12_feast3_end | normal | 「到底……發生了什麼事？」 | [hesitant] What... actually happened? | ✅ `079` |
+| 1053 | *c12_feast3_end | normal | 「原來如此。」 | [quietly] I see. | ✅ `080` |
+| 1055 | *c12_feast3_end | normal | 「幸好你沒死在裡面。」 | [relieved] Good thing you didn't die in there. | ✅ `081` |
+| 1057 | *c12_feast3_end | normal | 「要是你才一年級就這麼退場，史萊哲林贏起來也太沒意思了。」 | [smug] If you'd bowed out in first year, beating Gryffindor would be far too boring. | ✅ `082` |
+| 1060 | *c12_feast3_end | smug | 「今年就先讓你們得意一次。」 | [smug] I'll let you lot gloat just this once. | ✅ `083` |
+| 1062 | *c12_feast3_end | smug | 「明年開學，我會以史萊哲林的身分，親手把學院盃贏回來。」 | When term starts next year, I'll win the House Cup back with my own hands — as a Slytherin. | ✅ `084` |
+| 1065 | *c12_feast3_end | smug | 「……九月見，波特。」 | [softly] ...See you in September, Potter. | ✅ `085` |
+| 1092 |  | smug | 「及格？那當然。也不想想是誰的紙條。」 | [smug] A pass? Naturally. Think whose note it was. | ✅ `086` |
+| 1094 |  | smug | 「不過下次，別想再靠我。」 | [teasing] But next time, don't count on me. | ✅ `087` |
+| 1104 |  | disdain | 「魔藥學，及格邊緣。」 | [scoffs] Potions. Only just scraped through. | ✅ `088` |
+| 1107 |  | smug | 「暑假的時候，我會在信裡出作業給你。你敢不寫就試試看。」 | [smug] Over the summer, I'll set you homework in my letters. Just try not doing it. | ✅ `089` |
+| 1115 |  | normal | 「波特。聽說你考得還不差。」 | [quietly] Potter. I hear you didn't do too badly. | ✅ `090` |
+| 1158 |  | smug | 「波特。九月一日，不准遲到。」 | [smug] Potter. September the first. Don't be late. | ✅ `091` |
+| 1165 |  | happy | 「……我的朋友。」 | [bashful] ...My friend. | ✅ `092` |
+| 1172 |  | panic | 「母親！」 | [flustered][embarrassed] Mother! | ✅ `093` |
+| 1184 |  | cute | 「……只是個笨蛋而已。」 | [bashful][happy] ...He's just an idiot. | ✅ `094` |
+| 1186 |  | cute | 「再見，波特。」 | [happy][embarrassed] Goodbye, Potter. | ✅ `095` |
+| 1192 |  | cute | 「記得那隻貓頭鷹是我挑的。暑假別讓牠閒著。」 | [happy] Remember, I chose that owl. Don't let her sit idle over the summer. | ✅ `096` |
+| 1224 |  | happy | 「……我的朋友。」 | [bashful] ...My friend. | ✅ 共用 `092` |

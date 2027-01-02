@@ -324,29 +324,29 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 263 |  | angry | 「你差點就沒命了，你知道嗎！」 | [angry][worried] You nearly died, you know that?! | ✅ `001` |
-| 266 |  | happy | 「不過說真的，那盤棋是我這輩子下過最精采的一盤！」 | [excited] But honestly, that was the best game of chess I've ever played! | ✅ `002` |
-| 274 |  | angry | 「那是戰術性的犧牲！」 | [indignant] That was a tactical sacrifice! | ✅ `003` |
-| 277 |  | sad | 「對了，還有一個壞消息。」 | [hesitant] Oh, and there's some bad news. | ✅ `004` |
-| 283 |  | sad | 「他遲早會知道的！」 | He's going to find out sooner or later! | ✅ `005` |
-| 285 |  | sad | 「你昏迷的時候，學校照樣舉行了魁地奇決賽，對雷文克勞。」 | While you were out cold, they still played the Quidditch final. Against Ravenclaw. | ✅ `006` |
-| 297 |  | sad | 「沒有搜捕手，弗雷就自告奮勇代替你上場。」 | [sighs] No Seeker, so Fred volunteered to take your place. | ✅ `007` |
-| 299 |  | sad | 「他追著一道金光飛了半個球場，最後抓到的是一隻迷路的貓頭鷹。」 | He chased a flash of gold halfway across the pitch, and what he caught was a lost owl. | ✅ `008` |
-| 306 |  | sad | 「木透比賽一結束，就把自己鎖在更衣室裡。」 | Wood locked himself in the changing rooms the second the match ended. | ✅ `009` |
-| 308 |  | sad | 「喬治說，他到現在還在裡面，拿頭撞置物櫃。」 | [sighs] George says he's still in there, banging his head against the lockers. | ✅ `010` |
-| 341 |  | surprised | 「她怎麼也在這裡？」 | [surprised] What's she doing here as well? | ✅ `011` |
-| 372 |  | surprised | 「真的假的？馬份居然會關心我？」 | [surprised] You're joking. Malfoy, worried about me? | ✅ `012` |
-| 382 |  | disdain | 「嘖……嘴巴還是這麼壞。」 | [scoffs] Tch... still got a mouth on her. | ✅ `013` |
-| 384 |  | disdain | 「……反正，謝了。」 | [embarrassed][grudgingly] ...Anyway. Thanks. | ✅ `014` |
-| 462 |  | surprised | 「對了，我們剛才在門口差點撞到的……是馬份吧？她怎麼會比我們還早來？」 | [curious] Hang on, that was Malfoy we nearly crashed into at the door, wasn't it? How'd she get here before us? | ✅ `015` |
-| 470 |  | normal | 「我們跟她說你一個人留在底下，她臉色刷地白了，二話不說就往城堡裡衝去找麥教授。」 | When we told her you were still down there on your own, she went white and ran straight off to find McGonagall without a word. | ✅ `016` |
-| 472 |  | normal | 「雖然我很不想承認，不過……這次的確是她的功勞。」 | [grudgingly] I really don't want to admit it, but... [sincere] this time, she did well. | ✅ `017` |
-| 478 |  | shy | 「我是說過啦……可是凡事總有例外，行了吧！」 | [flustered] I did say that... but there are exceptions to everything, all right! | ✅ `018` |
-| 595 |  | disdain | 「大概是來看你笑話的吧。」 | [scoffs] Probably came to have a laugh at you. | ✅ `019` |
-| 757 |  | angry | 「我們輸了！我們居然輸給了史萊哲林！」 | [groans] We lost! We actually lost to Slytherin! | ✅ `020` |
-| 759 |  | angry | 「明年一定要贏回來！」 | [determined] We're winning it back next year! | ✅ `021` |
-| 881 | *c12_feast_end | surprised | 「平、平手？我們跟史萊哲林平手？」 | [shocked] A d-draw? We drew with Slytherin? | ✅ `022` |
-| 948 | *c12_feast2_end | disdain | 「要不是你們多那十分，今年就是我們贏了。」 | [grumbling] If it weren't for your extra ten points, we'd have won this year. | ✅ `023` |
-| 956 | *c12_feast2_end | angry | 「妳——！」 | [angry] Why, you—! | ✅ `024` |
-| 1271 |  | happy | 「暑假你一定要來我家玩，哈利。」 | [happy] You've got to come and stay with us over the summer, Harry. | ✅ `025` |
-| 1327 |  | happy | 「暑假你一定要來我家玩，哈利。」 | [happy] You've got to come and stay with us over the summer, Harry. | ✅ `025`（同 L1271） |
+| 264 |  | angry | 「你差點就沒命了，你知道嗎！」 | [angry][worried] You nearly died, you know that?! | ✅ `001` |
+| 267 |  | happy | 「不過說真的，那盤棋是我這輩子下過最精采的一盤！」 | [excited] But honestly, that was the best game of chess I've ever played! | ✅ `002` |
+| 275 |  | angry | 「那是戰術性的犧牲！」 | [indignant] That was a tactical sacrifice! | ✅ `003` |
+| 278 |  | sad | 「對了，還有一個壞消息。」 | [hesitant] Oh, and there's some bad news. | ✅ `004` |
+| 284 |  | sad | 「他遲早會知道的！」 | He's going to find out sooner or later! | ✅ `005` |
+| 286 |  | sad | 「你昏迷的時候，學校照樣舉行了魁地奇決賽，對雷文克勞。」 | While you were out cold, they still played the Quidditch final. Against Ravenclaw. | ✅ `006` |
+| 298 |  | sad | 「沒有搜捕手，弗雷就自告奮勇代替你上場。」 | [sighs] No Seeker, so Fred volunteered to take your place. | ✅ `007` |
+| 300 |  | sad | 「他追著一道金光飛了半個球場，最後抓到的是一隻迷路的貓頭鷹。」 | He chased a flash of gold halfway across the pitch, and what he caught was a lost owl. | ✅ `008` |
+| 307 |  | sad | 「木透比賽一結束，就把自己鎖在更衣室裡。」 | Wood locked himself in the changing rooms the second the match ended. | ✅ `009` |
+| 309 |  | sad | 「喬治說，他到現在還在裡面，拿頭撞置物櫃。」 | [sighs] George says he's still in there, banging his head against the lockers. | ✅ `010` |
+| 342 |  | surprised | 「她怎麼也在這裡？」 | [surprised] What's she doing here as well? | ✅ `011` |
+| 373 |  | surprised | 「真的假的？馬份居然會關心我？」 | [surprised] You're joking. Malfoy, worried about me? | ✅ `012` |
+| 383 |  | disdain | 「嘖……嘴巴還是這麼壞。」 | [scoffs] Tch... still got a mouth on her. | ✅ `013` |
+| 385 |  | disdain | 「……反正，謝了。」 | [embarrassed][grudgingly] ...Anyway. Thanks. | ✅ `014` |
+| 463 |  | surprised | 「對了，我們剛才在門口差點撞到的……是馬份吧？她怎麼會比我們還早來？」 | [curious] Hang on, that was Malfoy we nearly crashed into at the door, wasn't it? How'd she get here before us? | ✅ `015` |
+| 471 |  | normal | 「我們跟她說你一個人留在底下，她臉色刷地白了，二話不說就往城堡裡衝去找麥教授。」 | When we told her you were still down there on your own, she went white and ran straight off to find McGonagall without a word. | ✅ `016` |
+| 473 |  | normal | 「雖然我很不想承認，不過……這次的確是她的功勞。」 | [grudgingly] I really don't want to admit it, but... [sincere] this time, she did well. | ✅ `017` |
+| 479 |  | shy | 「我是說過啦……可是凡事總有例外，行了吧！」 | [flustered] I did say that... but there are exceptions to everything, all right! | ✅ `018` |
+| 596 |  | disdain | 「大概是來看你笑話的吧。」 | [scoffs] Probably came to have a laugh at you. | ✅ `019` |
+| 758 |  | angry | 「我們輸了！我們居然輸給了史萊哲林！」 | [groans] We lost! We actually lost to Slytherin! | ✅ `020` |
+| 760 |  | angry | 「明年一定要贏回來！」 | [determined] We're winning it back next year! | ✅ `021` |
+| 882 | *c12_feast_end | surprised | 「平、平手？我們跟史萊哲林平手？」 | [shocked] A d-draw? We drew with Slytherin? | ✅ `022` |
+| 949 | *c12_feast2_end | disdain | 「要不是你們多那十分，今年就是我們贏了。」 | [grumbling] If it weren't for your extra ten points, we'd have won this year. | ✅ `023` |
+| 957 | *c12_feast2_end | angry | 「妳——！」 | [angry] Why, you—! | ✅ `024` |
+| 1265 |  | happy | 「暑假你一定要來我家玩，哈利。」 | [happy] You've got to come and stay with us over the summer, Harry. | ✅ `025` |
+| 1321 |  | happy | 「暑假你一定要來我家玩，哈利。」 | [happy] You've got to come and stay with us over the summer, Harry. | ✅ `025`（同 L1265） |

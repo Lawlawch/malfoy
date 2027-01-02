@@ -227,21 +227,21 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 257 |  | cry | 「哈利！」 | [crying][relieved] Harry! | ✅ `001` |
-| 270 |  | normal | 「他被白皇后打昏了。是我把他叫醒的。」 | [teasing] He got knocked out by the white queen. [proud] I'm the one who brought him round. | ✅ `002` |
-| 280 |  | normal | 「榮恩，他才剛醒過來——」 | Ron, he's only just woken up— | ✅ `003` |
-| 303 |  | sad | 「木透說，這是葛來分多三百年來輸得最慘的一次。」 | [sad] Wood says it's the worst defeat Gryffindor's had in three hundred years. | ✅ `004` |
-| 314 |  | angry | 「你先給我躺好！」 | [angry] You stay right there and lie down! | ✅ `005` |
-| 344 |  | angry | 「她是跟著哈利穿過火焰的人，榮恩。」 | She's the one who followed Harry through the fire, Ron. | ✅ `006` |
-| 347 |  | angry | 「說到這個……妳實在太魯莽了！」 | [hesitant] Speaking of which... [angry] that was completely reckless of you! | ✅ `007` |
-| 349 |  | angry | 「凍火咒只能用來對付普通的火焰！那種咒語根本擋不住魔法火焰！」 | The Flame-Freezing Charm only works on ordinary fire! It's no use at all against magical flames! | ✅ `008` |
-| 356 |  | angry | 「妳的手都燒成那樣了！」 | [worried][angry] Look at the state of your arms! | ✅ `009` |
-| 364 |  | normal | 「對了，馬份其實還替你檢查過傷勢喔，榮恩。」 | [teasing] Oh, and Ron, Malfoy actually checked you over for injuries. | ✅ `010` |
-| 466 |  |  | 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」 | It's thanks to Malfoy. She kept playing that flute the whole time, so we could climb out past Fluffy. | ✅ `011` |
-| 482 |  | happy | 「我也覺得，馬份不是壞人。」 | [happy] I don't think Malfoy's a bad person either. | ✅ `012` |
-| 589 |  |  | 「對了，哈利。昨天晚上，我在醫院廂房外面看到馬份。」 | [thoughtful] Oh, Harry. Last night, I saw Malfoy outside the hospital wing. | ✅ `013` |
-| 591 |  |  | 「她在門口站了很久，最後還是走了。」 | She stood at the door for ages, and then she left. | ✅ `014` |
-| 763 |  | happy | 「你看看哈利。輸了還笑得那麼開心。」 | [laughs] Look at Harry. He lost, and he's still grinning. | ✅ `015` |
-| 885 | *c12_feast_end | happy | 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」 | [excited] A draw's still a win, Ron! Half the House Cup is ours! | ✅ `016` |
-| 1274 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017` |
-| 1330 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017`（同 L1274） |
+| 258 |  | cry | 「哈利！」 | [crying][relieved] Harry! | ✅ `001` |
+| 271 |  | normal | 「他被白皇后打昏了。是我把他叫醒的。」 | [teasing] He got knocked out by the white queen. [proud] I'm the one who brought him round. | ✅ `002` |
+| 281 |  | normal | 「榮恩，他才剛醒過來——」 | Ron, he's only just woken up— | ✅ `003` |
+| 304 |  | sad | 「木透說，這是葛來分多三百年來輸得最慘的一次。」 | [sad] Wood says it's the worst defeat Gryffindor's had in three hundred years. | ✅ `004` |
+| 315 |  | angry | 「你先給我躺好！」 | [angry] You stay right there and lie down! | ✅ `005` |
+| 345 |  | angry | 「她是跟著哈利穿過火焰的人，榮恩。」 | She's the one who followed Harry through the fire, Ron. | ✅ `006` |
+| 348 |  | angry | 「說到這個……妳實在太魯莽了！」 | [hesitant] Speaking of which... [angry] that was completely reckless of you! | ✅ `007` |
+| 350 |  | angry | 「凍火咒只能用來對付普通的火焰！那種咒語根本擋不住魔法火焰！」 | The Flame-Freezing Charm only works on ordinary fire! It's no use at all against magical flames! | ✅ `008` |
+| 357 |  | angry | 「妳的手都燒成那樣了！」 | [worried][angry] Look at the state of your arms! | ✅ `009` |
+| 365 |  | normal | 「對了，馬份其實還替你檢查過傷勢喔，榮恩。」 | [teasing] Oh, and Ron, Malfoy actually checked you over for injuries. | ✅ `010` |
+| 467 |  |  | 「多虧了馬份。她一直在吹那支木笛，我們才能從毛毛旁邊爬出去。」 | It's thanks to Malfoy. She kept playing that flute the whole time, so we could climb out past Fluffy. | ✅ `011` |
+| 483 |  | happy | 「我也覺得，馬份不是壞人。」 | [happy] I don't think Malfoy's a bad person either. | ✅ `012` |
+| 590 |  |  | 「對了，哈利。昨天晚上，我在醫院廂房外面看到馬份。」 | [thoughtful] Oh, Harry. Last night, I saw Malfoy outside the hospital wing. | ✅ `013` |
+| 592 |  |  | 「她在門口站了很久，最後還是走了。」 | She stood at the door for ages, and then she left. | ✅ `014` |
+| 764 |  | happy | 「你看看哈利。輸了還笑得那麼開心。」 | [laughs] Look at Harry. He lost, and he's still grinning. | ✅ `015` |
+| 886 | *c12_feast_end | happy | 「平手也是贏啊，榮恩！學院盃有一半是我們的了！」 | [excited] A draw's still a win, Ron! Half the House Cup is ours! | ✅ `016` |
+| 1268 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017` |
+| 1324 |  | happy | 「我也會寫信給你們的。」 | [happy] I'll write to you both too. | ✅ `017`（同 L1268） |

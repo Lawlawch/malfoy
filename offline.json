@@ -1,4 +1,4 @@
-{"version":"v1.9.1","files":{
+{"version":"v1.9.2","files":{
 "assets/avatar/crabbe.webp":["f4b506218a7fcf4d",19726],
 "assets/avatar/draconia.webp":["a93f0c736df0194a",18958],
 "assets/avatar/dumbledore.webp":["4596f1d1f9c793f7",21832],
@@ -262,6 +262,7 @@
 "assets/chara/mcgonagall/angry.webp":["a6c065f11a6843c1",100390],
 "assets/chara/mcgonagall/normal.webp":["dbaee21b3dad8065",88134],
 "assets/chara/molly/normal.webp":["95d8f8e8d1869c56",199216],
+"assets/chara/narcissa/happy.webp":["35bbf77d490ea79f",176740],
 "assets/chara/narcissa/normal.webp":["8893617b8192c423",179670],
 "assets/chara/neville/casual/cry.webp":["dfff324005cbd30c",136102],
 "assets/chara/neville/casual/happy.webp":["0c6045043cbf8941",135200],
@@ -2231,7 +2232,7 @@
 "assets/voice/wood_ch1_07_003.mp3":["287211cea3da57e5",33899],
 "engine/audio.js":["4f39af2e9c70b434",15204],
 "engine/backup.js":["4cd1b93dd3d1a4a2",3701],
-"engine/core.js":["e346209d7d998f99",14034],
+"engine/core.js":["9d593fd83a534f3f",14034],
 "engine/deco.js":["d3276b52ccbeabf5",14133],
 "engine/inflate.js":["c06a1d1b62568877",4188],
 "engine/main.js":["4adb195cdcce4fc9",2904],
@@ -2257,6 +2258,6 @@
 "story/ch1_09.txt":["f05e6c3937135766",28142],
 "story/ch1_10.txt":["5fa1e4a39c260e3b",39411],
 "story/ch1_11.txt":["ca64c92bc93c26fc",41479],
-"story/ch1_12.txt":["813c5d18bfe28c08",43319],
-"story/story.js":["72a9932886141edc",15870]
+"story/ch1_12.txt":["c007348edaacee14",43368],
+"story/story.js":["6750d0a5ee5eddae",15879]
 }}

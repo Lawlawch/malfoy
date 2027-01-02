@@ -118,8 +118,8 @@
 
 | 行 | 分支 | 表情 | 中文 | English | 備註 |
 |---|---|---|---|---|---|
-| 806 | *c12_feast_end | sad | 「妮雅……妳、妳的手，沒事吧？」 | [hesitant][worried] Nia... y-your arms, are they all right? | ✅ `001` |
-| 821 | *c12_feast_end | happy | 「真的嗎？太好了！我們還要一起去斜角巷，嚐嚐冰淇淋店新出的口味！」 | [excited] Really? Brilliant! We'll go to Diagon Alley together and try all the new ice-cream flavours! | ✅ `002` |
-| 827 | *c12_feast_end | smug | 「波特！看到了沒？史萊哲林，第一名！」 | [smug] Potter! See that? Slytherin, first place! | ✅ `003` |
-| 829 | *c12_feast_end | smug | 「不管是學院盃還是妮雅，都是我的！」 | [smug] The House Cup and Nia — they're both mine! | ✅ `004` |
-| 889 | *c12_feast_end | disdain | 「哼。為什麼史萊哲林非得跟葛來分多共享學院盃不可啊……」 | [sulky] Hmph. Why on earth does Slytherin have to share the House Cup with Gryffindor... | ✅ `005` |
+| 807 | *c12_feast_end | sad | 「妮雅……妳、妳的手，沒事吧？」 | [hesitant][worried] Nia... y-your arms, are they all right? | ✅ `001` |
+| 822 | *c12_feast_end | happy | 「真的嗎？太好了！我們還要一起去斜角巷，嚐嚐冰淇淋店新出的口味！」 | [excited] Really? Brilliant! We'll go to Diagon Alley together and try all the new ice-cream flavours! | ✅ `002` |
+| 828 | *c12_feast_end | smug | 「波特！看到了沒？史萊哲林，第一名！」 | [smug] Potter! See that? Slytherin, first place! | ✅ `003` |
+| 830 | *c12_feast_end | smug | 「不管是學院盃還是妮雅，都是我的！」 | [smug] The House Cup and Nia — they're both mine! | ✅ `004` |
+| 890 | *c12_feast_end | disdain | 「哼。為什麼史萊哲林非得跟葛來分多共享學院盃不可啊……」 | [sulky] Hmph. Why on earth does Slytherin have to share the House Cup with Gryffindor... | ✅ `005` |
