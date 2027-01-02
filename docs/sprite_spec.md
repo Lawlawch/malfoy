@@ -72,9 +72,13 @@
 2. 檢查：疊在亮粉紅 #FF00C8、深色、白色底上看，衣服內部不可透色、不可有破洞。
 3. 轉 1008×1792 透明 WebP（品質約 92、method 6），遊戲內截圖（橫向、直向）並給意見。
 
-1～3 用 `python3 tools/fix_sprite.py <來源.png> <輸出.webp> <檢查圖.png>` 一次做完。收到沒去背的原圖（藍灰底）時才由 Claude Code 去背。
+1～3 用 `python3 tools/fix_sprite.py <來源.png> <輸出.webp> <檢查圖.png>` 一次做完（遊戲截圖用 `tools/test/sprite.js`）。收到沒去背的原圖（藍灰底）時才由 Claude Code 去背。整個流程寫成 skill：`.claude/skills/sprite-expression/`。
+
+**不可自動補透底的角色**：孚立維（魔杖光暈）、翡冷翠、奧利凡德、李‧喬丹（髮絲間的縫）、黑影 unknown（本來就半透明）。補了會變成灰塊，工具會停下來；改加 `--keep` 只轉檔，再看檢查圖。
 
 ## 七、馬份、榮恩、妙麗、潘西、奈威立繪：「只換五官」合成
+
+工具是 `tools/compose_sprite.py`，各角色的精確範圍在 `tools/sprite_faces.json`（下面寫的座標只是大概）；操作流程見 `.claude/skills/sprite-expression/SKILL.md`。
 
 馬份的 60 張（5 服裝 × 12 表情）是合成的，不是逐張生成。原圖只要 16 張：五套服裝的 normal，加貴族服的 11 個表情。
 - **做法**：每套服裝以自己的 normal 為底，下巴線、脖子、頸巾、頭髮外圍、衣服完全不動；只貼上貴族服同一表情的眉、眼、鼻、嘴、臉紅、眼淚。五套的 normal 也貼貴族服 normal 的臉。所以同一表情五套是同一張臉，換表情、換裝輪廓都不跳。

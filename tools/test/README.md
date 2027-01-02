@@ -16,6 +16,7 @@
 | `rewind.js`、`rwstress.js` | 工具列「回溯」與壓力測試 | `node rewind.js desktop` |
 | `sfx.js` | 介面音效：每個操作只出一個、出對的聲音 | `node sfx.js desktop` |
 | `cgview.js` | 圖鑑 CG 檢視：遊戲畫面／原圖、關閉方式、轉向 | `node cgview.js iphone-port out` |
+| `sprite.js` | 立繪遊戲內截圖：橫向、直向各一張，每列一套服裝、每欄一個表情。可以直接看還沒放進 `assets` 的合成結果 | `node sprite.js draconia sad,happy <合成輸出資料夾>`（只看現有的圖寫 `-`） |
 | `offline.js` | 離線下載：a 下載、暫停、接續、斷線遊玩；b 空間不足、更新提示、更新到一半斷線、語音增減、刪除；c 當機防護（網路停住、儲存空間沒回應、檔案被清掉、無痕模式、新版抓不齊）。自己開伺服器模擬斷線與網站更新，不用 8765；先跑過 `make_offline_list.mjs` | `node offline.js iphone-port a`（三段可同時跑，各約 1 分鐘；不寫＝全部） |
 | `perf.js` | 卡頓：CPU 降速模擬手機，點擊反應、面板開啟、畫面停頓（只列數字，不判斷過不過） | `node perf.js iphone-port 4` |
 | `analyze.mjs` | 靜態分析：沿每條路線模擬舞台，找合流時立繪不一致、說話者不在場、服裝、日夜用字；輸出每個選擇的分支開頭與合流點 | `node analyze.mjs out` → `out/static_report.txt`、`out/choice_review.txt` |

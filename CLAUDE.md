@@ -51,7 +51,9 @@
 | `CHANGELOG.md` | v1.7.4 以前的版本紀錄（新紀錄寫在 README） |
 | `tools/check_story.mjs` | 劇本檢查（每次動劇本都要跑） |
 | `tools/make_offline_list.mjs` | 重做離線下載的檔案清單（推送前跑；`--check` 只檢查） |
-| `tools/fix_sprite.py` | 立繪修透底、轉 WebP |
+| `.claude/skills/sprite-expression/` | 專案 skill：收到立繪時的流程（修透底、轉 WebP、合成表情、新服裝、遊戲截圖） |
+| `tools/fix_sprite.py` | 立繪修透底、轉 WebP（`--keep`：不補透底） |
+| `tools/compose_sprite.py`、`sprite_faces.json` | 立繪「只換五官」合成、各角色的臉部範圍 |
 | `tools/make_*.py/js` | 字型分片、佔位立繪／頭像、暫代背景、回憶圖層與回憶版背景（圖層在 `tools/layers/`）、紋理、羽毛筆等產生器 |
 | `tools/test/` | 自動化測試（Playwright），用法見 `tools/test/README.md`；輸出在 `tools/test/out/`，不進版控 |
 
@@ -89,7 +91,7 @@
 - 也可能收到 zip（`story/*.txt`、`story.js`、說明文件）：解壓到暫存資料夾 → 比對差異 → 覆蓋 → 檢查 → 回報；有說明就先照說明處理。
 
 **收到圖片時**
-- 立繪：Lawch 上傳 Grok 去背的透明 PNG（1008×1792）。跑 `python3 tools/fix_sprite.py <來源.png> <輸出.webp> <檢查圖.png>`（修透底、轉 WebP、出檢查圖），**不移位、不縮放、不調色**，再做遊戲內截圖（橫向、直向）並給意見。詳細做法見 `docs/sprite_spec.md` 第六節。
+- 立繪：用 `sprite-expression` skill（修透底、合成新表情到每套服裝、為新服裝補齊表情）。Lawch 上傳 Grok 去背的透明 PNG（1008×1792）。只修透底時跑 `python3 tools/fix_sprite.py <來源.png> <輸出.webp> <檢查圖.png>`（修透底、轉 WebP、出檢查圖），**不移位、不縮放、不調色**，再做遊戲內截圖（橫向、直向）並給意見。詳細做法見 `docs/sprite_spec.md` 第六節。
 - 背景：對照《背景生圖指令》與劇本（代號、用到它的場景的日夜與描寫）檢查 → 1408×1408 WebP（Grok 方形最高解析度，不放大，品質約 90）→ 截圖確認裁切。收到的不是 1408 方圖時照原尺寸轉檔，不要放大。
 - CG：對照《CG 生圖指令》與劇本的【CG】段落（在場角色、服裝、地點、台詞、id）檢查；並檢查**哈利視角**：畫面裡沒有哈利的臉或身體，如果露出手，構圖上確實需要（規則見 `docs/writing_rules.md` 第七節）→ 1408×1408 WebP（不放大，品質約 90）→ 由 Claude Code 決定 `pos` 焦點，原則是橫向、直向裁切後盡可能保持人物完整 → 遊戲與圖鑑截圖。
 - 系統介面：直接轉 WebP（需要透明的先去背）；網站圖示維持 PNG／SVG。
