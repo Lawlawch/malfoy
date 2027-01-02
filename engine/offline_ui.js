@@ -32,7 +32,7 @@ function choices(list) {
 }
 
 /* ---------- 面板 ---------- */
-const ERR = { net: "網路中斷了，連上網路後會自動接續。", space: "裝置的空間不足，請清出空間後再繼續。", busy: "網站正在更新，請過幾分鐘再繼續。" };
+const ERR = { net: "網路中斷了，連上網路後會自動接續。", space: "裝置的空間不足，請清出空間後再繼續。", busy: "網站正在更新，請過幾分鐘再繼續。", store: "裝置的儲存空間沒有回應，請關掉遊戲重開後再繼續。", deny: "這個瀏覽器不允許離線下載。\n如果是無痕模式，請改用一般模式。" };
 // iPhone、iPad 的主畫面 App 和 Safari 各存各的：在 Safari 下載，主畫面打開時用不到
 const needHomeScreen = () => navigator.standalone === false && navigator.maxTouchPoints > 1;
 
@@ -56,8 +56,9 @@ export function openOffline() {
     setGem("load", pct);
   }
   function render() {
-    const now = JSON.stringify([S.phase, S.err, S.installed, S.need, S.size, S.size ? 0 : ready]);
-    if (now === drawn) return;                                     // 內容沒變就不重畫：重畫的瞬間按下去會沒反應
+    // 畫面上看得到的內容沒變就不重畫：重畫的瞬間按下去會沒反應
+    const now = JSON.stringify([S.phase, S.err, S.installed, S.need, S.installed ? !S.installed.voice && S.voiceSize : S.size || ready]);
+    if (now === drawn) return;
     drawn = now; bar = null;
     const I = S.installed, st = S.phase !== "idle" ? "load" : I ? (S.need ? "new" : "ok") : "none";
     const show = (label, title, ...kids) => {
@@ -83,7 +84,7 @@ export function openOffline() {
       return show("可離線遊玩", "已下載整個遊戲", info, text("沒有網路也能玩。" + (I.voice ? "" : "\n有網路時，仍會播放語音。")),
         btns(btn("刪除", askRemove), I.voice || !S.voiceSize ? null : btn("加語音 " + mb(S.voiceSize), () => off.start(true), true)));
     }
-    if (!S.size) return show("未下載", "下載整個遊戲", text(ready ? "目前連不上網路，連上後才能下載。" : "正在確認檔案大小……"), ready ? btns(btn("再試一次", load)) : null);
+    if (!S.size) return show("未下載", "下載整個遊戲", text(ready ? "暫時讀不到檔案資料，請再試一次。" : "正在確認檔案大小……"), ready ? btns(btn("再試一次", load)) : null);
     const [box, pick] = choices([["含語音", mb(S.size)], ["不含語音", mb(S.size - S.voiceSize)]]);
     show("未下載", "下載整個遊戲", text("下載後，沒有網路也能玩。" + (needHomeScreen() ? "\niPhone、iPad 請先加到主畫面，再從主畫面打開下載。" : "\n建議使用 Wi-Fi。")), box, btns(btn("一鍵下載", () => off.start(pick() === 0), true)));
   }
@@ -120,14 +121,15 @@ export function renderHomeCard() {
   const home = $("#vn_home");
   if (!home) return;
   const item = $(".item[data-a=offline]", home), isNew = !!(S.installed && S.need);
-  $(".nb", item)?.remove();
-  if (isNew) item.insertAdjacentHTML("beforeend", STAR);
+  if (isNew !== !!$(".nb", item)) { if (isNew) item.insertAdjacentHTML("beforeend", STAR); else $(".nb", item).remove(); }
   const old = $(".off_card", home);
   const kind = S.phase === "running" ? "load" : done ? "done" : later || !isNew ? "" : S.phase === "error" ? "err" : "ask";
   if (kind === "load" && old?.dataset.k === "load") {              // 只更新數字，不重建
     $(".t", old).textContent = `${updating ? "更新中" : "下載中"}　${pctOf()}%`; $(".pb i", old).style.width = pctOf() + "%";
     return;
   }
+  const key = [kind, done, S.need, S.err].join();
+  if (old ? old.dataset.key === key : !kind) return;               // 沒變就不重建，免得按下去的瞬間按鈕被換掉
   old?.remove();
   const t = (s, size) => el("div.t", { text: s }, size ? el("small", { text: `（${size}）` }) : null);
   const bs = (yes) => el("div.bs", {}, tap(el("span", { role: "button", text: "稍後" }), () => { later = true; renderHomeCard(); }), tap(el("span.y", { role: "button", text: yes }), () => off.start(S.installed.voice)));
@@ -135,6 +137,8 @@ export function renderHomeCard() {
   else if (kind === "done") card(kind, t(done));
   else if (kind === "ask") card(kind, t("更新至最新版本", mb(S.need)), bs("更新"));
   else if (kind === "err") card(kind, t(S.err === "space" ? "空間不足，更新沒有完成" : "更新沒有完成"), bs("再試一次"));
+  const now = $(".off_card", home);
+  if (now) now.dataset.key = key;
 }
 off.onChange((ev) => {
   if (ev === "done") {

@@ -48,7 +48,7 @@
 | `engine/style/theme.css`、`screens.css` | 外觀 |
 | `story/*.txt`、`story/story.js` | 劇本與設定（章節、角色、表情、服裝、CG、結局）。語法見 `story/README.md` |
 | `docs/` | `characters.md` 角色、`writing_rules.md` 劇本寫作規則、`sprite_spec.md` 立繪規格與收圖處理、`engine_notes.md` 引擎筆記、`voice_script/` 語音英文譯稿（`README.md` 規則與各角色的聲音，其餘依角色分檔，例：`draconia.md`） |
-| `CHANGELOG.md` | v1.6.6 以前的版本紀錄（新紀錄寫在 README） |
+| `CHANGELOG.md` | v1.7.4 以前的版本紀錄（新紀錄寫在 README） |
 | `tools/check_story.mjs` | 劇本檢查（每次動劇本都要跑） |
 | `tools/make_offline_list.mjs` | 重做離線下載的檔案清單（推送前跑；`--check` 只檢查） |
 | `tools/fix_sprite.py` | 立繪修透底、轉 WebP |
@@ -67,6 +67,7 @@
 - 跨年級：進新年級第一章時 `bond` 重設為 `story.yearStart[年級].bond`，其他旗標保留。
 - 劇本改動靠快照指紋 `relocate()` 找回位置，所以 **`@scene` id、標籤、旗標名稱不可改**。
 - `G.onResize` 的處理函式裡不要同步刪陣列元素，延後到 `setTimeout`。
+- **離線下載**：`sw.js` 卡住，下載過的玩家就打不開遊戲。改 `sw.js` 或 `engine/offline*.js` 時，每個等待都要有時間上限和退路，改完一定要跑 `tools/test/offline.js`。
 - iOS：面板紋理用預先做好的圖片，不用 `feTurbulence`；「加到主畫面」的存檔與 Safari 分開（使用者已接受）。
 
 ---

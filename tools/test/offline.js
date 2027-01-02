@@ -1,25 +1,29 @@
-// 離線下載：node tools/test/offline.js [模式] [a|b]（a 下載與斷線遊玩、b 更新與刪除；不寫＝兩段都跑）。自己開伺服器（不用 8765），可以模擬斷線與網站更新
-// a：下載（暫停、重開、接續）→ 斷線遊玩。b：空間不足、網站更新（提示、稍後、更新、更新到一半斷線、檔案對不上）→ 語音增減 → 刪除
-const http = require('http'), fs = require('fs'), path = require('path'), crypto = require('crypto');
+// 離線下載：node tools/test/offline.js [模式] [a|b|c]（不寫＝三段都跑）。自己開伺服器（不用 8765），可以模擬斷線與網站更新
+// a：下載（暫停、重開、接續）→ 斷線遊玩。b：空間不足、網站更新（提示、稍後、更新、更新到一半斷線、檔案對不上）→ 語音增減 → 刪除。c：當機防護（網路很慢或停住、儲存空間沒回應、檔案被清掉、無痕模式、sw.js 被系統收掉）
+const http = require('http'), zlib = require('zlib'), fs = require('fs'), path = require('path'), crypto = require('crypto');
 const H = require('./h.js');
-const MODE = process.argv[2] || 'desktop', PART = process.argv[3] || 'ab', ROOT = path.join(__dirname, '..', '..'), OUT = H.outDir();
+const MODE = process.argv[2] || 'desktop', PART = process.argv[3] || 'abc', ROOT = path.join(__dirname, '..', '..'), OUT = H.outDir();
 const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) process.exitCode = 1; };
 const TYPE = { html: 'text/html', js: 'text/javascript', css: 'text/css', txt: 'text/plain; charset=utf-8', json: 'application/json', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml', woff2: 'font/woff2', mp3: 'audio/mpeg', wav: 'audio/wav', webmanifest: 'application/manifest+json' };
 const real = JSON.parse(fs.readFileSync(path.join(ROOT, 'offline.json'), 'utf8'));
-// b 段只測更新流程：清單只留引擎、劇本、介面、字型和 30 句語音，不必每次下載 200 MB
+// b、c 段只測更新流程：清單只留引擎、劇本、介面、字型和 30 句語音，不必每次下載 200 MB
 if (!PART.includes('a')) { let n = 0; for (const f in real.files) if (!/^(index|manifest|engine|story|assets\/(ui|font|icon|sound))/.test(f) && !(f.startsWith('assets/voice/') && n++ < 30)) delete real.files[f]; }
-// 假網站：patch＝網站更新後內容不同的檔案；down＝斷線；failAfter＝再給 N 個下載後斷線；delay＝每個檔案慢幾毫秒
-const W = { patch: {}, stale: '', down: false, failAfter: -1, delay: 0, hits: {}, dl: {} };
+// 假網站：patch＝網站更新後內容不同的檔案；down＝斷線；hang＝收了請求卻不回應的檔案；half＝只給一半就停住的檔案；failAfter＝再給 N 個下載後斷線；delay＝每個檔案慢幾毫秒
+const W = { patch: {}, stale: '', down: false, hang: null, half: null, failAfter: -1, delay: 0, hits: {}, dl: {} };
 const body = (f) => (f !== W.stale && W.patch[f]) || fs.readFileSync(path.join(ROOT, f));
 const list = () => { const files = { ...real.files }; for (const f in W.patch) files[f] = [crypto.createHash('sha256').update(W.patch[f]).digest('hex').slice(0, 16), W.patch[f].length]; return JSON.stringify({ version: W.patch['engine/core.js'] ? 'v9.9.9' : real.version, files }); };
 const srv = http.createServer(async (q, r) => {
   const u = new URL(q.url, 'http://x'), f = decodeURIComponent(u.pathname).replace(/^\/malfoy\//, '') || 'index.html';
   if (W.down) return q.socket.destroy();
   W.hits[f] = (W.hits[f] || 0) + 1;
+  if (W.hang && W.hang.test(f)) return;
   if (u.searchParams.has('dl')) { if (W.failAfter === 0) { W.down = true; return q.socket.destroy(); } if (W.failAfter > 0) W.failAfter--; if (W.delay) await new Promise((s) => setTimeout(s, W.delay)); }
   let b; try { b = f === 'offline.json' ? list() : body(f); } catch (e) { r.writeHead(404); return r.end(); }
   if (u.searchParams.has('dl')) W.dl[f] = (W.dl[f] || 0) + 1;
-  r.writeHead(200, { 'Content-Type': TYPE[f.split('.').pop()] || 'application/octet-stream', 'Cache-Control': 'max-age=600' }); r.end(b);
+  const type = TYPE[f.split('.').pop()] || 'application/octet-stream', head = { 'Content-Type': type, 'Cache-Control': 'max-age=600' };
+  if (W.half && W.half.test(f)) { r.writeHead(200, { ...head, 'Content-Length': b.length }); return r.write(b.subarray(0, b.length >> 1)); }
+  if (/text|json/.test(type)) { b = zlib.gzipSync(b, { level: 1 }); head['Content-Encoding'] = 'gzip'; }   // 跟 GitHub Pages 一樣壓縮文字檔
+  r.writeHead(200, head); r.end(b);
 });
 (async () => {
   await new Promise((s) => srv.listen(0, '127.0.0.1', s));
@@ -27,14 +31,24 @@ const srv = http.createServer(async (q, r) => {
   const b = await H.chromium.launch();
   const p = await H.newPage(b, MODE);
   const errs = () => p.errs.filter((e) => !/ERR_|Failed to fetch|Failed to load/.test(e));   // 斷線時的連線錯誤是預期的
-  const tapEl = async (sel) => { let x = null; for (let i = 0; i < 50 && !x; i++) { const e = await p.waitForSelector(sel, { timeout: 15000 }); x = await e.boundingBox(); } const at = [x.x + x.width / 2, x.y + x.height / 2]; if (MODE === 'desktop') await p.mouse.click(...at); else await p.touchscreen.tap(...at); };
+  const tapEl = async (sel) => { let x = null; for (let i = 0; i < 50 && !x; i++) { const e = await p.waitForSelector(sel, { timeout: 30000 }); x = await e.boundingBox(); } const at = [x.x + x.width / 2, x.y + x.height / 2]; if (MODE === 'desktop') await p.mouse.click(...at); else await p.touchscreen.tap(...at); };
   const open = async () => { await p.goto(URL0); await p.waitForSelector('#vn_home .item'); await p.waitForFunction(() => !document.querySelector('#vn_boot')); };
-  const btn = async (t) => { await p.waitForFunction((t) => [...document.querySelectorAll('.off_main .bt > span, .vn_cf_btn, .off_opt .o, .off_card .bs span')].some((e) => e.textContent.trim().startsWith(t)), t, { timeout: 15000 }); const h = await p.evaluateHandle((t) => [...document.querySelectorAll('.vn_cf_btn, .off_main .bt > span, .off_opt .o, .off_card .bs span')].find((e) => e.textContent.trim().startsWith(t)), t); await h.evaluate((e) => e.setAttribute('data-test', '1')); await tapEl('[data-test="1"]'); await p.evaluate(() => document.querySelector('[data-test="1"]')?.removeAttribute('data-test')); };
+  // 按面板、確認框、首頁提示上的按鈕（用文字找）：在同一步裡找到並量位置，確定沒被蓋住才按
+  const btn = async (t) => {
+    const at = await p.waitForFunction((t) => {
+      const e = [...document.querySelectorAll('.vn_cf_btn, .off_main .bt > span, .off_opt .o, .off_card .bs span')].find((x) => x.textContent.trim().startsWith(t)); if (!e) return null;
+      const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; return e.contains(document.elementFromPoint(x, y)) ? [x, y] : null;
+    }, t, { timeout: 30000 }).then((h) => h.jsonValue());
+    if (MODE === 'desktop') await p.mouse.click(...at); else await p.touchscreen.tap(...at);
+  };
   const title = (t, ms = 120000) => p.waitForFunction((t) => document.querySelector('.off_main .h')?.textContent === t, t, { timeout: ms }).then(() => true, () => false);
   const panel = async () => { await tapEl('#vn_home .item[data-a=offline]'); await p.waitForSelector('.off_main .bt > span'); };
   const close = async () => { await tapEl('.vn_close_btn'); await p.waitForFunction(() => !document.querySelector('.vn_scr')); };
   const S = () => p.evaluate(async () => { const o = await import('./engine/offline.js'); return JSON.parse(JSON.stringify(o.S)); });
-  const cardK = (k, ms = 15000) => p.waitForFunction((k) => (document.querySelector('.off_card')?.dataset.k || '') === k, k, { timeout: ms }).then(() => true, () => false);
+  const cardK = (k, ms = 30000) => p.waitForFunction((k) => (document.querySelector('.off_card')?.dataset.k || '') === k, k, { timeout: ms }).then(() => true, () => false);
+  // 「完成」的提示只出現 3 秒：出現與消失都由頁面自己記錄（時間、文字），機器慢也不會錯過
+  const watchDone = () => p.evaluate(() => { const D = window.__done = {}; const f = () => { const c = document.querySelector('.off_card[data-k=done]'); if (c && !D.t0) { D.t0 = performance.now(); D.text = c.textContent; } if (!c && D.t0 && !D.t1) D.t1 = performance.now(); }; new MutationObserver(f).observe(document.body, { childList: true, subtree: true }); f(); });
+  const doneCard = async (ms = 180000) => { await p.waitForFunction(() => window.__done?.t1, null, { timeout: ms }); return p.evaluate(() => ({ text: window.__done.text, ms: Math.round(window.__done.t1 - window.__done.t0) })); };
   const ver = () => p.$eval('.hver span:last-child', (e) => e.textContent);
   const stored = () => p.evaluate(async () => ((await caches.has('draconia-files')) ? (await (await caches.open('draconia-files')).keys()).length : 0));
   const shot = async (n) => { await p.waitForTimeout(400); const o = await p.evaluate(() => { const e = document.querySelector('.vn_scr_body'); return e ? [e.scrollHeight - e.clientHeight, e.scrollWidth - e.clientWidth] : [0, 0]; }); if (o[0] > 0 || o[1] > 0) ok(false, `${n}：內容超出面板 ${o}`); await p.screenshot({ path: path.join(OUT, `offline_${MODE}_${n}.png`) }); };
@@ -53,10 +67,9 @@ const srv = http.createServer(async (q, r) => {
   await shot('2_load'); await btn('暫停'); ok(await title('已暫停下載'), '暫停'); await shot('3_paused');
   const half = await stored(); await open(); await panel();
   ok(await title('已暫停下載') && (await S()).done > 0, `重開遊戲後保留進度（已有 ${half} 個檔案）`);
-  W.delay = 0; await btn('繼續'); await title('正在下載'); await close();
+  W.delay = 2; await watchDone(); await btn('繼續'); await title('正在下載'); await close();
   ok(await cardK('load'), '關掉面板：首頁顯示下載進度');
-  ok(await cardK('done', 180000) && (await p.textContent('.off_card')) === '下載完成', '下載完成的提示');
-  ok(await cardK('', 4000), '提示自動消失');
+  { const d = await doneCard(); ok(d.text === '下載完成' && d.ms > 2500, `下載完成的提示，顯示 ${d.ms} 毫秒後消失`); }
   await panel(); ok(await title('已下載整個遊戲'), '面板：已下載'); await shot('4_ok'); await close();
   const twice = Object.entries(W.dl).filter(([, n]) => n > 1).length;
   ok(await stored() === all.length && twice <= 6, `檔案齊全 ${all.length} 個，重複下載 ${twice} 個（暫停當下正在抓的）`);
@@ -72,7 +85,8 @@ const srv = http.createServer(async (q, r) => {
   ok(/chend/.test(r3.end) && !errs().length, `斷線：第三章能玩到章節完結（${r3.end}）` + errs().slice(0, 2).join('|'));
   W.down = false;
   }
-  if (!PART.includes('b')) { await b.close(); srv.close(); return; }
+  const finish = async () => { ok(!errs().length, '沒有錯誤 ' + errs().slice(0, 3).join(' | ')); await b.close(); srv.closeAllConnections(); srv.close(); };
+  if (PART.includes('b')) {
   if (!PART.includes('a')) {
     await open(); await panel();
     await p.evaluate(() => { navigator.storage.estimate = async () => ({ quota: 1e7, usage: 9e6 }); });
@@ -105,14 +119,14 @@ const srv = http.createServer(async (q, r) => {
   W.down = false; W.failAfter = -1;
   W.stale = 'story/ch1_01.txt'; await open(); await cardK('ask'); await btn('更新');
   ok(await cardK('err', 60000) && (await S()).err === 'busy', '清單和檔案對不上（網站剛好在更新）：停下來，不會存到錯的檔案'); W.stale = '';
-  await open(); await cardK('ask'); await btn('更新');
-  ok(await cardK('done', 60000) && (await p.textContent('.off_card')) === '已是最新版本', '更新完成'); await shot('8_done');
-  const t0 = Date.now(); await cardK('', 6000); const gone = Date.now() - t0; ok(gone < 3400, `「已是最新版本」約三秒後消失（截圖後又等了 ${gone} 毫秒）`);
+  await open(); await cardK('ask'); await watchDone(); await btn('更新');
+  await cardK('done', 60000); await shot('8_done');
+  { const d = await doneCard(); ok(d.text === '已是最新版本' && d.ms > 2500 && d.ms < 4500, `更新完成，「${d.text}」顯示 ${d.ms} 毫秒後消失`); }
   ok(await stored() === all.length, '舊檔已清掉');
   W.down = true; await open(); ok(await ver() === 'v9.9.9', '更新後斷線：玩到新版'); W.down = false;
 
   /* 語音增減 */
-  await open(); await panel(); await btn('刪除'); await p.waitForSelector('#vn_confirm .off_opt'); await shot('9_del'); await btn('只刪語音'); await p.evaluate(() => document.querySelector('.vn_cf_yes').setAttribute('data-test', '1')); await tapEl('.vn_cf_yes');
+  await open(); await panel(); await btn('刪除'); await p.waitForSelector('#vn_confirm .off_opt'); await shot('9_del'); await btn('只刪語音'); await tapEl('.vn_cf_yes');
   await p.waitForFunction(() => document.querySelector('.off_vt')?.textContent === '不含語音'); await p.waitForFunction(async (n) => (await (await caches.open('draconia-files')).keys()).length === n, all.length - voice.length, { timeout: 60000 }).catch(() => {});
   ok(await stored() === all.length - voice.length, '只刪語音：其他檔案都在'); await shot('10_novoice');
   W.patch[V1] = Buffer.concat([body(V1), Buffer.alloc(10)]);
@@ -129,6 +143,52 @@ const srv = http.createServer(async (q, r) => {
   W.hits = {}; await open(); await p.waitForTimeout(1500);
   ok(!W.hits['offline.json'] && await p.evaluate(async () => !(await navigator.serviceWorker.getRegistration()) && !(await caches.keys()).length), '刪除後：sw.js 已取消、沒有殘留');
   await tapEl('#vn_home .item[data-a=config]'); await p.waitForSelector('.vn_cfg_main'); await shot('11_config');
-  ok(!errs().length, '沒有錯誤 ' + errs().slice(0, 3).join(' | '));
-  await b.close(); srv.close();
+  await close();
+  }
+
+  /* 當機防護 */
+  if (PART.includes('c')) {
+    W.patch = {}; W.down = false;
+    const sw = async (fn) => p.context().serviceWorkers()[0].evaluate(fn);
+    const boot = async () => { const t = Date.now(); await p.goto(URL0, { waitUntil: 'commit', timeout: 40000 }); const r = await p.waitForFunction(() => (document.querySelector('#vn_home .item') ? 'home' : /載入失敗|重新載入/.test(document.querySelector('#vn_boot .txt')?.textContent || '') ? 'fail' : ''), null, { timeout: 60000 }).then((h) => h.jsonValue()); return [r, ((Date.now() - t) / 1000).toFixed(1)]; };
+    const wait = (o) => p.evaluate(async (o) => { Object.assign((await import('./engine/offline.js')).WAIT, o); }, o);
+    const net = (o) => { Object.assign(W, { hang: null, half: null, down: false }, o); srv.closeAllConnections(); };   // 換網路狀況：先關掉上一種狀況卡住的連線（每站只有 6 條，會影響下一項）
+    const note = () => p.textContent('.off_main .p');
+
+    await open(); await panel(); W.dl = {};
+    await p.evaluate(() => { const C = ServiceWorkerContainer.prototype; window.__reg = C.register; C.register = async () => { throw new DOMException('x', 'SecurityError'); }; });
+    await btn('一鍵下載'); ok(await title('下載中斷') && /無痕/.test(await note()) && !Object.keys(W.dl).length, '不能離線下載的環境（無痕模式）：一開始就說明，不白白下載'); await shot('13_deny');
+    await p.evaluate(() => { ServiceWorkerContainer.prototype.register = window.__reg; });
+    await wait({ stall: 1200 }); W.half = /^assets\/ui\/home\//; await btn('繼續');
+    ok(await title('下載中斷', 60000) && /網路中斷/.test(await note()), '下載到一半網路停住：會停下來並說明，不會永遠等');
+    const s1 = await S(); ok(s1.done >= 0 && s1.done < s1.total, `進度正確（${s1.done}／${s1.total}）`);
+    net(); await wait({ stall: 30000 }); await btn('繼續'); ok(await title('已下載整個遊戲'), '網路恢復：接續下載完成'); await close();
+
+    net({ hang: /./ }); let r = await boot(); ok(r[0] === 'home' && r[1] < 25 && await ver() === real.version, `有訊號但完全沒回應：${r[1]} 秒進首頁`);
+    net({ hang: /^(?!index\.html$)/ }); r = await boot(); ok(r[0] === 'home' && r[1] < 25, `只有首頁連得上、其他停住：${r[1]} 秒進首頁`);
+    await H.startCh(p, 'ch1_02', null, true); await H.playing(p); ok(true, '這種網路下仍能開始章節');
+    await sw(() => { mem.skip = Promise.resolve(0); });
+    W.patch['engine/core.js'] = Buffer.from(body('engine/core.js').toString().replace(/VERSION = "[^"]+"/, 'VERSION = "v9.9.9"'));
+    net({ hang: /^engine\/core\.js$/ }); r = await boot(); ok(r[0] === 'fail' && r[1] < 25, `新版程式抓不齊：${r[1]} 秒提示重新載入，不會新舊混用（${r[0]}）`);
+    await tapEl('#vn_boot'); ok(await p.waitForSelector('#vn_home .item', { timeout: 30000 }).then(() => true, () => false) && await ver() === real.version, '重新載入：改用下載好的那一版，進得了首頁');
+    await sw(() => { mem.skip = Promise.resolve(0); }); W.patch = {}; net();
+
+    await open(); W.down = true; await H.startCh(p, 'ch1_02', null, true); await H.playing(p); ok(true, '玩到一半斷線：下一章照樣打得開');
+    const killSw = async () => { const c = await p.context().newCDPSession(p); await c.send('ServiceWorker.enable'); await c.send('ServiceWorker.stopAllWorkers'); await c.detach(); };
+    await open(); await killSw(); await H.startCh(p, 'ch1_03', null, true); await H.playing(p); ok(await p.evaluate(() => fetch('./assets/ui/parchment.webp').then((x) => x.ok, () => false)), '斷線中 sw.js 被系統收掉：醒來後照樣給檔案');
+    W.down = false;
+
+    const lost = all.filter((f) => f.startsWith('assets/font/')).slice(0, 8);
+    await open(); await p.evaluate(async (l) => { const c = await caches.open('draconia-files'); for (const k of await c.keys()) if (l.some((f) => k.url.includes(f + '?'))) await c.delete(k); }, lost);
+    await open(); ok(await cardK('ask'), '檔案被系統清掉：提示更新，不會謊稱可以離線遊玩');
+    await watchDone(); await btn('更新'); await doneCard(20000); ok(await stored() === all.length, '補下載後檔案齊全');
+
+    await p.evaluate(() => { window.__has = CacheStorage.prototype.has; CacheStorage.prototype.has = () => new Promise(() => {}); }); await wait({ store: 1000 });
+    await panel(); ok(true, '儲存空間沒回應：面板打得開，有按鈕可按'); await p.evaluate(() => { CacheStorage.prototype.has = window.__has; }); await close();
+    await sw(() => { for (const k in mem) delete mem[k]; caches.has = () => new Promise(() => {}); });
+    r = await boot(); ok(r[0] === 'home' && r[1] < 25, `開遊戲時儲存空間沒回應：${r[1]} 秒進首頁`);
+    await killSw(); await open();
+    await panel(); await btn('刪除'); await p.waitForSelector('#vn_confirm .off_opt'); await tapEl('.vn_cf_yes'); ok(await title('下載整個遊戲', 30000), '最後仍能正常刪除');
+  }
+  await finish();
 })().catch((e) => { console.log('✗ 測試中斷：' + e.stack); process.exit(1); });

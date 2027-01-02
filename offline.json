@@ -1,4 +1,4 @@
-{"version":"v1.9.0","files":{
+{"version":"v1.9.1","files":{
 "assets/avatar/crabbe.webp":["f4b506218a7fcf4d",19726],
 "assets/avatar/draconia.webp":["a93f0c736df0194a",18958],
 "assets/avatar/dumbledore.webp":["4596f1d1f9c793f7",21832],
@@ -2231,12 +2231,12 @@
 "assets/voice/wood_ch1_07_003.mp3":["287211cea3da57e5",33899],
 "engine/audio.js":["4f39af2e9c70b434",15204],
 "engine/backup.js":["4cd1b93dd3d1a4a2",3701],
-"engine/core.js":["9fa23d7b02f870cc",14034],
+"engine/core.js":["e346209d7d998f99",14034],
 "engine/deco.js":["d3276b52ccbeabf5",14133],
 "engine/inflate.js":["c06a1d1b62568877",4188],
 "engine/main.js":["4adb195cdcce4fc9",2904],
-"engine/offline.js":["4244432f7f0a6226",11912],
-"engine/offline_ui.js":["2494984766677ca6",11958],
+"engine/offline.js":["92066599c5a99d2b",15039],
+"engine/offline_ui.js":["c086552827a6609a",12457],
 "engine/parser.js":["49197906b07f9c51",16199],
 "engine/player.js":["67fa4f592e7428a6",32643],
 "engine/screens.js":["f2744ed1d0085183",47554],

@@ -16,7 +16,7 @@
 | `rewind.js`、`rwstress.js` | 工具列「回溯」與壓力測試 | `node rewind.js desktop` |
 | `sfx.js` | 介面音效：每個操作只出一個、出對的聲音 | `node sfx.js desktop` |
 | `cgview.js` | 圖鑑 CG 檢視：遊戲畫面／原圖、關閉方式、轉向 | `node cgview.js iphone-port out` |
-| `offline.js` | 離線下載：下載、暫停、接續、斷線遊玩、更新提示、更新到一半斷線、語音增減、刪除。自己開伺服器模擬斷線與網站更新，不用 8765；先跑過 `make_offline_list.mjs` | `node offline.js iphone-port a`（a 下載與斷線遊玩、b 更新與刪除，可同時跑；不寫＝兩段都跑） |
+| `offline.js` | 離線下載：a 下載、暫停、接續、斷線遊玩；b 空間不足、更新提示、更新到一半斷線、語音增減、刪除；c 當機防護（網路停住、儲存空間沒回應、檔案被清掉、無痕模式、新版抓不齊）。自己開伺服器模擬斷線與網站更新，不用 8765；先跑過 `make_offline_list.mjs` | `node offline.js iphone-port a`（三段可同時跑，各約 1 分鐘；不寫＝全部） |
 | `perf.js` | 卡頓：CPU 降速模擬手機，點擊反應、面板開啟、畫面停頓（只列數字，不判斷過不過） | `node perf.js iphone-port 4` |
 | `analyze.mjs` | 靜態分析：沿每條路線模擬舞台，找合流時立繪不一致、說話者不在場、服裝、日夜用字；輸出每個選擇的分支開頭與合流點 | `node analyze.mjs out` → `out/static_report.txt`、`out/choice_review.txt` |
 
@@ -35,6 +35,8 @@
 ## 寫測試時要注意
 
 - **等狀態，不要等固定秒數**：用 `h.js` 的 `playing`（台詞已出現）、`slots`（存檔格 6 格到齊）、`panelMsg`（面板訊息）、`autosaved`（自動存檔已寫入）。
+- **找按鈕和量位置要在同一步**：畫面可能在兩步之間重畫，先找到再量就會點空（做法見 `offline.js` 的 `btn`）。只出現幾秒的提示，由頁面自己記錄（`watchDone`），不要等截圖後再讀。
+- **換網路狀況前先關掉卡住的連線**（`offline.js` 的 `net`）：瀏覽器對同一個網站只有 6 條連線，上一項卡住的會影響下一項。
 - **點選項前用 `choiceReady`**：選項剛出現的 0.35 秒內，引擎刻意不接受點擊（防連點誤選）。
 - **要停在劇情半路**：用 `play()` 的 `until`，不要用 `maxMs`（機器快慢會停在不同地方）。
 - **編號、頁數從 `story.js` 算**，不要寫死；**亂數用 `H.rand()`**，不要用 `Math.random()`。
